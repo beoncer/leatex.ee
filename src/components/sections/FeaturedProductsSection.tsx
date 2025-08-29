@@ -13,6 +13,8 @@ interface Product {
   is_eco: boolean
   badges: string[]
   priority: number
+  color_images?: Record<string, string> // Added for new helper function
+  main_color?: string // Added for new helper function
 }
 
 export default function FeaturedProductsSection() {
@@ -92,6 +94,32 @@ export default function FeaturedProductsSection() {
     fetchFeaturedProducts()
   }, [])
 
+  // Helper function to get the correct product image from color_images column
+  const getProductImage = (product: Product): string | null => {
+    // Access the color_images object directly (Supabase converts JSON to object)
+    if (product.color_images && product.main_color) {
+      try {
+        // color_images is already an object, no need to parse
+        const colorImages = product.color_images as Record<string, string>
+        // Use main_color as the key to get the corresponding image URL
+        const imageUrl = colorImages[product.main_color]
+        if (imageUrl) {
+          return imageUrl
+        }
+      } catch (error) {
+        console.error('Error accessing color_images:', error)
+      }
+    }
+    
+    // Fallback to image_url if color_images access fails
+    if (product.image_url) {
+      return product.image_url
+    }
+    
+    // No image available
+    return null
+  }
+
   if (loading) {
     return (
       <section className="section-padding bg-gradient-to-br from-gray-50 to-green-50">
@@ -148,12 +176,25 @@ export default function FeaturedProductsSection() {
                   <div className="relative z-10">
                     {/* Product Image */}
                     <div className="aspect-square bg-gradient-to-br from-gray-50 to-green-100 overflow-hidden rounded-2xl mb-6 group-hover:scale-105 transition-transform duration-500 shadow-lg">
-                      {product.image_url ? (
-                        <img 
-                          src={product.image_url} 
-                          alt={product.name}
-                          className="w-full h-full object-cover"
-                        />
+                      {getProductImage(product) ? (
+                        <>
+                          <img 
+                            src={getProductImage(product)!} 
+                            alt={product.name}
+                            className="w-full h-full object-cover"
+                            onError={(e) => {
+                              // Fallback if image fails to load
+                              const target = e.target as HTMLImageElement
+                              target.style.display = 'none'
+                              target.nextElementSibling?.classList.remove('hidden')
+                            }}
+                          />
+                          <div className="w-full h-full bg-gradient-to-br from-green-100 to-blue-200 flex items-center justify-center hidden">
+                            <svg className="h-16 w-16 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                            </svg>
+                          </div>
+                        </>
                       ) : (
                         <div className="w-full h-full bg-gradient-to-br from-green-100 to-blue-200 flex items-center justify-center">
                           <svg className="h-16 w-16 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
