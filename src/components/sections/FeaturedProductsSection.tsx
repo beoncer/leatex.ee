@@ -13,23 +13,78 @@ interface Product {
   is_eco: boolean
   badges: string[]
   priority: number
-  color_images?: Record<string, string> // Added for new helper function
-  main_color?: string // Added for new helper function
+  color_images?: Record<string, string>
+  main_color?: string
+  base_price?: number
+  type?: string
 }
 
 export default function FeaturedProductsSection() {
   const [products, setProducts] = useState<Product[]>([])
   const [loading, setLoading] = useState(true)
+  const [pricingData, setPricingData] = useState<Record<string, any[]>>({})
+
+  // Fetch pricing data for all product categories
+  const fetchPricingData = async () => {
+    try {
+      const supabase = createClient(
+        process.env.NEXT_PUBLIC_SUPABASE_URL!,
+        process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+      )
+
+      // Fetch category quantity multipliers
+      const { data: categoryMultipliers, error: multipliersError } = await supabase
+        .from('category_quantity_multipliers')
+        .select('*')
+        .order('product_type, quantity_range_start')
+
+      if (multipliersError) {
+        console.error('Error fetching category multipliers:', multipliersError)
+      } else {
+        // Group multipliers by product type
+        const groupedMultipliers: Record<string, any[]> = {}
+        categoryMultipliers?.forEach(item => {
+          if (!groupedMultipliers[item.product_type]) {
+            groupedMultipliers[item.product_type] = []
+          }
+          groupedMultipliers[item.product_type].push(item)
+        })
+        setPricingData(groupedMultipliers)
+      }
+    } catch (error) {
+      console.error('Error fetching pricing data:', error)
+    }
+  }
 
   useEffect(() => {
-    async function fetchFeaturedProducts() {
+    async function fetchData() {
       try {
         const supabase = createClient(
           process.env.NEXT_PUBLIC_SUPABASE_URL!,
           process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
         )
 
-        // First, get the popular product IDs from popular_products table
+        // Fetch both products and pricing data
+        const [productsResult, pricingResult] = await Promise.all([
+          fetchFeaturedProducts(supabase),
+          fetchPricingData()
+        ])
+
+        setProducts(productsResult)
+      } catch (error) {
+        console.error('Error fetching data:', error)
+        setProducts([])
+      } finally {
+        setLoading(false)
+      }
+    }
+
+    fetchData()
+  }, [])
+
+  async function fetchFeaturedProducts(supabase: any) {
+    try {
+              // First, get the popular product IDs from popular_products table
         const { data: popularProductIds, error: popularError } = await supabase
           .from('popular_products')
           .select('product_id')
@@ -45,13 +100,13 @@ export default function FeaturedProductsSection() {
 
           if (fallbackError) {
             console.error('Error fetching fallback products:', fallbackError)
-            setProducts([])
+            return []
           } else {
-            setProducts(fallbackProducts || [])
+            return fallbackProducts || []
           }
         } else if (popularProductIds && popularProductIds.length > 0) {
           // Get the actual product details for the popular product IDs
-          const productIds = popularProductIds.map(p => p.product_id)
+          const productIds = popularProductIds.map((p: any) => p.product_id)
           
           const { data: productsData, error: productsError } = await supabase
             .from('products')
@@ -60,39 +115,34 @@ export default function FeaturedProductsSection() {
 
           if (productsError) {
             console.error('Error fetching product details:', productsError)
-            setProducts([])
+            return []
           } else {
             // Sort products by the order from popular_products table
             const sortedProducts = productIds
-              .map(id => productsData?.find(p => p.id === id))
+              .map((id: string) => productsData?.find((p: any) => p.id === id))
               .filter(Boolean) as Product[]
             
-            setProducts(sortedProducts)
+            return sortedProducts
           }
+      } else {
+        // No popular products found, try to get any products
+        const { data: anyProducts, error: anyError } = await supabase
+          .from('products')
+          .select('*')
+          .limit(4)
+
+        if (anyError) {
+          console.error('Error fetching any products:', anyError)
+          return []
         } else {
-          // No popular products found, try to get any products
-          const { data: anyProducts, error: anyError } = await supabase
-            .from('products')
-            .select('*')
-            .limit(4)
-
-          if (anyError) {
-            console.error('Error fetching any products:', anyError)
-            setProducts([])
-          } else {
-            setProducts(anyProducts || [])
-          }
+          return anyProducts || []
         }
-      } catch (error) {
-        console.error('Error in featured products fetch:', error)
-        setProducts([])
-      } finally {
-        setLoading(false)
       }
+    } catch (error) {
+      console.error('Error in featured products fetch:', error)
+      return []
     }
-
-    fetchFeaturedProducts()
-  }, [])
+  }
 
   // Helper function to get the correct product image from color_images column
   const getProductImage = (product: Product): string | null => {
@@ -119,6 +169,45 @@ export default function FeaturedProductsSection() {
     // No image available
     return null
   }
+
+  // Color mapping for display - matching the reference project
+  const getColorStyle = (colorName: string) => {
+    const colorValue = colorName.toLowerCase();
+    
+    return colorValue === 'naturalne' ? '#F5F5DC' :
+      colorValue === 'punane' ? '#FF0000' :
+      colorValue === 'must' ? '#000000' :
+      colorValue === 'valge' ? '#FFFFFF' :
+      colorValue === 'hall' ? '#808080' :
+      colorValue === 'roosa' ? '#FFC0CB' :
+      colorValue === 'lilla' ? '#800080' :
+      colorValue === 'royal_sinine' ? '#4169E1' :
+      colorValue === 'taevasinine' ? '#87CEEB' :
+      colorValue === 'tume_sinine' ? '#000080' :
+      colorValue === 'hele_roheline' ? '#90EE90' :
+      colorValue === 'tume_roheline' ? '#006400' :
+      colorValue === 'kollane' ? '#FFFF00' :
+      colorValue === 'pehme_kollane' ? '#F0E68C' :
+      colorValue === 'oranz' ? '#FFA500' :
+      colorValue === 'granate' ? '#800000' : '#6b7280';
+  };
+
+  // Calculate minimum price based on base_price and product type using fetched pricing data
+  const calculateMinimumPrice = (basePrice: number | undefined, productType?: string): number => {
+    if (!basePrice || !productType) return basePrice || 0;
+    
+    // Check if we have pricing data for this product type
+    const categoryPricing = pricingData[productType];
+    
+    if (categoryPricing && categoryPricing.length > 0) {
+      // Find the lowest multiplier (best bulk price) for this category
+      const lowestMultiplier = Math.min(...categoryPricing.map((item: any) => item.multiplier));
+      return basePrice * lowestMultiplier;
+    }
+    
+    // Fallback: use a default calculation if no pricing data found
+    return basePrice * 0.8; // 20% discount for minimum quantity
+  };
 
   if (loading) {
     return (
@@ -207,31 +296,44 @@ export default function FeaturedProductsSection() {
                        </p>
                      </div>
 
-                                         {/* Colors */}
-                     {product.colors && product.colors.length > 0 && (
-                       <div className="flex gap-1 mb-2 flex-wrap mt-auto">
-                         {product.colors.slice(0, 5).map((color, index) => (
-                           <div
-                             key={index}
-                             className="w-4 h-4 rounded-full border border-gray-300 shadow-sm"
-                             style={{ backgroundColor: color }}
-                             title={color}
-                           />
-                         ))}
-                         {product.colors.length > 5 && (
-                           <div className="w-4 h-4 rounded-full bg-gray-200 border border-gray-300 flex items-center justify-center text-xs text-gray-600">
-                             +{product.colors.length - 5}
-                           </div>
-                         )}
-                       </div>
-                     )}
+                                                               {/* Colors */}
+                      {(product.colors && product.colors.length > 0) || (product.color_images && Object.keys(product.color_images).length > 0) ? (
+                        <div className="flex gap-1 mb-2 flex-wrap mt-auto">
+                          {/* Use color_images keys if available, otherwise fall back to colors array */}
+                          {(() => {
+                            const availableColors = product.color_images ? Object.keys(product.color_images) : (product.colors || []);
+                            return availableColors.slice(0, 5).map((color, index) => (
+                              <div
+                                key={index}
+                                className="w-4 h-4 rounded-full border border-gray-300 shadow-sm"
+                                style={{ backgroundColor: getColorStyle(color) }}
+                                title={color}
+                              />
+                            ));
+                          })()}
+                          {(() => {
+                            const availableColors = product.color_images ? Object.keys(product.color_images) : (product.colors || []);
+                            return availableColors.length > 5 && (
+                              <div className="w-4 h-4 rounded-full bg-gray-200 border border-gray-300 flex items-center justify-center text-xs text-gray-600">
+                                +{availableColors.length - 5}
+                              </div>
+                            );
+                          })()}
+                        </div>
+                      ) : null}
 
-                     {/* Price */}
-                     <div className="mb-3">
-                       <p className="text-[#ea384c] font-medium">
-                         Alates €{(Math.random() * 0.5 + 0.2).toFixed(2)}
-                       </p>
-                     </div>
+                                           {/* Price */}
+                      <div className="mb-3">
+                        {product.base_price ? (
+                          <p className="text-[#ea384c] font-medium">
+                            Alates €{calculateMinimumPrice(product.base_price, product.type).toFixed(2)}
+                          </p>
+                        ) : (
+                          <p className="text-gray-400 font-medium">
+                            Hind puudub
+                          </p>
+                        )}
+                      </div>
 
                                                              {/* CTA */}
                      <div className="flex gap-2 mt-auto pt-2">
