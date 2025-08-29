@@ -156,14 +156,14 @@ export default function WhyChooseUsSection() {
       <section className="section-padding bg-gradient-to-br from-[#f7f2f3] to-white">
         <div className="container-custom">
           <div className="animate-pulse">
-            <div className="h-12 bg-gray-300 rounded mb-4 max-w-2xl mx-auto"></div>
-            <div className="h-6 bg-gray-300 rounded mb-16 max-w-xl mx-auto"></div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="h-10 sm:h-12 bg-gray-300 rounded mb-3 sm:mb-4 max-w-2xl mx-auto"></div>
+            <div className="h-5 sm:h-6 bg-gray-300 rounded mb-12 sm:mb-16 max-w-xl mx-auto"></div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
               {[1, 2, 3].map((i) => (
                 <div key={i} className="text-center">
-                  <div className="h-16 w-16 bg-gray-300 rounded-full mx-auto mb-4"></div>
-                  <div className="h-6 bg-gray-300 rounded mb-3"></div>
-                  <div className="h-4 bg-gray-300 rounded"></div>
+                  <div className="h-12 w-12 sm:h-16 sm:w-16 bg-gray-300 rounded-full mx-auto mb-3 sm:mb-4"></div>
+                  <div className="h-5 sm:h-6 bg-gray-300 rounded mb-2 sm:mb-3"></div>
+                  <div className="h-3 sm:h-4 bg-gray-300 rounded"></div>
                 </div>
               ))}
             </div>
@@ -177,41 +177,41 @@ export default function WhyChooseUsSection() {
     <section className="section-padding bg-gradient-to-br from-[#f7f2f3] to-white relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-10 left-10 w-64 h-64 bg-[#ea384c] rounded-full blur-3xl"></div>
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-[#d32f3f] rounded-full blur-3xl"></div>
+        <div className="absolute top-10 left-10 w-32 h-32 sm:w-64 sm:h-64 bg-[#ea384c] rounded-full blur-3xl"></div>
+        <div className="absolute bottom-10 right-10 w-48 h-48 sm:w-96 sm:h-96 bg-[#d32f3f] rounded-full blur-3xl"></div>
       </div>
 
       <div className="container-custom relative z-10">
-        <div className="text-center mb-16">
-                  <div className="inline-flex items-center px-4 py-2 bg-[#ea384c]/10 text-[#ea384c] rounded-full text-sm font-medium mb-4">
+        <div className="text-center mb-12 sm:mb-16">
+                  <div className="inline-flex items-center px-3 sm:px-4 py-2 bg-[#ea384c]/10 text-[#ea384c] rounded-full text-xs sm:text-sm font-medium mb-3 sm:mb-4">
           <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2"></span>
           Meie eelised
         </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6">
             {content?.title || 'Miks just meie'}
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-2xl mx-auto px-4 sm:px-0">
             Pakume parimat kvaliteeti, konkurentsivõimelisi hindu ja personaalset teenindust
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
           {content?.features?.map((feature, index) => (
             <div key={index} className="group">
-              <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
+              <div className="bg-white rounded-3xl p-4 sm:p-6 md:p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
                 {/* Background accent */}
                 <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 rounded-full -translate-y-16 translate-x-16 opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
                 
                 <div className="relative z-10">
-                  <div className="w-20 h-20 bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 rounded-2xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                     {getIcon(feature.icon)}
                   </div>
                   
-                  <h3 className="text-xl font-semibold text-gray-900 mb-4 text-center group-hover:text-[#ea384c] transition-colors duration-300">
+                  <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mb-3 sm:mb-4 text-center group-hover:text-[#ea384c] transition-colors duration-300">
                     {feature.title}
                   </h3>
                   
-                  <p className="text-gray-600 leading-relaxed text-center">
+                  <p className="text-sm sm:text-base text-gray-600 leading-relaxed text-center">
                     {feature.description}
                   </p>
                 </div>
@@ -224,10 +224,10 @@ export default function WhyChooseUsSection() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="text-center mt-16">
-          <div className="inline-flex items-center px-6 py-3 bg-white rounded-full shadow-lg border border-gray-200">
-            <span className="text-gray-600 mr-3">Kas soovid rohkem teada?</span>
-            <a href="/contact" className="btn-primary text-sm px-4 py-2">
+        <div className="text-center mt-12 sm:mt-16 px-4 sm:px-0">
+          <div className="inline-flex flex-col sm:flex-row items-center px-4 sm:px-6 py-3 bg-white rounded-full shadow-lg border border-gray-200 gap-2 sm:gap-0">
+            <span className="text-gray-600 mr-0 sm:mr-3 text-sm sm:text-base">Kas soovid rohkem teada?</span>
+            <a href="/contact" className="btn-primary text-xs sm:text-sm px-3 sm:px-4 py-2">
               Võta ühendust
             </a>
           </div>

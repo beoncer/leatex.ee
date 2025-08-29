@@ -95,64 +95,64 @@ export default function HeroSection() {
           <section className="relative h-screen bg-gradient-to-br from-[#f7f2f3] via-white to-[#f7f2f3] flex items-center justify-center overflow-hidden">
       {/* Background Pattern */}
               <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-20 left-10 w-32 h-32 bg-[#ea384c] rounded-full blur-3xl"></div>
-          <div className="absolute top-40 right-20 w-24 h-24 bg-[#d32f3f] rounded-full blur-3xl"></div>
-          <div className="absolute bottom-20 left-1/3 w-40 h-40 bg-[#ea384c] rounded-full blur-3xl"></div>
+          <div className="absolute top-20 left-10 w-16 h-16 sm:w-32 sm:h-32 bg-[#ea384c] rounded-full blur-3xl"></div>
+          <div className="absolute top-40 right-20 w-12 h-12 sm:w-24 sm:h-24 bg-[#d32f3f] rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 left-1/3 w-20 h-20 sm:w-40 sm:h-40 bg-[#ea384c] rounded-full blur-3xl"></div>
         </div>
 
       {/* Decorative Elements */}
-      <div className="absolute top-10 left-10 w-2 h-20 bg-gradient-to-b from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
-      <div className="absolute top-20 right-16 w-16 h-2 bg-gradient-to-r from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
-      <div className="absolute bottom-32 right-10 w-2 h-16 bg-gradient-to-t from-[#d32f3f] to-[#ea384c] rounded-full opacity-60"></div>
+      <div className="absolute top-10 left-10 w-1 sm:w-2 h-10 sm:h-20 bg-gradient-to-b from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
+      <div className="absolute top-20 right-16 w-8 sm:w-16 h-1 sm:h-2 bg-gradient-to-r from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
+      <div className="absolute bottom-32 right-10 w-1 sm:w-2 h-8 sm:h-16 bg-gradient-to-t from-[#d32f3f] to-[#ea384c] rounded-full opacity-60"></div>
 
       {/* Content */}
       <div className="container-custom text-center relative z-10">
         {/* Badge */}
-        <div className="inline-flex items-center px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-[#ea384c]/20 mb-8 shadow-lg">
+        <div className="inline-flex items-center px-3 sm:px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-[#ea384c]/20 mb-6 sm:mb-8 shadow-lg mx-4 sm:mx-0">
           <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2 animate-pulse"></span>
-          <span className="text-sm font-medium text-[#ea384c]">Keskkonnasõbralikud tooted</span>
+          <span className="text-xs sm:text-sm font-medium text-[#ea384c]">Keskkonnasõbralikud tooted</span>
         </div>
 
-        <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 leading-tight gradient-text">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight gradient-text">
           {content?.title || 'Paberkotid ja puuvillakotid sinu brändile!'}
         </h1>
         
-        <p className="text-xl md:text-2xl text-gray-700 mb-12 max-w-4xl mx-auto leading-relaxed">
+        <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-700 mb-6 sm:mb-8 md:mb-12 max-w-4xl mx-auto leading-relaxed px-4 sm:px-0">
           {content?.subtitle || 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.'}
         </p>
         
-        <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-6 sm:mb-8 px-4 sm:px-0">
           <a 
             href={content?.cta_link || '/contact'} 
-            className="btn-primary text-lg px-8 py-4 shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
+            className="btn-primary text-sm sm:text-base md:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 w-full sm:w-auto"
           >
             {content?.cta_text || 'Küsi pakkumist'}
           </a>
           
           <a 
             href={content?.secondary_cta_link || '/tooted'} 
-            className="btn-secondary text-lg px-8 py-4 shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
+            className="btn-secondary text-sm sm:text-base md:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 w-full sm:w-auto"
           >
             {content?.secondary_cta_text || 'Tutvu lähemalt'}
           </a>
         </div>
 
         {/* Trust Indicators */}
-        <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-gray-600">
+        <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 sm:gap-6 md:gap-8 text-xs sm:text-sm text-gray-600 px-4 sm:px-0">
           <div className="flex items-center">
-            <svg className="w-5 h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span>Kiire tarne 3-4 päeva jooksul</span>
           </div>
           <div className="flex items-center">
-            <svg className="w-5 h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span>Tasuta ettevalmistus trükiks</span>
           </div>
           <div className="flex items-center">
-            <svg className="w-5 h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span>Parima hinna garantii</span>
@@ -161,9 +161,9 @@ export default function HeroSection() {
       </div>
       
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <div className="w-6 h-10 border-2 border-[#ea384c] rounded-full flex justify-center">
-          <div className="w-1 h-3 bg-[#ea384c] rounded-full mt-2 animate-pulse"></div>
+      <div className="absolute bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <div className="w-5 h-8 sm:w-6 sm:h-10 border-2 border-[#ea384c] rounded-full flex justify-center">
+          <div className="w-1 h-2 sm:h-3 bg-[#ea384c] rounded-full mt-2 animate-pulse"></div>
         </div>
       </div>
     </section>
