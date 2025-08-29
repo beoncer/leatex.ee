@@ -27,21 +27,59 @@ export default function FeaturedProductsSection() {
           process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
         )
 
-        // Try to fetch from products table first (simpler approach)
-        const { data: productsData, error: productsError } = await supabase
-          .from('products')
-          .select('*')
-          .limit(6)
+        // First, get the popular product IDs from popular_products table
+        const { data: popularProductIds, error: popularError } = await supabase
+          .from('popular_products')
+          .select('product_id')
+          .limit(4)
 
-        if (productsError) {
-          console.error('Error fetching products:', productsError)
-          // If products table fails, use fallback content
-          setProducts([])
-        } else if (productsData && productsData.length > 0) {
-          setProducts(productsData)
+        if (popularError) {
+          console.error('Error fetching popular product IDs:', popularError)
+          // Fallback: try to get products directly
+          const { data: fallbackProducts, error: fallbackError } = await supabase
+            .from('products')
+            .select('*')
+            .limit(4)
+
+          if (fallbackError) {
+            console.error('Error fetching fallback products:', fallbackError)
+            setProducts([])
+          } else {
+            setProducts(fallbackProducts || [])
+          }
+        } else if (popularProductIds && popularProductIds.length > 0) {
+          // Get the actual product details for the popular product IDs
+          const productIds = popularProductIds.map(p => p.product_id)
+          
+          const { data: productsData, error: productsError } = await supabase
+            .from('products')
+            .select('*')
+            .in('id', productIds)
+
+          if (productsError) {
+            console.error('Error fetching product details:', productsError)
+            setProducts([])
+          } else {
+            // Sort products by the order from popular_products table
+            const sortedProducts = productIds
+              .map(id => productsData?.find(p => p.id === id))
+              .filter(Boolean) as Product[]
+            
+            setProducts(sortedProducts)
+          }
         } else {
-          // No products found, use fallback content
-          setProducts([])
+          // No popular products found, try to get any products
+          const { data: anyProducts, error: anyError } = await supabase
+            .from('products')
+            .select('*')
+            .limit(4)
+
+          if (anyError) {
+            console.error('Error fetching any products:', anyError)
+            setProducts([])
+          } else {
+            setProducts(anyProducts || [])
+          }
         }
       } catch (error) {
         console.error('Error in featured products fetch:', error)
@@ -56,13 +94,13 @@ export default function FeaturedProductsSection() {
 
   if (loading) {
     return (
-      <section className="section-padding bg-gradient-to-br from-gray-50 to-blue-50">
+      <section className="section-padding bg-gradient-to-br from-gray-50 to-green-50">
         <div className="container-custom">
           <div className="animate-pulse">
             <div className="h-12 bg-gray-300 rounded mb-4 max-w-2xl mx-auto"></div>
             <div className="h-6 bg-gray-300 rounded mb-12 max-w-3xl mx-auto"></div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[1, 2, 3, 4, 5, 6].map((i) => (
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {[1, 2, 3, 4].map((i) => (
                 <div key={i} className="bg-white rounded-3xl p-6 shadow-lg">
                   <div className="h-48 bg-gray-300 rounded-2xl mb-4"></div>
                   <div className="h-6 bg-gray-300 rounded mb-3"></div>
@@ -78,17 +116,17 @@ export default function FeaturedProductsSection() {
   }
 
   return (
-    <section className="section-padding bg-gradient-to-br from-gray-50 to-blue-50 relative overflow-hidden">
+    <section className="section-padding bg-gradient-to-br from-gray-50 to-green-50 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-20 left-10 w-64 h-64 bg-blue-400 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-green-400 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 left-10 w-64 h-64 bg-green-400 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-blue-400 rounded-full blur-3xl"></div>
       </div>
 
       <div className="container-custom relative z-10">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center px-4 py-2 bg-blue-100 text-blue-800 rounded-full text-sm font-medium mb-4">
-            <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
+          <div className="inline-flex items-center px-4 py-2 bg-green-100 text-green-800 rounded-full text-sm font-medium mb-4">
+            <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
             Populaarsed tooted
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
@@ -100,16 +138,16 @@ export default function FeaturedProductsSection() {
         </div>
 
         {products.length > 0 ? (
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {products.map((product) => (
               <div key={product.id} className="group">
                 <div className="bg-white rounded-3xl p-6 shadow-lg hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-3 border border-gray-100 relative overflow-hidden">
                   {/* Background accent */}
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-full -translate-y-16 translate-x-16 opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-green-50 to-blue-50 rounded-full -translate-y-16 translate-x-16 opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
                   
                   <div className="relative z-10">
                     {/* Product Image */}
-                    <div className="aspect-square bg-gradient-to-br from-gray-50 to-blue-100 overflow-hidden rounded-2xl mb-6 group-hover:scale-105 transition-transform duration-500 shadow-lg">
+                    <div className="aspect-square bg-gradient-to-br from-gray-50 to-green-100 overflow-hidden rounded-2xl mb-6 group-hover:scale-105 transition-transform duration-500 shadow-lg">
                       {product.image_url ? (
                         <img 
                           src={product.image_url} 
@@ -117,8 +155,8 @@ export default function FeaturedProductsSection() {
                           className="w-full h-full object-cover"
                         />
                       ) : (
-                        <div className="w-full h-full bg-gradient-to-br from-blue-100 to-indigo-200 flex items-center justify-center">
-                          <svg className="h-16 w-16 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <div className="w-full h-full bg-gradient-to-br from-green-100 to-blue-200 flex items-center justify-center">
+                          <svg className="h-16 w-16 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
                           </svg>
                         </div>
@@ -127,7 +165,7 @@ export default function FeaturedProductsSection() {
                     
                     {/* Product Info */}
                     <div className="mb-6">
-                      <h3 className="text-xl font-semibold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
+                                              <h3 className="text-xl font-semibold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
                         {product.name}
                       </h3>
                       <p className="text-gray-600 text-sm leading-relaxed line-clamp-2">
@@ -140,7 +178,7 @@ export default function FeaturedProductsSection() {
                       {product.badges && product.badges.map((badge, index) => (
                         <span 
                           key={index}
-                          className="inline-block bg-gradient-to-r from-blue-100 to-indigo-100 text-blue-800 text-xs px-3 py-1 rounded-full font-medium border border-blue-200"
+                          className="inline-block bg-gradient-to-r from-green-100 to-blue-100 text-green-800 text-xs px-3 py-1 rounded-full font-medium border border-green-200"
                         >
                           {badge}
                         </span>
@@ -175,7 +213,7 @@ export default function FeaturedProductsSection() {
                       
                       <a 
                         href={`/tooted/${product.slug}`}
-                        className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-5 py-2.5 rounded-xl text-sm font-medium hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 transform group-hover:scale-105 shadow-lg"
+                        className="bg-gradient-to-r from-green-600 to-blue-600 text-white px-5 py-2.5 rounded-xl text-sm font-medium hover:from-green-700 hover:to-blue-700 transition-all duration-300 transform group-hover:scale-105 shadow-lg"
                       >
                         Vaata toodet
                       </a>
@@ -183,7 +221,7 @@ export default function FeaturedProductsSection() {
                   </div>
 
                   {/* Hover effect border */}
-                  <div className="absolute inset-0 rounded-3xl border-2 border-transparent group-hover:border-blue-200 transition-all duration-500"></div>
+                  <div className="absolute inset-0 rounded-3xl border-2 border-transparent group-hover:border-green-200 transition-all duration-500"></div>
                 </div>
               </div>
             ))}
@@ -219,7 +257,7 @@ export default function FeaturedProductsSection() {
           <div className="text-center mt-16">
             <div className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-green-500 to-blue-600 text-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
               <span className="mr-3">Kas soovid kõiki tooteid näha?</span>
-              <a href="/tooted" className="bg-white text-blue-600 px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors duration-200">
+                              <a href="/tooted" className="bg-white text-green-600 px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors duration-200">
                 Vaata kõiki
               </a>
             </div>
