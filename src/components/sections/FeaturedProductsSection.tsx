@@ -122,21 +122,16 @@ export default function FeaturedProductsSection() {
 
   if (loading) {
     return (
-      <section className="section-padding bg-gradient-to-br from-gray-50 to-green-50">
-        <div className="container-custom">
+      <section className="bg-gray-50 py-12 md:py-16">
+        <div className="max-w-screen-2xl mx-auto w-full px-4 md:px-8 xl:px-20">
           <div className="animate-pulse">
             <div className="h-12 bg-gray-300 rounded mb-4 max-w-2xl mx-auto"></div>
             <div className="h-6 bg-gray-300 rounded mb-12 max-w-3xl mx-auto"></div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {[1, 2, 3, 4].map((i) => (
-                <div key={i} className="bg-white rounded-3xl p-6 shadow-lg">
-                  <div className="h-48 bg-gray-300 rounded-2xl mb-4"></div>
-                  <div className="h-6 bg-gray-300 rounded mb-3"></div>
-                  <div className="h-4 bg-gray-300 rounded mb-4"></div>
-                  <div className="h-10 bg-gray-300 rounded"></div>
-                </div>
-              ))}
-            </div>
+                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
+               {[...Array(4)].map((_, i) => (
+                 <div key={i} className="bg-gray-200 h-80 rounded"></div>
+               ))}
+             </div>
           </div>
         </div>
       </section>
@@ -144,20 +139,20 @@ export default function FeaturedProductsSection() {
   }
 
   return (
-    <section className="section-padding bg-gradient-to-br from-gray-50 to-green-50 relative overflow-hidden">
+    <section className="bg-gray-50 py-12 md:py-16 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-20 left-10 w-64 h-64 bg-green-400 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-blue-400 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 left-10 w-64 h-64 bg-[#ea384c] rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#d32f3f] rounded-full blur-3xl"></div>
       </div>
 
-      <div className="container-custom relative z-10">
+      <div className="max-w-screen-2xl mx-auto w-full px-4 md:px-8 xl:px-20 relative z-10">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center px-4 py-2 bg-green-100 text-green-800 rounded-full text-sm font-medium mb-4">
-            <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+          <div className="inline-flex items-center px-4 py-2 bg-[#ea384c]/10 text-[#ea384c] rounded-full text-sm font-medium mb-4">
+            <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2"></span>
             Populaarsed tooted
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+          <h2 className="text-2xl md:text-3xl font-bold text-left mb-8 md:mb-12">
             Populaarsed tooted
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -166,16 +161,13 @@ export default function FeaturedProductsSection() {
         </div>
 
         {products.length > 0 ? (
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
             {products.map((product) => (
               <div key={product.id} className="group">
-                <div className="bg-white rounded-3xl p-6 shadow-lg hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-3 border border-gray-100 relative overflow-hidden">
-                  {/* Background accent */}
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-green-50 to-blue-50 rounded-full -translate-y-16 translate-x-16 opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
-                  
-                  <div className="relative z-10">
-                    {/* Product Image */}
-                    <div className="aspect-square bg-gradient-to-br from-gray-50 to-green-100 overflow-hidden rounded-2xl mb-6 group-hover:scale-105 transition-transform duration-500 shadow-lg">
+                                                 <div className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 h-full flex flex-col">
+                   <div className="p-4 flex-1 flex flex-col">
+                                         {/* Product Image */}
+                     <div className="aspect-square w-full relative overflow-hidden bg-gray-100 block mb-3">
                       {getProductImage(product) ? (
                         <>
                           <img 
@@ -189,80 +181,76 @@ export default function FeaturedProductsSection() {
                               target.nextElementSibling?.classList.remove('hidden')
                             }}
                           />
-                          <div className="w-full h-full bg-gradient-to-br from-green-100 to-blue-200 flex items-center justify-center hidden">
-                            <svg className="h-16 w-16 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <div className="w-full h-full bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 flex items-center justify-center hidden">
+                            <svg className="h-16 w-16 text-[#ea384c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
                             </svg>
                           </div>
                         </>
                       ) : (
-                        <div className="w-full h-full bg-gradient-to-br from-green-100 to-blue-200 flex items-center justify-center">
-                          <svg className="h-16 w-16 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <div className="w-full h-full bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 flex items-center justify-center">
+                          <svg className="h-16 w-16 text-[#ea384c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
                           </svg>
                         </div>
                       )}
                     </div>
                     
-                    {/* Product Info */}
-                    <div className="mb-6">
-                                              <h3 className="text-xl font-semibold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
-                        {product.name}
-                      </h3>
-                      <p className="text-gray-600 text-sm leading-relaxed line-clamp-2">
-                        {product.description}
-                      </p>
-                    </div>
+                                                             {/* Product Info */}
+                     <div className="mb-3">
+                       <h3 className="text-lg font-semibold mb-2 line-clamp-2">{product.name}</h3>
+                       <p className="text-gray-600 text-sm mb-3 flex-grow">
+                         {product.description 
+                           ? product.description.split(' ').slice(0, 8).join(' ') + (product.description.split(' ').length > 8 ? '...' : '')
+                           : ''
+                         }
+                       </p>
+                     </div>
 
-                    {/* Badges */}
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {product.badges && product.badges.map((badge, index) => (
-                        <span 
-                          key={index}
-                          className="inline-block bg-gradient-to-r from-green-100 to-blue-100 text-green-800 text-xs px-3 py-1 rounded-full font-medium border border-green-200"
-                        >
-                          {badge}
-                        </span>
-                      ))}
-                      {product.is_eco && (
-                        <span className="inline-block bg-gradient-to-r from-green-100 to-emerald-100 text-green-800 text-xs px-3 py-1 rounded-full font-medium border border-green-200">
-                          🌱 Eco
-                        </span>
-                      )}
-                    </div>
+                                         {/* Colors */}
+                     {product.colors && product.colors.length > 0 && (
+                       <div className="flex gap-1 mb-2 flex-wrap mt-auto">
+                         {product.colors.slice(0, 5).map((color, index) => (
+                           <div
+                             key={index}
+                             className="w-4 h-4 rounded-full border border-gray-300 shadow-sm"
+                             style={{ backgroundColor: color }}
+                             title={color}
+                           />
+                         ))}
+                         {product.colors.length > 5 && (
+                           <div className="w-4 h-4 rounded-full bg-gray-200 border border-gray-300 flex items-center justify-center text-xs text-gray-600">
+                             +{product.colors.length - 5}
+                           </div>
+                         )}
+                       </div>
+                     )}
 
-                    {/* Colors and CTA */}
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-2">
-                        <span className="text-xs text-gray-500 font-medium">Värvid:</span>
-                        <div className="flex gap-1">
-                          {product.colors && product.colors.slice(0, 3).map((color, index) => (
-                            <div 
-                              key={index}
-                              className="w-5 h-5 rounded-full border-2 border-white shadow-sm ring-1 ring-gray-200"
-                              style={{ backgroundColor: color }}
-                              title={color}
-                            />
-                          ))}
-                          {product.colors && product.colors.length > 3 && (
-                            <span className="text-xs text-gray-500 ml-1">
-                              +{product.colors.length - 3}
-                            </span>
-                          )}
-                        </div>
-                      </div>
-                      
+                     {/* Price */}
+                     <div className="mb-3">
+                       <p className="text-[#ea384c] font-medium">
+                         Alates €{(Math.random() * 0.5 + 0.2).toFixed(2)}
+                       </p>
+                     </div>
+
+                                                             {/* CTA */}
+                     <div className="flex gap-2 mt-auto pt-2">
                       <a 
                         href={`/tooted/${product.slug}`}
-                        className="bg-gradient-to-r from-green-600 to-blue-600 text-white px-5 py-2.5 rounded-xl text-sm font-medium hover:from-green-700 hover:to-blue-700 transition-all duration-300 transform group-hover:scale-105 shadow-lg"
+                        className="border border-gray-300 text-gray-700 hover:bg-gray-50 px-3 py-2 rounded text-sm flex-1 text-center"
                       >
-                        Vaata toodet
+                        Vaata lähemalt
+                      </a>
+                      <a 
+                        href={`/inquiry?product=${product.id}`}
+                        className="bg-[#ea384c] text-white px-3 py-2 rounded text-sm flex-1 text-center hover:bg-[#d32f3f]"
+                      >
+                        Küsi pakkumist
                       </a>
                     </div>
                   </div>
 
-                  {/* Hover effect border */}
-                  <div className="absolute inset-0 rounded-3xl border-2 border-transparent group-hover:border-green-200 transition-all duration-500"></div>
+
                 </div>
               </div>
             ))}
@@ -296,9 +284,9 @@ export default function FeaturedProductsSection() {
         {/* Bottom CTA */}
         {products.length > 0 && (
           <div className="text-center mt-16">
-            <div className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-green-500 to-blue-600 text-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                         <div className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-[#ea384c] to-[#d32f3f] text-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
               <span className="mr-3">Kas soovid kõiki tooteid näha?</span>
-                              <a href="/tooted" className="bg-white text-green-600 px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors duration-200">
+                              <a href="/tooted" className="bg-white text-[#ea384c] px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors duration-200">
                 Vaata kõiki
               </a>
             </div>

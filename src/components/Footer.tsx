@@ -174,18 +174,9 @@ export default function Footer() {
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-6">
-              {content?.logoUrl ? (
-                <img 
-                  src={content.logoUrl} 
-                  alt={content.companyName}
-                  className="w-10 h-10 object-contain"
-                />
-              ) : (
-                <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
-                  <span className="text-white font-bold text-xl">L</span>
-                </div>
-              )}
-              <span className="text-2xl font-bold">{content?.companyName}</span>
+              <span className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#ea384c]">
+                Leatex<span className="text-white">.</span>
+              </span>
             </div>
             <p className="text-gray-300 mb-6 max-w-md">
               {content?.companyDescription}

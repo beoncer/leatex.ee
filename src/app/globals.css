@@ -6,7 +6,7 @@
   }
   
   body {
-    @apply text-gray-900 bg-white;
+    @apply text-gray-900 bg-[#f7f2f3];
   }
   
   h1, h2, h3, h4, h5, h6 {
@@ -39,8 +39,9 @@
 }
 
 @layer components {
+  /* Button Variants - Using Reference Project Colors */
   .btn-primary {
-    @apply bg-gradient-to-r from-green-600 to-blue-600 hover:from-green-700 hover:to-blue-700 text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 hover:scale-105;
+    @apply bg-[#ea384c] text-white hover:bg-[#d32f3f] font-medium py-3 px-6 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 hover:scale-105;
   }
   
   .btn-secondary {
@@ -48,9 +49,21 @@
   }
 
   .btn-outline {
-    @apply border-2 border-green-600 text-green-600 hover:bg-green-600 hover:text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 transform hover:-translate-y-1 hover:scale-105;
+    @apply border-2 border-[#ea384c] text-[#ea384c] hover:bg-[#ea384c] hover:text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 transform hover:-translate-y-1 hover:scale-105;
   }
   
+  .btn-destructive {
+    @apply bg-red-600 hover:bg-red-700 text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 hover:scale-105;
+  }
+
+  .btn-ghost {
+    @apply hover:bg-gray-100 hover:text-gray-900 font-medium py-3 px-6 rounded-xl transition-all duration-300;
+  }
+
+  .btn-link {
+    @apply text-[#ea384c] underline-offset-4 hover:underline font-medium py-3 px-6 transition-all duration-300;
+  }
+
   .container-custom {
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
   }
@@ -58,23 +71,27 @@
   .section-padding {
     @apply py-16 md:py-24;
   }
-
+  
+  /* Card System */
   .card {
-    @apply bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 overflow-hidden;
+    @apply bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden;
   }
 
   .card-hover {
-    @apply hover:-translate-y-3 hover:shadow-2xl;
+    @apply hover:-translate-y-3 hover:shadow-2xl transition-all duration-500;
   }
-
+  
+  /* Gradient Text - Using Reference Project Colors */
   .gradient-text {
-    @apply bg-gradient-to-r from-green-600 via-blue-600 to-green-700 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-[#ea384c] via-[#d32f3f] to-[#ea384c] bg-clip-text text-transparent;
   }
-
+  
+  /* Glass Effect */
   .glass-effect {
     @apply bg-white/10 backdrop-blur-sm border border-white/20;
   }
-
+  
+  /* Floating Elements */
   .floating-element {
     @apply absolute opacity-10 blur-3xl rounded-full;
   }
@@ -142,12 +159,12 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #10b981;
+  background: #ea384c;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #059669;
+  background: #d32f3f;
 }
 
 /* Smooth transitions for all interactive elements */
@@ -159,12 +176,12 @@
 
 /* Focus styles */
 *:focus {
-  outline: 2px solid #10b981;
+  outline: 2px solid #ea384c;
   outline-offset: 2px;
 }
 
 /* Selection styles */
 ::selection {
-  background-color: #d1fae5;
-  color: #065f46;
+  background-color: #fecdd3;
+  color: #991b1b;
 }

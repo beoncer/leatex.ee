@@ -187,13 +187,13 @@ export default function ProductCategoriesSection() {
     const name = categoryName.toLowerCase()
     if (name.includes('riidest') || name.includes('puuvilla')) {
       return (
-        <svg className="h-12 w-12 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <svg className="h-12 w-12 text-[#ea384c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
         </svg>
       )
     } else if (name.includes('paber')) {
       return (
-        <svg className="h-12 w-12 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <svg className="h-12 w-12 text-[#d32f3f]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
         </svg>
       )
@@ -214,12 +214,12 @@ export default function ProductCategoriesSection() {
 
   if (loading) {
     return (
-      <section className="section-padding bg-white">
-        <div className="container-custom">
-          <div className="animate-pulse">
-            <div className="h-12 bg-gray-300 rounded mb-4 max-w-2xl mx-auto"></div>
-            <div className="h-6 bg-gray-300 rounded mb-12 max-w-3xl mx-auto"></div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <section className="py-12 md:py-16 bg-white">
+        <div className="max-w-screen-2xl mx-auto w-full px-4 md:px-8 xl:px-20">
+                      <div className="animate-pulse">
+              <div className="h-12 bg-gray-300 rounded mb-4 max-w-2xl mx-auto"></div>
+              <div className="h-6 bg-gray-300 rounded mb-12 max-w-3xl mx-auto"></div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
               {[1, 2, 3, 4].map((i) => (
                 <div key={i} className="text-center">
                   <div className="h-32 bg-gray-300 rounded-lg mb-4"></div>
@@ -235,20 +235,20 @@ export default function ProductCategoriesSection() {
   }
 
   return (
-    <section className="section-padding bg-white relative overflow-hidden">
+          <section className="py-12 md:py-16 bg-white relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-3">
-        <div className="absolute top-20 right-10 w-64 h-64 bg-green-200 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-200 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 right-10 w-64 h-64 bg-[#ea384c]/20 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 left-10 w-96 h-96 bg-[#d32f3f]/20 rounded-full blur-3xl"></div>
       </div>
 
-      <div className="container-custom relative z-10">
+              <div className="max-w-screen-2xl mx-auto w-full px-4 md:px-8 xl:px-20 relative z-10">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center px-4 py-2 bg-green-100 text-green-800 rounded-full text-sm font-medium mb-4">
-            <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+          <div className="inline-flex items-center px-4 py-2 bg-[#ea384c]/10 text-[#ea384c] rounded-full text-sm font-medium mb-4">
+            <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2"></span>
             Tootekategooriad
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+          <h2 className="text-2xl md:text-3xl font-bold text-left mb-8 md:mb-10">
             Meie tooted
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -256,16 +256,15 @@ export default function ProductCategoriesSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
           {categories.map((category, index) => (
             <div key={index} className="group">
               <a href={category.link} className="block">
-                <div className="bg-white rounded-3xl p-6 hover:bg-gradient-to-br hover:from-blue-50 hover:to-indigo-50 transition-all duration-500 group-hover:-translate-y-3 shadow-lg hover:shadow-2xl border border-gray-100 relative overflow-hidden">
-                  {/* Background accent */}
-                  <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-full -translate-y-12 translate-x-12 opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
+                <div className="text-center group hover:transform hover:scale-105 transition-all duration-200 block">
+
                   
-                  <div className="relative z-10">
-                    <div className="aspect-square bg-gradient-to-br from-gray-50 to-blue-100 overflow-hidden rounded-2xl mb-6 group-hover:scale-105 transition-transform duration-500 shadow-lg">
+                                     <div className="relative z-10">
+                     <div className="h-64 md:h-80 mb-3 overflow-hidden rounded-lg shadow-sm group-hover:shadow-md transition-shadow cursor-pointer">
                       {category.image ? (
                         <img 
                           src={category.image} 
@@ -273,25 +272,19 @@ export default function ProductCategoriesSection() {
                           className="w-full h-full object-cover"
                         />
                       ) : (
-                        <div className="w-full h-full bg-gradient-to-br from-blue-100 to-indigo-200 flex items-center justify-center">
+                        <div className="w-full h-full bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 flex items-center justify-center">
                           {getCategoryIcon(category.name)}
                         </div>
                       )}
                     </div>
                     
-                    <h3 className="text-xl font-semibold text-gray-900 mb-4 text-center group-hover:text-blue-600 transition-colors duration-300">
-                      {category.name}
-                    </h3>
-                    
-                    <div className="text-center">
-                      <span className="inline-block bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-xl text-sm font-medium hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 transform group-hover:scale-105 shadow-lg">
-                        {category.buttonText}
-                      </span>
-                    </div>
+                    <h3 className="text-lg md:text-xl font-semibold mb-2 text-gray-900">{category.name}</h3>
+                    <span className="text-sm md:text-base text-[#ea384c]">
+                      {category.buttonText}
+                    </span>
                   </div>
 
-                  {/* Hover effect border */}
-                  <div className="absolute inset-0 rounded-3xl border-2 border-transparent group-hover:border-blue-200 transition-all duration-500"></div>
+
                 </div>
               </a>
             </div>
@@ -300,9 +293,9 @@ export default function ProductCategoriesSection() {
 
         {/* Bottom CTA */}
         <div className="text-center mt-16">
-          <div className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-green-500 to-blue-600 text-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+          <div className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-[#ea384c] to-[#d32f3f] text-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
             <span className="mr-3">Kas soovid kõiki tooteid näha?</span>
-            <a href="/tooted" className="bg-white text-blue-600 px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors duration-200">
+            <a href="/tooted" className="bg-white text-[#ea384c] px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors duration-200">
               Vaata kõiki
             </a>
           </div>

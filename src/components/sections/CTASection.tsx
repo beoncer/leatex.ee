@@ -79,12 +79,12 @@ export default function CTASection() {
 
   if (loading) {
     return (
-      <section className="section-padding bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-700 relative overflow-hidden">
+      <section className="section-padding bg-gradient-to-br from-[#ea384c] via-[#d32f3f] to-[#b91c1c] relative overflow-hidden">
         <div className="container-custom">
           <div className="animate-pulse text-center">
-            <div className="h-12 bg-blue-400 rounded mb-4 max-w-2xl mx-auto"></div>
-            <div className="h-6 bg-blue-400 rounded mb-8 max-w-xl mx-auto"></div>
-            <div className="h-12 bg-blue-400 rounded max-w-xs mx-auto"></div>
+            <div className="h-12 bg-[#ea384c] rounded mb-4 max-w-2xl mx-auto"></div>
+            <div className="h-6 bg-[#ea384c] rounded mb-8 max-w-xl mx-auto"></div>
+            <div className="h-12 bg-[#ea384c] rounded max-w-xs mx-auto"></div>
           </div>
         </div>
       </section>
@@ -92,7 +92,7 @@ export default function CTASection() {
   }
 
   return (
-    <section className="section-padding bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-700 relative overflow-hidden">
+    <section className="section-padding bg-gradient-to-br from-[#ea384c] via-[#d32f3f] to-[#b91c1c] relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-10 left-10 w-64 h-64 bg-white rounded-full blur-3xl"></div>
@@ -108,7 +108,7 @@ export default function CTASection() {
       <div className="container-custom text-center relative z-10">
         {/* Badge */}
         <div className="inline-flex items-center px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full border border-white/30 mb-8">
-          <span className="w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
+          <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2 animate-pulse"></span>
           <span className="text-sm font-medium text-white">Kiire vastus</span>
         </div>
 
@@ -116,26 +116,26 @@ export default function CTASection() {
           {content?.title || 'Saa pakkumist ühe tööpäeva jooksul!'}
         </h2>
         
-        <p className="text-xl md:text-2xl text-blue-100 mb-12 max-w-4xl mx-auto leading-relaxed">
+        <p className="text-xl md:text-2xl text-white mb-12 max-w-4xl mx-auto leading-relaxed">
           {content?.subtitle || 'Täida lühike päringuvorm ja anname sulle kiirelt personaalse hinna.'}
         </p>
 
         {/* Trust Indicators */}
-        <div className="flex flex-wrap justify-center items-center gap-8 mb-12 text-blue-100">
+        <div className="flex flex-wrap justify-center items-center gap-8 mb-12 text-white">
           <div className="flex items-center">
-            <svg className="w-6 h-6 text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-6 h-6 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span className="font-medium">24h vastus</span>
           </div>
           <div className="flex items-center">
-            <svg className="w-6 h-6 text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-6 h-6 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span className="font-medium">Tasuta konsultatsioon</span>
           </div>
           <div className="flex items-center">
-            <svg className="w-6 h-6 text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-6 h-6 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span className="font-medium">Personaalne lähenemine</span>
@@ -145,14 +145,14 @@ export default function CTASection() {
         <div className="flex flex-col sm:flex-row gap-6 justify-center mb-8">
           <a 
             href={content?.cta_link || '/inquiry'} 
-            className="bg-white text-blue-600 hover:bg-blue-50 font-semibold py-5 px-10 rounded-2xl transition-all duration-300 text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 hover:scale-105"
+            className="bg-white text-[#ea384c] hover:bg-gray-50 font-semibold py-5 px-10 rounded-2xl transition-all duration-300 text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 hover:scale-105"
           >
             {content?.cta_text || 'Küsi hinnapakkumist'}
           </a>
           
           <a 
             href={content?.secondary_cta_link || '/tooted'} 
-            className="border-2 border-white text-white hover:bg-white hover:text-blue-600 font-semibold py-5 px-10 rounded-2xl transition-all duration-300 text-lg backdrop-blur-sm hover:shadow-lg transform hover:-translate-y-1 hover:scale-105"
+            className="border-2 border-white text-white hover:bg-white hover:text-[#ea384c] font-semibold py-5 px-10 rounded-2xl transition-all duration-300 text-lg backdrop-blur-sm hover:shadow-lg transform hover:-translate-y-1 hover:scale-105"
           >
             {content?.secondary_cta_text || 'Vaata tooteid'}
           </a>
@@ -160,10 +160,10 @@ export default function CTASection() {
 
         {/* Additional Info */}
         <div className="text-center">
-          <p className="text-blue-200 text-sm mb-4">
+          <p className="text-white/80 text-sm mb-4">
             Või võta meiega ühendust otse
           </p>
-          <div className="flex justify-center items-center gap-6 text-blue-200">
+          <div className="flex justify-center items-center gap-6 text-white/80">
             <div className="flex items-center">
               <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />

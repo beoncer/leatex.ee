@@ -79,7 +79,7 @@ export default function HeroSection() {
 
   if (loading) {
     return (
-      <section className="relative h-screen bg-gradient-to-br from-green-50 via-blue-50 to-green-100 flex items-center justify-center">
+      <section className="relative h-screen bg-gradient-to-br from-[#f7f2f3] via-white to-[#f7f2f3] flex items-center justify-center">
         <div className="container-custom text-center">
           <div className="animate-pulse">
             <div className="h-16 bg-gray-300 rounded mb-6 max-w-4xl mx-auto"></div>
@@ -92,28 +92,28 @@ export default function HeroSection() {
   }
 
   return (
-    <section className="relative h-screen bg-gradient-to-br from-green-50 via-blue-50 to-green-100 flex items-center justify-center overflow-hidden">
+          <section className="relative h-screen bg-gradient-to-br from-[#f7f2f3] via-white to-[#f7f2f3] flex items-center justify-center overflow-hidden">
       {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-20 left-10 w-32 h-32 bg-green-400 rounded-full blur-3xl"></div>
-        <div className="absolute top-40 right-20 w-24 h-24 bg-blue-400 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 left-1/3 w-40 h-40 bg-green-500 rounded-full blur-3xl"></div>
-      </div>
+              <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-20 left-10 w-32 h-32 bg-[#ea384c] rounded-full blur-3xl"></div>
+          <div className="absolute top-40 right-20 w-24 h-24 bg-[#d32f3f] rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 left-1/3 w-40 h-40 bg-[#ea384c] rounded-full blur-3xl"></div>
+        </div>
 
       {/* Decorative Elements */}
-      <div className="absolute top-10 left-10 w-2 h-20 bg-gradient-to-b from-green-400 to-blue-500 rounded-full opacity-60"></div>
-      <div className="absolute top-20 right-16 w-16 h-2 bg-gradient-to-r from-green-400 to-blue-500 rounded-full opacity-60"></div>
-      <div className="absolute bottom-32 right-10 w-2 h-16 bg-gradient-to-t from-blue-400 to-green-500 rounded-full opacity-60"></div>
+      <div className="absolute top-10 left-10 w-2 h-20 bg-gradient-to-b from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
+      <div className="absolute top-20 right-16 w-16 h-2 bg-gradient-to-r from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
+      <div className="absolute bottom-32 right-10 w-2 h-16 bg-gradient-to-t from-[#d32f3f] to-[#ea384c] rounded-full opacity-60"></div>
 
       {/* Content */}
       <div className="container-custom text-center relative z-10">
         {/* Badge */}
-        <div className="inline-flex items-center px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-green-200 mb-8 shadow-lg">
-          <span className="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span>
-          <span className="text-sm font-medium text-green-700">Keskkonnasõbralikud tooted</span>
+        <div className="inline-flex items-center px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-[#ea384c]/20 mb-8 shadow-lg">
+          <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2 animate-pulse"></span>
+          <span className="text-sm font-medium text-[#ea384c]">Keskkonnasõbralikud tooted</span>
         </div>
 
-        <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 leading-tight bg-gradient-to-r from-green-600 via-blue-600 to-green-700 bg-clip-text text-transparent">
+        <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 leading-tight gradient-text">
           {content?.title || 'Paberkotid ja puuvillakotid sinu brändile!'}
         </h1>
         
@@ -140,19 +140,19 @@ export default function HeroSection() {
         {/* Trust Indicators */}
         <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-gray-600">
           <div className="flex items-center">
-            <svg className="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-5 h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span>Kiire tarne 3-4 päeva jooksul</span>
           </div>
           <div className="flex items-center">
-            <svg className="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-5 h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span>Tasuta ettevalmistus trükiks</span>
           </div>
           <div className="flex items-center">
-            <svg className="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <svg className="w-5 h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
             <span>Parima hinna garantii</span>
@@ -162,8 +162,8 @@ export default function HeroSection() {
       
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <div className="w-6 h-10 border-2 border-green-400 rounded-full flex justify-center">
-          <div className="w-1 h-3 bg-green-400 rounded-full mt-2 animate-pulse"></div>
+        <div className="w-6 h-10 border-2 border-[#ea384c] rounded-full flex justify-center">
+          <div className="w-1 h-3 bg-[#ea384c] rounded-full mt-2 animate-pulse"></div>
         </div>
       </div>
     </section>

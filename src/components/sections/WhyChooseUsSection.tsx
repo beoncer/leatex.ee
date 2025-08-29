@@ -1,6 +1,8 @@
 'use client'
 
 
+
+
 import { useState, useEffect } from 'react'
 import { createClient } from '@supabase/supabase-js'
 
@@ -124,19 +126,19 @@ export default function WhyChooseUsSection() {
     switch (iconName) {
       case 'check':
         return (
-          <svg className="h-8 w-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="h-8 w-8 text-[#ea384c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
         )
       case 'dollar':
         return (
-          <svg className="h-8 w-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="h-8 w-8 text-[#d32f3f]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
           </svg>
         )
       case 'users':
         return (
-          <svg className="h-8 w-8 text-green-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="h-8 w-8 text-[#ea384c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
           </svg>
         )
@@ -151,7 +153,7 @@ export default function WhyChooseUsSection() {
 
   if (loading) {
     return (
-      <section className="section-padding bg-gradient-to-br from-gray-50 to-green-50">
+      <section className="section-padding bg-gradient-to-br from-[#f7f2f3] to-white">
         <div className="container-custom">
           <div className="animate-pulse">
             <div className="h-12 bg-gray-300 rounded mb-4 max-w-2xl mx-auto"></div>
@@ -172,19 +174,19 @@ export default function WhyChooseUsSection() {
   }
 
   return (
-    <section className="section-padding bg-gradient-to-br from-gray-50 to-green-50 relative overflow-hidden">
+    <section className="section-padding bg-gradient-to-br from-[#f7f2f3] to-white relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-10 left-10 w-64 h-64 bg-green-400 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-blue-400 rounded-full blur-3xl"></div>
+        <div className="absolute top-10 left-10 w-64 h-64 bg-[#ea384c] rounded-full blur-3xl"></div>
+        <div className="absolute bottom-10 right-10 w-96 h-96 bg-[#d32f3f] rounded-full blur-3xl"></div>
       </div>
 
       <div className="container-custom relative z-10">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center px-4 py-2 bg-green-100 text-green-800 rounded-full text-sm font-medium mb-4">
-            <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
-            Meie eelised
-          </div>
+                  <div className="inline-flex items-center px-4 py-2 bg-[#ea384c]/10 text-[#ea384c] rounded-full text-sm font-medium mb-4">
+          <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2"></span>
+          Meie eelised
+        </div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             {content?.title || 'Miks just meie'}
           </h2>
@@ -198,14 +200,14 @@ export default function WhyChooseUsSection() {
             <div key={index} className="group">
               <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
                 {/* Background accent */}
-                <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-green-50 to-blue-50 rounded-full -translate-y-16 translate-x-16 opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
+                <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 rounded-full -translate-y-16 translate-x-16 opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
                 
                 <div className="relative z-10">
-                  <div className="w-20 h-20 bg-gradient-to-br from-green-100 to-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                  <div className="w-20 h-20 bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                     {getIcon(feature.icon)}
                   </div>
                   
-                  <h3 className="text-xl font-semibold text-gray-900 mb-4 text-center group-hover:text-green-600 transition-colors duration-300">
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4 text-center group-hover:text-[#ea384c] transition-colors duration-300">
                     {feature.title}
                   </h3>
                   
@@ -215,7 +217,7 @@ export default function WhyChooseUsSection() {
                 </div>
 
                 {/* Hover effect border */}
-                <div className="absolute inset-0 rounded-3xl border-2 border-transparent group-hover:border-green-200 transition-all duration-500"></div>
+                <div className="absolute inset-0 rounded-3xl border-2 border-transparent group-hover:border-[#ea384c]/20 transition-all duration-500"></div>
               </div>
             </div>
           ))}

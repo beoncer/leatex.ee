@@ -112,18 +112,9 @@ export default function Navigation() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            {content?.logoUrl ? (
-              <img 
-                src={content.logoUrl} 
-                alt={content.companyName}
-                className="w-10 h-10 object-contain"
-              />
-            ) : (
-              <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">L</span>
-              </div>
-            )}
-            <span className="text-2xl font-bold text-gray-900">{content?.companyName || 'Leatex'}</span>
+            <span className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#ea384c]">
+              Leatex<span className="text-black">.</span>
+            </span>
           </Link>
 
           {/* Desktop Navigation */}

@@ -82,17 +82,17 @@ export default function TopBar() {
 
   if (loading) {
     return (
-      <div className="bg-blue-600 text-white py-2">
+      <div className="bg-[#ea384c] text-white py-2">
         <div className="container-custom">
           <div className="flex justify-between items-center text-sm">
             <div className="animate-pulse">
-              <div className="h-4 w-48 bg-blue-500 rounded"></div>
+              <div className="h-4 w-48 bg-[#d32f3f] rounded"></div>
             </div>
             <div className="animate-pulse">
-              <div className="h-4 w-32 bg-blue-500 rounded"></div>
+              <div className="h-4 w-32 bg-[#d32f3f] rounded"></div>
             </div>
             <div className="animate-pulse">
-              <div className="h-4 w-24 bg-blue-500 rounded"></div>
+              <div className="h-4 w-24 bg-[#d32f3f] rounded"></div>
             </div>
           </div>
         </div>
@@ -101,7 +101,7 @@ export default function TopBar() {
   }
 
   return (
-    <div className="bg-blue-600 text-white py-2">
+    <div className="bg-[#ea384c] text-white py-2">
       <div className="container-custom">
         <div className="flex flex-col md:flex-row justify-between items-center text-sm space-y-2 md:space-y-0">
           {/* Left side - Promotional text */}
@@ -116,13 +116,13 @@ export default function TopBar() {
             <span className="hidden md:inline">{content?.openingHours}</span>
             <a 
               href={`mailto:${content?.email}`}
-              className="hover:text-blue-200 transition-colors duration-200"
+              className="hover:text-white/80 transition-colors duration-200"
             >
               {content?.email}
             </a>
             <a 
               href={`tel:${content?.phone}`}
-              className="hover:text-blue-200 transition-colors duration-200"
+              className="hover:text-white/80 transition-colors duration-200"
             >
               {content?.phone}
             </a>
