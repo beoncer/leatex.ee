@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { createClient } from '@supabase/supabase-js'
+import { supabase } from '@/lib/supabase'
 
 interface NavigationContent {
   logoUrl: string
@@ -23,10 +23,6 @@ export default function Navigation() {
   useEffect(() => {
     async function fetchNavigationContent() {
       try {
-        const supabase = createClient(
-          process.env.NEXT_PUBLIC_SUPABASE_URL!,
-          process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-        )
 
         // Fetch logo and company name
         const { data: logoData } = await supabase

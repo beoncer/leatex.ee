@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { createClient } from '@supabase/supabase-js'
+import { supabase } from '@/lib/supabase'
 
 interface TopBarContent {
   leftText: string
@@ -18,10 +18,6 @@ export default function TopBar() {
   useEffect(() => {
     async function fetchTopBarContent() {
       try {
-        const supabase = createClient(
-          process.env.NEXT_PUBLIC_SUPABASE_URL!,
-          process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-        )
 
         // Fetch the actual content keys that exist in your database
         const { data: leftTextData } = await supabase
