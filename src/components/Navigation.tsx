@@ -119,7 +119,7 @@ export default function Navigation() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200"
+                className="text-gray-700 hover:text-[#ea384c] font-medium transition-colors duration-200"
               >
                 {item.name}
               </Link>
@@ -139,7 +139,7 @@ export default function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 rounded-md text-gray-700 hover:text-blue-600 hover:bg-gray-100 transition-colors duration-200"
+            className="md:hidden p-2 rounded-md text-gray-700 hover:text-[#ea384c] hover:bg-gray-100 transition-colors duration-200"
           >
             <svg
               className="w-6 h-6"
@@ -174,7 +174,7 @@ export default function Navigation() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200 py-2"
+                  className="text-gray-700 hover:text-[#ea384c] font-medium transition-colors duration-200 py-2"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}
