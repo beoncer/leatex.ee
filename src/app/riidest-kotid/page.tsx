@@ -117,61 +117,25 @@ const RiidestKotid = () => {
         setFilteredProducts(productsData);
       }
 
-      // Fetch page content - try different page names
-      const possiblePages = ["riidest-kotid", "riidest_kotid", "riidestkotid", "cotton_bag", "cotton-bag"];
-      let contentData = null;
-
-      for (const page of possiblePages) {
-        const { data } = await supabase
-          .from("website_content")
-          .select("key, value")
-          .eq("page", page);
-        
-        if (data && data.length > 0) {
-          console.log(`Found content for page: ${page}`);
-          contentData = data;
-          break;
-        }
-      }
-
-      // If no specific page content found, try to get any content
-      if (!contentData || contentData.length === 0) {
-        const { data: allContentData } = await supabase
-          .from("website_content")
-          .select("key, value");
-        
-        if (allContentData) {
-          console.log("Available content keys:", allContentData.map(c => c.key));
-          contentData = allContentData;
-        }
-      }
+      // Fetch page content from product_pages (like design-styles-reference)
+      const { data: contentData } = await supabase
+        .from("website_content")
+        .select("key, value")
+        .eq("page", "product_pages");
 
       if (contentData) {
-        // Try different possible keys
-        const headerKey = contentData.find((row: any) => 
-          row.key === "riidest_kotid_header" || 
-          row.key === "riidest-kotid_header" ||
-          row.key === "cotton_bag_header" ||
-          row.key === "header"
-        )?.value || "Riidest Kotid";
+        console.log("Product pages content:", contentData);
         
-        const headerHighlightKey = contentData.find((row: any) => 
-          row.key === "riidest_kotid_header_highlight" || 
-          row.key === "riidest-kotid_header_highlight" ||
-          row.key === "cotton_bag_header_highlight" ||
-          row.key === "header_highlight"
-        )?.value || "Riidest";
+        // Get cotton_bag content specifically
+        const cottonBagTitle = contentData.find((row: any) => row.key === "cotton_bag_title")?.value;
+        const cottonBagDescription = contentData.find((row: any) => row.key === "cotton_bag_description")?.value;
+        const cottonBagHighlight = contentData.find((row: any) => row.key === "cotton_bag_highlight")?.value;
         
-        const descriptionKey = contentData.find((row: any) => 
-          row.key === "riidest_kotid_description" || 
-          row.key === "riidest-kotid_description" ||
-          row.key === "cotton_bag_description" ||
-          row.key === "description"
-        )?.value || "Kvaliteetsed riidest kotid erinevate suuruste ja värvidega. Ideaalne brändinguks ja igapäevaseks kasutamiseks.";
+        console.log("Cotton bag content:", { cottonBagTitle, cottonBagDescription, cottonBagHighlight });
 
-        setHeader(headerKey);
-        setHeaderHighlight(headerHighlightKey);
-        setDescription(descriptionKey);
+        setHeader(cottonBagTitle || "Riidest Kotid");
+        setHeaderHighlight(cottonBagHighlight || "Riidest");
+        setDescription(cottonBagDescription || "Kvaliteetsed riidest kotid erinevate suuruste ja värvidega. Ideaalne brändinguks ja igapäevaseks kasutamiseks.");
       } else {
         // Fallback content
         setHeader("Riidest Kotid");
@@ -281,94 +245,115 @@ const RiidestKotid = () => {
       </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-        {/* Filters and Search */}
-        <div className="mb-8">
-          <div className="bg-white rounded-3xl shadow-lg border border-gray-100 p-6">
-            {/* Search */}
-            <div className="mb-6">
-              <div className="relative">
-                <input
-                  type="text"
-                  placeholder="Otsi tooteid..."
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                  className="w-full px-4 py-3 pl-12 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300"
-                />
-                <svg className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                </svg>
-              </div>
-            </div>
+                 {/* Search */}
+         <div className="bg-white p-6 rounded-lg shadow-sm mb-6 mx-6 sm:mx-8 md:mx-12">
+           <div className="w-full md:w-auto">
+             <div className="relative">
+               <input
+                 type="text"
+                 placeholder="Otsi tooteid..."
+                 value={searchTerm}
+                 onChange={(e) => setSearchTerm(e.target.value)}
+                 className="w-full px-4 py-3 pl-12 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300"
+               />
+               <svg className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+               </svg>
+             </div>
+           </div>
+         </div>
 
-            {/* Filters */}
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-              {/* Material Filter */}
-              <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Materjal</label>
-                <select
-                  value={selectedMaterial}
-                  onChange={(e) => setSelectedMaterial(e.target.value)}
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300"
-                >
-                  <option value="all">Kõik materjalid</option>
-                  {materials.map(material => (
-                    <option key={material} value={material}>{material}</option>
-                  ))}
-                </select>
-              </div>
+         {/* Filters */}
+         <div className="bg-white p-4 sm:p-6 rounded-xl shadow-sm border border-gray-100 mb-10 mx-6 sm:mx-8 md:mx-12">
+           {(selectedMaterial !== "all" || selectedColor !== "all" || selectedSize !== "all" || searchTerm) && (
+             <div className="mb-4 flex justify-end">
+               <button 
+                 onClick={() => {
+                   setSearchTerm("");
+                   setSelectedMaterial("all");
+                   setSelectedColor("all");
+                   setSelectedSize("all");
+                 }}
+                 className="text-[#ea384c] hover:text-[#ea384c]/80 hover:bg-[#ea384c]/5 font-medium px-2 py-1 rounded"
+               >
+                 ✕ Tühjenda filtrid
+               </button>
+             </div>
+           )}
+           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+             {/* Material Filter */}
+             <div className="space-y-2">
+               <label className="text-sm font-medium text-gray-800 flex items-center gap-2">
+                 <div className="w-1 h-4 bg-[#ea384c] rounded-full"></div>
+                 Materjal
+               </label>
+               <select
+                 value={selectedMaterial}
+                 onChange={(e) => setSelectedMaterial(e.target.value)}
+                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+               >
+                 <option value="all">Kõik materjalid</option>
+                 {materials.map(material => (
+                   <option key={material} value={material}>{material}</option>
+                 ))}
+               </select>
+             </div>
 
-              {/* Color Filter */}
-              <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Värv</label>
-                <select
-                  value={selectedColor}
-                  onChange={(e) => setSelectedColor(e.target.value)}
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300"
-                >
-                  <option value="all">Kõik värvid</option>
-                  {colors.map(color => (
-                    <option key={color} value={color}>{color}</option>
-                  ))}
-                </select>
-              </div>
+             {/* Color Filter */}
+             <div className="space-y-2">
+               <label className="text-sm font-medium text-gray-800 flex items-center gap-2">
+                 <div className="w-1 h-4 bg-[#ea384c] rounded-full"></div>
+                 Värv
+               </label>
+               <select
+                 value={selectedColor}
+                 onChange={(e) => setSelectedColor(e.target.value)}
+                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+               >
+                 <option value="all">Kõik värvid</option>
+                 {colors.map(color => (
+                   <option key={color} value={color}>{color}</option>
+                 ))}
+               </select>
+             </div>
 
-              {/* Size Filter */}
-              <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Suurus</label>
-                <select
-                  value={selectedSize}
-                  onChange={(e) => setSelectedSize(e.target.value)}
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300"
-                >
-                  <option value="all">Kõik suurused</option>
-                  {sizes.map(size => (
-                    <option key={size} value={size}>{size}</option>
-                  ))}
-                </select>
-              </div>
+             {/* Size Filter */}
+             <div className="space-y-2">
+               <label className="text-sm font-medium text-gray-800 flex items-center gap-2">
+                 <div className="w-1 h-4 bg-[#ea384c] rounded-full"></div>
+                 Suurus
+               </label>
+               <select
+                 value={selectedSize}
+                 onChange={(e) => setSelectedSize(e.target.value)}
+                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+               >
+                 <option value="all">Kõik suurused</option>
+                 {sizes.map(size => (
+                   <option key={size} value={size}>{size}</option>
+                 ))}
+               </select>
+             </div>
 
-              {/* Sort Filter */}
-              <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Sorteeri</label>
-                <select
-                  value={sortBy}
-                  onChange={(e) => setSortBy(e.target.value)}
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300"
-                >
-                  <option value="popular">Populaarsed</option>
-                  <option value="name">Nimi A-Z</option>
-                  <option value="newest">Uusimad</option>
-                  <option value="oldest">Vanimad</option>
-                </select>
-              </div>
-            </div>
-
-            {/* Results count */}
-            <div className="mt-4 text-sm text-gray-600">
-              Leitud {filteredProducts.length} toodet
-            </div>
-          </div>
-        </div>
+             {/* Sort Filter */}
+             <div className="space-y-2">
+               <label className="text-sm font-medium text-gray-800 flex items-center gap-2">
+                 <div className="w-1 h-4 bg-[#ea384c] rounded-full"></div>
+                 Sorteeri
+               </label>
+               <select
+                 value={sortBy}
+                 onChange={(e) => setSortBy(e.target.value)}
+                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+               >
+                 <option value="popular">Populaarsed</option>
+                 <option value="name">Nimi A-Z</option>
+                 <option value="newest">Uusimad</option>
+                 <option value="oldest">Vanimad</option>
+               </select>
+             </div>
+           </div>
+         </div>
 
         {/* Products Grid */}
         {filteredProducts.length > 0 ? (
@@ -408,20 +393,19 @@ const RiidestKotid = () => {
            const minimumPrice = calculateMinimumPrice(product.base_price || 0, product.type);
 
            return (
-             <Link key={product.id} href={`/tooted/${product.slug}`}>
-               <div className="group bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all duration-200 h-full flex flex-col">
-                 {/* Product Image */}
-                 <div className="aspect-square w-full relative overflow-hidden bg-gray-100">
-                   <img
-                     src={imageUrl}
-                     alt={product.name}
-                     className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300"
-                     onError={(e) => {
-                       const target = e.target as HTMLImageElement;
-                       target.src = '/placeholder.svg';
-                     }}
-                   />
-                 </div>
+             <div key={product.id} className="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all duration-200 h-full flex flex-col">
+               {/* Product Image */}
+               <Link href={`/tooted/${product.slug}`} className="aspect-square w-full relative overflow-hidden bg-gray-100 block group">
+                 <img
+                   src={imageUrl}
+                   alt={product.name}
+                   className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300"
+                   onError={(e) => {
+                     const target = e.target as HTMLImageElement;
+                     target.src = '/placeholder.svg';
+                   }}
+                 />
+               </Link>
 
                  {/* Product Info */}
                  <div className="p-4 flex-grow flex flex-col">
@@ -466,13 +450,21 @@ const RiidestKotid = () => {
                  </div>
 
                  {/* Footer */}
-                 <div className="p-4 pt-0">
-                   <div className="w-full bg-white border border-gray-300 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-50 transition-colors text-sm text-center">
-                     Vaata details
-                   </div>
-                 </div>
-               </div>
-             </Link>
+                     <div className="p-4 pt-0 flex gap-2">
+                       <Link 
+                         href={`/tooted/${product.slug}`}
+                         className="flex-1 h-9 bg-white border border-gray-300 text-gray-700 px-3 rounded-md hover:bg-gray-50 transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
+                       >
+                         Vaata lähemalt
+                       </Link>
+                       <Link 
+                         href={`/inquiry?product=${product.id}`}
+                         className="flex-1 h-9 bg-[#ea384c] text-white px-3 rounded-md hover:bg-[#d32f3f] transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
+                       >
+                         Küsi pakkumist
+                       </Link>
+                     </div>
+             </div>
            );
          })}
           </div>

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { createClient } from '@supabase/supabase-js'
+import { supabase } from '@/lib/supabase'
 import Link from 'next/link'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 
@@ -35,21 +35,25 @@ interface PageContent {
   blog_section_title: string
 }
 
+interface ProductPageContent {
+  title: string
+  description: string
+  highlight: string
+  seo_title: string
+  seo_description: string
+}
+
 export default function TootedPage() {
   const [categories, setCategories] = useState<ProductCategory[]>([])
   const [guarantees, setGuarantees] = useState<Guarantee[]>([])
   const [blogPosts, setBlogPosts] = useState<BlogPost[]>([])
   const [pageContent, setPageContent] = useState<PageContent | null>(null)
+  const [productPageContent, setProductPageContent] = useState<Record<string, ProductPageContent>>({})
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
     async function fetchPageData() {
       try {
-        const supabase = createClient(
-          process.env.NEXT_PUBLIC_SUPABASE_URL!,
-          process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-        )
-
         // Fetch ALL site content (like reference project does)
         const { data: contentData } = await supabase
           .from('website_content')
@@ -130,6 +134,26 @@ export default function TootedPage() {
           setBlogPosts(blogData)
         }
 
+        // Fetch dynamic content for product pages (like design-styles-reference)
+        const { data: productPagesData } = await supabase
+          .from("website_content")
+          .select("key, value")
+          .eq("page", "product_pages")
+        
+        if (productPagesData) {
+          const content: Record<string, ProductPageContent> = {}
+          productPagesData.forEach((row: any) => {
+            const keyParts = row.key.split('_')
+            const field = keyParts.pop()
+            const categoryId = keyParts.join('_')
+            if (!content[categoryId]) content[categoryId] = {} as ProductPageContent
+            content[categoryId][field as keyof ProductPageContent] = row.value
+          })
+          setProductPageContent(content)
+          console.log('Product page content:', content)
+          console.log('Cotton bag content:', content.cotton_bag)
+        }
+
       } catch (error) {
         console.error('Error fetching page data:', error)
       } finally {
@@ -139,6 +163,33 @@ export default function TootedPage() {
 
     fetchPageData()
   }, [])
+
+  // Helper function to get category content (like design-styles-reference)
+  const getCategoryContent = (categoryId: string) => {
+    const content = productPageContent[categoryId] || {}
+    return {
+      title: content.title || 'Meie tooted',
+      description: content.description || 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
+      highlight: content.highlight || '',
+      seoTitle: content.seo_title || '',
+      seoDescription: content.seo_description || ''
+    }
+  }
+
+  // For the main /tooted page, use the main site content (like design-styles-reference)
+  const categoryContent = pageContent ? {
+    title: pageContent.heading,
+    description: pageContent.description,
+    highlight: '',
+    seoTitle: '',
+    seoDescription: ''
+  } : {
+    title: 'Meie tooted',
+    description: 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
+    highlight: '',
+    seoTitle: '',
+    seoDescription: ''
+  }
 
   const getIcon = (iconName: string) => {
     const iconMap: Record<string, JSX.Element> = {
@@ -218,13 +269,19 @@ export default function TootedPage() {
           <Breadcrumb />
         </div>
         
-        {/* Hero Section */}
-        <section className="py-16 md:py-20 text-center">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            {pageContent?.heading || 'Meie tooted'}
+        {/* Hero Section - matching design-styles-reference */}
+        <section className="py-8 md:py-16 text-center px-6 sm:px-8 md:px-12">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 mb-6 leading-tight break-words">
+            {categoryContent.highlight && categoryContent.title.includes(categoryContent.highlight) ? (
+              <>
+                {categoryContent.title.split(categoryContent.highlight)[0]}
+                <span className="text-[#ea384c]">{categoryContent.highlight}</span>
+                {categoryContent.title.split(categoryContent.highlight)[1]}
+              </>
+            ) : categoryContent.title}
           </h1>
-          <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            {pageContent?.description || 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.'}
+          <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-600 max-w-none sm:max-w-2xl md:max-w-3xl mx-auto leading-relaxed">
+            {categoryContent.description}
           </p>
         </section>
 
