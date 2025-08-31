@@ -8,6 +8,8 @@ import { usePricing } from '@/hooks/usePricing';
 import ColorPicker from '@/components/product/ColorPicker';
 import { ProductBadge, BadgeType } from '@/components/product/ProductBadge';
 import ProductTechnicalDetails from '@/components/product/ProductTechnicalDetails';
+import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
+import OrderingFAQStructuredData from '@/components/seo/OrderingFAQStructuredData';
 
 interface Product {
   id: string;
@@ -503,6 +505,9 @@ export default function ProductDetailPage() {
       <div className="my-12">
         <ProductTechnicalDetails product={product} />
       </div>
+
+      <OrderingFAQSection />
+      <OrderingFAQStructuredData />
     </div>
   );
 }
