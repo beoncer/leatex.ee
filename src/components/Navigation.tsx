@@ -56,7 +56,7 @@ export default function Navigation() {
             { name: 'Kontakt', href: '/kontakt' },
           ],
           ctaButtonText: ctaButtonData?.value || 'Küsi pakkumist',
-          ctaButtonLink: '/inquiry'
+          ctaButtonLink: '/kontakt'
         })
       } catch (error) {
         console.error('Error in navigation content fetch:', error)
@@ -72,7 +72,7 @@ export default function Navigation() {
             { name: 'Kontakt', href: '/kontakt' },
           ],
           ctaButtonText: 'Küsi pakkumist',
-          ctaButtonLink: '/inquiry'
+          ctaButtonLink: '/kontakt'
         })
       } finally {
         setLoading(false)
@@ -129,7 +129,7 @@ export default function Navigation() {
           {/* CTA Button */}
           <div className="hidden lg:block flex-shrink-0">
             <Link
-              href={content?.ctaButtonLink || '/inquiry'}
+              href={content?.ctaButtonLink || '/kontakt'}
               className="btn-primary text-sm xl:text-base px-4 xl:px-6 py-2 xl:py-3"
             >
               {content?.ctaButtonText || 'Küsi pakkumist'}
@@ -183,7 +183,7 @@ export default function Navigation() {
               ))}
               <div className="pt-2">
                 <Link
-                  href={content?.ctaButtonLink || '/inquiry'}
+                  href={content?.ctaButtonLink || '/kontakt'}
                   className="btn-primary w-full text-center block py-3 text-base"
                   onClick={() => setIsMenuOpen(false)}
                 >

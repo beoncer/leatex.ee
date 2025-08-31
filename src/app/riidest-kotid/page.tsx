@@ -393,9 +393,9 @@ const RiidestKotid = () => {
            const minimumPrice = calculateMinimumPrice(product.base_price || 0, product.type);
 
            return (
-             <div key={product.id} className="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all duration-200 h-full flex flex-col">
+             <Link key={product.id} href={`/tooted/${product.slug}`} className="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all duration-200 h-full flex flex-col group cursor-pointer">
                {/* Product Image */}
-               <Link href={`/tooted/${product.slug}`} className="aspect-square w-full relative overflow-hidden bg-gray-100 block group">
+               <div className="aspect-square w-full relative overflow-hidden bg-gray-100">
                  <img
                    src={imageUrl}
                    alt={product.name}
@@ -405,66 +405,50 @@ const RiidestKotid = () => {
                      target.src = '/placeholder.svg';
                    }}
                  />
-               </Link>
+               </div>
 
-                 {/* Product Info */}
-                 <div className="p-3 sm:p-4 flex-grow flex flex-col">
-                   <h3 className="text-base sm:text-lg font-semibold mb-2 line-clamp-2 text-gray-900 leading-tight">
-                     {product.name}
-                   </h3>
-                   <p className="text-gray-600 text-xs sm:text-sm mb-3 flex-grow leading-relaxed">
-                     {truncatedDescription}
-                   </p>
-                   
-                   {/* Color indicators */}
-                   {availableColors.length > 0 && (
-                     <div className="flex gap-1 mb-2 flex-wrap">
-                       {availableColors.slice(0, 5).map((color, index) => (
-                         <div
-                           key={index}
-                           className="w-3 h-3 sm:w-4 sm:h-4 rounded-full border border-gray-300 shadow-sm"
-                           style={{ backgroundColor: getColorStyle(color) }}
-                           title={color}
-                         />
-                       ))}
-                       {availableColors.length > 5 && (
-                         <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-gray-200 border border-gray-300 flex items-center justify-center text-xs text-gray-600">
-                           +{availableColors.length - 5}
-                         </div>
-                       )}
-                     </div>
-                   )}
-
-                   {/* Price */}
-                   <div className="mt-auto">
-                     {minimumPrice ? (
-                       <p className="text-[#ea384c] font-medium text-sm sm:text-base">
-                         Alates €{minimumPrice.toFixed(2)}
-                       </p>
-                     ) : (
-                       <p className="text-gray-400 font-medium text-sm sm:text-base">
-                         Küsi pakkumist
-                       </p>
+               {/* Product Info */}
+               <div className="p-3 sm:p-4 flex-grow flex flex-col">
+                 <h3 className="text-base sm:text-lg font-semibold mb-2 line-clamp-2 text-gray-900 leading-tight group-hover:text-[#ea384c] transition-colors">
+                   {product.name}
+                 </h3>
+                 <p className="text-gray-600 text-xs sm:text-sm mb-3 flex-grow leading-relaxed">
+                   {truncatedDescription}
+                 </p>
+                 
+                 {/* Color indicators */}
+                 {availableColors.length > 0 && (
+                   <div className="flex gap-1 mb-2 flex-wrap">
+                     {availableColors.slice(0, 5).map((color, index) => (
+                       <div
+                         key={index}
+                         className="w-3 h-3 sm:w-4 sm:h-4 rounded-full border border-gray-300 shadow-sm"
+                         style={{ backgroundColor: getColorStyle(color) }}
+                         title={color}
+                       />
+                     ))}
+                     {availableColors.length > 5 && (
+                       <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-gray-200 border border-gray-300 flex items-center justify-center text-xs text-gray-600">
+                         +{availableColors.length - 5}
+                       </div>
                      )}
                    </div>
-                 </div>
+                 )}
 
-                 {/* Footer */}
-                     <div className="p-3 sm:p-4 pt-0 flex gap-2">
-                       <Link 
-                         href={`/tooted/${product.slug}`}
-                         className="flex-1 h-8 sm:h-9 bg-white border border-gray-300 text-gray-700 px-2 sm:px-3 rounded-md hover:bg-gray-50 transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
-                       >
-                         Vaata lähemalt
-                       </Link>
-                       <Link 
-                         href={`/inquiry?product=${product.id}`}
-                         className="flex-1 h-8 sm:h-9 bg-[#ea384c] text-white px-2 sm:px-3 rounded-md hover:bg-[#d32f3f] transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
-                       >
-                         Küsi pakkumist
-                       </Link>
-                     </div>
-             </div>
+                 {/* Price */}
+                 <div className="mt-auto">
+                   {minimumPrice ? (
+                     <p className="text-[#ea384c] font-medium text-sm sm:text-base">
+                       Alates €{minimumPrice.toFixed(2)}
+                     </p>
+                   ) : (
+                     <p className="text-gray-400 font-medium text-sm sm:text-base">
+                       Küsi pakkumist
+                     </p>
+                   )}
+                 </div>
+               </div>
+             </Link>
            );
          })}
           </div>
