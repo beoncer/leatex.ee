@@ -105,21 +105,21 @@ export default function Navigation() {
   return (
     <nav className="bg-white shadow-lg sticky top-0 z-50">
       <div className="container-custom">
-        <div className="flex justify-between items-center py-4">
+        <div className="flex justify-between items-center py-3 md:py-4">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <span className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#ea384c]">
+          <Link href="/" className="flex items-center space-x-2 flex-shrink-0">
+            <span className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold text-[#ea384c]">
               Leatex<span className="text-black">.</span>
             </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-6 xl:space-x-8">
             {content?.navigationItems.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-gray-700 hover:text-[#ea384c] font-medium transition-colors duration-200"
+                className="text-gray-700 hover:text-[#ea384c] font-medium transition-colors duration-200 text-sm xl:text-base whitespace-nowrap"
               >
                 {item.name}
               </Link>
@@ -127,10 +127,10 @@ export default function Navigation() {
           </div>
 
           {/* CTA Button */}
-          <div className="hidden md:block">
+          <div className="hidden lg:block flex-shrink-0">
             <Link
               href={content?.ctaButtonLink || '/inquiry'}
-              className="btn-primary"
+              className="btn-primary text-sm xl:text-base px-4 xl:px-6 py-2 xl:py-3"
             >
               {content?.ctaButtonText || 'Küsi pakkumist'}
             </Link>
@@ -139,7 +139,8 @@ export default function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 rounded-md text-gray-700 hover:text-[#ea384c] hover:bg-gray-100 transition-colors duration-200"
+            className="lg:hidden p-2 rounded-md text-gray-700 hover:text-[#ea384c] hover:bg-gray-100 transition-colors duration-200 flex-shrink-0"
+            aria-label="Toggle mobile menu"
           >
             <svg
               className="w-6 h-6"
@@ -168,22 +169,22 @@ export default function Navigation() {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden py-4 border-t border-gray-200">
-            <div className="flex flex-col space-y-4">
+          <div className="lg:hidden py-4 border-t border-gray-200 bg-white">
+            <div className="flex flex-col space-y-3">
               {content?.navigationItems.map((item) => (
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-gray-700 hover:text-[#ea384c] font-medium transition-colors duration-200 py-2"
+                  className="text-gray-700 hover:text-[#ea384c] font-medium transition-colors duration-200 py-3 px-2 rounded-lg hover:bg-gray-50 text-base"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}
                 </Link>
               ))}
-              <div className="pt-4">
+              <div className="pt-2">
                 <Link
                   href={content?.ctaButtonLink || '/inquiry'}
-                  className="btn-primary w-full text-center block"
+                  className="btn-primary w-full text-center block py-3 text-base"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {content?.ctaButtonText || 'Küsi pakkumist'}

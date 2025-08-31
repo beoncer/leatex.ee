@@ -255,23 +255,23 @@ export default function ProductDetailPage() {
   }
 
   return (
-    <div className="max-w-screen-2xl mx-auto w-full px-4 md:px-8 xl:px-20 py-10">
+    <div className="max-w-screen-2xl mx-auto w-full px-3 sm:px-4 md:px-6 lg:px-8 xl:px-20 py-6 sm:py-8 md:py-10">
       {/* Breadcrumb Navigation */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-        <div className="mb-6">
-          <nav className="flex items-center space-x-2 text-sm text-gray-500">
-            <Link href="/" className="hover:text-[#ea384c]">Avaleht</Link>
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 pt-2 sm:pt-4">
+        <div className="mb-4 sm:mb-6">
+          <nav className="flex items-center space-x-1 sm:space-x-2 text-xs sm:text-sm text-gray-500 overflow-x-auto">
+            <Link href="/" className="hover:text-[#ea384c] whitespace-nowrap">Avaleht</Link>
             <span>/</span>
-            <Link href="/tooted" className="hover:text-[#ea384c]">Tooted</Link>
+            <Link href="/tooted" className="hover:text-[#ea384c] whitespace-nowrap">Tooted</Link>
             <span>/</span>
-            <span className="text-gray-900">{product.name}</span>
+            <span className="text-gray-900 truncate max-w-[200px] sm:max-w-none">{product.name}</span>
           </nav>
         </div>
       </div>
       
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12">
         {/* Image section */}
-        <div className="space-y-6">
+        <div className="space-y-4 sm:space-y-6">
           <div className="relative aspect-square rounded-lg overflow-hidden bg-gray-100">
             {selectedImage && (
               <img
@@ -287,16 +287,16 @@ export default function ProductDetailPage() {
           </div>
           {/* Unified thumbnail gallery */}
           {unifiedThumbnails.length > 0 && (
-            <div className="flex flex-wrap gap-3 mt-4">
+            <div className="flex flex-wrap gap-2 sm:gap-3 mt-2 sm:mt-4">
               {unifiedThumbnails.map(({ url, key, label }) => (
                 <div
                   key={key}
                   className={`relative cursor-pointer transition-all duration-200 ${
-                    selectedImage === url ? 'ring-2 ring-[#ea384c] ring-offset-2' : 'hover:ring-2 hover:ring-gray-300 hover:ring-offset-1'
+                    selectedImage === url ? 'ring-2 ring-[#ea384c] ring-offset-1 sm:ring-offset-2' : 'hover:ring-2 hover:ring-gray-300 hover:ring-offset-1'
                   }`}
                   onClick={() => setSelectedImage(url)}
                 >
-                  <div className="w-16 h-16 rounded-lg overflow-hidden bg-gray-100 border">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-lg overflow-hidden bg-gray-100 border">
                     <img
                       src={processImageUrl(url)}
                       alt={label ? `${product.name} ${label}` : product.name}
@@ -308,7 +308,7 @@ export default function ProductDetailPage() {
                     />
                   </div>
                   {selectedImage === url && (
-                    <div className="absolute -top-1 -right-1 w-4 h-4 bg-[#ea384c] rounded-full border-2 border-white" />
+                    <div className="absolute -top-1 -right-1 w-3 h-3 sm:w-4 sm:h-4 bg-[#ea384c] rounded-full border-2 border-white" />
                   )}
                 </div>
               ))}
@@ -317,18 +317,18 @@ export default function ProductDetailPage() {
         </div>
 
         {/* Product details section */}
-        <div className="space-y-6">
+        <div className="space-y-4 sm:space-y-6">
           {/* Title, model and badges */}
           <div>
-            <h1 className="text-3xl font-bold">{product.name}</h1>
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold leading-tight">{product.name}</h1>
             
             {/* Display model under the title */}
             {product.model && (
-              <p className="text-lg text-gray-600 mt-1">Mudel: {product.model}</p>
+              <p className="text-base sm:text-lg text-gray-600 mt-1">Mudel: {product.model}</p>
             )}
             
             {product.badges && product.badges.length > 0 && (
-              <div className="mt-4 flex flex-wrap gap-2">
+              <div className="mt-3 sm:mt-4 flex flex-wrap gap-2">
                 {product.badges.map((badge) => (
                   <ProductBadge key={badge} type={badge as BadgeType} />
                 ))}
@@ -337,7 +337,7 @@ export default function ProductDetailPage() {
           </div>
 
           <div className="prose max-w-none">
-            <p className="text-sm text-gray-600 break-words whitespace-pre-wrap">{product.description}</p>
+            <p className="text-sm sm:text-base text-gray-600 break-words whitespace-pre-wrap leading-relaxed">{product.description}</p>
           </div>
 
           {/* Product options section */}
@@ -372,28 +372,28 @@ export default function ProductDetailPage() {
           </div>
 
           {/* Calculator section */}
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h2 className="text-lg font-semibold mb-4">Arvuta hind</h2>
+          <div className="bg-gray-50 p-3 sm:p-4 rounded-lg">
+            <h2 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Arvuta hind</h2>
 
-            <div className="space-y-4">
+            <div className="space-y-3 sm:space-y-4">
               <div className="space-y-2">
-                <label className="text-sm">Kogus</label>
+                <label className="text-sm font-medium">Kogus</label>
                 <input
                   type="number"
                   min="1"
                   value={quantity}
                   onChange={(e) => setQuantity(e.target.value)}
                   placeholder="Sisestage soovitud kogus"
-                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
+                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
                 />
               </div>
 
               <div className="space-y-2">
-                <label className="text-sm">Trüki tüüp</label>
+                <label className="text-sm font-medium">Trüki tüüp</label>
                 <select
                   value={printType}
                   onChange={(e) => setPrintType(e.target.value)}
-                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
+                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
                 >
                   <option value="without">Ilma trükita</option>
                   <option value="with">Trükiga</option>
@@ -402,11 +402,11 @@ export default function ProductDetailPage() {
 
               {printType === "with" && (
                 <div className="space-y-2">
-                  <label className="text-sm">Värvide arv</label>
+                  <label className="text-sm font-medium">Värvide arv</label>
                   <select
                     value={colorCount.toString()}
                     onChange={(e) => setColorCount(parseInt(e.target.value))}
-                    className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
+                    className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
                   >
                     {[1, 2, 3, 4, 5, 6, 7, 8].map((count) => (
                       <option key={count} value={count.toString()}>
@@ -420,7 +420,7 @@ export default function ProductDetailPage() {
               <div className="pt-3 border-t">
                 {!pricingLoading && priceResult && (
                   <>
-                    <div className="space-y-1 text-sm text-gray-600">
+                    <div className="space-y-1 text-xs sm:text-sm text-gray-600">
                       {priceResult.breakdown.discount > 0 && (
                         <div className="flex justify-between text-green-600">
                           <span>Koguse allahindlus:</span>
@@ -434,11 +434,11 @@ export default function ProductDetailPage() {
                         </div>
                       )}
                     </div>
-                    <div className="flex justify-between items-center text-sm mt-2 pt-2 border-t">
+                    <div className="flex justify-between items-center text-xs sm:text-sm mt-2 pt-2 border-t">
                       <span>Hind/tk:</span>
                       <span className="font-semibold">€{priceResult.pricePerItem.toFixed(2)}</span>
                     </div>
-                    <div className="flex justify-between items-center text-lg font-bold mt-1">
+                    <div className="flex justify-between items-center text-base sm:text-lg font-bold mt-1">
                       <span>Kokku:</span>
                       <span>€{priceResult.totalPrice.toFixed(2)}</span>
                     </div>
@@ -454,14 +454,14 @@ export default function ProductDetailPage() {
 
 
           {/* Inquiry form */}
-          <div className="space-y-4">
-            <div className="grid grid-cols-2 gap-3">
+          <div className="space-y-3 sm:space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="space-y-2">
                 <input
                   placeholder="Nimi*"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
+                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
                 />
               </div>
               <div className="space-y-2">
@@ -470,7 +470,7 @@ export default function ProductDetailPage() {
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
+                  className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
                 />
               </div>
             </div>
@@ -479,21 +479,21 @@ export default function ProductDetailPage() {
               placeholder="Telefoninumber*"
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
-              className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
+              className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20"
             />
             
             <textarea
               placeholder="Lisainformatsioon*"
               value={message}
               onChange={(e) => setMessage(e.target.value)}
-              className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20 min-h-[100px]"
+              className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20 min-h-[80px] sm:min-h-[100px] resize-none"
             />
 
-            <button className="w-full bg-[#ea384c] text-white py-3 rounded-lg hover:bg-[#d32f3f] transition-colors font-medium">
+            <button className="w-full bg-[#ea384c] text-white py-3 rounded-lg hover:bg-[#d32f3f] transition-colors font-medium text-sm sm:text-base">
               Küsi pakkumist
             </button>
             
-            <p className="text-xs text-gray-500 text-center">
+            <p className="text-xs text-gray-500 text-center leading-relaxed">
               Tellimus läheb töösse ainult peale pakkumise ja digitaalse mustandi kinnitust.
             </p>
           </div>

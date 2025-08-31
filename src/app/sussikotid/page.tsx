@@ -245,19 +245,19 @@ export default function SussikotidPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 pb-12 sm:pb-16">
         {/* Search */}
-        <div className="bg-white p-6 rounded-lg shadow-sm mb-6 mx-6 sm:mx-8 md:mx-12">
-          <div className="w-full md:w-auto">
+                 <div className="bg-white p-4 sm:p-6 rounded-lg shadow-sm mb-4 sm:mb-6">
+                     <div className="w-full">
             <div className="relative">
               <input
                 type="text"
                 placeholder="Otsi tooteid..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full px-4 py-3 pl-12 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300"
+                                 className="w-full px-4 py-2.5 sm:py-3 pl-12 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-[#ea384c] focus:border-[#ea384c] transition-all duration-300 text-sm sm:text-base"
               />
-              <svg className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+               <svg className="absolute left-4 top-1/2 transform -translate-y-1/2 w-4 h-4 sm:w-5 sm:h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
               </svg>
             </div>
@@ -265,7 +265,7 @@ export default function SussikotidPage() {
         </div>
 
         {/* Filters */}
-        <div className="bg-white p-4 sm:p-6 rounded-xl shadow-sm border border-gray-100 mb-10 mx-6 sm:mx-8 md:mx-12">
+                 <div className="bg-white p-4 sm:p-6 rounded-xl shadow-sm border border-gray-100 mb-6 sm:mb-10">
           {(selectedMaterial !== "all" || selectedColor !== "all" || selectedSize !== "all" || searchTerm) && (
             <div className="mb-4 flex justify-end">
               <button 
@@ -275,13 +275,13 @@ export default function SussikotidPage() {
                   setSelectedColor("all");
                   setSelectedSize("all");
                 }}
-                className="text-[#ea384c] hover:text-[#ea384c]/80 hover:bg-[#ea384c]/5 font-medium px-2 py-1 rounded"
+                                 className="text-[#ea384c] hover:text-[#ea384c]/80 hover:bg-[#ea384c]/5 font-medium px-2 py-1 rounded text-sm"
               >
                 ✕ Tühjenda filtrid
               </button>
             </div>
           )}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-6">
             {/* Material Filter */}
             <div className="space-y-2">
               <label className="text-sm font-medium text-gray-800 flex items-center gap-2">
@@ -291,7 +291,7 @@ export default function SussikotidPage() {
               <select
                 value={selectedMaterial}
                 onChange={(e) => setSelectedMaterial(e.target.value)}
-                className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+                                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white text-sm"
               >
                 <option value="all">Kõik materjalid</option>
                 {materials.map(material => (
@@ -309,7 +309,7 @@ export default function SussikotidPage() {
               <select
                 value={selectedColor}
                 onChange={(e) => setSelectedColor(e.target.value)}
-                className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+                                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white text-sm"
               >
                 <option value="all">Kõik värvid</option>
                 {colors.map(color => (
@@ -327,7 +327,7 @@ export default function SussikotidPage() {
               <select
                 value={selectedSize}
                 onChange={(e) => setSelectedSize(e.target.value)}
-                className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+                                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white text-sm"
               >
                 <option value="all">Kõik suurused</option>
                 {sizes.map(size => (
@@ -345,7 +345,7 @@ export default function SussikotidPage() {
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white"
+                                 className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:border-[#ea384c] transition-colors bg-gray-50/50 hover:bg-white text-sm"
               >
                 <option value="popular">Populaarsed</option>
                 <option value="name">Nimi A-Z</option>
@@ -358,7 +358,7 @@ export default function SussikotidPage() {
 
         {/* Products Grid */}
         {filteredProducts.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
             {filteredProducts.map((product) => {
               // Use main color image if available, otherwise use regular image
               const mainImage = product.main_color && product.color_images && product.color_images[product.main_color]
@@ -402,11 +402,11 @@ export default function SussikotidPage() {
                   </Link>
 
                   {/* Product Info */}
-                  <div className="p-4 flex-grow flex flex-col">
-                    <h3 className="text-lg font-semibold mb-2 line-clamp-2 text-gray-900">
+                  <div className="p-3 sm:p-4 flex-grow flex flex-col">
+                    <h3 className="text-base sm:text-lg font-semibold mb-2 line-clamp-2 text-gray-900 leading-tight">
                       {product.name}
                     </h3>
-                    <p className="text-gray-600 text-sm mb-3 flex-grow">
+                    <p className="text-gray-600 text-xs sm:text-sm mb-3 flex-grow leading-relaxed">
                       {truncatedDescription}
                     </p>
                     
@@ -416,13 +416,13 @@ export default function SussikotidPage() {
                         {availableColors.slice(0, 5).map((color, index) => (
                           <div
                             key={index}
-                            className="w-4 h-4 rounded-full border border-gray-300 shadow-sm"
+                            className="w-3 h-3 sm:w-4 sm:h-4 rounded-full border border-gray-300 shadow-sm"
                             style={{ backgroundColor: getColorStyle(color) }}
                             title={color}
                           />
                         ))}
                         {availableColors.length > 5 && (
-                          <div className="w-4 h-4 rounded-full bg-gray-200 border border-gray-300 flex items-center justify-center text-xs text-gray-600">
+                          <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-gray-200 border border-gray-300 flex items-center justify-center text-xs text-gray-600">
                             +{availableColors.length - 5}
                           </div>
                         )}
@@ -432,11 +432,11 @@ export default function SussikotidPage() {
                     {/* Price */}
                     <div className="mt-auto">
                       {minimumPrice ? (
-                        <p className="text-[#ea384c] font-medium">
+                        <p className="text-[#ea384c] font-medium text-sm sm:text-base">
                           Alates €{minimumPrice.toFixed(2)}
                         </p>
                       ) : (
-                        <p className="text-gray-400 font-medium">
+                        <p className="text-gray-400 font-medium text-sm sm:text-base">
                           Küsi pakkumist
                         </p>
                       )}
@@ -444,16 +444,16 @@ export default function SussikotidPage() {
                   </div>
 
                   {/* Footer */}
-                  <div className="p-4 pt-0 flex gap-2">
+                                       <div className="p-3 sm:p-4 pt-0 flex gap-2">
                     <Link 
                       href={`/tooted/${product.slug}`}
-                      className="flex-1 h-9 bg-white border border-gray-300 text-gray-700 px-3 rounded-md hover:bg-gray-50 transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
+                                               className="flex-1 h-8 sm:h-9 bg-white border border-gray-300 text-gray-700 px-2 sm:px-3 rounded-md hover:bg-gray-50 transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
                     >
                       Vaata lähemalt
                     </Link>
                     <Link 
                       href={`/inquiry?product=${product.id}`}
-                      className="flex-1 h-9 bg-[#ea384c] text-white px-3 rounded-md hover:bg-[#d32f3f] transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
+                                               className="flex-1 h-8 sm:h-9 bg-[#ea384c] text-white px-2 sm:px-3 rounded-md hover:bg-[#d32f3f] transition-colors text-xs font-medium inline-flex items-center justify-center whitespace-nowrap"
                     >
                       Küsi pakkumist
                     </Link>
