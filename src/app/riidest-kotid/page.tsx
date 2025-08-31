@@ -5,6 +5,8 @@ import { supabase } from "@/lib/supabase";
 import Breadcrumb from "@/components/ui/breadcrumb";
 import Link from "next/link";
 import { usePricing } from "@/hooks/usePricing";
+import FAQSection from "@/components/sections/FAQSection";
+import GuaranteesSection from "@/components/sections/GuaranteesSection";
 
 // Product interface
 interface Product {
@@ -474,6 +476,12 @@ const RiidestKotid = () => {
             )}
           </div>
         )}
+
+        {/* FAQ Section */}
+        <FAQSection category="cotton" />
+
+        {/* Guarantees Section */}
+        <GuaranteesSection />
       </div>
     </div>
   );

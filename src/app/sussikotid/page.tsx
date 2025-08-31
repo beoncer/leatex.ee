@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { supabase } from '@/lib/supabase';
 import { usePricing } from '@/hooks/usePricing';
+import FAQSection from '@/components/sections/FAQSection';
+import GuaranteesSection from '@/components/sections/GuaranteesSection';
 
 interface Product {
   id: string;
@@ -455,6 +457,12 @@ export default function SussikotidPage() {
             </div>
           </div>
         )}
+
+        {/* FAQ Section */}
+        <FAQSection category="shoebag" />
+
+        {/* Guarantees Section */}
+        <GuaranteesSection />
       </div>
     </div>
   );
