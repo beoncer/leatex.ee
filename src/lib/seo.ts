@@ -12,6 +12,16 @@ export interface SEOMetadata {
   keywords?: string;
 }
 
+export interface ProductSEOData {
+  seo_title?: string;
+  seo_description?: string;
+  seo_keywords?: string;
+  name: string;
+  description: string;
+  image_url?: string;
+  slug: string;
+}
+
 export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
   try {
     console.log(`Fetching SEO data for page: ${pageSlug}`);
@@ -52,6 +62,29 @@ export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
   } catch (error) {
     console.log(`Error fetching SEO data for ${pageSlug}:`, error);
     return {};
+  }
+}
+
+export async function getProductSEO(slug: string): Promise<ProductSEOData | null> {
+  try {
+    console.log(`Fetching product SEO data for slug: ${slug}`);
+    
+    const { data: product, error } = await supabase
+      .from('products')
+      .select('seo_title, seo_description, seo_keywords, name, description, image_url, slug')
+      .eq('slug', slug)
+      .single();
+
+    if (error) {
+      console.log(`Error fetching product SEO data for slug: ${slug}`, error);
+      return null;
+    }
+
+    console.log(`Product SEO data found for ${slug}:`, product);
+    return product;
+  } catch (error) {
+    console.log(`Error fetching product SEO data for ${slug}:`, error);
+    return null;
   }
 }
 
@@ -109,6 +142,94 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
       languages: {
         'et': baseUrl,
         'x-default': baseUrl,
+      },
+    },
+  };
+}
+
+export async function generateProductMetadata(slug: string): Promise<Metadata> {
+  const productData = await getProductSEO(slug);
+  
+  if (!productData) {
+    // Fallback to default metadata if product not found
+    return {
+      title: 'Toodet ei leitud - Leatex',
+      description: 'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi tooteid.',
+      robots: {
+        index: false,
+        follow: false,
+      },
+    };
+  }
+  
+  console.log('generateProductMetadata - productData received:', productData);
+  
+  const baseUrl = 'https://leatex.ee';
+  const productUrl = `${baseUrl}/tooted/${slug}`;
+  
+  // Use SEO fields with fallbacks to product data
+  const finalTitle = productData.seo_title || productData.name;
+  const finalDescription = productData.seo_description || productData.description || 'Kvaliteetsed kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!';
+  const finalKeywords = productData.seo_keywords || 'kotid, pakendid, trükk, personaliseerimine';
+  
+  // Process product image for Open Graph
+  const processImageUrl = (url: string) => {
+    if (url.includes('supabase.co') || url.startsWith('products/')) {
+      if (url.startsWith('products/')) {
+        return `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${url.replace('products/', '')}`;
+      } else if (!url.startsWith('https://')) {
+        return `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/${url.split('/').slice(1).join('/')}`;
+      }
+    }
+    return url;
+  };
+  
+  const productImage = productData.image_url;
+  const ogImage = productImage ? processImageUrl(productImage) : 'https://lovable.dev/opengraph-image-p98pqg.png';
+  
+  return {
+    title: finalTitle,
+    description: finalDescription,
+    keywords: finalKeywords,
+    openGraph: {
+      title: finalTitle,
+      description: finalDescription,
+      type: 'website',
+      url: productUrl,
+      siteName: 'Leatex',
+      locale: 'et_EE',
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: finalTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      site: '@leatexee',
+      title: finalTitle,
+      description: finalDescription,
+      images: [ogImage],
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-video-preview': -1,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
+    },
+    alternates: {
+      canonical: productUrl,
+      languages: {
+        'et': productUrl,
+        'x-default': productUrl,
       },
     },
   };
