@@ -14,9 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function HomePage() {
   return (
     <main className="min-h-screen">
-      <Suspense fallback={<div className="h-screen bg-gray-100 animate-pulse" />}>
-        <HeroSection />
-      </Suspense>
+      <HeroSection />
       
       <Suspense fallback={<div className="section-padding bg-gray-50 animate-pulse" />}>
         <WhyChooseUsSection />
