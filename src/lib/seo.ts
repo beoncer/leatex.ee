@@ -148,9 +148,12 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
 }
 
 export async function generateProductMetadata(slug: string): Promise<Metadata> {
+  console.log('generateProductMetadata called with slug:', slug);
+  
   const productData = await getProductSEO(slug);
   
   if (!productData) {
+    console.log('generateProductMetadata - product not found, returning fallback');
     // Fallback to default metadata if product not found
     return {
       title: 'Toodet ei leitud - Leatex',
@@ -172,6 +175,13 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
   const finalDescription = productData.seo_description || productData.description || 'Kvaliteetsed kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!';
   const finalKeywords = productData.seo_keywords || 'kotid, pakendid, trükk, personaliseerimine';
   
+  console.log('generateProductMetadata - final metadata:', {
+    title: finalTitle,
+    description: finalDescription,
+    keywords: finalKeywords,
+    url: productUrl
+  });
+  
   // Process product image for Open Graph
   const processImageUrl = (url: string) => {
     if (url.includes('supabase.co') || url.startsWith('products/')) {
@@ -187,7 +197,7 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
   const productImage = productData.image_url;
   const ogImage = productImage ? processImageUrl(productImage) : 'https://lovable.dev/opengraph-image-p98pqg.png';
   
-  return {
+  const metadata = {
     title: finalTitle,
     description: finalDescription,
     keywords: finalKeywords,
@@ -233,4 +243,7 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       },
     },
   };
+  
+  console.log('generateProductMetadata - returning metadata:', metadata);
+  return metadata;
 }
