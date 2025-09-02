@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { supabase } from "@/lib/supabase";
-import Breadcrumb from "@/components/ui/breadcrumb";
+import Breadcrumb from "@/components/ui/Breadcrumb";
 import Link from "next/link";
 import { usePricing } from "@/hooks/usePricing";
 import FAQSection from "@/components/sections/FAQSection";

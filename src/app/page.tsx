@@ -30,7 +30,6 @@ export default function HomePage() {
       
       <Suspense fallback={<div className="section-padding bg-blue-600 animate-pulse" />}>
         <CTASection />
-      </Suspense>
-    </main>
+      </Suspense>    </main>
   )
 }
