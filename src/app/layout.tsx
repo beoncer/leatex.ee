@@ -7,10 +7,42 @@ import Footer from '@/components/Footer'
 
 const inter = Inter({ subsets: ['latin'] })
 
+export const metadata: Metadata = {
+  title: 'Leatex - Professional Printing Solutions',
+  description: 'Premium printing services and products for all your business needs. Quality, reliability, and innovation in every print.',
+  keywords: 'printing, business cards, flyers, banners, professional printing, Estonia',
+  authors: [{ name: 'Leatex' }],
+  creator: 'Leatex',
+  publisher: 'Leatex',
+  robots: 'index, follow',
+  icons: {
+    icon: [
+      { url: '/favicon.ico' },
+      { url: '/favicon.svg', type: 'image/svg+xml' }
+    ],
+    apple: '/apple-touch-icon.png',
+    shortcut: '/favicon.ico'
+  },
+  manifest: '/site.webmanifest',
+  openGraph: {
+    title: 'Leatex - Professional Printing Solutions',
+    description: 'Premium printing services and products for all your business needs.',
+    url: 'https://leatex.ee',
+    siteName: 'Leatex',
+    locale: 'et_EE',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Leatex - Professional Printing Solutions',
+    description: 'Premium printing services and products for all your business needs.',
+  },
+}
+
 export const viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#ffffff',
+  themeColor: '#DC2626',
 }
 
 export default function RootLayout({
