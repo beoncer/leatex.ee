@@ -51,6 +51,7 @@ export default function Navigation() {
           navigationItems: [
             { name: 'Avaleht', href: '/' },
             { name: 'Tooted', href: '/tooted' },
+            { name: 'Blogi', href: '/blogi' },
             { name: 'Portfoolio', href: '/portfoolio' },
             { name: 'Meist', href: '/meist' },
             { name: 'Kontakt', href: '/kontakt' },
@@ -67,6 +68,7 @@ export default function Navigation() {
           navigationItems: [
             { name: 'Avaleht', href: '/' },
             { name: 'Tooted', href: '/tooted' },
+            { name: 'Blogi', href: '/blogi' },
             { name: 'Portfoolio', href: '/portfoolio' },
             { name: 'Meist', href: '/meist' },
             { name: 'Kontakt', href: '/kontakt' },
