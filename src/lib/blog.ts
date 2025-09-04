@@ -23,11 +23,45 @@ export async function getBlogPosts(): Promise<BlogPost[]> {
 
 export async function getBlogPost(slug: string): Promise<BlogPost | null> {
   try {
-    const { data, error } = await supabase
+    // First try exact match
+    let { data, error } = await supabase
       .from('blog_posts')
       .select('*')
       .eq('slug', slug)
       .maybeSingle()
+
+    // If not found, try with URL decoding and character normalization
+    if (!data && !error) {
+      // Decode URL and normalize characters
+      const decodedSlug = decodeURIComponent(slug)
+      
+      // Try different variations for Estonian characters
+      const variations = [
+        decodedSlug,
+        decodedSlug.replace(/keskkonnasobralik/g, 'keskkonnasõbralik'),
+        decodedSlug.replace(/jatkusuutlik/g, 'jätkusuutlik'),
+        decodedSlug.replace(/klassikaline/g, 'klassikaline'),
+        decodedSlug.replace(/pakendilahendus/g, 'pakendilahendus')
+      ]
+      
+      for (const variation of variations) {
+        if (variation !== slug) {
+          const { data: variationData, error: variationError } = await supabase
+            .from('blog_posts')
+            .select('*')
+            .eq('slug', variation)
+            .maybeSingle()
+          
+          if (variationData) {
+            data = variationData
+            break
+          }
+          if (variationError) {
+            error = variationError
+          }
+        }
+      }
+    }
 
     if (error) throw error
     return data

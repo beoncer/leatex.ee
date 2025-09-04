@@ -23,7 +23,7 @@ export default function BlogPostsGrid({ posts, searchTerm, onClearSearch }: Blog
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {posts.map((post) => (
             <article key={post.id} className="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
-              <Link href={`/blogi/${post.slug}`} className="block">
+              <Link href={`/blogi/${encodeURIComponent(post.slug)}`} className="block">
                 <div className="h-48 overflow-hidden">
                   <img 
                     src={post.image_url}
@@ -47,13 +47,13 @@ export default function BlogPostsGrid({ posts, searchTerm, onClearSearch }: Blog
                     <span>{post.read_time} lugemist</span>
                   </div>
                 </div>
-                <Link href={`/blogi/${post.slug}`}>
+                <Link href={`/blogi/${encodeURIComponent(post.slug)}`}>
                   <h2 className="text-xl font-semibold mb-3 hover:text-primary transition-colors break-words">
                     {post.title}
                   </h2>
                 </Link>
                 <p className="text-gray-600 text-sm mb-4 line-clamp-3">{post.excerpt}</p>
-                <Link href={`/blogi/${post.slug}`}>
+                <Link href={`/blogi/${encodeURIComponent(post.slug)}`}>
                   <span className="text-primary hover:text-primary/80 text-sm font-medium">
                     Loe edasi →
                   </span>
