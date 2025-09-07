@@ -266,6 +266,9 @@ export default function TootedClient() {
         
         {/* Breadcrumb Navigation */}
         <div className="pt-4 pb-6">
+          <div className="bg-red-500 text-white p-4 mb-4">
+            DEBUG: Breadcrumb should appear below this
+          </div>
           <Breadcrumb 
             items={[
               { name: 'Avaleht', url: 'https://leatex.ee' },
