@@ -50,8 +50,41 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Leatex OÜ",
+    "url": "https://leatex.ee",
+    "logo": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/logo/1753687994168-File-EU.jpg",
+    "description": "Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "EE",
+      "addressLocality": "Tallinn"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+37259197172",
+      "email": "pavel@leatex.ee",
+      "contactType": "customer service"
+    },
+    "sameAs": [
+      "https://facebook.com/leatex",
+      "https://linkedin.com/company/leatex",
+      "https://instagram.com/leatex"
+    ]
+  }
+
   return (
     <html lang="et">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
+        />
+      </head>
       <body className={inter.className}>
         <div className="min-h-screen bg-white">
           <TopBar />

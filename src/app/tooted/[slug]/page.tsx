@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { createClient } from '@supabase/supabase-js';
 import { generateProductMetadata } from '@/lib/seo';
 import ProductDetailClient from './ProductDetailClient';
+import ProductSchema from '@/components/seo/ProductSchema';
 
 // Create a server-side Supabase client
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
@@ -63,7 +64,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       notFound();
     }
 
-    return <ProductDetailClient initialProduct={product} />;
+    return (
+      <>
+        <ProductSchema product={product} />
+        <ProductDetailClient initialProduct={product} />
+      </>
+    );
   } catch (error) {
     console.error('Error fetching product:', error);
     notFound();

@@ -3,6 +3,7 @@ import { Metadata } from 'next'
 import { createClient } from '@supabase/supabase-js'
 import BlogPostPage from '@/components/blog/BlogPostPage'
 import { getBlogPost } from '@/lib/blog'
+import ArticleSchema from '@/components/seo/ArticleSchema'
 
 interface BlogPostParams {
   params: {
@@ -132,9 +133,58 @@ export async function generateMetadata({ params }: BlogPostParams): Promise<Meta
   }
 }
 
-export default function BlogPostRoute({ params }: BlogPostParams) {
+export default async function BlogPostRoute({ params }: BlogPostParams) {
+  // Fetch blog post data for schema
+  let blogPost = null
+  
+  try {
+    const supabase = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+    )
+    
+    let { data, error } = await supabase
+      .from('blog_posts')
+      .select('*')
+      .eq('slug', params.slug)
+      .maybeSingle()
+
+    // If not found, try with URL decoding and character normalization
+    if (!data && !error) {
+      const decodedSlug = decodeURIComponent(params.slug)
+      
+      const variations = [
+        decodedSlug,
+        decodedSlug.replace(/keskkonnasobralik/g, 'keskkonnasõbralik'),
+        decodedSlug.replace(/jatkusuutlik/g, 'jätkusuutlik'),
+        decodedSlug.replace(/klassikaline/g, 'klassikaline'),
+        decodedSlug.replace(/pakendilahendus/g, 'pakendilahendus')
+      ]
+      
+      for (const variation of variations) {
+        if (variation !== params.slug) {
+          const { data: variationData } = await supabase
+            .from('blog_posts')
+            .select('*')
+            .eq('slug', variation)
+            .maybeSingle()
+          
+          if (variationData) {
+            data = variationData
+            break
+          }
+        }
+      }
+    }
+    
+    blogPost = data
+  } catch (error) {
+    console.error('Error fetching blog post for schema:', error)
+  }
+
   return (
     <main className="min-h-screen">
+      {blogPost && <ArticleSchema article={blogPost} />}
       <Suspense fallback={<div className="h-screen bg-gray-100 animate-pulse" />}>
         <BlogPostPage slug={params.slug} />
       </Suspense>
