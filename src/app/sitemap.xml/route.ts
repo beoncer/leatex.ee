@@ -11,17 +11,21 @@ export async function GET() {
       supabase
         .from('products')
         .select('slug, updated_at, created_at')
-        .eq('active', true)
         .order('priority', { ascending: false }),
       supabase
         .from('blog_posts')
         .select('slug, updated_at, created_at')
-        .eq('published', true)
         .order('created_at', { ascending: false })
     ])
 
     const products = productsResult.data || []
     const blogPosts = blogPostsResult.data || []
+
+    // Debug logging
+    console.log('Sitemap - Products found:', products.length)
+    console.log('Sitemap - Blog posts found:', blogPosts.length)
+    if (productsResult.error) console.error('Products error:', productsResult.error)
+    if (blogPostsResult.error) console.error('Blog posts error:', blogPostsResult.error)
 
     const currentDate = new Date().toISOString()
 
