@@ -222,7 +222,13 @@ const CottonBagsClient = () => {
       {/* Breadcrumb Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
         <div className="mb-6">
-          <Breadcrumb />
+          <Breadcrumb 
+            items={[
+              { name: 'Avaleht', url: 'https://leatex.ee' },
+              { name: 'Tooted', url: 'https://leatex.ee/tooted' },
+              { name: 'Riidest kotid', url: 'https://leatex.ee/riidest-kotid' }
+            ]}
+          />
         </div>
       </div>
 

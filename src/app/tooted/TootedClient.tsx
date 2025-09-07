@@ -266,7 +266,12 @@ export default function TootedClient() {
         
         {/* Breadcrumb Navigation */}
         <div className="pt-4 pb-6">
-          <Breadcrumb />
+          <Breadcrumb 
+            items={[
+              { name: 'Avaleht', url: 'https://leatex.ee' },
+              { name: 'Tooted', url: 'https://leatex.ee/tooted' }
+            ]}
+          />
         </div>
         
         {/* Hero Section - matching design-styles-reference */}
