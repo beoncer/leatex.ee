@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { BlogPost } from '@/types/blog'
 import { getBlogPost } from '@/lib/blog'
 import ContentFormatter from './ContentFormatter'
-import Breadcrumb from '@/components/ui/breadcrumb'
+import Breadcrumb from '@/components/ui/Breadcrumb'
 
 interface BlogPostPageProps {
   slug: string

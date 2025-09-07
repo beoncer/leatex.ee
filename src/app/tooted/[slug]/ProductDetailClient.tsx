@@ -10,7 +10,7 @@ import { ProductBadge, BadgeType } from '@/components/product/ProductBadge';
 import ProductTechnicalDetails from '@/components/product/ProductTechnicalDetails';
 import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
 import OrderingFAQStructuredData from '@/components/seo/OrderingFAQStructuredData';
-import Breadcrumb from '@/components/ui/breadcrumb';
+import Breadcrumb from '@/components/ui/Breadcrumb';
 
 interface Product {
   id: string;
