@@ -36,15 +36,36 @@ const OptimizedImage: React.FC<OptimizedImageProps> = ({
   const imgRef = useRef<HTMLImageElement>(null);
   const [imageRetryCount, setImageRetryCount] = useState(0);
 
-  // Simplified image handling - use original URLs directly
+  // Enhanced image optimization with WebP support
   const generateImageUrls = useCallback((originalSrc: string) => {
     console.log('generateImageUrls called with:', originalSrc);
     
-    // For now, just return the original URL for both webp and jpeg
-    // This avoids Supabase transformation issues
-    console.log('Returning original src:', originalSrc);
+    // Handle non-Supabase images
+    if (!originalSrc || originalSrc.startsWith('data:') || originalSrc.startsWith('blob:')) {
+      return { webp: originalSrc, jpeg: originalSrc };
+    }
+
+    // Handle external images (not Supabase)
+    if (originalSrc.startsWith('http') && !originalSrc.includes('supabase')) {
+      return { webp: originalSrc, jpeg: originalSrc };
+    }
+
+    // Supabase image optimization
+    if (originalSrc.includes('supabase')) {
+      const baseUrl = originalSrc.split('?')[0];
+      const targetWidth = width || 300;
+      
+      // Generate optimized URLs with WebP support
+      const webpUrl = `${baseUrl}?format=webp&quality=${quality}&width=${targetWidth}&resize=cover&optimize=true&progressive=true`;
+      const jpegUrl = `${baseUrl}?format=jpeg&quality=${quality}&width=${targetWidth}&resize=cover&optimize=true&progressive=true`;
+      
+      console.log('Generated optimized URLs:', { webp: webpUrl, jpeg: jpegUrl });
+      return { webp: webpUrl, jpeg: jpegUrl };
+    }
+
+    // Fallback to original
     return { webp: originalSrc, jpeg: originalSrc };
-  }, []);
+  }, [quality, width]);
 
   // Optimized Intersection Observer
   useEffect(() => {

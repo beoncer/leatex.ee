@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { BlogPost } from '@/types/blog'
 import { getBlogPost } from '@/lib/blog'
 import ContentFormatter from './ContentFormatter'
+import Breadcrumb from '@/components/ui/breadcrumb'
 
 interface BlogPostPageProps {
   slug: string
@@ -97,6 +98,16 @@ export default function BlogPostPage({ slug }: BlogPostPageProps) {
   return (
     <div className="bg-gray-50 py-10">
       <div className="max-w-4xl mx-auto px-4 md:px-8">
+        {/* Enhanced Breadcrumb Navigation with Schema */}
+        <Breadcrumb 
+          items={[
+            { name: 'Avaleht', url: 'https://leatex.ee' },
+            { name: 'Blogi', url: 'https://leatex.ee/blogi' },
+            { name: blogPost.title, url: `https://leatex.ee/blogi/${blogPost.slug}` }
+          ]}
+          className="mb-6"
+        />
+        
         {/* Back Button */}
         <Link 
           href="/blogi" 

@@ -8,12 +8,12 @@ import Footer from '@/components/Footer'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Leatex - Professional Printing Solutions',
-  description: 'Premium printing services and products for all your business needs. Quality, reliability, and innovation in every print.',
-  keywords: 'printing, business cards, flyers, banners, professional printing, Estonia',
-  authors: [{ name: 'Leatex' }],
-  creator: 'Leatex',
-  publisher: 'Leatex',
+  title: 'Leatex - Kvaliteetsed kotid ja pakendid',
+  description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!',
+  keywords: 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia',
+  authors: [{ name: 'Leatex OÜ' }],
+  creator: 'Leatex OÜ',
+  publisher: 'Leatex OÜ',
   robots: 'index, follow',
   icons: {
     icon: [
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   manifest: '/site.webmanifest',
   openGraph: {
-    title: 'Leatex - Professional Printing Solutions',
-    description: 'Premium printing services and products for all your business needs.',
+    title: 'Leatex - Kvaliteetsed kotid ja pakendid',
+    description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
     url: 'https://leatex.ee',
     siteName: 'Leatex',
     locale: 'et_EE',
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Leatex - Professional Printing Solutions',
-    description: 'Premium printing services and products for all your business needs.',
+    title: 'Leatex - Kvaliteetsed kotid ja pakendid',
+    description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
   },
 }
 

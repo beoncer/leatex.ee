@@ -10,6 +10,7 @@ import { ProductBadge, BadgeType } from '@/components/product/ProductBadge';
 import ProductTechnicalDetails from '@/components/product/ProductTechnicalDetails';
 import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
 import OrderingFAQStructuredData from '@/components/seo/OrderingFAQStructuredData';
+import Breadcrumb from '@/components/ui/breadcrumb';
 
 interface Product {
   id: string;
@@ -287,17 +288,16 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
 
   return (
     <div className="max-w-screen-2xl mx-auto w-full px-3 sm:px-4 md:px-6 lg:px-8 xl:px-20 py-6 sm:py-8 md:py-10">
-      {/* Breadcrumb Navigation */}
+      {/* Enhanced Breadcrumb Navigation with Schema */}
       <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 pt-2 sm:pt-4">
-        <div className="mb-4 sm:mb-6">
-          <nav className="flex items-center space-x-1 sm:space-x-2 text-xs sm:text-sm text-gray-500 overflow-x-auto">
-            <Link href="/" className="hover:text-[#ea384c] whitespace-nowrap">Avaleht</Link>
-            <span>/</span>
-            <Link href="/tooted" className="hover:text-[#ea384c] whitespace-nowrap">Tooted</Link>
-            <span>/</span>
-            <span className="text-gray-900 truncate max-w-[200px] sm:max-w-none">{product.name}</span>
-          </nav>
-        </div>
+        <Breadcrumb 
+          items={[
+            { name: 'Avaleht', url: 'https://leatex.ee' },
+            { name: 'Tooted', url: 'https://leatex.ee/tooted' },
+            { name: product.name, url: `https://leatex.ee/tooted/${product.slug}` }
+          ]}
+          className="mb-4 sm:mb-6"
+        />
       </div>
       
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12">
