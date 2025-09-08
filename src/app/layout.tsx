@@ -5,6 +5,7 @@ import TopBar from '@/components/TopBar'
 import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
 import PerformanceMonitor from '@/components/PerformanceMonitor'
+import CriticalCSS from '@/components/CriticalCSS'
 
 // Optimized font loading with preload
 const inter = Inter({ 
@@ -86,6 +87,9 @@ export default function RootLayout({
   return (
     <html lang="et" className={inter.variable}>
       <head>
+        {/* Critical CSS for LCP optimization */}
+        <CriticalCSS />
+        
         {/* Font preloading for better performance */}
         <link
           rel="preload"
@@ -102,6 +106,11 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="//ixotpxliaerkzjznyipi.supabase.co" />
         <link rel="dns-prefetch" href="//fonts.googleapis.com" />
         <link rel="dns-prefetch" href="//fonts.gstatic.com" />
+        
+        {/* Preconnect to critical origins for faster loading */}
+        <link rel="preconnect" href="https://ixotpxliaerkzjznyipi.supabase.co" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         
         {/* Estonian market specific meta tags */}
         <meta name="geo.region" content="EE" />

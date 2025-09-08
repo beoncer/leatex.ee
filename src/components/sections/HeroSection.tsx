@@ -1,4 +1,4 @@
-import { createClient } from '@supabase/supabase-js'
+import { getSiteContent } from '@/lib/supabase'
 
 interface HeroContent {
   title: string
@@ -10,107 +10,65 @@ interface HeroContent {
 }
 
 export default async function HeroSection() {
-  // Fetch content server-side
-  const supabase = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY!
-  )
+  // Use optimized cached content fetching
+  const content = await getSiteContent()
 
-  let content: HeroContent = {
-    title: 'Paberkotid ja puuvillakotid sinu brändile!',
-    subtitle: 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
-    cta_text: 'Küsi pakkumist',
-    cta_link: '/contact',
-    secondary_cta_text: 'Tutvu lähemalt',
+  const heroContent: HeroContent = {
+    title: content.homepage_title || 'Paberkotid ja puuvillakotid sinu brändile!',
+    subtitle: content.homepage_hero_description || 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
+    cta_text: content.homepage_hero_button1 || 'Küsi pakkumist',
+    cta_link: '/kontakt',
+    secondary_cta_text: content.homepage_hero_button2 || 'Tutvu lähemalt',
     secondary_cta_link: '/tooted'
   }
 
-  try {
-    // Fetch the actual content keys that exist in your database
-    const { data: titleData } = await supabase
-      .from('website_content')
-      .select('value')
-      .eq('key', 'homepage_title')
-      .single()
-
-    const { data: descData } = await supabase
-      .from('website_content')
-      .select('value')
-      .eq('key', 'homepage_hero_description')
-      .single()
-
-    const { data: button1Data } = await supabase
-      .from('website_content')
-      .select('value')
-      .eq('key', 'homepage_hero_button1')
-      .single()
-
-    const { data: button2Data } = await supabase
-      .from('website_content')
-      .select('value')
-      .eq('key', 'homepage_hero_button2')
-      .single()
-
-    // Use the real content from your database
-    content = {
-      title: titleData?.value || 'Paberkotid ja puuvillakotid sinu brändile!',
-      subtitle: descData?.value || 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
-      cta_text: button1Data?.value || 'Küsi pakkumist',
-      cta_link: '/contact',
-      secondary_cta_text: button2Data?.value || 'Tutvu lähemalt',
-      secondary_cta_link: '/tooted'
-    }
-  } catch (error) {
-    console.error('Error fetching hero content:', error)
-  }
-
   return (
-    <section className="relative h-screen bg-gradient-to-br from-[#f7f2f3] via-white to-[#f7f2f3] flex items-center justify-center overflow-hidden">
-      {/* Background Pattern */}
+    <section className="hero-section">
+      {/* Background Pattern - Optimized */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-20 left-10 w-16 h-16 sm:w-32 sm:h-32 bg-[#ea384c] rounded-full blur-3xl"></div>
         <div className="absolute top-40 right-20 w-12 h-12 sm:w-24 sm:h-24 bg-[#d32f3f] rounded-full blur-3xl"></div>
         <div className="absolute bottom-20 left-1/3 w-20 h-20 sm:w-40 sm:h-40 bg-[#ea384c] rounded-full blur-3xl"></div>
       </div>
 
-      {/* Decorative Elements */}
+      {/* Decorative Elements - Optimized */}
       <div className="absolute top-10 left-10 w-1 sm:w-2 h-10 sm:h-20 bg-gradient-to-b from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
       <div className="absolute top-20 right-16 w-8 sm:w-16 h-1 sm:h-2 bg-gradient-to-r from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
       <div className="absolute bottom-32 right-10 w-1 sm:w-2 h-8 sm:h-16 bg-gradient-to-t from-[#d32f3f] to-[#ea384c] rounded-full opacity-60"></div>
 
-      {/* Content */}
-      <div className="container-custom text-center relative z-10">
+      {/* Content - Optimized for LCP */}
+      <div className="hero-content">
         {/* Badge */}
         <div className="inline-flex items-center px-3 sm:px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-[#ea384c]/20 mb-6 sm:mb-8 shadow-lg mx-4 sm:mx-0">
           <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2 animate-pulse"></span>
           <span className="text-xs sm:text-sm font-medium text-[#ea384c]">Keskkonnasõbralikud tooted</span>
         </div>
 
-        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight gradient-text">
-          {content.title}
+        <h1 className="hero-title">
+          {heroContent.title}
         </h1>
         
-        <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-700 mb-6 sm:mb-8 md:mb-12 max-w-4xl mx-auto leading-relaxed px-4 sm:px-0">
-          {content.subtitle}
+        <p className="hero-description">
+          {heroContent.subtitle}
         </p>
         
-        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-6 sm:mb-8 px-4 sm:px-0">
+        <div className="hero-buttons">
           <a 
-            href={content.cta_link} 
-            className="btn-primary text-sm sm:text-base md:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 w-full sm:w-auto"
+            href={heroContent.cta_link} 
+            className="btn-primary"
           >
-            {content.cta_text}
+            {heroContent.cta_text}
           </a>
           
           <a 
-            href={content.secondary_cta_link} 
-            className="btn-secondary text-sm sm:text-base md:text-lg px-6 sm:px-8 py-3 sm:py-4 shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 w-full sm:w-auto"
+            href={heroContent.secondary_cta_link} 
+            className="btn-secondary"
           >
-            {content.secondary_cta_text}
+            {heroContent.secondary_cta_text}
           </a>
         </div>
 
-        {/* Trust Indicators */}
+        {/* Trust Indicators - Optimized */}
         <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 sm:gap-6 md:gap-8 text-xs sm:text-sm text-gray-600 px-4 sm:px-0">
           <div className="flex items-center">
             <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
