@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
 import Link from 'next/link'
-import Breadcrumb from '@/components/ui/Breadcrumb'
+import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
 
 interface ProductCategory {
   id: string
@@ -269,7 +269,7 @@ export default function TootedClient() {
           <div className="bg-red-500 text-white p-4 mb-4">
             DEBUG: Breadcrumb should appear below this
           </div>
-          <Breadcrumb 
+          <WorkingBreadcrumb 
             items={[
               { name: 'Avaleht', url: 'https://leatex.ee' },
               { name: 'Tooted', url: 'https://leatex.ee/tooted' }
