@@ -265,7 +265,7 @@ export default function TootedClient() {
       <div className="max-w-screen-2xl mx-auto w-full px-4 md:px-8 xl:px-20">
         
         {/* Breadcrumb Navigation */}
-        <div className="pt-4 pb-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6">
           <WorkingBreadcrumb 
             items={[
               { name: 'Avaleht', url: 'https://leatex.ee' },
