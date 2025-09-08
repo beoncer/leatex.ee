@@ -6,7 +6,7 @@ import { supabase } from '@/lib/supabase';
 import { usePricing } from '@/hooks/usePricing';
 import FAQSection from '@/components/sections/FAQSection';
 import GuaranteesSection from '@/components/sections/GuaranteesSection';
-import Breadcrumb from '@/components/ui/Breadcrumb';
+import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 
 interface Product {
   id: string;
@@ -238,7 +238,7 @@ const PaperBagsClient = () => {
     <div className="bg-gradient-to-b from-white to-gray-50 min-h-screen">
       {/* Breadcrumb Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-        <Breadcrumb 
+        <WorkingBreadcrumb 
           items={[
             { name: 'Avaleht', url: 'https://leatex.ee' },
             { name: 'Tooted', url: 'https://leatex.ee/tooted' },
