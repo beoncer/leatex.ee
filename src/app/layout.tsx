@@ -4,8 +4,16 @@ import './globals.css'
 import TopBar from '@/components/TopBar'
 import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
+import PerformanceMonitor from '@/components/PerformanceMonitor'
 
-const inter = Inter({ subsets: ['latin'] })
+// Optimized font loading with preload
+const inter = Inter({ 
+  subsets: ['latin'],
+  display: 'swap', // Better performance
+  preload: true,
+  fallback: ['system-ui', 'arial'],
+  variable: '--font-inter',
+})
 
 export const metadata: Metadata = {
   title: 'Leatex - Kvaliteetsed kotid ja pakendid',
@@ -76,8 +84,32 @@ export default function RootLayout({
   }
 
   return (
-    <html lang="et">
+    <html lang="et" className={inter.variable}>
       <head>
+        {/* Font preloading for better performance */}
+        <link
+          rel="preload"
+          href="/fonts/inter-var.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+        
+        {/* Preload critical resources */}
+        <link rel="preload" href="/favicon.svg" as="image" type="image/svg+xml" />
+        
+        {/* DNS prefetch for external resources */}
+        <link rel="dns-prefetch" href="//ixotpxliaerkzjznyipi.supabase.co" />
+        <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+        <link rel="dns-prefetch" href="//fonts.gstatic.com" />
+        
+        {/* Estonian market specific meta tags */}
+        <meta name="geo.region" content="EE" />
+        <meta name="geo.country" content="Estonia" />
+        <meta name="geo.placename" content="Tallinn" />
+        <meta name="ICBM" content="59.4370, 24.7536" />
+        
+        {/* Organization Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -85,12 +117,13 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={inter.className}>
+      <body className={`${inter.className} font-sans`}>
         <div className="min-h-screen bg-white">
           <TopBar />
           <Navigation />
           {children}
           <Footer />
+          <PerformanceMonitor />
         </div>
       </body>
     </html>
