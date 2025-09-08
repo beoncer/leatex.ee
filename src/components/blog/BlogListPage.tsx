@@ -7,7 +7,7 @@ import BlogHeroSection from './BlogHeroSection'
 import BlogSearch from './BlogSearch'
 import BlogPostsGrid from './BlogPostsGrid'
 import BlogCTA from './BlogCTA'
-import Breadcrumb from '@/components/ui/Breadcrumb'
+import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
 
 export default function BlogListPage() {
   const [blogPosts, setBlogPosts] = useState<BlogPost[]>([])
@@ -69,7 +69,7 @@ export default function BlogListPage() {
     <div className="bg-gray-50 min-h-screen overflow-x-hidden">
       {/* Breadcrumb Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
-        <Breadcrumb 
+        <WorkingBreadcrumb 
           items={[
             { name: 'Avaleht', url: 'https://leatex.ee' },
             { name: 'Blogi', url: 'https://leatex.ee/blogi' }
