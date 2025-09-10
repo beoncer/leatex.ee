@@ -41,7 +41,7 @@ export default async function HeroSection() {
       {/* Content - Optimized for LCP */}
       <div className="hero-content flex flex-col justify-center items-center text-center min-h-screen pt-16 sm:pt-20 md:pt-24">
         {/* Badge */}
-        <div className="inline-flex items-center px-3 sm:px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-[#ea384c]/20 mb-6 sm:mb-8 shadow-lg mx-4 sm:mx-0">
+        <div className="inline-flex items-center px-3 sm:px-4 py-2 bg-white/80 rounded-full border border-[#ea384c]/20 mb-6 sm:mb-8 shadow-lg mx-4 sm:mx-0">
           <span className="w-2 h-2 bg-[#ea384c] rounded-full mr-2 animate-pulse"></span>
           <span className="text-xs sm:text-sm font-medium text-[#ea384c]">Keskkonnasõbralikud tooted</span>
         </div>
