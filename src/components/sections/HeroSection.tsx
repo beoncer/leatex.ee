@@ -22,19 +22,21 @@ export default async function HeroSection() {
     secondary_cta_link: '/tooted'
   }
 
-  return (
-    <section className="hero-section">
-      {/* Background Pattern - Optimized */}
-      <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-20 left-10 w-16 h-16 sm:w-32 sm:h-32 bg-[#ea384c] rounded-full blur-3xl"></div>
-        <div className="absolute top-40 right-20 w-12 h-12 sm:w-24 sm:h-24 bg-[#d32f3f] rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 left-1/3 w-20 h-20 sm:w-40 sm:h-40 bg-[#ea384c] rounded-full blur-3xl"></div>
-      </div>
+  // Banner image URL from Supabase or fallback
+  const bannerUrl = content.homepage_banner_url || 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/banner/1751137795897-Frame-2@2x.png'
 
-      {/* Decorative Elements - Optimized */}
-      <div className="absolute top-10 left-10 w-1 sm:w-2 h-10 sm:h-20 bg-gradient-to-b from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
-      <div className="absolute top-20 right-16 w-8 sm:w-16 h-1 sm:h-2 bg-gradient-to-r from-[#ea384c] to-[#d32f3f] rounded-full opacity-60"></div>
-      <div className="absolute bottom-32 right-10 w-1 sm:w-2 h-8 sm:h-16 bg-gradient-to-t from-[#d32f3f] to-[#ea384c] rounded-full opacity-60"></div>
+  return (
+    <section 
+      className="hero-section relative bg-cover bg-center bg-no-repeat"
+      style={{
+        backgroundImage: `url('${bannerUrl}')`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        minHeight: "100vh"
+      }}
+    >
+      {/* Dark overlay for text readability */}
+      <div className="absolute inset-0 bg-black/40"></div>
 
       {/* Content - Optimized for LCP */}
       <div className="hero-content">
@@ -44,11 +46,11 @@ export default async function HeroSection() {
           <span className="text-xs sm:text-sm font-medium text-[#ea384c]">Keskkonnasõbralikud tooted</span>
         </div>
 
-        <h1 className="hero-title">
+        <h1 className="hero-title text-white">
           {heroContent.title}
         </h1>
         
-        <p className="hero-description">
+        <p className="hero-description text-white/90">
           {heroContent.subtitle}
         </p>
         
@@ -69,7 +71,7 @@ export default async function HeroSection() {
         </div>
 
         {/* Trust Indicators - Optimized */}
-        <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 sm:gap-6 md:gap-8 text-xs sm:text-sm text-gray-600 px-4 sm:px-0 mt-8 sm:mt-10 md:mt-12">
+        <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 sm:gap-6 md:gap-8 text-xs sm:text-sm text-white/80 px-4 sm:px-0 mt-8 sm:mt-10 md:mt-12">
           <div className="flex items-center">
             <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#ea384c] mr-2" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
@@ -93,8 +95,8 @@ export default async function HeroSection() {
       
       {/* Scroll Indicator */}
       <div className="absolute bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <div className="w-5 h-8 sm:w-6 sm:h-10 border-2 border-[#ea384c] rounded-full flex justify-center">
-          <div className="w-1 h-2 sm:h-3 bg-[#ea384c] rounded-full mt-2 animate-pulse"></div>
+        <div className="w-5 h-8 sm:w-6 sm:h-10 border-2 border-white rounded-full flex justify-center">
+          <div className="w-1 h-2 sm:h-3 bg-white rounded-full mt-2 animate-pulse"></div>
         </div>
       </div>
     </section>
