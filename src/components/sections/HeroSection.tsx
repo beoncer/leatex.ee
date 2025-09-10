@@ -35,8 +35,8 @@ export default async function HeroSection() {
         minHeight: "100vh"
       }}
     >
-      {/* Light overlay for text readability - reduced opacity */}
-      <div className="absolute inset-0 bg-black/20"></div>
+      {/* No overlay - full banner vibrancy */}
+      {/* <div className="absolute inset-0 bg-black/20"></div> */}
 
       {/* Content - Optimized for LCP */}
       <div className="hero-content flex flex-col justify-center items-center text-center min-h-screen pt-16 sm:pt-20 md:pt-24">
