@@ -46,7 +46,7 @@ export default function CriticalCSS() {
           
           .hero-description {
             font-size: 1.25rem;
-            color: #6b7280;
+            color: #000000;
             margin-bottom: 2rem;
             max-width: 600px;
             margin-left: auto;
