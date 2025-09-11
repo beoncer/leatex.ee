@@ -89,7 +89,7 @@ export default function Footer() {
             { name: 'Sussikotid', href: '/sussikotid' },
           ],
           contactInfo: {
-            address: addressData?.value || 'Tallinn, Eesti',
+            address: addressData?.value || 'Kookon Tabasalu 1. Lillemäe tee 1, 76906, Rannamõisa küla, Harku vald',
             phone: phoneData?.value || '+37259197172',
             email: emailData?.value || 'pavel@leatex.ee'
           }
@@ -115,7 +115,7 @@ export default function Footer() {
             { name: 'Sussikotid', href: '/sussikotid' },
           ],
           contactInfo: {
-            address: 'Tallinn, Eesti',
+            address: 'Kookon Tabasalu 1. Lillemäe tee 1, 76906, Rannamõisa küla, Harku vald',
             phone: '+37259197172',
             email: 'pavel@leatex.ee'
           }
