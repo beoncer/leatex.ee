@@ -269,7 +269,7 @@ export default function ProductCategoriesSection() {
                         <img 
                           src={category.image} 
                           alt={category.name}
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-contain"
                         />
                       ) : (
                         <div className="w-full h-full bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 flex items-center justify-center">

@@ -303,7 +303,7 @@ export default function TootedClient() {
                   <img
                     src={category.image}
                     alt={category.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <h3 className="text-lg md:text-xl font-semibold mb-2 text-gray-900">
