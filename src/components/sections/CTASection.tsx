@@ -10,6 +10,10 @@ interface CTAContent {
   cta_link: string
   secondary_cta_text: string
   secondary_cta_link: string
+  contactInfo: {
+    phone: string
+    email: string
+  }
 }
 
 export default function CTASection() {
@@ -49,6 +53,19 @@ export default function CTASection() {
           .eq('key', 'cta_button_link')
           .single()
 
+        // Fetch contact info
+        const { data: phoneData } = await supabase
+          .from('website_content')
+          .select('value')
+          .eq('key', 'topbar_phone')
+          .single()
+
+        const { data: emailData } = await supabase
+          .from('website_content')
+          .select('value')
+          .eq('key', 'topbar_email')
+          .single()
+
         // Use the real content from your database
         setContent({
           title: titleData?.value || 'Saa pakkumist ühe tööpäeva jooksul!',
@@ -56,7 +73,11 @@ export default function CTASection() {
           cta_text: buttonTextData?.value || 'Küsi hinnapakkumist',
           cta_link: buttonLinkData?.link || '/inquiry',
           secondary_cta_text: 'Vaata tooteid',
-          secondary_cta_link: '/tooted'
+          secondary_cta_link: '/tooted',
+          contactInfo: {
+            phone: phoneData?.value || '+37259197172',
+            email: emailData?.value || 'pavel@leatex.ee'
+          }
         })
       } catch (error) {
         console.error('Error in CTA content fetch:', error)
@@ -67,7 +88,11 @@ export default function CTASection() {
           cta_text: 'Küsi hinnapakkumist',
           cta_link: '/inquiry',
           secondary_cta_text: 'Vaata tooteid',
-          secondary_cta_link: '/tooted'
+          secondary_cta_link: '/tooted',
+          contactInfo: {
+            phone: '+37259197172',
+            email: 'pavel@leatex.ee'
+          }
         })
       } finally {
         setLoading(false)
@@ -175,13 +200,13 @@ export default function CTASection() {
                 <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
                 <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
               </svg>
-              <span className="text-xs sm:text-sm">info@example.ee</span>
+              <span className="text-xs sm:text-sm">{content?.contactInfo.email}</span>
             </div>
             <div className="flex items-center">
               <svg className="w-4 h-4 sm:w-5 sm:h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
               </svg>
-              <span className="text-xs sm:text-sm">+372 1234 5678</span>
+              <span className="text-xs sm:text-sm">{content?.contactInfo.phone}</span>
             </div>
           </div>
         </div>
