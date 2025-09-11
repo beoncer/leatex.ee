@@ -35,8 +35,8 @@ export default async function HeroSection() {
         minHeight: "100vh"
       }}
     >
-      {/* Gray overlay for text readability */}
-      <div className="absolute inset-0 bg-black/30"></div>
+        {/* Gray overlay for text readability - Updated for new Supabase images */}
+        <div className="absolute inset-0 bg-black/30"></div>
 
       {/* Content - Optimized for LCP */}
       <div className="hero-content flex flex-col justify-center items-center text-center min-h-screen pt-4 sm:pt-6 md:pt-8">
