@@ -45,34 +45,42 @@ export default function Navigation() {
           .single()
 
         // Use the real content from your database
+        const showBlog = process.env.NEXT_PUBLIC_SHOW_BLOG === 'true'
+        
+        const navigationItems = [
+          { name: 'Avaleht', href: '/' },
+          { name: 'Tooted', href: '/tooted' },
+          ...(showBlog ? [{ name: 'Blogi', href: '/blogi' }] : []),
+          { name: 'Portfoolio', href: '/portfoolio' },
+          { name: 'Meist', href: '/meist' },
+          { name: 'Kontakt', href: '/kontakt' },
+        ]
+        
         setContent({
           logoUrl: logoData?.value || '',
           companyName: companyNameData?.value || 'Leatex',
-          navigationItems: [
-            { name: 'Avaleht', href: '/' },
-            { name: 'Tooted', href: '/tooted' },
-            { name: 'Blogi', href: '/blogi' },
-            { name: 'Portfoolio', href: '/portfoolio' },
-            { name: 'Meist', href: '/meist' },
-            { name: 'Kontakt', href: '/kontakt' },
-          ],
+          navigationItems,
           ctaButtonText: ctaButtonData?.value || 'Küsi pakkumist',
           ctaButtonLink: '/kontakt'
         })
       } catch (error) {
         console.error('Error in navigation content fetch:', error)
         // Use fallback content in Estonian
+        const showBlog = process.env.NEXT_PUBLIC_SHOW_BLOG === 'true'
+        
+        const fallbackNavigationItems = [
+          { name: 'Avaleht', href: '/' },
+          { name: 'Tooted', href: '/tooted' },
+          ...(showBlog ? [{ name: 'Blogi', href: '/blogi' }] : []),
+          { name: 'Portfoolio', href: '/portfoolio' },
+          { name: 'Meist', href: '/meist' },
+          { name: 'Kontakt', href: '/kontakt' },
+        ]
+        
         setContent({
           logoUrl: '',
           companyName: 'Leatex',
-          navigationItems: [
-            { name: 'Avaleht', href: '/' },
-            { name: 'Tooted', href: '/tooted' },
-            { name: 'Blogi', href: '/blogi' },
-            { name: 'Portfoolio', href: '/portfoolio' },
-            { name: 'Meist', href: '/meist' },
-            { name: 'Kontakt', href: '/kontakt' },
-          ],
+          navigationItems: fallbackNavigationItems,
           ctaButtonText: 'Küsi pakkumist',
           ctaButtonLink: '/kontakt'
         })

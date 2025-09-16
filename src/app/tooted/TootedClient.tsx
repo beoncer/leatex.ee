@@ -359,50 +359,52 @@ export default function TootedClient() {
           </div>
         </section>
 
-        {/* Blog Articles Section */}
-        <section className="mb-16 md:mb-20">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-8 text-gray-900 text-center">
-            {pageContent?.blog_section_title || 'Blogi artiklid'}
-          </h2>
-          {blogPosts.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {blogPosts.map((article) => (
-                <div key={article.id} className="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
-                  <div className="h-48 overflow-hidden">
-                    <img 
-                      src={article.image_url}
-                      alt={article.title}
-                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                    />
-                  </div>
-                  <div className="p-6">
-                    <h3 className="text-lg font-semibold mb-2 text-gray-900">
-                      {article.title}
-                    </h3>
-                    <p className="text-gray-600 text-sm mb-4 leading-relaxed">
-                      {article.excerpt}
-                    </p>
-                    <div className="flex justify-between items-center">
-                      <span className="text-xs text-gray-500">
-                        {article.read_time} lugemist
-                      </span>
-                      <Link 
-                        href={`/blog/${article.id}`}
-                        className="text-[#ea384c] hover:text-[#d32f3f] text-sm font-medium transition-colors"
-                      >
-                        Loe edasi →
-                      </Link>
+        {/* Blog Articles Section - Conditionally rendered */}
+        {process.env.NEXT_PUBLIC_SHOW_BLOG === 'true' && (
+          <section className="mb-16 md:mb-20">
+            <h2 className="text-2xl sm:text-3xl font-bold mb-8 text-gray-900 text-center">
+              {pageContent?.blog_section_title || 'Blogi artiklid'}
+            </h2>
+            {blogPosts.length > 0 ? (
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {blogPosts.map((article) => (
+                  <div key={article.id} className="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <div className="h-48 overflow-hidden">
+                      <img 
+                        src={article.image_url}
+                        alt={article.title}
+                        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                    <div className="p-6">
+                      <h3 className="text-lg font-semibold mb-2 text-gray-900">
+                        {article.title}
+                      </h3>
+                      <p className="text-gray-600 text-sm mb-4 leading-relaxed">
+                        {article.excerpt}
+                      </p>
+                      <div className="flex justify-between items-center">
+                        <span className="text-xs text-gray-500">
+                          {article.read_time} lugemist
+                        </span>
+                        <Link 
+                          href={`/blog/${article.id}`}
+                          className="text-[#ea384c] hover:text-[#d32f3f] text-sm font-medium transition-colors"
+                        >
+                          Loe edasi →
+                        </Link>
+                      </div>
                     </div>
                   </div>
-                </div>
-              ))}
-            </div>
-          ) : (
-            <div className="text-center py-12">
-              <p className="text-gray-500">Blogi artikleid pole veel lisatud.</p>
-            </div>
-          )}
-        </section>
+                ))}
+              </div>
+            ) : (
+              <div className="text-center py-12">
+                <p className="text-gray-500">Blogi artikleid pole veel lisatud.</p>
+              </div>
+            )}
+          </section>
+        )}
 
       </div>
     </div>
