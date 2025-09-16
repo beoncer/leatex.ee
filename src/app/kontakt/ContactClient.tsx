@@ -119,24 +119,43 @@ const Contact = () => {
     
     setIsSubmitting(true);
     
-    // In a real implementation, this would send data to a backend API
-    // Here we're just simulating a network request
-    setTimeout(() => {
-      console.log("Form values:", formData);
-      setIsSubmitting(false);
-      setSuccessMessage("Sõnum saadetud! Täname teiega ühenduse võtmise eest. Vastame teile peagi.");
-      setFormData({
-        name: "",
-        email: "",
-        phone: "",
-        message: "",
+    try {
+      const response = await fetch('/api/inquiry', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          type: 'contact',
+          ...formData,
+          sourcePage: window.location.href
+        }),
       });
       
-      // Clear success message after 5 seconds
-      setTimeout(() => {
-        setSuccessMessage("");
-      }, 5000);
-    }, 1000);
+      const result = await response.json();
+      
+      if (result.success) {
+        setSuccessMessage("Sõnum saadetud! Täname teiega ühenduse võtmise eest. Vastame teile peagi.");
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          message: "",
+        });
+        
+        // Clear success message after 5 seconds
+        setTimeout(() => {
+          setSuccessMessage("");
+        }, 5000);
+      } else {
+        throw new Error(result.error || 'Failed to send message');
+      }
+    } catch (error) {
+      console.error('Error sending message:', error);
+      setErrors({ general: 'Sõnumi saatmine ebaõnnestus. Palun proovige uuesti.' });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
   
   return (
@@ -217,6 +236,18 @@ const Contact = () => {
                   <span className="font-semibold">Sõnum saadetud!</span>
                 </div>
                 <p className="text-sm">{successMessage}</p>
+              </div>
+            )}
+            
+            {errors.general && (
+              <div className="mb-8 p-6 bg-red-50 border border-red-200 text-red-800 rounded-2xl text-center">
+                <div className="flex items-center justify-center mb-2">
+                  <svg className="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span className="font-semibold">Viga!</span>
+                </div>
+                <p className="text-sm">{errors.general}</p>
               </div>
             )}
             

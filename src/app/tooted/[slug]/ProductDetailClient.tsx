@@ -62,9 +62,87 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
   const [email, setEmail] = useState<string>("");
   const [phone, setPhone] = useState<string>("");
   const [message, setMessage] = useState<string>("");
+  const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
+  const [submitMessage, setSubmitMessage] = useState<string>("");
   
   // Use the pricing system
   const { calculatePrice, loading: pricingLoading, quantityMultipliers } = usePricing();
+
+  // Handle inquiry form submission
+  const handleInquirySubmit = async () => {
+    // Validate required fields
+    if (!name.trim() || !email.trim() || !phone.trim() || !message.trim()) {
+      setSubmitMessage("Palun täitke kõik väljad.");
+      setTimeout(() => setSubmitMessage(""), 3000);
+      return;
+    }
+
+    // Validate email format
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      setSubmitMessage("Palun sisestage korrektne e-posti aadress.");
+      setTimeout(() => setSubmitMessage(""), 3000);
+      return;
+    }
+
+    setIsSubmitting(true);
+    setSubmitMessage("");
+
+    try {
+      // Calculate current pricing
+      const currentPrice = calculatePrice(
+        product?.base_price || 0,
+        parseInt(quantity),
+        selectedSize,
+        printType === 'with',
+        colorCount
+      );
+
+      const response = await fetch('/api/inquiry', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          type: 'product',
+          name,
+          email,
+          phone,
+          message,
+          sourcePage: window.location.href,
+          product: product,
+          quantity: parseInt(quantity),
+          size: selectedSize,
+          color: selectedColor,
+          printType: printType === 'with' ? 'with_print' : 'without_print',
+          printDetails: printType === 'with' ? `${colorCount} värv trükk` : undefined,
+          unitPrice: currentPrice.unitPrice,
+          totalPrice: currentPrice.totalPrice,
+          printCost: currentPrice.printCost
+        }),
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        setSubmitMessage("Päring saadetud! Võtame teiega peagi ühendust.");
+        // Clear form
+        setName("");
+        setEmail("");
+        setPhone("");
+        setMessage("");
+        setTimeout(() => setSubmitMessage(""), 5000);
+      } else {
+        throw new Error(result.error || 'Failed to send inquiry');
+      }
+    } catch (error) {
+      console.error('Error sending inquiry:', error);
+      setSubmitMessage("Päringu saatmine ebaõnnestus. Palun proovige uuesti.");
+      setTimeout(() => setSubmitMessage(""), 5000);
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
 
   // Update selected image when color or size changes
   useEffect(() => {
@@ -518,9 +596,23 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
               className="w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:border-[#ea384c] focus:ring-2 focus:ring-[#ea384c] focus:ring-opacity-20 min-h-[80px] sm:min-h-[100px] resize-none"
             />
 
-            <button className="w-full bg-[#ea384c] text-white py-3 rounded-lg hover:bg-[#d32f3f] transition-colors font-medium text-sm sm:text-base">
-              Küsi pakkumist
+            <button 
+              onClick={handleInquirySubmit}
+              disabled={isSubmitting}
+              className="w-full bg-[#ea384c] text-white py-3 rounded-lg hover:bg-[#d32f3f] transition-colors font-medium text-sm sm:text-base disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+              {isSubmitting ? 'Saadetakse...' : 'Küsi pakkumist'}
             </button>
+            
+            {submitMessage && (
+              <div className={`text-center text-sm p-3 rounded-lg ${
+                submitMessage.includes('ebaõnnestus') || submitMessage.includes('täitke') || submitMessage.includes('korrektne')
+                  ? 'bg-red-100 text-red-700 border border-red-200'
+                  : 'bg-green-100 text-green-700 border border-green-200'
+              }`}>
+                {submitMessage}
+              </div>
+            )}
             
             <p className="text-xs text-gray-500 text-center leading-relaxed">
               Tellimus läheb töösse ainult peale pakkumise ja digitaalse mustandi kinnitust.
