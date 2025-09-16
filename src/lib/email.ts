@@ -1,6 +1,11 @@
 import { Resend } from 'resend'
 
-const resend = new Resend(process.env.RESEND_API_KEY)
+const resendApiKey = process.env.RESEND_API_KEY
+if (!resendApiKey) {
+  console.error('RESEND_API_KEY environment variable is not set')
+}
+
+const resend = resendApiKey ? new Resend(resendApiKey) : null
 
 export interface ClientInfo {
   name: string
@@ -42,6 +47,10 @@ export interface InquiryData {
 
 export async function sendInquiryEmail(data: InquiryData) {
   try {
+    if (!resend) {
+      throw new Error('Resend API key is not configured')
+    }
+    
     const { client, product, order, sourcePage } = data
     
     // Generate subject line
