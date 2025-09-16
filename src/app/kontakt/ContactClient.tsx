@@ -152,6 +152,7 @@ const Contact = () => {
       }
     } catch (error) {
       console.error('Error sending message:', error);
+      console.error('Response error:', error);
       setErrors({ general: 'Sõnumi saatmine ebaõnnestus. Palun proovige uuesti.' });
     } finally {
       setIsSubmitting(false);

@@ -66,8 +66,16 @@ export async function POST(request: NextRequest) {
     
   } catch (error) {
     console.error('Error processing inquiry:', error)
+    console.error('Error details:', {
+      message: error instanceof Error ? error.message : 'Unknown error',
+      stack: error instanceof Error ? error.stack : undefined,
+      resendApiKey: process.env.RESEND_API_KEY ? 'Present' : 'Missing'
+    })
     return NextResponse.json(
-      { error: 'Failed to send inquiry. Please try again.' },
+      { 
+        error: 'Failed to send inquiry. Please try again.',
+        details: error instanceof Error ? error.message : 'Unknown error'
+      },
       { status: 500 }
     )
   }
