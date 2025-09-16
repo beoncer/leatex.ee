@@ -26,12 +26,6 @@ Allow: /meist/
 Allow: /kontakt/
 Allow: /portfoolio/
 
-# Development environment restrictions
-${!isProduction ? `
-# Development environment - restrict crawling
-Disallow: /
-` : ''}
-
 # Generated on: ${currentDate}
 # Last updated: ${currentDate}`
 
