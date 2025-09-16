@@ -33,37 +33,37 @@ export async function GET() {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Static Pages -->
   <url>
-    <loc>https://leatex.ee/</loc>
+    <loc>https://www.leatex.ee/</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/tooted</loc>
+    <loc>https://www.leatex.ee/tooted</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/blogi</loc>
+    <loc>https://www.leatex.ee/blogi</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/meist</loc>
+    <loc>https://www.leatex.ee/meist</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/kontakt</loc>
+    <loc>https://www.leatex.ee/kontakt</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/portfoolio</loc>
+    <loc>https://www.leatex.ee/portfoolio</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -71,25 +71,25 @@ export async function GET() {
   
   <!-- Product Categories -->
   <url>
-    <loc>https://leatex.ee/riidest-kotid</loc>
+    <loc>https://www.leatex.ee/riidest-kotid</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/paberkotid</loc>
+    <loc>https://www.leatex.ee/paberkotid</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/nooriga-kotid</loc>
+    <loc>https://www.leatex.ee/nooriga-kotid</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/sussikotid</loc>
+    <loc>https://www.leatex.ee/sussikotid</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -98,7 +98,7 @@ export async function GET() {
   <!-- Dynamic Products -->
   ${products.map(product => `
   <url>
-    <loc>https://leatex.ee/tooted/${product.slug}</loc>
+    <loc>https://www.leatex.ee/tooted/${product.slug}</loc>
     <lastmod>${product.updated_at || product.created_at}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -107,7 +107,7 @@ export async function GET() {
   <!-- Dynamic Blog Posts -->
   ${blogPosts.map(post => `
   <url>
-    <loc>https://leatex.ee/blogi/${post.slug}</loc>
+    <loc>https://www.leatex.ee/blogi/${post.slug}</loc>
     <lastmod>${post.updated_at || post.created_at}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -127,19 +127,19 @@ export async function GET() {
     const fallbackSitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://leatex.ee/</loc>
+    <loc>https://www.leatex.ee/</loc>
     <lastmod>${new Date().toISOString()}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/tooted</loc>
+    <loc>https://www.leatex.ee/tooted</loc>
     <lastmod>${new Date().toISOString()}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://leatex.ee/blogi</loc>
+    <loc>https://www.leatex.ee/blogi</loc>
     <lastmod>${new Date().toISOString()}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Leatex - Kvaliteetsed kotid ja pakendid',
     description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
-    url: 'https://leatex.ee',
+    url: 'https://www.leatex.ee',
     siteName: 'Leatex',
     locale: 'et_EE',
     type: 'website',

@@ -119,7 +119,7 @@ export async function getProductSEO(slug: string): Promise<ProductSEOData | null
 }
 
 export async function generatePageMetadata(pageSlug: string): Promise<Metadata> {
-  const baseUrl = 'https://leatex.ee';
+  const baseUrl = 'https://www.leatex.ee';
   
   // ALWAYS return metadata - never fail
   try {
@@ -233,7 +233,7 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
 export async function generateProductMetadata(slug: string): Promise<Metadata> {
   console.log('generateProductMetadata called with slug:', slug);
   
-  const baseUrl = 'https://leatex.ee';
+  const baseUrl = 'https://www.leatex.ee';
   const productUrl = `${baseUrl}/tooted/${slug}`;
   
   // ALWAYS return metadata - never fail

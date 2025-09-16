@@ -6,7 +6,7 @@ export async function GET() {
 Allow: /
 
 # Sitemap
-Sitemap: https://leatex.ee/sitemap.xml
+Sitemap: https://www.leatex.ee/sitemap.xml
 
 # Crawl-delay for respectful crawling
 Crawl-delay: 1
