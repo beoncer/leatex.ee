@@ -1,6 +1,6 @@
 import { Resend } from 'resend'
 
-const resendApiKey = process.env.RESEND_API_KEY
+const resendApiKey = process.env.RESEND_API_KEY || 're_QwwDTX5h_3va7VsHBpiT39YN85oqS98ZS'
 if (!resendApiKey) {
   console.error('RESEND_API_KEY environment variable is not set')
 }
