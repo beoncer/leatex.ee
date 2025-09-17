@@ -5,7 +5,7 @@ export async function GET() {
     const resendApiKey = process.env.RESEND_API_KEY
     
     return NextResponse.json({
-      status: 'API Key Check',
+      status: 'API Key Check - Updated',
       hasApiKey: !!resendApiKey,
       apiKeyLength: resendApiKey ? resendApiKey.length : 0,
       apiKeyPrefix: resendApiKey ? resendApiKey.substring(0, 10) + '...' : 'Not set',
