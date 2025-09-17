@@ -47,11 +47,16 @@ export interface InquiryData {
 
 export async function sendInquiryEmail(data: InquiryData) {
   try {
+    console.log('=== SEND INQUIRY EMAIL START ===')
+    console.log('Resend client status:', !!resend)
+    console.log('API key status:', !!process.env.RESEND_API_KEY)
+    
     if (!resend) {
       throw new Error('Resend API key is not configured')
     }
     
     const { client, product, order, sourcePage } = data
+    console.log('Client data:', client)
     
     // Generate subject line
     const subject = product 
@@ -64,7 +69,7 @@ export async function sendInquiryEmail(data: InquiryData) {
     // Send email with proper headers for Reply-To functionality
     const emailData = {
       from: 'Leatex <onboarding@resend.dev>', // Temporarily use Resend's default domain
-      to: ['pavel@leatex.ee'], // Send to your company email
+      to: ['pavelraidma@gmail.com'], // Send to Gmail for testing
       replyTo: client.email, // This ensures Reply-To works correctly (client's email)
       subject,
       html: emailContent,
