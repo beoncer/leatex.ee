@@ -68,7 +68,7 @@ export async function sendInquiryEmail(data: InquiryData) {
     
     // Send email with proper headers for Reply-To functionality
     const emailData = {
-      from: 'Leatex <onboarding@resend.dev>', // Temporarily use Resend's default domain
+      from: 'Leatex <noreply@leatex.ee>', // Use your verified domain
       to: ['pavel@leatex.ee'], // Send to your company email
       replyTo: client.email, // This ensures Reply-To works correctly (client's email)
       subject,
