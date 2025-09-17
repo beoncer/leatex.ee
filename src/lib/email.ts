@@ -1,6 +1,6 @@
 import { Resend } from 'resend'
 
-const resendApiKey = process.env.RESEND_API_KEY || 're_QwwDTX5h_3va7VsHBpiT39YN85oqS98ZS'
+const resendApiKey = process.env.RESEND_API_KEY
 if (!resendApiKey) {
   console.error('RESEND_API_KEY environment variable is not set')
 }
@@ -80,13 +80,20 @@ export async function sendInquiryEmail(data: InquiryData) {
     
     const result = await resend.emails.send(emailData)
     
+    console.log('Resend API response:', JSON.stringify(result, null, 2))
+    
     if (result.error) {
-      console.error('Error sending email:', result.error)
-      throw new Error(`Failed to send email: ${result.error.message}`)
+      console.error('Resend API error:', result.error)
+      throw new Error(`Resend API error: ${JSON.stringify(result.error)}`)
+    }
+    
+    if (!result.data) {
+      console.error('No data in Resend response:', result)
+      throw new Error('No data returned from Resend API')
     }
     
     console.log('Email sent successfully:', result.data)
-    return { success: true, messageId: result.data?.id }
+    return { success: true, messageId: result.data.id }
     
   } catch (error) {
     console.error('Error in sendInquiryEmail:', error)
