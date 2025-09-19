@@ -1,10 +1,6 @@
 import { Resend } from 'resend'
 
 const resendApiKey = process.env.RESEND_API_KEY
-if (!resendApiKey) {
-  console.error('RESEND_API_KEY environment variable is not set')
-}
-
 const resend = resendApiKey ? new Resend(resendApiKey) : null
 
 export interface ClientInfo {
@@ -47,16 +43,11 @@ export interface InquiryData {
 
 export async function sendInquiryEmail(data: InquiryData) {
   try {
-    console.log('=== SEND INQUIRY EMAIL START ===')
-    console.log('Resend client status:', !!resend)
-    console.log('API key status:', !!process.env.RESEND_API_KEY)
-    
     if (!resend) {
       throw new Error('Resend API key is not configured')
     }
     
     const { client, product, order, sourcePage } = data
-    console.log('Client data:', client)
     
     // Generate subject line
     const subject = product 
@@ -68,36 +59,23 @@ export async function sendInquiryEmail(data: InquiryData) {
     
     // Send email with proper headers for Reply-To functionality
     const emailData = {
-      from: 'Pavel Raidma <pavel@leatex.ee>', // Use your actual email address
-      to: ['pavel@leatex.ee'], // Send to your company email
-      replyTo: client.email, // This ensures Reply-To works correctly (client's email)
+      from: 'Pavel Raidma <pavel@leatex.ee>',
+      to: ['pavel@leatex.ee'],
+      replyTo: client.email,
       subject,
       html: emailContent,
     }
     
-    console.log('Sending inquiry email:', {
-      to: emailData.to,
-      replyTo: emailData.replyTo,
-      subject: emailData.subject,
-      clientName: client.name,
-      productName: product?.name
-    })
-    
     const result = await resend.emails.send(emailData)
     
-    console.log('Resend API response:', JSON.stringify(result, null, 2))
-    
     if (result.error) {
-      console.error('Resend API error:', result.error)
       throw new Error(`Resend API error: ${JSON.stringify(result.error)}`)
     }
     
     if (!result.data) {
-      console.error('No data in Resend response:', result)
       throw new Error('No data returned from Resend API')
     }
     
-    console.log('Email sent successfully:', result.data)
     return { success: true, messageId: result.data.id }
     
   } catch (error) {
