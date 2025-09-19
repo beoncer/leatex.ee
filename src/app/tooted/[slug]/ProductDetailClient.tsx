@@ -365,7 +365,7 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
     <div className="max-w-screen-2xl mx-auto w-full px-3 sm:px-4 md:px-6 lg:px-8 xl:px-20 py-6 sm:py-8 md:py-10">
       {/* Enhanced Breadcrumb Navigation with Schema */}
       <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 pt-2 sm:pt-4">
-        <Breadcrumb 
+        <WorkingBreadcrumb 
           items={[
             { name: 'Avaleht', url: 'https://leatex.ee' },
             { name: 'Tooted', url: 'https://leatex.ee/tooted' },
