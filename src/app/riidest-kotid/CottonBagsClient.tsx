@@ -380,14 +380,8 @@ const CottonBagsClient = () => {
              ? product.description.split(' ').slice(0, 8).join(' ') + (product.description.split(' ').length > 8 ? '...' : '')
              : '';
 
-           // Get available colors from color_images
-           const availableColors = product.color_images ? Object.keys(product.color_images) : (product.colors || []);
-           
-           // Debug logging for colors
-             colors: product.colors,
-             color_images: product.color_images,
-             availableColors: availableColors
-           });
+          // Get available colors from color_images
+          const availableColors = product.color_images ? Object.keys(product.color_images) : (product.colors || []);
 
            // Calculate minimum price
            const minimumPrice = calculateMinimumPrice(product.base_price || 0, product.type);
