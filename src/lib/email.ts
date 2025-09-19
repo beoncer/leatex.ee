@@ -59,7 +59,7 @@ export async function sendInquiryEmail(data: InquiryData) {
     
     // Send email with proper headers for Reply-To functionality
     const emailData = {
-      from: 'Pavel Raidma <pavel@leatex.ee>',
+      from: 'Leatex <noreply@leatex.ee>',
       to: ['pavel@leatex.ee'],
       replyTo: client.email,
       subject,
