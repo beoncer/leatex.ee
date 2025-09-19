@@ -7,6 +7,7 @@ import Link from "next/link";
 import { usePricing } from "@/hooks/usePricing";
 import FAQSection from "@/components/sections/FAQSection";
 import GuaranteesSection from "@/components/sections/GuaranteesSection";
+import SizeIndicator from "@/components/product/SizeIndicator";
 
 // Product interface
 interface Product {
@@ -427,6 +428,15 @@ const CottonBagsClient = () => {
                        </div>
                      )}
                    </div>
+                 )}
+
+                 {/* Size indicators */}
+                 {product.sizes && product.sizes.length > 0 && (
+                   <SizeIndicator 
+                     sizes={product.sizes} 
+                     maxVisible={3}
+                     className="mb-2"
+                   />
                  )}
 
                  {/* Price */}

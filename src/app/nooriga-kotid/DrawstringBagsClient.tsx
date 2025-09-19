@@ -7,6 +7,7 @@ import { usePricing } from '@/hooks/usePricing';
 import FAQSection from '@/components/sections/FAQSection';
 import GuaranteesSection from '@/components/sections/GuaranteesSection';
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
+import SizeIndicator from '@/components/product/SizeIndicator';
 
 interface Product {
   id: string;
@@ -440,6 +441,15 @@ const DrawstringBagsClient = () => {
                           </div>
                         )}
                       </div>
+                    )}
+
+                    {/* Size indicators */}
+                    {product.sizes && product.sizes.length > 0 && (
+                      <SizeIndicator 
+                        sizes={product.sizes} 
+                        maxVisible={3}
+                        className="mb-2"
+                      />
                     )}
 
                     {/* Price */}
