@@ -22,8 +22,6 @@ export async function GET() {
     const blogPosts = blogPostsResult.data || []
 
     // Debug logging
-    console.log('Sitemap - Products found:', products.length)
-    console.log('Sitemap - Blog posts found:', blogPosts.length)
     if (productsResult.error) console.error('Products error:', productsResult.error)
     if (blogPostsResult.error) console.error('Blog posts error:', blogPostsResult.error)
 

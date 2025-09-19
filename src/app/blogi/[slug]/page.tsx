@@ -33,7 +33,6 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: BlogPostParams): Promise<Metadata> {
-  console.log('🔍 generateMetadata called with slug:', params.slug)
   
   try {
     // Use the same slug normalization logic as getBlogPost
@@ -51,11 +50,9 @@ export async function generateMetadata({ params }: BlogPostParams): Promise<Meta
       .eq('slug', params.slug)
       .maybeSingle()
 
-    console.log('Exact match result:', data ? 'FOUND' : 'NOT FOUND')
 
     // If not found, try with URL decoding and character normalization
     if (!data && !error) {
-      console.log('Trying character variations...')
       
       // Decode URL and normalize characters
       const decodedSlug = decodeURIComponent(params.slug)
@@ -78,12 +75,11 @@ export async function generateMetadata({ params }: BlogPostParams): Promise<Meta
             .maybeSingle()
           
           if (variationData) {
-            console.log('Found with variation:', variation)
             data = variationData
             break
           }
           if (variationError) {
-            console.log('Error with variation:', variationError)
+            // Continue to next variation
           }
         }
       }
@@ -92,14 +88,12 @@ export async function generateMetadata({ params }: BlogPostParams): Promise<Meta
     blogPost = data
     
     if (!blogPost) {
-      console.log('❌ No blog post found, returning fallback metadata')
       return {
         title: 'Artiklit ei leitud - Leatex',
         description: 'Kahjuks ei õnnestunud seda artiklit leida.',
       }
     }
 
-    console.log('✅ Blog post found, generating metadata for:', blogPost.title)
     
     const metadata = {
       title: blogPost.seo_title || `${blogPost.title} - Leatex`,
@@ -122,7 +116,6 @@ export async function generateMetadata({ params }: BlogPostParams): Promise<Meta
       },
     }
     
-    console.log('📋 Generated metadata:', metadata.title)
     return metadata
   } catch (error) {
     console.error('❌ Error in generateMetadata:', error)

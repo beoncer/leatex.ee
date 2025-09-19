@@ -83,7 +83,6 @@ const CottonBagsClient = () => {
         .select("type")
         .not("type", "is", null);
       
-      console.log("Available types:", allProducts?.map(p => p.type));
       
       // Let's also check what products exist and their types
       const { data: allProductsWithDetails } = await supabase
@@ -91,7 +90,6 @@ const CottonBagsClient = () => {
         .select("id, name, type, colors, color_images")
         .limit(10);
       
-      console.log("Sample products with types and colors:", allProductsWithDetails);
 
       // Fetch products where type is cotton_bag (riidest-kotid)
       const { data, error } = await supabase
@@ -102,15 +100,12 @@ const CottonBagsClient = () => {
       
       let productsData = null;
       if (data && data.length > 0) {
-        console.log(`Found ${data.length} cotton_bag products`);
         productsData = data;
       } else {
-        console.log("No cotton_bag products found");
       }
 
       // If no cotton_bag products found, set empty array
       if (!productsData || productsData.length === 0) {
-        console.log("No cotton_bag products found");
         productsData = [];
       }
 
@@ -126,14 +121,12 @@ const CottonBagsClient = () => {
         .eq("page", "product_pages");
 
       if (contentData) {
-        console.log("Product pages content:", contentData);
         
         // Get cotton_bag content specifically
         const cottonBagTitle = contentData.find((row: any) => row.key === "cotton_bag_title")?.value;
         const cottonBagDescription = contentData.find((row: any) => row.key === "cotton_bag_description")?.value;
         const cottonBagHighlight = contentData.find((row: any) => row.key === "cotton_bag_highlight")?.value;
         
-        console.log("Cotton bag content:", { cottonBagTitle, cottonBagDescription, cottonBagHighlight });
 
         setHeader(cottonBagTitle || "Riidest Kotid");
         setHeaderHighlight(cottonBagHighlight || "Riidest");
@@ -391,7 +384,6 @@ const CottonBagsClient = () => {
            const availableColors = product.color_images ? Object.keys(product.color_images) : (product.colors || []);
            
            // Debug logging for colors
-           console.log(`Product ${product.name}:`, {
              colors: product.colors,
              color_images: product.color_images,
              availableColors: availableColors

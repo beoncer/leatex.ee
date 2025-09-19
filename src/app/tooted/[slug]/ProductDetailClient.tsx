@@ -10,7 +10,7 @@ import { ProductBadge, BadgeType } from '@/components/product/ProductBadge';
 import ProductTechnicalDetails from '@/components/product/ProductTechnicalDetails';
 import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
 import OrderingFAQStructuredData from '@/components/seo/OrderingFAQStructuredData';
-import Breadcrumb from '@/components/ui/Breadcrumb';
+import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 
 interface Product {
   id: string;
@@ -90,13 +90,15 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
 
     try {
       // Calculate current pricing
-      const currentPrice = calculatePrice(
-        product?.base_price || 0,
-        parseInt(quantity),
-        selectedSize,
-        printType === 'with',
-        colorCount
-      );
+      const currentPrice = calculatePrice({
+        basePrice: product?.base_price || 0,
+        quantity: parseInt(quantity),
+        size: selectedSize,
+        withPrint: printType === 'with',
+        colorCount,
+        productType: product?.type,
+        product
+      });
 
       const response = await fetch('/api/inquiry', {
         method: 'POST',
@@ -116,7 +118,7 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
           color: selectedColor,
           printType: printType === 'with' ? 'with_print' : 'without_print',
           printDetails: printType === 'with' ? `${colorCount} värv trükk` : undefined,
-          unitPrice: currentPrice.unitPrice,
+          unitPrice: currentPrice.pricePerItem,
           totalPrice: currentPrice.totalPrice,
           printCost: currentPrice.printCost
         }),
@@ -152,16 +154,12 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
       // Priority: 1. Selected color image, 2. Main color image, 3. Size image, 4. Fallback
       if (selectedColor && product.color_images && product.color_images[selectedColor]) {
         newImage = product.color_images[selectedColor];
-        console.log('Using selected color image:', newImage);
       } else if (product.main_color && product.color_images && product.color_images[product.main_color]) {
         newImage = product.color_images[product.main_color];
-        console.log('Using main color image:', newImage);
       } else if (selectedSize && product.size_images && product.size_images[selectedSize]) {
         newImage = product.size_images[selectedSize];
-        console.log('Using size-specific image:', newImage);
       } else if (product.image || product.image_url) {
         newImage = product.image || product.image_url;
-        console.log('Using fallback image:', newImage);
       }
       
       setSelectedImage(newImage || null);
@@ -187,7 +185,6 @@ export default function ProductDetailClient({ initialProduct }: ProductDetailCli
         }
 
         if (productData) {
-          console.log('Fetched product data:', productData);
           setProduct(productData);
           
           // Set initial color: main_color if set, else first color

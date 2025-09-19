@@ -75,7 +75,6 @@ const ShoeBagsClient = () => {
             if (item.key === 'shoebag_highlight') content.shoebag_highlight = item.value;
           });
           setPageContent(content);
-          console.log('Fetched shoebag page content:', content);
         }
       } catch (error) {
         console.error('Error fetching page content:', error);
@@ -109,7 +108,6 @@ const ShoeBagsClient = () => {
         if (productsData) {
           setProducts(productsData);
           setFilteredProducts(productsData);
-          console.log('Fetched shoebag products:', productsData.length);
         }
       } catch (error) {
         console.error('Error:', error);

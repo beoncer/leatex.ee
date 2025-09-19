@@ -37,16 +37,11 @@ interface Product {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  console.log('generateMetadata called for product:', slug);
   return generateProductMetadata(slug);
 }
 
 export default async function ProductDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-
-  console.log('ProductDetailPage - slug:', slug);
-  console.log('ProductDetailPage - supabaseUrl:', supabaseUrl);
-  console.log('ProductDetailPage - supabaseServiceKey:', supabaseServiceKey ? 'Present' : 'Missing');
 
   try {
     // Fetch product data server-side
@@ -56,11 +51,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       .eq('slug', slug)
       .single();
 
-    console.log('ProductDetailPage - product data:', product);
-    console.log('ProductDetailPage - error:', error);
-
     if (error || !product) {
-      console.error('Product not found:', error);
       notFound();
     }
 

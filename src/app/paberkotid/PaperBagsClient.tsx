@@ -75,7 +75,6 @@ const PaperBagsClient = () => {
             if (item.key === 'paper_bag_highlight') content.paper_bag_highlight = item.value;
           });
           setPageContent(content);
-          console.log('Fetched paper bag page content:', content);
         }
       } catch (error) {
         console.error('Error fetching page content:', error);
@@ -109,7 +108,6 @@ const PaperBagsClient = () => {
         if (productsData) {
           setProducts(productsData);
           setFilteredProducts(productsData);
-          console.log('Fetched paper bag products:', productsData.length);
         }
       } catch (error) {
         console.error('Error:', error);

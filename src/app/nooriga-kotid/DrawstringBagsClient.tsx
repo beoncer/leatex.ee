@@ -75,7 +75,6 @@ const DrawstringBagsClient = () => {
             if (item.key === 'drawstring_bag_highlight') content.drawstring_bag_highlight = item.value;
           });
           setPageContent(content);
-          console.log('Fetched drawstring bag page content:', content);
         }
       } catch (error) {
         console.error('Error fetching page content:', error);
@@ -109,7 +108,6 @@ const DrawstringBagsClient = () => {
         if (productsData) {
           setProducts(productsData);
           setFilteredProducts(productsData);
-          console.log('Fetched drawstring bag products:', productsData.length);
         }
       } catch (error) {
         console.error('Error:', error);

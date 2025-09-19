@@ -24,9 +24,6 @@ export interface ProductSEOData {
 
 export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
   try {
-    console.log(`Fetching SEO data for page: ${pageSlug}`);
-    console.log(`Supabase URL: ${supabaseUrl}`);
-    console.log(`Supabase Service Key: ${supabaseServiceKey ? 'Present' : 'Missing'}`);
     
     // Add timeout to prevent hanging requests
     const timeoutPromise = new Promise((_, reject) => {
@@ -40,9 +37,6 @@ export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
     
     const { data: allData, error: allError } = await Promise.race([fetchAllPromise, timeoutPromise]) as any;
     
-    console.log('All SEO data:', allData);
-    console.log('All SEO error:', allError);
-    
     // Let's also try a different approach - check if the table exists
     const tableCheckPromise = supabase
       .from('seo_metadata')
@@ -50,9 +44,6 @@ export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
       .limit(1);
     
     const { data: tableCheck, error: tableError } = await Promise.race([tableCheckPromise, timeoutPromise]) as any;
-    
-    console.log('Table check:', tableCheck);
-    console.log('Table error:', tableError);
     
     // Now try the specific query
     const specificQueryPromise = supabase
@@ -64,7 +55,6 @@ export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
     const { data, error } = await Promise.race([specificQueryPromise, timeoutPromise]) as any;
 
     if (error) {
-      console.log(`Error fetching SEO data for page: ${pageSlug}`, error);
       return {
         title: 'Leatex - Kvaliteetsed kotid ja pakendid',
         description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!',
@@ -72,14 +62,12 @@ export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
       };
     }
 
-    console.log(`SEO data found for ${pageSlug}:`, data);
     return data || {
       title: 'Leatex - Kvaliteetsed kotid ja pakendid',
       description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!',
       keywords: 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine'
     };
   } catch (error) {
-    console.log(`Error fetching SEO data for ${pageSlug}:`, error);
     return {
       title: 'Leatex - Kvaliteetsed kotid ja pakendid',
       description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!',
@@ -90,7 +78,6 @@ export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
 
 export async function getProductSEO(slug: string): Promise<ProductSEOData | null> {
   try {
-    console.log(`Fetching product SEO data for slug: ${slug}`);
     
     // Add timeout to prevent hanging requests
     const timeoutPromise = new Promise((_, reject) => {
@@ -106,14 +93,11 @@ export async function getProductSEO(slug: string): Promise<ProductSEOData | null
     const { data: product, error } = await Promise.race([fetchPromise, timeoutPromise]) as any;
 
     if (error) {
-      console.log(`Error fetching product SEO data for slug: ${slug}`, error);
       return null;
     }
 
-    console.log(`Product SEO data found for ${slug}:`, product);
     return product;
   } catch (error) {
-    console.log(`Error fetching product SEO data for ${slug}:`, error);
     return null;
   }
 }
@@ -125,11 +109,7 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
   try {
     const seoData = await getPageSEO(pageSlug);
     
-    console.log('generatePageMetadata - seoData received:', seoData);
-    console.log('generatePageMetadata - seoData.title:', seoData.title);
-    
     const finalTitle = seoData.title || 'Leatex - Kvaliteetsed kotid ja pakendid';
-    console.log('generatePageMetadata - final title:', finalTitle);
     
     return {
       title: finalTitle,
@@ -231,7 +211,6 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
 }
 
 export async function generateProductMetadata(slug: string): Promise<Metadata> {
-  console.log('generateProductMetadata called with slug:', slug);
   
   const baseUrl = 'https://www.leatex.ee';
   const productUrl = `${baseUrl}/tooted/${slug}`;
@@ -241,7 +220,6 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
     const productData = await getProductSEO(slug);
     
     if (!productData) {
-      console.log('generateProductMetadata - product not found, returning fallback');
       // Fallback metadata - ALWAYS return something
       return {
         title: `Toodet ei leitud - Leatex`,
@@ -284,19 +262,12 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       };
     }
     
-    console.log('generateProductMetadata - productData received:', productData);
     
     // Use SEO fields with fallbacks to product data - ALWAYS have fallbacks
     const finalTitle = productData.seo_title || productData.name || 'Kvaliteetne toode - Leatex';
     const finalDescription = productData.seo_description || productData.description || 'Kvaliteetsed kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!';
     const finalKeywords = productData.seo_keywords || 'kotid, pakendid, trükk, personaliseerimine, Leatex';
     
-    console.log('generateProductMetadata - final metadata:', {
-      title: finalTitle,
-      description: finalDescription,
-      keywords: finalKeywords,
-      url: productUrl
-    });
     
     // Process product image for Open Graph - ALWAYS have fallback
     const processImageUrl = (url: string) => {
@@ -362,7 +333,6 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       },
     };
     
-    console.log('generateProductMetadata - returning metadata:', metadata);
     return metadata;
     
   } catch (error) {

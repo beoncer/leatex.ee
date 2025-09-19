@@ -20,7 +20,6 @@ const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
     const fetchFAQs = async () => {
       setLoading(true)
       try {
-        console.log('Fetching FAQs for category:', category)
         
         // Map short category names to full category names used in Supabase
         const categoryMap: Record<string, string> = {
@@ -40,7 +39,6 @@ const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
         
         if (error) throw error
         
-        console.log('Raw FAQ data from Supabase:', data)
 
         // Process the FAQ data
         const faqArr: FAQ[] = []

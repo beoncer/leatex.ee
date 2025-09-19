@@ -66,11 +66,6 @@ export default function TootedClient() {
             contentObj[row.key] = row.value || row.link
           })
           
-          console.log('Fetched website_content data:', contentData)
-          console.log('Converted content object:', contentObj)
-          console.log('Tooted page heading:', contentObj.tooted_page_heading)
-          console.log('Product category 1 image:', contentObj.product_category_1_image)
-          
           // Set page content using the same keys as reference project
           setPageContent({
             heading: contentObj.tooted_page_heading || 'Meie tooted',
@@ -150,8 +145,6 @@ export default function TootedClient() {
             content[categoryId][field as keyof ProductPageContent] = row.value
           })
           setProductPageContent(content)
-          console.log('Product page content:', content)
-          console.log('Cotton bag content:', content.cotton_bag)
         }
 
       } catch (error) {
