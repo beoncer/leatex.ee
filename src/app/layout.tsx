@@ -26,13 +26,14 @@ export const metadata: Metadata = {
   robots: 'index, follow',
   icons: {
     icon: [
-      { url: '/favicon.ico' },
-      { url: '/favicon.svg', type: 'image/svg+xml' }
+      { url: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/favicon.ico' }
     ],
-    apple: '/apple-touch-icon.png',
-    shortcut: '/favicon.ico'
+    apple: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/apple-touch-icon.png',
+    shortcut: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/favicon.ico'
   },
-  manifest: '/site.webmanifest',
+  manifest: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/site.webmanifest',
   openGraph: {
     title: 'Leatex - Kvaliteetsed kotid ja pakendid',
     description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
@@ -100,7 +101,7 @@ export default function RootLayout({
         />
         
         {/* Preload critical resources */}
-        <link rel="preload" href="/favicon.svg" as="image" type="image/svg+xml" />
+        <link rel="preload" href="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/favicon-32x32.png" as="image" type="image/png" />
         
         {/* DNS prefetch for external resources */}
         <link rel="dns-prefetch" href="//ixotpxliaerkzjznyipi.supabase.co" />
