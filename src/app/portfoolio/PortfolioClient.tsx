@@ -36,6 +36,27 @@ export default function PortfolioClient() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
 
+  // Handle escape key to close modal
+  useEffect(() => {
+    const handleEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && selectedImage) {
+        setSelectedImage(null)
+      }
+    }
+
+    if (selectedImage) {
+      document.addEventListener('keydown', handleEscape)
+      document.body.style.overflow = 'hidden'
+    } else {
+      document.body.style.overflow = 'unset'
+    }
+
+    return () => {
+      document.removeEventListener('keydown', handleEscape)
+      document.body.style.overflow = 'unset'
+    }
+  }, [selectedImage])
+
   useEffect(() => {
     async function fetchPortfolioData() {
       try {
@@ -320,8 +341,14 @@ export default function PortfolioClient() {
 
       {/* Image Modal */}
       {selectedImage && (
-        <div className="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 p-4">
-          <div className="bg-white rounded-lg max-w-4xl max-h-[90vh] overflow-hidden">
+        <div 
+          className="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 p-4"
+          onClick={() => setSelectedImage(null)}
+        >
+          <div 
+            className="bg-white rounded-lg max-w-4xl max-h-[90vh] overflow-hidden"
+            onClick={(e) => e.stopPropagation()}
+          >
             <div className="relative">
               <button
                 onClick={() => setSelectedImage(null)}
@@ -329,14 +356,30 @@ export default function PortfolioClient() {
               >
                 <span className="text-white text-xl">×</span>
               </button>
-              <OptimizedImage
-                src={selectedImage.image_url || '/placeholder.svg'}
-                alt={selectedImage.title}
-                className="w-full max-h-[80vh] object-contain"
-                priority={true}
-                width={800}
-                height={600}
-              />
+              <div className="w-full max-h-[80vh] overflow-hidden bg-gray-50 flex items-center justify-center">
+                {selectedImage.image_url ? (
+                  <OptimizedImage
+                    src={selectedImage.image_url}
+                    alt={selectedImage.title}
+                    className="w-full h-full object-contain"
+                    priority={true}
+                    width={800}
+                    height={600}
+                    onLoad={() => console.log('Modal image loaded:', selectedImage.image_url)}
+                    onError={() => console.log('Modal image error:', selectedImage.image_url)}
+                  />
+                ) : (
+                  <div className="w-full h-64 flex items-center justify-center text-gray-500">
+                    <div className="text-center">
+                      <svg className="w-16 h-16 mx-auto mb-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path fillRule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clipRule="evenodd" />
+                      </svg>
+                      <p className="text-lg font-medium">Pilt puudub</p>
+                      <p className="text-sm text-gray-400">Selle portfoolio elemendi pilt ei ole saadaval</p>
+                    </div>
+                  </div>
+                )}
+              </div>
               <div className="p-6 bg-white">
                 <div className="flex items-center gap-2 mb-2">
                   <span className="bg-[#ea384c] text-white px-2 py-1 text-xs rounded-full">
