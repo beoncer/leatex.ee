@@ -276,7 +276,10 @@ export default function PortfolioClient() {
                     </div>
                   )}
                   <button 
-                    onClick={() => setSelectedImage(item)}
+                    onClick={() => {
+                      console.log('Opening modal for item:', item.title, 'Image URL:', item.image_url)
+                      setSelectedImage(item)
+                    }}
                     className="w-full bg-white border border-gray-300 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-50 transition-colors text-sm"
                   >
                     <span className="mr-2">👁️</span>
@@ -357,28 +360,36 @@ export default function PortfolioClient() {
                 <span className="text-white text-xl">×</span>
               </button>
               <div className="w-full max-h-[80vh] overflow-hidden bg-gray-50 flex items-center justify-center">
-                {selectedImage.image_url ? (
-                  <OptimizedImage
-                    src={selectedImage.image_url}
-                    alt={selectedImage.title}
-                    className="w-full h-full object-contain"
-                    priority={true}
-                    width={800}
-                    height={600}
-                    onLoad={() => console.log('Modal image loaded:', selectedImage.image_url)}
-                    onError={() => console.log('Modal image error:', selectedImage.image_url)}
-                  />
-                ) : (
-                  <div className="w-full h-64 flex items-center justify-center text-gray-500">
-                    <div className="text-center">
-                      <svg className="w-16 h-16 mx-auto mb-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clipRule="evenodd" />
-                      </svg>
-                      <p className="text-lg font-medium">Pilt puudub</p>
-                      <p className="text-sm text-gray-400">Selle portfoolio elemendi pilt ei ole saadaval</p>
-                    </div>
-                  </div>
-                )}
+                <img
+                  src={selectedImage.image_url || '/placeholder.svg'}
+                  alt={selectedImage.title}
+                  className="w-full h-full object-contain"
+                  onLoad={() => console.log('Modal image loaded:', selectedImage.image_url)}
+                  onError={(e) => {
+                    console.log('Modal image error, falling back to placeholder:', selectedImage.image_url)
+                    const target = e.target as HTMLImageElement
+                    if (target.src !== '/placeholder.svg') {
+                      target.src = '/placeholder.svg'
+                    } else {
+                      // If placeholder also fails, show a simple div with text
+                      target.style.display = 'none'
+                      const container = target.parentElement
+                      if (container) {
+                        container.innerHTML = `
+                          <div class="w-full h-64 flex items-center justify-center text-gray-500">
+                            <div class="text-center">
+                              <svg class="w-16 h-16 mx-auto mb-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd" />
+                              </svg>
+                              <p class="text-lg font-medium">Pilt puudub</p>
+                              <p class="text-sm text-gray-400">Selle portfoolio elemendi pilt ei ole saadaval</p>
+                            </div>
+                          </div>
+                        `
+                      }
+                    }
+                  }}
+                />
               </div>
               <div className="p-6 bg-white">
                 <div className="flex items-center gap-2 mb-2">
