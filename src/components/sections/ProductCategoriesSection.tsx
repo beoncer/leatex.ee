@@ -261,29 +261,37 @@ export default function ProductCategoriesSection() {
             <div key={index} className="group">
               <a href={category.link} className="block">
                 <div className="text-center group hover:transform hover:scale-105 transition-all duration-200 block">
-
                   
-                                     <div className="relative z-10">
-                     <div className="h-64 md:h-80 mb-3 overflow-hidden rounded-lg shadow-sm group-hover:shadow-md transition-shadow cursor-pointer">
-                      {category.image ? (
-                        <img 
-                          src={category.image} 
-                          alt={category.name}
-                          className="w-full h-full object-contain"
-                        />
-                      ) : (
-                        <div className="w-full h-full bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 flex items-center justify-center">
-                          {getCategoryIcon(category.name)}
-                        </div>
-                      )}
-                    </div>
-                    
+                  {/* Mobile Layout: Title and Button Above Image */}
+                  <div className="md:hidden mb-3">
+                    <h3 className="text-lg font-semibold mb-1 text-gray-900">{category.name}</h3>
+                    <span className="text-sm text-[#ea384c]">
+                      {category.buttonText}
+                    </span>
+                  </div>
+
+                  {/* Image */}
+                  <div className="h-64 md:h-80 mb-3 overflow-hidden rounded-lg shadow-sm group-hover:shadow-md transition-shadow cursor-pointer">
+                    {category.image ? (
+                      <img 
+                        src={category.image} 
+                        alt={category.name}
+                        className="w-full h-full object-contain"
+                      />
+                    ) : (
+                      <div className="w-full h-full bg-gradient-to-br from-[#ea384c]/10 to-[#d32f3f]/10 flex items-center justify-center">
+                        {getCategoryIcon(category.name)}
+                      </div>
+                    )}
+                  </div>
+                  
+                  {/* Desktop Layout: Title and Button Below Image */}
+                  <div className="hidden md:block">
                     <h3 className="text-lg md:text-xl font-semibold mb-2 text-gray-900">{category.name}</h3>
                     <span className="text-sm md:text-base text-[#ea384c]">
                       {category.buttonText}
                     </span>
                   </div>
-
 
                 </div>
               </a>

@@ -292,6 +292,22 @@ export default function TootedClient() {
                 href={category.link}
                 className="group text-center hover:transform hover:scale-105 transition-all duration-200 block"
               >
+                {/* Mobile Layout: Title and Button Above Image */}
+                <div className="md:hidden mb-3">
+                  <h3 className="text-lg font-semibold mb-1 text-gray-900">
+                    {category.name}
+                  </h3>
+                  {category.description && (
+                    <p className="text-sm text-gray-600 mb-2">
+                      {category.description}
+                    </p>
+                  )}
+                  <span className="text-sm text-[#ea384c] font-medium">
+                    Vaata tooteid →
+                  </span>
+                </div>
+
+                {/* Image */}
                 <div className="h-64 md:h-80 mb-3 overflow-hidden rounded-lg shadow-sm group-hover:shadow-md transition-shadow cursor-pointer">
                   <img
                     src={category.image}
@@ -299,17 +315,21 @@ export default function TootedClient() {
                     className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-                <h3 className="text-lg md:text-xl font-semibold mb-2 text-gray-900">
-                  {category.name}
-                </h3>
-                {category.description && (
-                  <p className="text-sm md:text-base text-gray-600 mb-2">
-                    {category.description}
-                  </p>
-                )}
-                <span className="text-sm md:text-base text-[#ea384c] font-medium">
-                  Vaata tooteid →
-                </span>
+
+                {/* Desktop Layout: Title and Button Below Image */}
+                <div className="hidden md:block">
+                  <h3 className="text-lg md:text-xl font-semibold mb-2 text-gray-900">
+                    {category.name}
+                  </h3>
+                  {category.description && (
+                    <p className="text-sm md:text-base text-gray-600 mb-2">
+                      {category.description}
+                    </p>
+                  )}
+                  <span className="text-sm md:text-base text-[#ea384c] font-medium">
+                    Vaata tooteid →
+                  </span>
+                </div>
               </Link>
             ))}
           </div>
