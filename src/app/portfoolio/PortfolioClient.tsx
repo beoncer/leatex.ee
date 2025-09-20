@@ -363,7 +363,7 @@ export default function PortfolioClient() {
                 <img
                   src={selectedImage.image_url || '/placeholder.svg'}
                   alt={selectedImage.title}
-                  className="w-full h-full object-contain"
+                  className="max-w-full max-h-full object-contain"
                   onLoad={() => console.log('Modal image loaded:', selectedImage.image_url)}
                   onError={(e) => {
                     console.log('Modal image error, falling back to placeholder:', selectedImage.image_url)
