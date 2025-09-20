@@ -349,7 +349,7 @@ export default function PortfolioClient() {
           onClick={() => setSelectedImage(null)}
         >
           <div 
-            className="bg-white rounded-lg max-w-4xl max-h-[90vh] overflow-hidden"
+            className="bg-white rounded-lg max-w-4xl max-h-[95vh] overflow-auto"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="relative">
@@ -359,11 +359,11 @@ export default function PortfolioClient() {
               >
                 <span className="text-white text-xl">×</span>
               </button>
-              <div className="w-full max-h-[80vh] overflow-hidden bg-gray-50 flex items-center justify-center">
+              <div className="w-full bg-gray-50 flex items-center justify-center p-4">
                 <img
                   src={selectedImage.image_url || '/placeholder.svg'}
                   alt={selectedImage.title}
-                  className="max-w-full max-h-full object-contain"
+                  className="max-w-full max-h-[70vh] object-contain"
                   onLoad={() => console.log('Modal image loaded:', selectedImage.image_url)}
                   onError={(e) => {
                     console.log('Modal image error, falling back to placeholder:', selectedImage.image_url)
