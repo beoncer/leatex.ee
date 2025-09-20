@@ -233,14 +233,14 @@ export default function PortfolioClient() {
             {filteredItems.map((item, index) => (
               <div key={item.id} className="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
                 <div className="relative cursor-pointer" onClick={() => setSelectedImage(item)}>
-                  <div style={{ width: '100%', height: '240px', position: 'relative' }}>
+                  <div style={{ width: '100%', height: '240px', position: 'relative', backgroundColor: '#f9fafb' }}>
                     <img
                       src={item.image_url || '/placeholder.svg'}
                       alt={item.title}
                       style={{ 
                         width: '100%', 
                         height: '100%', 
-                        objectFit: 'cover',
+                        objectFit: 'contain',
                         display: 'block'
                       }}
                       onError={(e) => {
