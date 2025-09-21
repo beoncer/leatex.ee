@@ -8,6 +8,9 @@ import FAQSection from '@/components/sections/FAQSection';
 import GuaranteesSection from '@/components/sections/GuaranteesSection';
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 import SizeIndicator from '@/components/product/SizeIndicator';
+import CollectionSchema from '@/components/seo/CollectionSchema';
+import ItemListSchema from '@/components/seo/ItemListSchema';
+import FAQSchema from '@/components/seo/FAQSchema';
 
 interface Product {
   id: string;
@@ -235,6 +238,41 @@ const DrawstringBagsClient = () => {
 
   return (
     <div className="bg-gradient-to-b from-white to-gray-50 min-h-screen">
+      {/* Structured Data */}
+      <CollectionSchema 
+        name={content.drawstringBagTitle || "Nööriga kotid"}
+        description={content.drawstringBagDescription || "Mugavad nööriga kotid spordivahenditele ja väikestele esemetele"}
+        url="https://leatex.ee/nooriga-kotid"
+        image="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/noorigakotid.webp"
+        numberOfItems={filteredProducts.length}
+        mainEntity={filteredProducts.map(product => ({
+          name: product.name,
+          url: `https://leatex.ee/tooted/${product.slug}`
+        }))}
+      />
+      
+      <ItemListSchema
+        name={`${content.drawstringBagTitle || "Nööriga kotid"} - tooted`}
+        description="Valik mugavaid nööriga kotte personaliseeritud trükiga"
+        url="https://leatex.ee/nooriga-kotid"
+        items={filteredProducts.map(product => ({
+          name: product.name,
+          url: `https://leatex.ee/tooted/${product.slug}`,
+          image: product.image_url ? `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${product.image_url.replace('products/', '')}` : undefined,
+          description: product.description,
+          price: product.base_price,
+          currency: "EUR"
+        }))}
+      />
+      
+      <FAQSchema faqs={[
+        { question: content.drawstringBagFaq0Question || "Millised materjalid on saadaval?", answer: content.drawstringBagFaq0Answer || "Saadaval on erinevad materjalid: puuvill, polüester, nonwoven ja jute." },
+        { question: content.drawstringBagFaq1Question || "Kas nööriga kotid on reguleeritavad?", answer: content.drawstringBagFaq1Answer || "Jah, kotid on varustatud reguleeritavate nööridega, mis muudab kandmise mugavaks." },
+        { question: content.drawstringBagFaq2Question || "Millised on trükivõimalused nööriga kottidel?", answer: content.drawstringBagFaq2Answer || "Saame trükkida logosid, tekste ja kujundeid erinevatel meetoditel." },
+        { question: content.drawstringBagFaq3Question || "Kas nööriga kotid sobivad lastele?", answer: content.drawstringBagFaq3Answer || "Jah, nööriga kotid on suurepärane valik lastele - need on kerged, ohutud ja lihtsad kasutada." },
+        { question: content.drawstringBagFaq4Question || "Millised suurused on saadaval?", answer: content.drawstringBagFaq4Answer || "Pakume erinevaid suurusi vastavalt vajadusele." }
+      ]} />
+      
       {/* Breadcrumb Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
         <WorkingBreadcrumb 

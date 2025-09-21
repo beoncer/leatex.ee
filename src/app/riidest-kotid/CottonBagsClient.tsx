@@ -8,6 +8,9 @@ import { usePricing } from "@/hooks/usePricing";
 import FAQSection from "@/components/sections/FAQSection";
 import GuaranteesSection from "@/components/sections/GuaranteesSection";
 import SizeIndicator from "@/components/product/SizeIndicator";
+import CollectionSchema from "@/components/seo/CollectionSchema";
+import ItemListSchema from "@/components/seo/ItemListSchema";
+import FAQSchema from "@/components/seo/FAQSchema";
 
 // Product interface
 interface Product {
@@ -213,6 +216,41 @@ const CottonBagsClient = () => {
 
   return (
     <div className="bg-gradient-to-b from-white to-gray-50 min-h-screen">
+      {/* Structured Data */}
+      <CollectionSchema 
+        name={content.cottonBagTitle || "Riidest kotid"}
+        description={content.cottonBagDescription || "Kvaliteetsed riidest kotid personaliseeritud trükiga"}
+        url="https://leatex.ee/riidest-kotid"
+        image="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/riidestkotid-logoga.webp"
+        numberOfItems={filteredProducts.length}
+        mainEntity={filteredProducts.map(product => ({
+          name: product.name,
+          url: `https://leatex.ee/tooted/${product.slug}`
+        }))}
+      />
+      
+      <ItemListSchema
+        name={`${content.cottonBagTitle || "Riidest kotid"} - tooted`}
+        description="Valik kvaliteetseid riidest kotte personaliseeritud trükiga"
+        url="https://leatex.ee/riidest-kotid"
+        items={filteredProducts.map(product => ({
+          name: product.name,
+          url: `https://leatex.ee/tooted/${product.slug}`,
+          image: product.image_url ? `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${product.image_url.replace('products/', '')}` : undefined,
+          description: product.description,
+          price: product.base_price,
+          currency: "EUR"
+        }))}
+      />
+      
+      <FAQSchema faqs={[
+        { question: content.cottonBagFaq0Question || "Millised on puuvillakottide peamised eelised?", answer: content.cottonBagFaq0Answer || "Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad." },
+        { question: content.cottonBagFaq1Question || "Kas puuvillakotte saab pesta?", answer: content.cottonBagFaq1Answer || "Jah, puuvillakotte saab pesta masinpesu või käsitsi." },
+        { question: content.cottonBagFaq2Question || "Millised trükkimeetodid sobivad puuvillakottidele?", answer: content.cottonBagFaq2Answer || "Sobivad siiditrükk, termotransfer ja brodeeritus." },
+        { question: content.cottonBagFaq3Question || "Kui kaua kestab puuvillakottide tellimine?", answer: content.cottonBagFaq3Answer || "Tootmisaeg on 7-14 tööpäeva, sõltuvalt kogusest." },
+        { question: content.cottonBagFaq4Question || "Mis on minimaalne tellimiskogus?", answer: content.cottonBagFaq4Answer || "Minimaalne kogus on tavaliselt 50 tükki." }
+      ]} />
+      
       {/* Breadcrumb Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
         <div className="mb-6">

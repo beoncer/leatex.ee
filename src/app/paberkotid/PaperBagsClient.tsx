@@ -8,6 +8,9 @@ import FAQSection from '@/components/sections/FAQSection';
 import GuaranteesSection from '@/components/sections/GuaranteesSection';
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 import SizeIndicator from '@/components/product/SizeIndicator';
+import CollectionSchema from '@/components/seo/CollectionSchema';
+import ItemListSchema from '@/components/seo/ItemListSchema';
+import FAQSchema from '@/components/seo/FAQSchema';
 
 interface Product {
   id: string;
@@ -235,6 +238,41 @@ const PaperBagsClient = () => {
 
   return (
     <div className="bg-gradient-to-b from-white to-gray-50 min-h-screen">
+      {/* Structured Data */}
+      <CollectionSchema 
+        name={content.paperBagTitle || "Paberkotid"}
+        description={content.paperBagDescription || "Kvaliteetsed paberkotid personaliseeritud trükiga"}
+        url="https://leatex.ee/paberkotid"
+        image="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/paberkotid-logoga.webp"
+        numberOfItems={filteredProducts.length}
+        mainEntity={filteredProducts.map(product => ({
+          name: product.name,
+          url: `https://leatex.ee/tooted/${product.slug}`
+        }))}
+      />
+      
+      <ItemListSchema
+        name={`${content.paperBagTitle || "Paberkotid"} - tooted`}
+        description="Valik kvaliteetseid paberkotte personaliseeritud trükiga"
+        url="https://leatex.ee/paberkotid"
+        items={filteredProducts.map(product => ({
+          name: product.name,
+          url: `https://leatex.ee/tooted/${product.slug}`,
+          image: product.image_url ? `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${product.image_url.replace('products/', '')}` : undefined,
+          description: product.description,
+          price: product.base_price,
+          currency: "EUR"
+        }))}
+      />
+      
+      <FAQSchema faqs={[
+        { question: content.paperBagFaq0Question || "Millised paberkotid on kõige vastupidavamad?", answer: content.paperBagFaq0Answer || "Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks." },
+        { question: content.paperBagFaq1Question || "Kas paberkotid on keskkonnasõbralikud?", answer: content.paperBagFaq1Answer || "Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad." },
+        { question: content.paperBagFaq2Question || "Millised trükkimeetodid sobivad paberkottidele?", answer: content.paperBagFaq2Answer || "Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel." },
+        { question: content.paperBagFaq3Question || "Kas paberkotte saab personaliseerida?", answer: content.paperBagFaq3Answer || "Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad." },
+        { question: content.paperBagFaq4Question || "Millised on paberkottide hoiutingimused?", answer: content.paperBagFaq4Answer || "Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest." }
+      ]} />
+      
       {/* Breadcrumb Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
         <WorkingBreadcrumb 
