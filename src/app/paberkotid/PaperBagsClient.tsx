@@ -242,8 +242,8 @@ const PaperBagsClient = () => {
       {!loading && (
         <>
           <CollectionSchema 
-            name={content?.paperBagTitle || "Paberkotid"}
-            description={content?.paperBagDescription || "Kvaliteetsed paberkotid personaliseeritud trükiga"}
+            name={pageContent?.paper_bag_title || "Paberkotid"}
+            description={pageContent?.paper_bag_description || "Kvaliteetsed paberkotid personaliseeritud trükiga"}
             url="https://leatex.ee/paberkotid"
             image="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/paberkotid-logoga.webp"
             numberOfItems={filteredProducts?.length || 0}
@@ -254,7 +254,7 @@ const PaperBagsClient = () => {
           />
           
           <ItemListSchema
-            name={`${content?.paperBagTitle || "Paberkotid"} - tooted`}
+            name={`${pageContent?.paper_bag_title || "Paberkotid"} - tooted`}
             description="Valik kvaliteetseid paberkotte personaliseeritud trükiga"
             url="https://leatex.ee/paberkotid"
             items={filteredProducts?.map(product => ({
@@ -268,11 +268,11 @@ const PaperBagsClient = () => {
           />
           
           <FAQSchema faqs={[
-            { question: content?.paperBagFaq0Question || "Millised paberkotid on kõige vastupidavamad?", answer: content?.paperBagFaq0Answer || "Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks." },
-            { question: content?.paperBagFaq1Question || "Kas paberkotid on keskkonnasõbralikud?", answer: content?.paperBagFaq1Answer || "Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad." },
-            { question: content?.paperBagFaq2Question || "Millised trükkimeetodid sobivad paberkottidele?", answer: content?.paperBagFaq2Answer || "Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel." },
-            { question: content?.paperBagFaq3Question || "Kas paberkotte saab personaliseerida?", answer: content?.paperBagFaq3Answer || "Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad." },
-            { question: content?.paperBagFaq4Question || "Millised on paberkottide hoiutingimused?", answer: content?.paperBagFaq4Answer || "Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest." }
+            { question: "Millised paberkotid on kõige vastupidavamad?", answer: "Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks." },
+            { question: "Kas paberkotid on keskkonnasõbralikud?", answer: "Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad." },
+            { question: "Millised trükkimeetodid sobivad paberkottidele?", answer: "Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel." },
+            { question: "Kas paberkotte saab personaliseerida?", answer: "Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad." },
+            { question: "Millised on paberkottide hoiutingimused?", answer: "Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest." }
           ]} />
         </>
       )}

@@ -242,8 +242,8 @@ const ShoeBagsClient = () => {
       {!loading && (
         <>
           <CollectionSchema 
-            name={content?.shoebagTitle || "Sussikotid"}
-            description={content?.shoebagDescription || "Leatexi sussikotid on valmistatud pehmest ja vastupidavast puuvillast"}
+            name={pageContent?.shoebag_title || "Sussikotid"}
+            description={pageContent?.shoebag_description || "Leatexi sussikotid on valmistatud pehmest ja vastupidavast puuvillast"}
             url="https://leatex.ee/sussikotid"
             image="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/sussikotid.webp"
             numberOfItems={filteredProducts?.length || 0}
@@ -254,7 +254,7 @@ const ShoeBagsClient = () => {
           />
           
           <ItemListSchema
-            name={`${content?.shoebagTitle || "Sussikotid"} - tooted`}
+            name={`${pageContent?.shoebag_title || "Sussikotid"} - tooted`}
             description="Valik kvaliteetseid sussikotte personaliseeritud trükiga"
             url="https://leatex.ee/sussikotid"
             items={filteredProducts?.map(product => ({
@@ -268,11 +268,11 @@ const ShoeBagsClient = () => {
           />
           
           <FAQSchema faqs={[
-            { question: content?.shoebagFaq0Question || "Milleks on sussikotid mõeldud?", answer: content?.shoebagFaq0Answer || "Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks." },
-            { question: content?.shoebagFaq1Question || "Millised suurused on saadaval?", answer: content?.shoebagFaq1Answer || "Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni." },
-            { question: content?.shoebagFaq2Question || "Kas sussikotid on hingavad?", answer: content?.shoebagFaq2Answer || "Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust." },
-            { question: content?.shoebagFaq3Question || "Kas sussikotte saab pesta?", answer: content?.shoebagFaq3Answer || "Enamikku sussikotte saab pesta masinpesu või käsitsi." },
-            { question: content?.shoebagFaq4Question || "Millised on personaliseerimise võimalused?", answer: content?.shoebagFaq4Answer || "Saame trükkida logosid, nimesid või muid tekste." }
+            { question: "Milleks on sussikotid mõeldud?", answer: "Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks." },
+            { question: "Millised suurused on saadaval?", answer: "Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni." },
+            { question: "Kas sussikotid on hingavad?", answer: "Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust." },
+            { question: "Kas sussikotte saab pesta?", answer: "Enamikku sussikotte saab pesta masinpesu või käsitsi." },
+            { question: "Millised on personaliseerimise võimalused?", answer: "Saame trükkida logosid, nimesid või muid tekste." }
           ]} />
         </>
       )}

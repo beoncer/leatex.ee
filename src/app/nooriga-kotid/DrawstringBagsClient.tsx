@@ -242,8 +242,8 @@ const DrawstringBagsClient = () => {
       {!loading && (
         <>
           <CollectionSchema 
-            name={content?.drawstringBagTitle || "Nööriga kotid"}
-            description={content?.drawstringBagDescription || "Mugavad nööriga kotid spordivahenditele ja väikestele esemetele"}
+            name={pageContent?.drawstring_bag_title || "Nööriga kotid"}
+            description={pageContent?.drawstring_bag_description || "Mugavad nööriga kotid spordivahenditele ja väikestele esemetele"}
             url="https://leatex.ee/nooriga-kotid"
             image="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/noorigakotid.webp"
             numberOfItems={filteredProducts?.length || 0}
@@ -254,7 +254,7 @@ const DrawstringBagsClient = () => {
           />
           
           <ItemListSchema
-            name={`${content?.drawstringBagTitle || "Nööriga kotid"} - tooted`}
+            name={`${pageContent?.drawstring_bag_title || "Nööriga kotid"} - tooted`}
             description="Valik mugavaid nööriga kotte personaliseeritud trükiga"
             url="https://leatex.ee/nooriga-kotid"
             items={filteredProducts?.map(product => ({
@@ -268,11 +268,11 @@ const DrawstringBagsClient = () => {
           />
           
           <FAQSchema faqs={[
-            { question: content?.drawstringBagFaq0Question || "Millised materjalid on saadaval?", answer: content?.drawstringBagFaq0Answer || "Saadaval on erinevad materjalid: puuvill, polüester, nonwoven ja jute." },
-            { question: content?.drawstringBagFaq1Question || "Kas nööriga kotid on reguleeritavad?", answer: content?.drawstringBagFaq1Answer || "Jah, kotid on varustatud reguleeritavate nööridega, mis muudab kandmise mugavaks." },
-            { question: content?.drawstringBagFaq2Question || "Millised on trükivõimalused nööriga kottidel?", answer: content?.drawstringBagFaq2Answer || "Saame trükkida logosid, tekste ja kujundeid erinevatel meetoditel." },
-            { question: content?.drawstringBagFaq3Question || "Kas nööriga kotid sobivad lastele?", answer: content?.drawstringBagFaq3Answer || "Jah, nööriga kotid on suurepärane valik lastele - need on kerged, ohutud ja lihtsad kasutada." },
-            { question: content?.drawstringBagFaq4Question || "Millised suurused on saadaval?", answer: content?.drawstringBagFaq4Answer || "Pakume erinevaid suurusi vastavalt vajadusele." }
+            { question: "Millised materjalid on saadaval?", answer: "Saadaval on erinevad materjalid: puuvill, polüester, nonwoven ja jute." },
+            { question: "Kas nööriga kotid on reguleeritavad?", answer: "Jah, kotid on varustatud reguleeritavate nööridega, mis muudab kandmise mugavaks." },
+            { question: "Millised on trükivõimalused nööriga kottidel?", answer: "Saame trükkida logosid, tekste ja kujundeid erinevatel meetoditel." },
+            { question: "Kas nööriga kotid sobivad lastele?", answer: "Jah, nööriga kotid on suurepärane valik lastele - need on kerged, ohutud ja lihtsad kasutada." },
+            { question: "Millised suurused on saadaval?", answer: "Pakume erinevaid suurusi vastavalt vajadusele." }
           ]} />
         </>
       )}

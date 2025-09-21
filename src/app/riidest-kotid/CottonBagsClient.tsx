@@ -220,8 +220,8 @@ const CottonBagsClient = () => {
       {!loading && (
         <>
           <CollectionSchema 
-            name={content?.cottonBagTitle || "Riidest kotid"}
-            description={content?.cottonBagDescription || "Kvaliteetsed riidest kotid personaliseeritud trükiga"}
+            name={header || "Riidest kotid"}
+            description={description || "Kvaliteetsed riidest kotid personaliseeritud trükiga"}
             url="https://leatex.ee/riidest-kotid"
             image="https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/riidestkotid-logoga.webp"
             numberOfItems={filteredProducts?.length || 0}
@@ -232,7 +232,7 @@ const CottonBagsClient = () => {
           />
           
           <ItemListSchema
-            name={`${content?.cottonBagTitle || "Riidest kotid"} - tooted`}
+            name={`${header || "Riidest kotid"} - tooted`}
             description="Valik kvaliteetseid riidest kotte personaliseeritud trükiga"
             url="https://leatex.ee/riidest-kotid"
             items={filteredProducts?.map(product => ({
@@ -246,11 +246,11 @@ const CottonBagsClient = () => {
           />
           
           <FAQSchema faqs={[
-            { question: content?.cottonBagFaq0Question || "Millised on puuvillakottide peamised eelised?", answer: content?.cottonBagFaq0Answer || "Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad." },
-            { question: content?.cottonBagFaq1Question || "Kas puuvillakotte saab pesta?", answer: content?.cottonBagFaq1Answer || "Jah, puuvillakotte saab pesta masinpesu või käsitsi." },
-            { question: content?.cottonBagFaq2Question || "Millised trükkimeetodid sobivad puuvillakottidele?", answer: content?.cottonBagFaq2Answer || "Sobivad siiditrükk, termotransfer ja brodeeritus." },
-            { question: content?.cottonBagFaq3Question || "Kui kaua kestab puuvillakottide tellimine?", answer: content?.cottonBagFaq3Answer || "Tootmisaeg on 7-14 tööpäeva, sõltuvalt kogusest." },
-            { question: content?.cottonBagFaq4Question || "Mis on minimaalne tellimiskogus?", answer: content?.cottonBagFaq4Answer || "Minimaalne kogus on tavaliselt 50 tükki." }
+            { question: "Millised on puuvillakottide peamised eelised?", answer: "Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad." },
+            { question: "Kas puuvillakotte saab pesta?", answer: "Jah, puuvillakotte saab pesta masinpesu või käsitsi." },
+            { question: "Millised trükkimeetodid sobivad puuvillakottidele?", answer: "Sobivad siiditrükk, termotransfer ja brodeeritus." },
+            { question: "Kui kaua kestab puuvillakottide tellimine?", answer: "Tootmisaeg on 7-14 tööpäeva, sõltuvalt kogusest." },
+            { question: "Mis on minimaalne tellimiskogus?", answer: "Minimaalne kogus on tavaliselt 50 tükki." }
           ]} />
         </>
       )}
