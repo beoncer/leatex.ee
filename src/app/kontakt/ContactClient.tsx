@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { supabase } from "@/lib/supabase";
 import Breadcrumb from "@/components/ui/Breadcrumb";
+import LocalBusinessSchema from "@/components/seo/LocalBusinessSchema";
 
 // Icon components for contact info
 const MailIcon = () => (
@@ -161,6 +162,28 @@ const Contact = () => {
   
   return (
     <div className="bg-gray-50 min-h-screen overflow-x-hidden">
+      {/* LocalBusiness Schema for contact page */}
+      <LocalBusinessSchema 
+        businessHours={[
+          { dayOfWeek: "Monday", opens: "09:00", closes: "17:00" },
+          { dayOfWeek: "Tuesday", opens: "09:00", closes: "17:00" },
+          { dayOfWeek: "Wednesday", opens: "09:00", closes: "17:00" },
+          { dayOfWeek: "Thursday", opens: "09:00", closes: "17:00" },
+          { dayOfWeek: "Friday", opens: "09:00", closes: "17:00" }
+        ]}
+        serviceArea={[
+          {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+              "@type": "GeoCoordinates",
+              "latitude": 59.418978563123666,
+              "longitude": 24.540755783491555
+            },
+            "geoRadius": "100000"
+          }
+        ]}
+      />
+      
       {/* Breadcrumb Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
         <div className="mb-6">

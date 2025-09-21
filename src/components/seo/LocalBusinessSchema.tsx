@@ -31,14 +31,16 @@ export default function LocalBusinessSchema({
     "email": "pavel@leatex.ee",
     "address": {
       "@type": "PostalAddress",
-      "addressCountry": "EE",
-      "addressLocality": "Tallinn",
-      "addressRegion": "Harjumaa"
+      "streetAddress": "Lillemäe tee 1, box 8",
+      "addressLocality": "Rannamõisa",
+      "postalCode": "76906",
+      "addressRegion": "Harju maakond",
+      "addressCountry": "EE"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 59.4370,
-      "longitude": 24.7536
+      "latitude": 59.418978563123666,
+      "longitude": 24.540755783491555
     },
     "openingHoursSpecification": businessHours?.map(hours => ({
       "@type": "OpeningHoursSpecification",

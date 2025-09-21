@@ -69,15 +69,28 @@ export default function RootLayout({
     "description": "Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga",
     "address": {
       "@type": "PostalAddress",
-      "addressCountry": "EE",
-      "addressLocality": "Tallinn"
+      "streetAddress": "Lillemäe tee 1, box 8",
+      "addressLocality": "Rannamõisa",
+      "postalCode": "76906",
+      "addressRegion": "Harju maakond",
+      "addressCountry": "EE"
     },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 59.418978563123666,
+      "longitude": 24.540755783491555
+    },
+    "openingHours": "Mo-Fr 09:00-17:00",
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+37259197172",
       "email": "pavel@leatex.ee",
-      "contactType": "customer service"
+      "contactType": "customer service",
+      "availableLanguage": ["Estonian", "English"]
     },
+    "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer"],
+    "currenciesAccepted": "EUR",
+    "priceRange": "€€",
     "sameAs": [
       "https://facebook.com/leatex",
       "https://linkedin.com/company/leatex",
@@ -116,8 +129,8 @@ export default function RootLayout({
         {/* Estonian market specific meta tags */}
         <meta name="geo.region" content="EE" />
         <meta name="geo.country" content="Estonia" />
-        <meta name="geo.placename" content="Tallinn" />
-        <meta name="ICBM" content="59.4370, 24.7536" />
+        <meta name="geo.placename" content="Rannamõisa, Harju maakond" />
+        <meta name="ICBM" content="59.418978563123666, 24.540755783491555" />
         
         {/* Organization Schema */}
         <script
