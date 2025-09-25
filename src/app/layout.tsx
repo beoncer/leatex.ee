@@ -6,6 +6,7 @@ import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
 import PerformanceMonitor from '@/components/PerformanceMonitor'
 import CriticalCSS from '@/components/CriticalCSS'
+import GoogleAnalytics from '@/components/analytics/GoogleAnalytics'
 
 // Optimized font loading with preload
 const inter = Inter({ 
@@ -120,11 +121,13 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="//ixotpxliaerkzjznyipi.supabase.co" />
         <link rel="dns-prefetch" href="//fonts.googleapis.com" />
         <link rel="dns-prefetch" href="//fonts.gstatic.com" />
+        <link rel="dns-prefetch" href="//www.googletagmanager.com" />
         
         {/* Preconnect to critical origins for faster loading */}
         <link rel="preconnect" href="https://ixotpxliaerkzjznyipi.supabase.co" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://www.googletagmanager.com" />
         
         {/* Estonian market specific meta tags */}
         <meta name="geo.region" content="EE" />
@@ -139,6 +142,9 @@ export default function RootLayout({
             __html: JSON.stringify(organizationSchema),
           }}
         />
+        
+        {/* Google Analytics */}
+        <GoogleAnalytics trackingId={process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID || ''} />
       </head>
       <body className={`${inter.className} font-sans`}>
         <div className="min-h-screen bg-white">
