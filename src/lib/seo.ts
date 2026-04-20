@@ -102,8 +102,22 @@ export async function getProductSEO(slug: string): Promise<ProductSEOData | null
   }
 }
 
+const pageUrlMap: Record<string, string> = {
+  'home': '',
+  'about': 'meist',
+  'contact': 'kontakt',
+  'portfolio': 'portfoolio',
+  'products': 'tooted',
+  'paper-bags': 'paberkotid',
+  'cotton-bags': 'riidest-kotid',
+  'drawstring-bags': 'nooriga-kotid',
+  'shoebags': 'sussikotid',
+};
+
 export async function generatePageMetadata(pageSlug: string): Promise<Metadata> {
   const baseUrl = 'https://www.leatex.ee';
+  const urlPath = pageUrlMap[pageSlug] ?? pageSlug;
+  const canonicalUrl = urlPath ? `${baseUrl}/${urlPath}` : baseUrl;
   
   // ALWAYS return metadata - never fail
   try {
@@ -119,7 +133,7 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
         title: seoData.title || 'Leatex - Kvaliteetsed kotid ja pakendid',
         description: seoData.description || 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!',
         type: 'website',
-        url: baseUrl,
+        url: canonicalUrl,
         siteName: 'Leatex',
         locale: 'et_EE',
         images: [
@@ -150,16 +164,16 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
         },
       },
       alternates: {
-        canonical: baseUrl,
+        canonical: canonicalUrl,
         languages: {
-          'et': baseUrl,
-          'x-default': baseUrl,
+          'et': canonicalUrl,
+          'x-default': canonicalUrl,
         },
       },
     };
   } catch (error) {
     console.error('generatePageMetadata - error occurred, returning fallback:', error);
-    
+
     // CRITICAL: ALWAYS return metadata even if everything fails
     return {
       title: 'Leatex - Kvaliteetsed kotid ja pakendid',
@@ -169,7 +183,7 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
         title: 'Leatex - Kvaliteetsed kotid ja pakendid',
         description: 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!',
         type: 'website',
-        url: baseUrl,
+        url: canonicalUrl,
         siteName: 'Leatex',
         locale: 'et_EE',
         images: [
@@ -200,10 +214,10 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
         },
       },
       alternates: {
-        canonical: baseUrl,
+        canonical: canonicalUrl,
         languages: {
-          'et': baseUrl,
-          'x-default': baseUrl,
+          'et': canonicalUrl,
+          'x-default': canonicalUrl,
         },
       },
     };
