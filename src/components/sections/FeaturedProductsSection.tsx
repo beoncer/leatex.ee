@@ -1,0 +1,177 @@
+import Link from 'next/link'
+import { supabase } from '@/lib/supabase'
+import SmartImage from '@/components/ui/SmartImage'
+
+type Product = {
+  id: string
+  name: string
+  description: string
+  slug: string
+  image_url?: string
+  colors?: string[]
+  color_images?: Record<string, string>
+  main_color?: string
+  base_price?: number
+  type?: string
+}
+
+function getProductImage(product: Product) {
+  if (product.color_images && product.main_color && product.color_images[product.main_color]) {
+    return product.color_images[product.main_color]
+  }
+  return product.image_url || ''
+}
+
+function getColorStyle(colorName: string) {
+  const colorValue = colorName.toLowerCase()
+  return colorValue === 'naturalne' ? '#F5F5DC' :
+    colorValue === 'punane' ? '#FF0000' :
+    colorValue === 'must' ? '#000000' :
+    colorValue === 'valge' ? '#FFFFFF' :
+    colorValue === 'hall' ? '#808080' :
+    colorValue === 'roosa' ? '#FFC0CB' :
+    colorValue === 'lilla' ? '#800080' :
+    colorValue === 'royal_sinine' ? '#4169E1' :
+    colorValue === 'taevasinine' ? '#87CEEB' :
+    colorValue === 'tume_sinine' ? '#000080' :
+    colorValue === 'hele_roheline' ? '#90EE90' :
+    colorValue === 'tume_roheline' ? '#006400' :
+    colorValue === 'kollane' ? '#FFFF00' :
+    colorValue === 'pehme_kollane' ? '#F0E68C' :
+    colorValue === 'oranz' ? '#FFA500' :
+    colorValue === 'granate' ? '#800000' : '#6b7280'
+}
+
+export default async function FeaturedProductsSection() {
+  let products: Product[] = []
+  let multipliers: Record<string, number> = {}
+
+  try {
+    const [{ data: popularIds }, { data: multiplierRows }] = await Promise.all([
+      supabase.from('popular_products').select('product_id').limit(4),
+      supabase.from('category_quantity_multipliers').select('product_type, multiplier'),
+    ])
+
+    if (multiplierRows) {
+      for (const row of multiplierRows) {
+        const current = multipliers[row.product_type]
+        if (current === undefined || row.multiplier < current) {
+          multipliers[row.product_type] = row.multiplier
+        }
+      }
+    }
+
+    if (popularIds?.length) {
+      const ids = popularIds.map((p: { product_id: string }) => p.product_id)
+      const { data } = await supabase.from('products').select('*').in('id', ids)
+      products = data || []
+    } else {
+      const { data } = await supabase.from('products').select('*').limit(4)
+      products = data || []
+    }
+  } catch {
+    products = []
+  }
+
+  const minPrice = (product: Product) => {
+    if (!product.base_price) return null
+    const mult = product.type ? multipliers[product.type] : undefined
+    return product.base_price * (mult ?? 0.8)
+  }
+
+  return (
+    <section className="section-padding border-b border-line bg-canvas">
+      <div className="container-custom">
+        <div className="max-w-2xl">
+          <p className="section-eyebrow">Populaarsed tooted</p>
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">Populaarsed tooted</h2>
+          <p className="mt-3 text-sm leading-relaxed text-ink-soft sm:text-base">
+            Valik meie klientide lemmikuid.
+          </p>
+        </div>
+
+        {products.length > 0 ? (
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 md:gap-5">
+            {products.map((product) => {
+              const image = getProductImage(product)
+              const availableColors = product.color_images
+                ? Object.keys(product.color_images)
+                : product.colors || []
+              const price = minPrice(product)
+
+              return (
+                <div
+                  key={product.id}
+                  className="card-lift flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white"
+                >
+                  <div className="relative aspect-square bg-canvas">
+                    {image ? (
+                      <SmartImage
+                        src={image}
+                        alt={product.name}
+                        fill
+                        sizes="(max-width: 640px) 50vw, 25vw"
+                        quality={60}
+                        priority
+                      />
+                    ) : null}
+                  </div>
+                  <div className="flex flex-1 flex-col p-4">
+                    <h3 className="line-clamp-2 text-base font-semibold text-ink">{product.name}</h3>
+                    {product.description ? (
+                      <p className="mt-1 line-clamp-2 text-sm text-ink-soft">
+                        {product.description.split(' ').slice(0, 10).join(' ')}
+                        {product.description.split(' ').length > 10 ? '…' : ''}
+                      </p>
+                    ) : null}
+
+                    {availableColors.length > 0 && (
+                      <div className="mt-3 flex flex-wrap gap-1">
+                        {availableColors.slice(0, 5).map((color) => (
+                          <div
+                            key={color}
+                            className="h-4 w-4 rounded-full border border-line"
+                            style={{ backgroundColor: getColorStyle(color) }}
+                            title={color}
+                          />
+                        ))}
+                      </div>
+                    )}
+
+                    <p className="mt-3 text-sm font-semibold text-accent">
+                      {price !== null ? `Alates €${price.toFixed(2)}` : 'Hind puudub'}
+                    </p>
+
+                    <div className="mt-auto flex gap-2 pt-4">
+                      <Link href={`/tooted/${product.slug}`} className="btn-secondary flex-1 px-3 py-2 text-sm">
+                        Vaata
+                      </Link>
+                      <Link href="/kontakt" className="btn-primary flex-1 px-3 py-2 text-sm">
+                        Küsi
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        ) : (
+          <div className="mt-8 rounded-2xl border border-line bg-white px-6 py-10 text-center">
+            <p className="text-ink-soft">Hetkel pole populaarseid tooteid saadaval.</p>
+            <Link href="/tooted" className="btn-primary mt-4">
+              Vaata kõiki tooteid
+            </Link>
+          </div>
+        )}
+
+        {products.length > 0 && (
+          <div className="mt-8">
+            <Link href="/tooted" className="text-sm font-semibold text-accent hover:text-accent-hover">
+              Vaata kõiki tooteid →
+            </Link>
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}

@@ -1,0 +1,508 @@
+'use client';
+
+import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import SmartImage from '@/components/ui/SmartImage';
+import { supabase } from '@/lib/supabase';
+import { usePricing } from '@/hooks/usePricing';
+import FAQSection from '@/components/sections/FAQSection';
+import GuaranteesSection from '@/components/sections/GuaranteesSection';
+import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
+import PageShell, { PageHero } from '@/components/ui/PageShell';
+import SizeIndicator from '@/components/product/SizeIndicator';
+import ItemListSchema from '@/components/seo/ItemListSchema';
+import FAQSchema from '@/components/seo/FAQSchema';
+
+interface Product {
+  id: string;
+  name: string;
+  description: string;
+  image_url?: string;
+  image?: string;
+  slug: string;
+  type: string;
+  base_price: number;
+  colors?: string[];
+  color_images?: Record<string, string>;
+  main_color?: string;
+  size_multipliers?: Record<string, number>;
+  priority?: number;
+}
+
+interface ProductPageContent {
+  shoebag_title?: string;
+  shoebag_description?: string;
+  shoebag_highlight?: string;
+}
+
+type ShoeBagsClientProps = {
+  initialProducts?: any[];
+  initialHeader?: string;
+  initialHeaderHighlight?: string;
+  initialDescription?: string;
+};
+
+const ShoeBagsClient = ({
+  initialProducts = [],
+  initialHeader = "Sussikotid",
+  initialHeaderHighlight = "Sussi",
+  initialDescription = "Mugavad sussikotid spordiks ja reisiks.",
+}: ShoeBagsClientProps) => {
+  const [products, setProducts] = useState<Product[]>(initialProducts);
+  const [filteredProducts, setFilteredProducts] = useState<Product[]>(initialProducts);
+  const [loading, setLoading] = useState(initialProducts.length === 0);
+  const [error, setError] = useState<string | null>(null);
+  
+  // Filter states
+  const [searchTerm, setSearchTerm] = useState("");
+  const [selectedMaterial, setSelectedMaterial] = useState("all");
+  const [selectedColor, setSelectedColor] = useState("all");
+  const [selectedSize, setSelectedSize] = useState("all");
+  const [sortBy, setSortBy] = useState("popular");
+  
+  // Content state
+  const [pageContent, setPageContent] = useState<ProductPageContent>({
+    shoebag_title: initialHeader,
+    shoebag_description: initialDescription,
+    shoebag_highlight: initialHeaderHighlight,
+  });
+  const [contentLoading, setContentLoading] = useState(false);
+  
+  // Pricing hook
+  const { calculateMinimumPrice } = usePricing();
+
+  // Fetch page content from Supabase
+  useEffect(() => {
+    if (initialHeader) {
+      setContentLoading(false);
+      return;
+    }
+    const fetchPageContent = async () => {
+      try {
+        setContentLoading(true);
+        
+        // Fetch content for product pages
+        const { data: contentData, error: contentError } = await supabase
+          .from('website_content')
+          .select('*')
+          .eq('page', 'product_pages');
+
+        if (contentError) {
+          console.error('Error fetching page content:', contentError);
+          return;
+        }
+
+        if (contentData) {
+          const content: ProductPageContent = {};
+          contentData.forEach((item: any) => {
+            if (item.key === 'shoebag_title') content.shoebag_title = item.value;
+            if (item.key === 'shoebag_description') content.shoebag_description = item.value;
+            if (item.key === 'shoebag_highlight') content.shoebag_highlight = item.value;
+          });
+          setPageContent(content);
+        }
+      } catch (error) {
+        console.error('Error fetching page content:', error);
+      } finally {
+        setContentLoading(false);
+      }
+    };
+
+    fetchPageContent();
+  }, []);
+
+  // Fetch products from Supabase
+  useEffect(() => {
+    if (initialProducts.length > 0) {
+      setLoading(false);
+      return;
+    }
+
+    const fetchData = async () => {
+      try {
+        setLoading(true);
+        
+        // Fetch shoebag products
+        const { data: productsData, error: productsError } = await supabase
+          .from('products')
+          .select('*')
+          .eq('type', 'shoebag')
+          .order('priority', { ascending: true });
+
+        if (productsError) {
+          console.error('Error fetching products:', productsError);
+          setError('Failed to fetch products');
+          return;
+        }
+
+        if (productsData) {
+          setProducts(productsData);
+          setFilteredProducts(productsData);
+        }
+      } catch (error) {
+        console.error('Error:', error);
+        setError('Failed to fetch data');
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchData();
+  }, []);
+
+  // Get available filter options
+  const getAvailableFilters = () => {
+    const materials = [...new Set(products.map(p => p.type).filter(Boolean))];
+    const colors = [...new Set(products.flatMap(p => p.colors || []).filter(Boolean))];
+    const sizes = [...new Set(products.flatMap(p => Object.keys(p.size_multipliers || {})).filter(Boolean))];
+    
+    return { materials, colors, sizes };
+  };
+
+  const { materials, colors, sizes } = getAvailableFilters();
+
+  // Filter and sort products
+  useEffect(() => {
+    let filtered = [...products];
+
+    // Search filter
+    if (searchTerm) {
+      filtered = filtered.filter(product =>
+        product.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        product.description.toLowerCase().includes(searchTerm.toLowerCase())
+      );
+    }
+
+    // Material filter
+    if (selectedMaterial !== "all") {
+      filtered = filtered.filter(product => product.type === selectedMaterial);
+    }
+
+    // Color filter
+    if (selectedColor !== "all") {
+      filtered = filtered.filter(product => 
+        product.colors?.includes(selectedColor) || 
+        product.color_images?.[selectedColor]
+      );
+    }
+
+    // Size filter
+    if (selectedSize !== "all") {
+      filtered = filtered.filter(product => 
+        product.size_multipliers?.[selectedSize]
+      );
+    }
+
+    // Sort products
+    switch (sortBy) {
+      case "name":
+        filtered.sort((a, b) => a.name.localeCompare(b.name));
+        break;
+      case "newest":
+        filtered.sort((a, b) => (b.priority || 0) - (a.priority || 0));
+        break;
+      case "oldest":
+        filtered.sort((a, b) => (a.priority || 0) - (b.priority || 0));
+        break;
+      case "popular":
+      default:
+        filtered.sort((a, b) => (a.priority || 0) - (b.priority || 0));
+        break;
+    }
+
+    setFilteredProducts(filtered);
+  }, [products, searchTerm, selectedMaterial, selectedColor, selectedSize, sortBy]);
+
+  // Color mapping function (same as design-styles-reference)
+  const getColorStyle = (colorName: string) => {
+    const colorValue = colorName.toLowerCase();
+    
+    return colorValue === 'naturalne' ? '#F5F5DC' :
+      colorValue === 'punane' ? '#FF0000' :
+      colorValue === 'must' ? '#000000' :
+      colorValue === 'valge' ? '#FFFFFF' :
+      colorValue === 'hall' ? '#808080' :
+      colorValue === 'roosa' ? '#FFC0CB' :
+      colorValue === 'lilla' ? '#800080' :
+      colorValue === 'royal_sinine' ? '#4169E1' :
+      colorValue === 'taevasinine' ? '#87CEEB' :
+      colorValue === 'tume_sinine' ? '#000080' :
+      colorValue === 'hele_roheline' ? '#90EE90' :
+      colorValue === 'tume_roheline' ? '#006400' :
+      colorValue === 'kollane' ? '#FFFF00' :
+      colorValue === 'pehme_kollane' ? '#F0E68C' :
+      colorValue === 'oranz' ? '#FFA500' :
+      colorValue === 'granate' ? '#800000' : '#6b7280';
+  };
+
+  if (loading || contentLoading) {
+    return (
+      <PageShell>
+        <div className="py-24 text-center text-muted">Laen tooteid...</div>
+      </PageShell>
+    );
+  }
+
+  if (error) {
+    return (
+      <PageShell>
+        <div className="rounded-2xl border border-line bg-canvas px-6 py-16 text-center">
+          <p className="mb-4 text-accent">{error}</p>
+          <button
+            onClick={() => window.location.reload()}
+            className="btn-primary px-4 py-2 text-sm"
+          >
+            Proovi uuesti
+          </button>
+        </div>
+      </PageShell>
+    );
+  }
+
+  const header = pageContent.shoebag_title || 'Sussikotid';
+  const headerHighlight = pageContent.shoebag_highlight || '';
+  const description =
+    pageContent.shoebag_description ||
+    'Hingavad sussikotid jalanõude hoiustamiseks ja transportimiseks. Kaitsevad teisi esemeid mustuse eest ja hoiavad sussid eraldi.';
+
+  const titleNode =
+    headerHighlight && header.includes(headerHighlight) ? (
+      <>
+        {header.split(headerHighlight)[0]}
+        <span className="text-accent">{headerHighlight}</span>
+        {header.split(headerHighlight)[1]}
+      </>
+    ) : (
+      header
+    );
+
+  return (
+    <PageShell>
+      <>
+        <ItemListSchema
+          name={`${pageContent?.shoebag_title || "Sussikotid"} - tooted`}
+          description="Valik kvaliteetseid sussikotte personaliseeritud trükiga"
+          url="https://www.leatex.ee/sussikotid"
+          items={filteredProducts?.map(product => ({
+            name: product.name,
+            url: `https://www.leatex.ee/tooted/${product.slug}`,
+            image: product.image_url ? `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${product.image_url.replace('products/', '')}` : undefined,
+            description: product.description,
+            price: product.base_price,
+            currency: "EUR"
+          })) || []}
+        />
+
+        <FAQSchema faqs={[
+          { question: "Milleks on sussikotid mõeldud?", answer: "Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks." },
+          { question: "Millised suurused on saadaval?", answer: "Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni." },
+          { question: "Kas sussikotid on hingavad?", answer: "Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust." },
+          { question: "Kas sussikotte saab pesta?", answer: "Enamikku sussikotte saab pesta masinpesu või käsitsi." },
+          { question: "Millised on personaliseerimise võimalused?", answer: "Saame trükkida logosid, nimesid või muid tekste." }
+        ]} />
+      </>
+
+      <WorkingBreadcrumb
+        items={[
+          { name: 'Avaleht', url: 'https://www.leatex.ee' },
+          { name: 'Tooted', url: 'https://www.leatex.ee/tooted' },
+          { name: 'Sussikotid', url: 'https://www.leatex.ee/sussikotid' }
+        ]}
+      />
+
+      <PageHero
+        eyebrow="Tooted"
+        title={titleNode}
+        description={description}
+      />
+
+      <div className="mb-4 rounded-2xl border border-line bg-white p-4">
+        <input
+          type="text"
+          placeholder="Otsi tooteid..."
+          value={searchTerm}
+          onChange={(e) => setSearchTerm(e.target.value)}
+          className="field-input"
+        />
+      </div>
+
+      <div className="mb-8 rounded-2xl border border-line bg-canvas p-4 sm:p-6">
+        {(selectedMaterial !== "all" || selectedColor !== "all" || selectedSize !== "all" || searchTerm) && (
+          <div className="mb-4 flex justify-end">
+            <button
+              onClick={() => {
+                setSearchTerm("");
+                setSelectedMaterial("all");
+                setSelectedColor("all");
+                setSelectedSize("all");
+              }}
+              className="text-sm font-medium text-accent hover:text-accent-hover"
+            >
+              Tühjenda filtrid
+            </button>
+          </div>
+        )}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="space-y-2">
+            <label className="field-label">Materjal</label>
+            <select
+              value={selectedMaterial}
+              onChange={(e) => setSelectedMaterial(e.target.value)}
+              className="field-input"
+            >
+              <option value="all">Kõik materjalid</option>
+              {materials.map(material => (
+                <option key={material} value={material}>{material}</option>
+              ))}
+            </select>
+          </div>
+
+          <div className="space-y-2">
+            <label className="field-label">Värv</label>
+            <select
+              value={selectedColor}
+              onChange={(e) => setSelectedColor(e.target.value)}
+              className="field-input"
+            >
+              <option value="all">Kõik värvid</option>
+              {colors.map(color => (
+                <option key={color} value={color}>{color}</option>
+              ))}
+            </select>
+          </div>
+
+          <div className="space-y-2">
+            <label className="field-label">Suurus</label>
+            <select
+              value={selectedSize}
+              onChange={(e) => setSelectedSize(e.target.value)}
+              className="field-input"
+            >
+              <option value="all">Kõik suurused</option>
+              {sizes.map(size => (
+                <option key={size} value={size}>{size}</option>
+              ))}
+            </select>
+          </div>
+
+          <div className="space-y-2">
+            <label className="field-label">Sorteeri</label>
+            <select
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value)}
+              className="field-input"
+            >
+              <option value="popular">Populaarsed</option>
+              <option value="name">Nimi A-Z</option>
+              <option value="newest">Uusimad</option>
+              <option value="oldest">Vanimad</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      {filteredProducts.length > 0 ? (
+        <>
+        <h2 className="mb-5 text-xl font-semibold tracking-tight text-ink sm:text-2xl">
+          Sussikotid – tootevalik
+        </h2>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:gap-5">
+          {filteredProducts.map((product, index) => {
+            const mainImage = product.main_color && product.color_images && product.color_images[product.main_color]
+              ? product.color_images[product.main_color]
+              : product.image || product.image_url || '/placeholder.svg';
+
+            let imageUrl = mainImage;
+            if (imageUrl.includes('supabase.co') || imageUrl.startsWith('products/')) {
+              if (imageUrl.startsWith('products/')) {
+                imageUrl = `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${imageUrl.replace('products/', '')}`;
+              } else if (!imageUrl.startsWith('https://')) {
+                imageUrl = `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/${imageUrl.split('/').slice(1).join('/')}`;
+              }
+            }
+
+            const truncatedDescription = product.description
+              ? product.description.split(' ').slice(0, 8).join(' ') + (product.description.split(' ').length > 8 ? '...' : '')
+              : '';
+
+            const availableColors = product.color_images ? Object.keys(product.color_images) : (product.colors || []);
+            const minimumPrice = calculateMinimumPrice(product.base_price || 0, product.type);
+
+            return (
+              <Link
+                key={product.id}
+                href={`/tooted/${product.slug}`}
+                className="card-lift group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white"
+              >
+                <div className="relative aspect-square w-full overflow-hidden bg-canvas">
+                  <SmartImage src={imageUrl} alt={product.name} fill sizes="(max-width:640px) 50vw, (max-width:1024px) 33vw, 25vw" quality={60} priority={index < 4} />
+                </div>
+
+                <div className="flex flex-grow flex-col p-4">
+                  <h3 className="mb-2 line-clamp-2 text-base font-semibold leading-tight text-ink sm:text-lg">
+                    {product.name}
+                  </h3>
+                  <p className="mb-3 flex-grow text-xs leading-relaxed text-ink-soft sm:text-sm">
+                    {truncatedDescription}
+                  </p>
+
+                  {availableColors.length > 0 && (
+                    <div className="mb-2 flex flex-wrap gap-1">
+                      {availableColors.slice(0, 5).map((color, index) => (
+                        <div
+                          key={index}
+                          className="h-3 w-3 rounded-full border border-line sm:h-4 sm:w-4"
+                          style={{ backgroundColor: getColorStyle(color) }}
+                          title={color}
+                        />
+                      ))}
+                      {availableColors.length > 5 && (
+                        <div className="flex h-3 w-3 items-center justify-center rounded-full border border-line bg-canvas text-xs text-muted sm:h-4 sm:w-4">
+                          +{availableColors.length - 5}
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {product.sizes && product.sizes.length > 0 && (
+                    <SizeIndicator
+                      sizes={product.sizes}
+                      maxVisible={3}
+                      className="mb-2"
+                    />
+                  )}
+
+                  <div className="mt-auto">
+                    {minimumPrice ? (
+                      <p className="text-sm font-semibold text-accent sm:text-base">
+                        Alates €{minimumPrice.toFixed(2)}
+                      </p>
+                    ) : (
+                      <p className="text-sm font-medium text-muted sm:text-base">
+                        Küsi pakkumist
+                      </p>
+                    )}
+                  </div>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+        </>
+      ) : (
+        <div className="rounded-2xl border border-line bg-canvas px-6 py-16 text-center">
+          <p className="text-base text-ink-soft">
+            {searchTerm || selectedMaterial !== "all" || selectedColor !== "all" || selectedSize !== "all"
+              ? "Tooteid ei leitud valitud filtritega"
+              : "Hetkel pole tooteid saadaval"}
+          </p>
+        </div>
+      )}
+
+      <FAQSection category="shoebag" />
+      <GuaranteesSection />
+    </PageShell>
+  );
+};
+
+export default ShoeBagsClient;

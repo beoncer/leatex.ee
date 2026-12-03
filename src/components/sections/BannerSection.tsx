@@ -1,0 +1,37 @@
+import Link from 'next/link'
+import { getSiteContent } from '@/lib/supabase'
+
+export default async function BannerSection() {
+  const content = await getSiteContent()
+
+  const bannerTitle = content.homepage_banner_title || 'Kvaliteetsed pakendilahendused'
+  const bannerDescription =
+    content.homepage_banner_description ||
+    'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.'
+  const bannerButtonText = content.homepage_banner_button || 'Vaata tooteid'
+  const bannerButtonLink = content.homepage_banner_button_link || '/tooted'
+
+  return (
+    <section className="section-padding border-b border-line bg-canvas">
+      <div className="container-custom">
+        <div className="rounded-3xl border border-line bg-white px-6 py-10 sm:px-10 md:px-14">
+          <p className="section-eyebrow">Leatex</p>
+          <h2 className="mt-2 max-w-2xl text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            {bannerTitle}
+          </h2>
+          <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft sm:text-base">
+            {bannerDescription}
+          </p>
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+            <Link href={bannerButtonLink} className="btn-primary w-full sm:w-auto">
+              {bannerButtonText}
+            </Link>
+            <Link href="/kontakt" className="btn-secondary w-full sm:w-auto">
+              Küsi pakkumist
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
