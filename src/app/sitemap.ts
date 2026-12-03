@@ -1,6 +1,8 @@
 import { MetadataRoute } from 'next'
 import { createClient } from '@supabase/supabase-js'
 import { SITE_URL } from '@/lib/seo'
+import { knowledgeBaseHref } from '@/lib/knowledge-base'
+import { getAllArticles } from '@/lib/knowledge-base/server'
 
 const STATIC_LASTMOD = new Date('2026-01-01T00:00:00.000Z')
 
@@ -10,10 +12,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
   )
 
+  const kbBase = knowledgeBaseHref('et')
+  const kbArticles = getAllArticles({ locale: 'et' })
+
   const staticEntries: MetadataRoute.Sitemap = [
     { url: SITE_URL, lastModified: STATIC_LASTMOD, changeFrequency: 'weekly', priority: 1 },
     { url: `${SITE_URL}/tooted`, lastModified: STATIC_LASTMOD, changeFrequency: 'daily', priority: 0.9 },
     { url: `${SITE_URL}/blogi`, lastModified: STATIC_LASTMOD, changeFrequency: 'daily', priority: 0.8 },
+    { url: `${SITE_URL}${kbBase}`, lastModified: STATIC_LASTMOD, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${SITE_URL}/meist`, lastModified: STATIC_LASTMOD, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/kontakt`, lastModified: STATIC_LASTMOD, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/portfoolio`, lastModified: STATIC_LASTMOD, changeFrequency: 'monthly', priority: 0.6 },
@@ -24,6 +30,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/privaatsus`, lastModified: STATIC_LASTMOD, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${SITE_URL}/ostutingimused`, lastModified: STATIC_LASTMOD, changeFrequency: 'yearly', priority: 0.3 },
   ]
+
+  const kbEntries: MetadataRoute.Sitemap = kbArticles.map((article) => ({
+    url: `${SITE_URL}${kbBase}/${article.slug}`,
+    lastModified: new Date(article.updatedAt || article.publishedAt || STATIC_LASTMOD),
+    changeFrequency: 'monthly',
+    priority: 0.75,
+  }))
 
   try {
     const [productsResult, blogPostsResult] = await Promise.all([
@@ -54,8 +67,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     }))
 
-    return [...staticEntries, ...productEntries, ...postEntries]
+    return [...staticEntries, ...kbEntries, ...productEntries, ...postEntries]
   } catch {
-    return staticEntries
+    return [...staticEntries, ...kbEntries]
   }
 }

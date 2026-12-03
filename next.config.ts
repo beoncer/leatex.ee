@@ -60,47 +60,41 @@ const nextConfig: NextConfig = {
   
   // Webpack optimizations
   webpack: (config, { dev, isServer }) => {
-    // Production optimizations
-    if (!dev) {
-      // Enable tree shaking
+    // Client-only splitChunks — applying browser chunking to the server bundle
+    // introduces `self is not defined` during "Collecting page data".
+    if (!dev && !isServer) {
       config.optimization.usedExports = true;
       config.optimization.sideEffects = false;
-      
-      // Advanced bundle splitting for better performance
+
       config.optimization.splitChunks = {
         chunks: 'all',
         minSize: 20000,
         maxSize: 244000,
         cacheGroups: {
-          // Supabase specific chunk
           supabase: {
             test: /[\\/]node_modules[\\/]@supabase[\\/]/,
             name: 'supabase',
             chunks: 'all',
             priority: 20,
           },
-          // React specific chunk
           react: {
             test: /[\\/]node_modules[\\/](react|react-dom)[\\/]/,
             name: 'react',
             chunks: 'all',
             priority: 15,
           },
-          // Next.js specific chunk
           nextjs: {
             test: /[\\/]node_modules[\\/]next[\\/]/,
             name: 'nextjs',
             chunks: 'all',
             priority: 10,
           },
-          // Other vendor libraries
           vendor: {
             test: /[\\/]node_modules[\\/]/,
             name: 'vendors',
             chunks: 'all',
             priority: 5,
           },
-          // Common components
           common: {
             name: 'common',
             minChunks: 2,
@@ -110,21 +104,18 @@ const nextConfig: NextConfig = {
           },
         },
       };
-      
-      // Optimize module resolution
+
       config.resolve.alias = {
         ...config.resolve.alias,
         '@': require('path').resolve(__dirname, 'src'),
       };
     }
-    
-    // Development optimizations
+
     if (dev && isServer) {
-      // Disable minification in development for debugging
       config.optimization.minimize = false;
       config.optimization.minimizer = [];
     }
-    
+
     return config;
   },
   
@@ -146,6 +137,29 @@ const nextConfig: NextConfig = {
         destination: '/sussikotid',
         permanent: true,
       },
+      // Knowledge Base slug canonicalization (package SEO_STRATEGY)
+      { source: '/teadmistebaas/puuvillakotid-logoga', destination: '/teadmistebaas/puuvillakoti-valimine', permanent: true },
+      { source: '/teadmistebaas/paberkotid-logoga', destination: '/teadmistebaas/paberkoti-valimine', permanent: true },
+      { source: '/teadmistebaas/paberkottide-moodud', destination: '/teadmistebaas/paberkoti-moodud', permanent: true },
+      { source: '/teadmistebaas/paberkottide-sangad', destination: '/teadmistebaas/paberkoti-sangad', permanent: true },
+      { source: '/teadmistebaas/pruunid-voi-valged-paberkotid', destination: '/teadmistebaas/pruun-voi-valge-paberkott', permanent: true },
+      { source: '/teadmistebaas/nooriga-kotid-kasutus', destination: '/teadmistebaas/nooriga-kottide-juhend', permanent: true },
+      { source: '/teadmistebaas/logo-trykiks-ettevalmistamine', destination: '/teadmistebaas/logo-trykiks', permanent: true },
+      { source: '/teadmistebaas/logoga-kottide-hinnad', destination: '/teadmistebaas/logoga-kottide-hind', permanent: true },
+      { source: '/teadmistebaas/paber-vs-puuvill', destination: '/teadmistebaas/kottide-keskkonnamoju', permanent: true },
+      { source: '/teadmistebaas/promokotid-uritustele', destination: '/teadmistebaas/messikotid', permanent: true },
+      { source: '/teadmistebaas/sussikotid-koolidele', destination: '/teadmistebaas/logoga-sussikotid', permanent: true },
+      { source: '/teadmistebaas/sussikotid-voi-puuvillakotid', destination: '/teadmistebaas/sussikott-voi-puuvillakott', permanent: true },
+      { source: '/teadmistebaas/kuidas-tellida-logoga-kotte', destination: '/teadmistebaas/logoga-kottide-tellimine', permanent: true },
+      { source: '/teadmistebaas/puuvill-vs-canvas', destination: '/teadmistebaas/puuvill-ja-canvas', permanent: true },
+      { source: '/teadmistebaas/puuvillakottide-hooldus', destination: '/teadmistebaas/puuvillakoti-hooldus', permanent: true },
+      { source: '/teadmistebaas/keskkonnamoju-vordlus', destination: '/teadmistebaas/kottide-keskkonnamoju', permanent: true },
+      { source: '/teadmistebaas/puuvillakottide-keskkonnasobralikkus', destination: '/teadmistebaas/puuvillakoti-keskkonnamoju', permanent: true },
+      { source: '/teadmistebaas/10-turundusvotti', destination: '/teadmistebaas/logoga-kotid-turunduses', permanent: true },
+      { source: '/teadmistebaas/kaupluse-pakend', destination: '/teadmistebaas/kaupluse-pakendi-valimine', permanent: true },
+      { source: '/teadmistebaas/arikingitused-ja-onboarding', destination: '/teadmistebaas/arikingituste-kotid', permanent: true },
+      { source: '/teadmistebaas/paberkotid-kliendikogemus', destination: '/teadmistebaas/paberkotid-kaupluses', permanent: true },
+      { source: '/teadmistebaas/nooriga-kotid-pakendamiseks', destination: '/teadmistebaas/riidest-kingikotid', permanent: true },
     ];
   },
 

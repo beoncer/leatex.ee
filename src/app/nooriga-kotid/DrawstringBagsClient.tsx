@@ -402,7 +402,7 @@ const DrawstringBagsClient = ({
       </div>
 
       {filteredProducts.length > 0 ? (
-        <>
+        <div>
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-ink sm:text-2xl">
           Nööriga kotid – tootevalik
         </h2>
@@ -488,7 +488,7 @@ const DrawstringBagsClient = ({
             );
           })}
         </div>
-        </>
+        </div>
       ) : (
         <div className="rounded-2xl border border-line bg-canvas px-6 py-16 text-center">
           <p className="text-base text-ink-soft">

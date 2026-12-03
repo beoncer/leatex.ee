@@ -9,8 +9,9 @@ const showBlog = process.env.NEXT_PUBLIC_SHOW_BLOG === 'true'
 const NAV_ITEMS = [
   { name: 'Avaleht', href: '/' },
   { name: 'Tooted', href: '/tooted' },
-  ...(showBlog ? [{ name: 'Blogi', href: '/blogi' }] : []),
   { name: 'Portfoolio', href: '/portfoolio' },
+  { name: 'Teadmistebaas', href: '/teadmistebaas' },
+  ...(showBlog ? [{ name: 'Blogi', href: '/blogi' }] : []),
   { name: 'Meist', href: '/meist' },
   { name: 'Kontakt', href: '/kontakt' },
 ]

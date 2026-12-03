@@ -4,6 +4,7 @@ const quickLinks = [
   { name: 'Avaleht', href: '/' },
   { name: 'Tooted', href: '/tooted' },
   { name: 'Portfoolio', href: '/portfoolio' },
+  { name: 'Teadmistebaas', href: '/teadmistebaas' },
   { name: 'Meist', href: '/meist' },
   { name: 'Kontakt', href: '/kontakt' },
 ]
