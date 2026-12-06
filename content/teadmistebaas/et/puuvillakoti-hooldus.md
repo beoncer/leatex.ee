@@ -3,14 +3,14 @@ id: cotton-care
 translationKey: cotton-care
 locale: et-EE
 slug: puuvillakoti-hooldus
-title: Kuidas pesta ja hooldada trükiga puuvillakotte?
-seoTitle: Kuidas pesta ja hooldada trükiga puuvillakotte? | Leatex
+title: Kuidas hooldada trükiga puuvillakotti?
+seoTitle: Kuidas pesta ja hooldada trükiga puuvillakotti?
 seoDescription: >-
-  Trükiga puuvillakoti hooldus sõltub trükimeetodist ja kangast. Vale
-  pesutsükkel võib kahjustada kujundust.
+  Praktiline puuvillakoti hooldusjuhend: plekkide eemaldamine, pesemine,
+  kuivatamine ja trüki kaitsmine.
 excerpt: >-
-  Trükiga puuvillakoti hooldus sõltub trükimeetodist ja kangast. Vale
-  pesutsükkel võib kahjustada kujundust.
+  Praktiline puuvillakoti hooldusjuhend: plekkide eemaldamine, pesemine,
+  kuivatamine ja trüki kaitsmine.
 category: cotton
 tags:
   - puuvillakoti pesemine
@@ -18,54 +18,51 @@ tags:
 primaryKeyword: puuvillakoti pesemine
 secondaryKeywords:
   - riidest kotid
-  - hooldus
+  - koti valimine
 status: published
 priority: later
 featured: false
 coverImage: /knowledge-base/covers/puuvillakoti-hooldus.webp
-coverImageAlt: Kuidas pesta ja hooldada trükiga puuvillakotte?
+coverImageAlt: Kuidas hooldada trükiga puuvillakotti?
 relatedProductCategories:
   - cotton
 relatedArticles:
-  - cotton-guide
   - printing-methods
 author: Leatex
 publishedAt: '2026-03-03'
-updatedAt: '2026-03-03'
+updatedAt: '2026-12-06'
 faq:
-  - question: Kas trükitud kotti tohib triikida?
+  - question: Kas puuvillakotti võib pesta 40 kraadi juures?
+    answer: 'Ainult juhul, kui konkreetse koti ja trüki hooldusjuhis seda lubab.'
+  - question: Miks kott pärast pesu kuju muudab?
     answer: >-
-      Triikida tuleks ainult siis, kui hooldusjuhis seda lubab, ja tavaliselt
-      trükist eemal.
+      Põhjuseks võib olla kiu kokkutõmbumine, koe muutus või ebasobiv
+      kuivatamine.
 cta:
-  title: Leia oma ettevõttele sobiv kotilahendus
-  text: >-
-    Kirjelda soovitud kotti, kogust ja kujundust ning küsi personaalset
-    pakkumist.
+  title: Küsi pakkumist oma ettevõttele
+  text: 'Saada soovitud mudel, kogus ja kujundus ning täpsusta tellimuse tingimused.'
   label: Küsi pakkumist
 ---
-Trükiga puuvillakoti hooldus sõltub trükimeetodist ja kangast. Vale pesutsükkel võib kahjustada kujundust.
+Trükiga puuvillakoti hooldamisel tuleb arvestada nii kanga kui ka trükiga. Kõige olulisem on järgida konkreetse toote hooldusjuhist, sest kõik trükid ja viimistlused ei talu samu tingimusi.
 
-## Enne pesu
+## Enne pesemist
 
-Kontrolli trükimeetodit ja hooldussoovitust. Eemalda lahtine mustus kuivalt.
+Tühjenda kott, eemalda lahtine mustus ja vaata üle õmblused. Kui kotil on hooldussilt, järgi seda. Kui juhis puudub, küsi tarnijalt sobiva puhastamise kohta. Värvilise koti puhul võib niiske valge lapiga varjatud kohal kontrollida, kas värv kandub üle.
 
-## Pesemine
+## Pleki eemaldamine
 
-Kasuta pehmet tsüklit ja sobivat temperatuuri. Vältida agressiivseid plekieemaldajaid, mis võivad trükki kahjustada.
+Väikese pleki korral ei ole kogu koti pesemine alati vajalik. Tupsuta plekki pehme niiske lapiga ja sobiva õrna puhastusvahendiga, kui hooldusjuhis seda lubab. Ära hõõru trükipinda tugevalt ega kasuta valgendit teadmata, kuidas materjal sellele reageerib.
 
-## Kuivatamine
+## Pesemine ja kuivatamine
 
-Õhu käes kuivatamine on tavaliselt ohutum kui kuum kuivati. Jälgi, et kott säilitaks kuju.
+Kui pesemine on lubatud, eelista hooldusjuhise piires õrna töötlust. Pahupidi pööramine võib vähendada trükipinna hõõrdumist. Vormita niiske kott ettevaatlikult ja kuivata juhise järgi. Kuivati kõrge temperatuur võib mõne kanga või trüki puhul põhjustada kahjustusi. Puuvill võib pesus kokku tõmbuda.
 
-## Enne tellimist
+## Triikimine ja hoiustamine
 
-- Milline lahendus vastab kirjeldatud vajadusele?
-- Millised omadused tuleb konkreetse toote puhul üle kontrollida?
-- Kas pakkumine ja kavand on enne tellimist kinnitatud?
+Ära aseta kuuma triikrauda otse trükile. Kui triikimine on lubatud, järgi materjali temperatuuripiirangut ja töötle vajaduse korral pahemalt poolt. Hoia kotti kuivana; niiskelt kokkupakituna võib tekkida ebameeldiv lõhn või hallitus.
 
-## Korduma kippuv küsimus
+## Hooldusinfo reklaamkingituse juurde
 
-### Kas trükitud kotti tohib triikida?
+Ettevõte saab aidata saajal kotti kauem kasutada, lisades pakendile mudelipõhise hooldusjuhise. Küsi seda enne [riidest kottide](/riidest-kotid) tellimist, eriti kui plaanid kotti müüa. [Trükimeetodite juhend](/teadmistebaas/siiditrykk-voi-digitrykk) selgitab, miks erinevad trükid vajavad erinevat käsitlust.
 
-Triikida tuleks ainult siis, kui hooldusjuhis seda lubab, ja tavaliselt trükist eemal.
+[Küsi Leatexilt personaalset pakkumist](/kontakt).

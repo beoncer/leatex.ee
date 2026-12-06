@@ -3,14 +3,14 @@ id: drawstring-guide
 translationKey: drawstring-guide
 locale: et-EE
 slug: nooriga-kottide-juhend
-title: 'Nööriga kotid – materjalid, kasutusvõimalused ja trükk'
-seoTitle: 'Nööriga kotid – materjalid, kasutusvõimalused ja trükk | Leatex'
+title: 'Nööriga kotid: materjalid, kasutus ja trükk'
+seoTitle: 'Nööriga kotid: materjalid, mõõdud ja trükk'
 seoDescription: >-
-  Nööriga kotid sobivad kingituste, väikese varustuse ja ürituste jaoks. Valikut
-  mõjutavad materjal, mõõt ja trükipind.
+  Nööriga riidest koti valimise juhend toodete, kingituste ja väikeste esemete
+  pakendamiseks.
 excerpt: >-
-  Nööriga kotid sobivad kingituste, väikese varustuse ja ürituste jaoks. Valikut
-  mõjutavad materjal, mõõt ja trükipind.
+  Nööriga riidest koti valimise juhend toodete, kingituste ja väikeste esemete
+  pakendamiseks.
 category: drawstring
 tags:
   - nööriga kotid
@@ -23,50 +23,47 @@ status: published
 priority: launch
 featured: false
 coverImage: /knowledge-base/covers/nooriga-kottide-juhend.webp
-coverImageAlt: 'Nööriga kotid – materjalid, kasutusvõimalused ja trükk'
+coverImageAlt: 'Nööriga kotid: materjalid, kasutus ja trükk'
 relatedProductCategories:
   - drawstring
 relatedArticles:
+  - logo-placement
   - drawstring-gifts
-  - printing-methods
-  - ordering
 author: Leatex
 publishedAt: '2026-03-03'
-updatedAt: '2026-03-03'
+updatedAt: '2026-12-06'
 faq:
-  - question: Kas nööriga kott sobib rasketele esemetele?
+  - question: Kas nööriga kott kaitseb vee eest?
     answer: >-
-      Tavaliselt mitte. Need sobivad pigem kergele sisule, kui mudeli kandevõime
-      pole eraldi kinnitatud.
+      Tavaline tekstiilkott ei ole veekindel. Vajaduse korral küsi eraldi
+      kinnitatud kaitseomadusi.
+  - question: Kas pakendikotti saab seljas kanda?
+    answer: Mitte tingimata. Selleks vali vastava konstruktsiooniga sussikott.
 cta:
-  title: Leia oma ettevõttele sobiv kotilahendus
-  text: >-
-    Kirjelda soovitud kotti, kogust ja kujundust ning küsi personaalset
-    pakkumist.
+  title: Küsi pakkumist oma ettevõttele
+  text: 'Saada soovitud mudel, kogus ja kujundus ning täpsusta tellimuse tingimused.'
   label: Küsi pakkumist
 ---
-Nööriga kotid sobivad kingituste, väikese varustuse ja ürituste jaoks. Valikut mõjutavad materjal, mõõt ja trükipind.
+Nööriga kott sulgub ava ümber jooksva nööri abil. Väikese pakendikotina sobib see näiteks aksessuaaridele või kingitustele. Seda ei tasu segi ajada õlal kantava sussikotiga, mille nöörid täidavad ka rihmade ülesannet.
 
-## Kasutusvõimalused
+## Materjal ja sulgemine
 
-Nööriga kott sobib kingituste, proovide, spordivarustuse või üritusematerjalide pakendamiseks.
+Puuvillane kangas annab pehme pinna, kuid selle läbipaistvus ja vorm sõltuvad koest. Teised tekstiilid võivad erineda niiskustaluvuse ja käetunde poolest. Kontrolli, kas nöör liigub vabalt ning kas ava sulgub piisavalt tihedalt. Nöörkinnitus ei ole hermeetiline ega turvaplomm.
 
-## Materjal ja mõõt
+## Mõõda kasutatav sisemus
 
-Puuvill ja sünteetilised materjalid käituvad erinevalt. Vali mõõt vastavalt sisule, mitte ainult hinnale.
+Koti kogukõrgusest osa kulub nöörikanalile ja kokkutõmmatud ülaosale. Mõõda ese koos võimaliku kaitsepakendiga ning jäta ruumi selle väljavõtmiseks. Jäiga karbi puhul tuleb arvestada ka koti laiusega, mis kulub karbi külgede ümber.
 
-## Trükk
+## Logo ja kujundus
 
-Suur sile pind sobib logole. Küsi, milline trükimeetod konkreetsel materjalil püsib.
+Paiguta märk piirkonda, mis jääb nähtavaks ka suletud kotil. Nööri ümber tekkivad voldid võivad teksti moonutada. Väikese koti puhul eelista lihtsat märki ja kontrolli peente detailide trükitavust. [Logo paigutuse juhend](/teadmistebaas/logo-suurus-ja-asukoht) annab täiendavaid soovitusi.
 
-## Enne tellimist
+## Millistele toodetele sobib?
 
-- Milline lahendus vastab kirjeldatud vajadusele?
-- Millised omadused tuleb konkreetse toote puhul üle kontrollida?
-- Kas pakkumine ja kavand on enne tellimist kinnitatud?
+Nööriga pakendikott võib sobida ehetele, tekstiiltoodetele või väikestele tarvikutele. Teravad esemed vajavad kaitset ning niiskustundlik toode võib vajada eraldi sisepakendit. Toiduga vahetuks kokkupuuteks kasuta ainult selleks sobivaks kinnitatud materjali. Vaata [nööriga kottide kategooriat](/nooriga-kotid) ja [kingipakendite juhendit](/teadmistebaas/riidest-kingikotid).
 
-## Korduma kippuv küsimus
+## Näidise kontroll
 
-### Kas nööriga kott sobib rasketele esemetele?
+Paki toode kotti, sulge nöör ja proovi eset korduvalt välja võtta. Hinda, kas nöör jääb kinni, kas õmblused pingulduvad ning kas logo on nähtav. Tellimuse kirjeldusse lisa eseme mõõdud, kogus, soovitud materjal ja kujundus.
 
-Tavaliselt mitte. Need sobivad pigem kergele sisule, kui mudeli kandevõime pole eraldi kinnitatud.
+[Küsi Leatexilt personaalset pakkumist](/kontakt).

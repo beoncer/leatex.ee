@@ -3,14 +3,14 @@ id: logo-placement
 translationKey: logo-placement
 locale: et-EE
 slug: logo-suurus-ja-asukoht
-title: Kuidas valida kotile sobiv logo suurus ja asukoht?
-seoTitle: Kuidas valida kotile sobiv logo suurus ja asukoht? | Leatex
+title: Kuidas valida kotile logo suurus ja asukoht?
+seoTitle: 'Logo suurus ja asukoht kotil: praktiline juhend'
 seoDescription: >-
-  Logo suurus ja asukoht peavad arvestama koti mõõte, sangasid ja
-  kasutusasendit. Liiga suur logo võib moonutada.
+  Vali kotile sobiv logo mõõt ja paigutus, arvestades trükiala, sangasid, volte
+  ning koti kasutamist.
 excerpt: >-
-  Logo suurus ja asukoht peavad arvestama koti mõõte, sangasid ja
-  kasutusasendit. Liiga suur logo võib moonutada.
+  Vali kotile sobiv logo mõõt ja paigutus, arvestades trükiala, sangasid, volte
+  ning koti kasutamist.
 category: printing
 tags:
   - logo asukoht kotil
@@ -18,12 +18,12 @@ tags:
 primaryKeyword: logo asukoht kotil
 secondaryKeywords:
   - trükk ja personaliseerimine
-  - logo
+  - kottide trükk
 status: published
 priority: later
 featured: false
 coverImage: /knowledge-base/covers/logo-suurus-ja-asukoht.webp
-coverImageAlt: Kuidas valida kotile sobiv logo suurus ja asukoht?
+coverImageAlt: Kuidas valida kotile logo suurus ja asukoht?
 relatedProductCategories:
   - cotton
   - paper
@@ -31,42 +31,44 @@ relatedProductCategories:
   - backpack
 relatedArticles:
   - logo-preparation
-  - printing-methods
+  - pricing
 author: Leatex
 publishedAt: '2026-03-03'
-updatedAt: '2026-03-03'
+updatedAt: '2026-12-06'
 faq:
-  - question: Kas logo peab olema alati keskel?
-    answer: Ei. Asukoht tuleks valida nähtavuse ja koti kuju järgi.
+  - question: Kas suurem logo on alati nähtavam?
+    answer: >-
+      Mitte tingimata. Kontrast, paigutus ja kujunduse lihtsus mõjutavad samuti
+      nähtavust.
+  - question: Kas sama trükimõõt sobib eri suuruses kottidele?
+    answer: >-
+      Mõnikord, kuid proportsioone ja trükiala tuleb iga mudeli puhul
+      kontrollida.
 cta:
-  title: Leia oma ettevõttele sobiv kotilahendus
-  text: >-
-    Kirjelda soovitud kotti, kogust ja kujundust ning küsi personaalset
-    pakkumist.
+  title: Küsi pakkumist oma ettevõttele
+  text: 'Saada soovitud mudel, kogus ja kujundus ning täpsusta tellimuse tingimused.'
   label: Küsi pakkumist
 ---
-Logo suurus ja asukoht peavad arvestama koti mõõte, sangasid ja kasutusasendit. Liiga suur logo võib moonutada.
+Hea logo paigutus arvestab koti kuju ja kasutusega. Kujundus, mis näeb tasasel maketil hea välja, võib täidetud või suletud kotil sattuda voldi alla.
 
-## Nähtavus
+## Koti mõõt ei võrdu trükialaga
 
-Logo peaks olema loetav ka siis, kui kott on täidetud või õlal.
+Õmblused, sangakinnitused, põhjavoldid ja trükiseadme piirangud vähendavad kasutatavat pinda. Küsi valitud mudeli maksimaalset trükiala. Ära paiguta kujundust otse koti servani, kui selline trükk ei ole kinnitatud.
 
-## Suurus
+## Proportsioonid ja nähtavus
 
-Liiga väike logo kaob; liiga suur võib servadesse minna. Küsi soovituslikke trükialasid.
+Näiteks 38 cm laiusel kotil võib 20 cm laiune logo jätta mõlemale küljele ligikaudu 9 cm ruumi, kui see on keskel. See on visuaalne arvutus, mitte tootmise trükiala kinnitus. Väikese märgi puhul kontrolli, et tekst jääks loetavaks tavalisel vaatamiskaugusel.
 
-## Proovikavand
+## Paigutus eri kotitüüpidel
 
-Võrdle vähemalt kahte paigutust enne kinnitamist. Vaata ka värvikontrasti materjalil.
+[Puuvillakotil](/riidest-kotid) mõjutavad kujundust sangad ja kanga paindumine. [Paberkotil](/paberkotid) tuleb arvestada küljevoldi ja põhjaga. Nööriga kotil muutub ülaosa sulgemisel kortsuliseks, seega tasub logo paigutada sellest eemale.
 
-## Enne tellimist
+## Ühe- või kahepoolne trükk
 
-- Milline lahendus vastab kirjeldatud vajadusele?
-- Millised omadused tuleb konkreetse toote puhul üle kontrollida?
-- Kas pakkumine ja kavand on enne tellimist kinnitatud?
+Ühepoolne märk võib olla piisav, kui kujundus on lihtne ja kotti kantakse tavapäraselt ühes asendis. Kahepoolne trükk võib parandada nähtavust, kuid mõjutada hinda. Kui külgedel on erinevad kujundused, tähista failid selgelt.
 
-## Korduma kippuv küsimus
+## Kinnita tegelik mõõt
 
-### Kas logo peab olema alati keskel?
+Prindi kavand paberile mõõtkavas üks ühele ning aseta see näidiskotile. Vaata tulemust nii tühjal kui täidetud kotil. Kontrolli väikseid tähti ja QR-koodi, kui see on kasutusel. [Logo ettevalmistamise juhend](/teadmistebaas/logo-trykiks) aitab faili korrastada ning [hinnajuhend](/teadmistebaas/logoga-kottide-hind) selgitab trükikohtade mõju kulule.
 
-Ei. Asukoht tuleks valida nähtavuse ja koti kuju järgi.
+[Küsi Leatexilt personaalset pakkumist](/kontakt).

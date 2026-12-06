@@ -42,7 +42,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const languages = hreflangForTranslationKey(article.translationKey)
 
   return {
-    title: { absolute: `${article.seoTitle} | Leatex` },
+    title: {
+      absolute: /\|?\s*Leatex\s*$/i.test(article.seoTitle)
+        ? article.seoTitle
+        : `${article.seoTitle} | Leatex`,
+    },
     description: article.seoDescription,
     alternates: {
       canonical,

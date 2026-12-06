@@ -1,0 +1,7 @@
+# Leatex — Estonian content replacement
+
+25 replacement articles for the existing Knowledge Base. Merge by stable id/slug, not by creating new routes. Preserve existing cover images, publication dates, database identifiers, translation keys and live status. Null metadata values in this package must not overwrite live values. Set updatedAt to the actual deployment date. Render FAQ from frontmatter once; do not duplicate it in the body. The body uses root-relative links for the existing Estonian site. For future locales resolve links by translation key and market. Render seoTitle without adding a duplicate brand suffix. Review the title template currently producing “Leatex | Leatex”.
+
+Before deployment, verify all routes against the repository and test HTTP status, rendered links, metadata, FAQ, canonical and sitemap. Keyword targets are editorial hypotheses, not measured search volumes. No live deployment was performed. Content is expanded practical copy, not 1,200–2,000-word long-form guides. Business owner should approve product claims and Estonian copy before publishing.
+
+Sources checked: https://www.leatex.ee/teadmistebaas ; https://www.leatex.ee/riidest-kotid ; https://www.leatex.ee/paberkotid ; https://www.leatex.ee/sussikotid ; https://www.leatex.ee/kontakt ; https://www.leatex.ee/tooted/valged-paberkotid ; https://www.leatex.ee/tooted/logoga-paberkotid ; https://wedocs.unep.org/handle/20.500.11822/31932 . The drawstring route was linked from the live homepage but its catalogue content was not accessible. Sitemap could not be retrieved.

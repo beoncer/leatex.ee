@@ -1,0 +1,221 @@
+[
+  {
+    "id": "cotton-guide",
+    "slug": "puuvillakoti-valimine",
+    "words": 316,
+    "related": [
+      "cotton-gsm",
+      "printing-methods"
+    ]
+  },
+  {
+    "id": "cotton-gsm",
+    "slug": "puuvillakoti-grammkaal",
+    "words": 313,
+    "related": [
+      "cotton-canvas",
+      "cotton-guide"
+    ]
+  },
+  {
+    "id": "cotton-promo",
+    "slug": "puuvillakotid-reklaamkingitusena",
+    "words": 250,
+    "related": [
+      "logo-placement",
+      "marketing-ideas"
+    ]
+  },
+  {
+    "id": "cotton-canvas",
+    "slug": "puuvill-ja-canvas",
+    "words": 238,
+    "related": [
+      "cotton-gsm"
+    ]
+  },
+  {
+    "id": "cotton-care",
+    "slug": "puuvillakoti-hooldus",
+    "words": 253,
+    "related": [
+      "printing-methods"
+    ]
+  },
+  {
+    "id": "paper-guide",
+    "slug": "paberkoti-valimine",
+    "words": 272,
+    "related": [
+      "paper-size",
+      "paper-handles"
+    ]
+  },
+  {
+    "id": "paper-kraft-white",
+    "slug": "pruun-voi-valge-paberkott",
+    "words": 267,
+    "related": [
+      "logo-preparation",
+      "retail-packaging"
+    ]
+  },
+  {
+    "id": "paper-size",
+    "slug": "paberkoti-moodud",
+    "words": 288,
+    "related": [
+      "logo-placement",
+      "paper-guide"
+    ]
+  },
+  {
+    "id": "paper-handles",
+    "slug": "paberkoti-sangad",
+    "words": 242,
+    "related": [
+      "paper-guide"
+    ]
+  },
+  {
+    "id": "paper-retail",
+    "slug": "paberkotid-kaupluses",
+    "words": 243,
+    "related": [
+      "paper-kraft-white",
+      "paper-size"
+    ]
+  },
+  {
+    "id": "drawstring-guide",
+    "slug": "nooriga-kottide-juhend",
+    "words": 253,
+    "related": [
+      "logo-placement",
+      "drawstring-gifts"
+    ]
+  },
+  {
+    "id": "drawstring-gifts",
+    "slug": "riidest-kingikotid",
+    "words": 241,
+    "related": [
+      "logo-preparation",
+      "corporate-gifts"
+    ]
+  },
+  {
+    "id": "backpack-events",
+    "slug": "logoga-sussikotid",
+    "words": 231,
+    "related": [
+      "backpack-vs-tote"
+    ]
+  },
+  {
+    "id": "backpack-vs-tote",
+    "slug": "sussikott-voi-puuvillakott",
+    "words": 255,
+    "related": [
+      "event-bags"
+    ]
+  },
+  {
+    "id": "printing-methods",
+    "slug": "siiditrykk-voi-digitrykk",
+    "words": 249,
+    "related": [
+      "logo-preparation",
+      "pricing"
+    ]
+  },
+  {
+    "id": "logo-preparation",
+    "slug": "logo-trykiks",
+    "words": 241,
+    "related": [
+      "printing-methods",
+      "logo-placement"
+    ]
+  },
+  {
+    "id": "pricing",
+    "slug": "logoga-kottide-hind",
+    "words": 254,
+    "related": [
+      "printing-methods",
+      "ordering"
+    ]
+  },
+  {
+    "id": "ordering",
+    "slug": "logoga-kottide-tellimine",
+    "words": 245,
+    "related": [
+      "logo-preparation",
+      "pricing"
+    ]
+  },
+  {
+    "id": "logo-placement",
+    "slug": "logo-suurus-ja-asukoht",
+    "words": 242,
+    "related": [
+      "logo-preparation",
+      "pricing"
+    ]
+  },
+  {
+    "id": "bag-environment",
+    "slug": "kottide-keskkonnamoju",
+    "words": 253,
+    "related": [
+      "cotton-environment"
+    ]
+  },
+  {
+    "id": "cotton-environment",
+    "slug": "puuvillakoti-keskkonnamoju",
+    "words": 234,
+    "related": [
+      "cotton-gsm",
+      "cotton-care"
+    ]
+  },
+  {
+    "id": "marketing-ideas",
+    "slug": "logoga-kotid-turunduses",
+    "words": 294,
+    "related": [
+      "event-bags",
+      "corporate-gifts"
+    ]
+  },
+  {
+    "id": "event-bags",
+    "slug": "messikotid",
+    "words": 234,
+    "related": [
+      "logo-placement",
+      "ordering"
+    ]
+  },
+  {
+    "id": "retail-packaging",
+    "slug": "kaupluse-pakendi-valimine",
+    "words": 233,
+    "related": [
+      "paper-size",
+      "paper-retail"
+    ]
+  },
+  {
+    "id": "corporate-gifts",
+    "slug": "arikingituste-kotid",
+    "words": 235,
+    "related": [
+      "pricing",
+      "drawstring-gifts"
+    ]
+  }
+]

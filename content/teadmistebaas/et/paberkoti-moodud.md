@@ -4,15 +4,13 @@ translationKey: paper-size
 locale: et-EE
 slug: paberkoti-moodud
 title: 'Paberkottide mõõdud: kuidas valida sobiv suurus?'
-seoTitle: 'Paberkottide mõõdud: kuidas valida sobiv suurus? | Leatex'
+seoTitle: 'Paberkottide mõõdud: kuidas valida õige suurus?'
 seoDescription: >-
-  Koti mõõdud esitatakse sageli laiuse, põhja sügavuse ja kõrgusena, kuid
-  järjekord võib tarnijati erineda. Kui karp on 20 × 10 × 15 cm, peab koti
-  sisemine.
+  Õpi mõõtma paberkoti laiust, põhja ja kõrgust ning vali karpidele, riietele
+  või kingitustele sobiv kott.
 excerpt: >-
-  Koti mõõdud esitatakse sageli laiuse, põhja sügavuse ja kõrgusena, kuid
-  järjekord võib tarnijati erineda. Kui karp on 20 × 10 × 15 cm, peab koti
-  sisemine ava ja põhi võimaldama selle sisse asetada ilma paberit pingutamata.
+  Õpi mõõtma paberkoti laiust, põhja ja kõrgust ning vali karpidele, riietele
+  või kingitustele sobiv kott.
 category: paper
 tags:
   - paberkoti mõõdud
@@ -29,44 +27,43 @@ coverImageAlt: 'Paberkottide mõõdud: kuidas valida sobiv suurus?'
 relatedProductCategories:
   - paper
 relatedArticles:
+  - logo-placement
   - paper-guide
-  - paper-kraft-white
-  - ordering
 author: Leatex
 publishedAt: '2026-03-03'
-updatedAt: '2026-03-03'
+updatedAt: '2026-12-06'
 faq:
-  - question: Kas välismõõt võrdub sisemõõduga?
-    answer: Mitte tingimata; voldid ja konstruktsioon vähendavad kasutatavat ruumi.
+  - question: Kas A4 dokument mahub 25 cm laiusesse kotti?
+    answer: >-
+      Laius võib olla piisav, kuid kontrollida tuleb ka kõrgust, ava ja
+      dokumentide ümbrist.
+  - question: Kas suurem kott kannab rohkem?
+    answer: Mitte tingimata. Kandevõime sõltub konstruktsioonist ja kinnitustest.
 cta:
-  title: Leia oma ettevõttele sobiv kotilahendus
-  text: >-
-    Kirjelda soovitud kotti, kogust ja kujundust ning küsi personaalset
-    pakkumist.
+  title: Küsi pakkumist oma ettevõttele
+  text: 'Saada soovitud mudel, kogus ja kujundus ning täpsusta tellimuse tingimused.'
   label: Küsi pakkumist
 ---
-Koti mõõdud esitatakse sageli laiuse, põhja sügavuse ja kõrgusena, kuid järjekord võib tarnijati erineda. Kui karp on 20 × 10 × 15 cm, peab koti sisemine ava ja põhi võimaldama selle sisse asetada ilma paberit pingutamata.
+Õige suurusega paberkott mahutab toote ilma külgi pingutamata ja jätab ruumi mugavaks pakkimiseks. Liiga suur kott võib lasta sisul liikuda, liiga väike kott aga raskendab tööd kassas.
 
-## Mõõtude lugemine
+## Mida tähendavad kolm mõõtu?
 
-Koti mõõdud esitatakse sageli laiuse, põhja sügavuse ja kõrgusena, kuid järjekord võib tarnijati erineda. Kontrolli mõõduskeemi.
+Paberkoti mõõdud esitatakse sageli kujul laius × põhja sügavus × kõrgus. Tarnijate mõõtude järjekord võib erineda, mistõttu tuleb kontrollida konkreetse mudeli kirjeldust. Sangade kõrgust ei pruugita koti kõrguse sisse arvestada. Volditud koti välismõõt ei ole tingimata kasutatav sisemõõt.
 
-## Praktiline näide
+## Praktiline mõõtmisnäide
 
-Kui karp on 20 × 10 × 15 cm, peab koti sisemine ava ja põhi võimaldama selle sisse asetada ilma paberit pingutamata. Lisa käsitsemisvaru ning kontrolli kõrgust koos sangadega.
+Kui kingikarp on 20 cm lai, 10 cm sügav ja 15 cm kõrge, peab koti ava võimaldama karbi sisse asetada ilma seda kallutamata. Täpselt 20 × 10 cm põhjaga kott võib osutuda liiga kitsaks, sest õmblused, voldid ja paberi paksus vähendavad kasutatavat ruumi. Proovi näiteks suurema põhjaga näidist ning kontrolli, kas sangad jäävad vabalt kokku.
 
-## Testimine
+## Millised mõõdud on valikus?
 
-Proovi päris toodet näidiskotis. Mitme eseme puhul testi ka nende paigutust ja raskuskeskme asukohta. Liiga suur kott võib vajada täitematerjali.
+Leatexi [paberkottide valikus](/paberkotid) on eri mõõdus mudeleid. Näiteks valgete 90 g/m² paberkottide tootelehel on muu hulgas mõõdud 18 × 8 × 21 cm ja 25 × 11 × 32 cm. Need on katalooginäited, mitte lubadus, et iga samade mõõtudega ese kotti mahub.
 
-## Enne tellimist
+## Planeeri mõõduvalik müügi järgi
 
-- Milline lahendus vastab kirjeldatud vajadusele?
-- Millised omadused tuleb konkreetse toote puhul üle kontrollida?
-- Kas pakkumine ja kavand on enne tellimist kinnitatud?
+Jaga tüüpilised ostud väikesteks, keskmisteks ja mahukateks. Mõõda igast rühmast tegelik ostukorv. Kui suurem osa ostudest mahub keskmisse kotti, võib see olla põhivariant, väiksem ja suurem mudel täiendavad seda. Nii väldid liiga paljude mõõtude ladustamist.
 
-## Korduma kippuv küsimus
+## Mõõdud ja logo
 
-### Kas välismõõt võrdub sisemõõduga?
+Kujunduse proportsioonid peavad eri suurustes säilima. Üks logo fail võib sobida mitmele kotile, kuid trükimõõt ei pea olema identne. [Logo paigutuse juhend](/teadmistebaas/logo-suurus-ja-asukoht) aitab kavandeid võrrelda. Täiendavat infot materjali kohta leiad [paberkoti ostujuhendist](/teadmistebaas/paberkoti-valimine).
 
-Mitte tingimata; voldid ja konstruktsioon vähendavad kasutatavat ruumi.
+[Küsi Leatexilt personaalset pakkumist](/kontakt).

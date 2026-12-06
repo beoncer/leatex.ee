@@ -18,6 +18,7 @@ export type PackageCategoryId =
   | 'backpack'
   | 'printing'
   | 'environment'
+  | 'sustainability'
   | 'business'
 
 export type ProductCategoryHref =

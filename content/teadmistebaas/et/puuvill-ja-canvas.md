@@ -3,14 +3,14 @@ id: cotton-canvas
 translationKey: cotton-canvas
 locale: et-EE
 slug: puuvill-ja-canvas
-title: Puuvillane riie ja canvas-kangas – mis on nende erinevus?
-seoTitle: Puuvillane riie ja canvas-kangas – mis on nende erinevus? | Leatex
+title: 'Puuvill ja canvas-kangas: mis on erinevus?'
+seoTitle: 'Puuvill ja canvas: mis vahe on kangastel?'
 seoDescription: >-
-  Canvas on tihedam kootud kangas, mida kasutatakse sageli tugevamate kottide
-  jaoks. Erinevus sõltub tihedusest ja viimistlusest.
+  Puuvill on kiud, canvas aga kangatüüp. Õpi võrdlema koti koostist, kudet,
+  pindmassi ja trükipinda.
 excerpt: >-
-  Canvas on tihedam kootud kangas, mida kasutatakse sageli tugevamate kottide
-  jaoks. Erinevus sõltub tihedusest ja viimistlusest.
+  Puuvill on kiud, canvas aga kangatüüp. Õpi võrdlema koti koostist, kudet,
+  pindmassi ja trükipinda.
 category: cotton
 tags:
   - puuvill ja canvas
@@ -18,54 +18,49 @@ tags:
 primaryKeyword: puuvill ja canvas
 secondaryKeywords:
   - riidest kotid
-  - kangas
+  - koti valimine
 status: published
 priority: later
 featured: false
 coverImage: /knowledge-base/covers/puuvill-ja-canvas.webp
-coverImageAlt: Puuvillane riie ja canvas-kangas – mis on nende erinevus?
+coverImageAlt: 'Puuvill ja canvas-kangas: mis on erinevus?'
 relatedProductCategories:
   - cotton
 relatedArticles:
   - cotton-gsm
-  - cotton-guide
 author: Leatex
 publishedAt: '2026-03-03'
-updatedAt: '2026-03-03'
+updatedAt: '2026-12-06'
 faq:
-  - question: Kas canvas on alati raskem kui puuvill?
-    answer: >-
-      Sageli on canvas tihedam, kuid tegelik kaal sõltub grammkaalust ja
-      konstruktsioonist.
+  - question: Kas canvas on alati puuvillane?
+    answer: 'Ei, koostis võib erineda.'
+  - question: Kas canvas-kott on alati raskem?
+    answer: Ei. Võrdle konkreetsete kangaste pindmassi ja valmis koti konstruktsiooni.
 cta:
-  title: Leia oma ettevõttele sobiv kotilahendus
-  text: >-
-    Kirjelda soovitud kotti, kogust ja kujundust ning küsi personaalset
-    pakkumist.
+  title: Küsi pakkumist oma ettevõttele
+  text: 'Saada soovitud mudel, kogus ja kujundus ning täpsusta tellimuse tingimused.'
   label: Küsi pakkumist
 ---
-Canvas on tihedam kootud kangas, mida kasutatakse sageli tugevamate kottide jaoks. Erinevus sõltub tihedusest ja viimistlusest.
+Puuvill ja canvas ei ole teineteist välistavad materjalid. Puuvill tähistab kiudu, canvas tavaliselt tugevat kootud kangast, mis võib olla valmistatud puuvillast või muudest kiududest.
 
-## Mis on canvas
+## Koostis ja kangatüüp
 
-Canvas tähistab tihedamat kootud kangast. Seda kasutatakse tihti tugevama tunnetusega kottidel.
+Koti koostise kirjeldus ütleb, millistest kiududest kangas koosneb. Kangatüübi kirjeldus annab infot struktuuri kohta. Puuvillane canvas võib olla sajaprotsendiliselt puuvillane, kuid canvas võib sisaldada ka sünteetilisi kiude. Kui koostis on ostuotsuse jaoks oluline, küsi täpset kiudude osakaalu.
 
-## Võrdlus puuvillaga
+## Kuidas erinevust käega hinnata?
 
-Kergem puuvill võib olla odavam ja pehmem. Canvas võib anda jäigema struktuuri, kuid ei taga automaatselt suuremat kandevõimet.
+Võrdle näidiste painduvust, pinna reljeefi ja seda, kuidas kangas voldituna käitub. Toekam kangas võib säilitada koti kuju paremini, pehmem kangas mahub lihtsamini taskusse. Üksnes sõna canvas ei tõenda kindlat grammkaalu. Loe ka [pindmassi selgitust](/teadmistebaas/puuvillakoti-grammkaal).
 
-## Valik praktikas
+## Trüki mõju
 
-Küsi konkreetse mudeli grammkaalu, pehmust ja trükitavust. Võrdle näidiseid, mitte ainult nimesid.
+Reljeefsel kangal võivad väga peened jooned või väikesed tähed jääda vähem selged. Siledam pind võib sobida detailsele kujundusele paremini, kuid tulemus sõltub ka trükimeetodist. Palu võrrelda sama kujundust kahel materjalinäidisel, mitte ainult ekraanil.
 
-## Enne tellimist
+## Millal eelistada toekamat kangast?
 
-- Milline lahendus vastab kirjeldatud vajadusele?
-- Millised omadused tuleb konkreetse toote puhul üle kontrollida?
-- Kas pakkumine ja kavand on enne tellimist kinnitatud?
+Kui kott on osa müüdavast kollektsioonist, võib vorm ja käetunne olla oluline osa tajutud väärtusest. Suurel messil, kus kott peab mahtuma osaleja pagasisse, võib painduvam mudel olla praktilisem. [Riidest kottide valik](/riidest-kotid) võimaldab võrrelda erinevaid konstruktsioone.
 
-## Korduma kippuv küsimus
+## Mida küsida tarnijalt?
 
-### Kas canvas on alati raskem kui puuvill?
+Küsi koostist, pindmassi, koe kirjeldust, mõõte ja hooldusjuhist. Kui kott peab vastama konkreetsele vastupidavusnõudele, küsi selle kohta eraldi tõendit. Ära eelda, et turundusnimetus määrab pesutemperatuuri või keskkonnamõju.
 
-Sageli on canvas tihedam, kuid tegelik kaal sõltub grammkaalust ja konstruktsioonist.
+[Küsi Leatexilt personaalset pakkumist](/kontakt).

@@ -4,13 +4,13 @@ translationKey: cotton-gsm
 locale: et-EE
 slug: puuvillakoti-grammkaal
 title: 'Puuvillakoti grammkaal – mida tähendavad 140, 180 ja 220 g/m²?'
-seoTitle: 'Puuvillakoti grammkaal – mida tähendavad 140, 180 ja 220 g/m²? | Leatex'
+seoTitle: 'Puuvillakoti grammkaal: 140, 180 või 220 g/m²?'
 seoDescription: >-
-  Grammkaal väljendab ühe ruutmeetri kanga massi grammides. 140 g/m² kangas on
-  üldjuhul kergem ja hõlpsamini kokku volditav.
+  Võrdle puuvillakoti grammkaalu ja saa teada, kuidas valida kangas reklaamiks,
+  ostudeks või esinduslikuks kingituseks.
 excerpt: >-
-  Grammkaal väljendab ühe ruutmeetri kanga massi grammides. 140 g/m² kangas on
-  üldjuhul kergem ja hõlpsamini kokku volditav.
+  Võrdle puuvillakoti grammkaalu ja saa teada, kuidas valida kangas reklaamiks,
+  ostudeks või esinduslikuks kingituseks.
 category: cotton
 tags:
   - puuvillakoti grammkaal
@@ -27,44 +27,46 @@ coverImageAlt: 'Puuvillakoti grammkaal – mida tähendavad 140, 180 ja 220 g/m�
 relatedProductCategories:
   - cotton
 relatedArticles:
+  - cotton-canvas
   - cotton-guide
-  - cotton-promo
-  - ordering
 author: Leatex
 publishedAt: '2026-03-03'
-updatedAt: '2026-03-03'
+updatedAt: '2026-12-06'
 faq:
-  - question: Kas grammkaal näitab kandevõimet?
-    answer: 'Ei, selleks on vaja hinnata tervet kotti ja selle õmblusi.'
+  - question: Kas 220 g/m² on kandevõime näitaja?
+    answer: 'Ei, see on kanga mass pindalaühiku kohta.'
+  - question: Kas suurem grammkaal tagab parema trüki?
+    answer: 'Mitte tingimata. Olulised on ka pinna struktuur, värv ja trükitehnoloogia.'
 cta:
-  title: Leia oma ettevõttele sobiv kotilahendus
-  text: >-
-    Kirjelda soovitud kotti, kogust ja kujundust ning küsi personaalset
-    pakkumist.
+  title: Küsi pakkumist oma ettevõttele
+  text: 'Saada soovitud mudel, kogus ja kujundus ning täpsusta tellimuse tingimused.'
   label: Küsi pakkumist
 ---
-Grammkaal väljendab ühe ruutmeetri kanga massi grammides. 140 g/m² kangas on üldjuhul kergem ja hõlpsamini kokku volditav.
+Grammkaal ehk pindmass näitab, mitu grammi kaalub üks ruutmeeter kangast. See on kasulik võrdlusnäitaja, kuid ei kirjelda üksi valmis koti tugevust ega kvaliteeti.
 
-## Mida grammkaal näitab?
+## Mida arv tegelikult tähendab?
 
-Grammkaal väljendab ühe ruutmeetri kanga massi grammides. See ei ole valmis koti kaal ega otsene kandevõime näitaja. Sama grammkaaluga kangad võivad erineda koe ja viimistluse poolest.
+Kui kangatüki pindala on 0,1 m² ja pindmass 180 g/m², kaalub tükk teoreetiliselt 18 grammi. Valmis kotil lisanduvad teine külg, sangad, õmblusvarud ja võimalikud voldid. Seetõttu ei tähenda 180 g/m², et kott kaaluks 180 grammi või kannaks kindlat koormust.
 
 ## Kolme grammkaalu võrdlus
+| Pindmass | Tüüpiline eelis | Mida kontrollida |
+|---|---|---|
+| 140 g/m² | Kerge ja kompaktne | Läbipaistvus, sangad |
+| 180 g/m² | Tasakaal kaalu ja vormi vahel | Õmblused, trükipind |
+| 220 g/m² | Sageli toekam tunnetus | Kokkupakitavus, konstruktsioon |
 
-140 g/m² kangas on üldjuhul kergem ja hõlpsamini kokku volditav. 180 g/m² võib olla tasakaal igapäevase kasutuse ja kaalu vahel. 220 g/m² on sageli tugevama tunnetusega, kuid tegelik vastupidavus sõltub konstruktsioonist. Need on võrdlusnäited, mitte Leatexi kinnitatud tootevalik.
+Need on üldised valikusuunised, mitte koormustestide tulemused. Kõiki kolme pindmassi saab võrrelda [riidest kottide valikus](/riidest-kotid).
 
-## Kuidas valida?
+## Miks sama grammkaaluga kangad erinevad?
 
-Hinda eeldatavat koormust, koti mõõte, sangade kinnitust ja trükipinda. Kui kott peab kandma raskeid esemeid, küsi konkreetse mudeli katsetatud kandevõimet.
+Lõnga jämedus, koe tihedus ja viimistlus mõjutavad seda, kuidas kangas paindub ja milline on selle pind. Toekas kangas võib olla hõredama koega kui kergem, kuid tihedalt kootud materjal. Trüki jaoks on oluline ka pinna ühtlus. Vaata [puuvilla ja canvas-kanga võrdlust](/teadmistebaas/puuvill-ja-canvas), et eristada kiudu ja kangatüüpi.
 
-## Enne tellimist
+## Kuidas hinnata kandevõimet?
 
-- Milline grammkaal on mudelil?
-- Kas õmblused ja sangad sobivad koormusega?
-- Kas kandevõime on kinnitatud?
+Koti nõrgim koht võib olla sanga kinnitus, mitte kangas. Kontrolli õmbluste ühtlust ja seda, kuidas koormus jaotub. Kui kotis hakatakse kandma raamatuid või muid raskeid esemeid, küsi mudelipõhist koormusinfot ning katseta näidist ettenähtud sisuga. Ära kasuta juhuslikku grammkaalu põhjal tuletatud kilogrammide arvu.
 
-## Korduma kippuv küsimus
+## Milline grammkaal valida kampaaniale?
 
-### Kas grammkaal näitab kandevõimet?
+Kui jagad kotte suurel üritusel ja osalejad kannavad peamiselt pabermaterjale, võib kergem mudel olla otstarbekas. Igapäevaseks müügikotiks tasub võrrelda keskmise ja suurema pindmassiga variante. Arvesta ka transpordi ja ladustamisega: suurem kogus raskemaid kotte võtab üldjuhul rohkem ruumi ja kaalub rohkem. [Puuvillakoti ostujuhend](/teadmistebaas/puuvillakoti-valimine) aitab siduda grammkaalu teiste valikukriteeriumidega.
 
-Ei, selleks on vaja hinnata tervet kotti ja selle õmblusi.
+[Küsi Leatexilt personaalset pakkumist](/kontakt).

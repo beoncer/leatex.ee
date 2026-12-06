@@ -12,6 +12,7 @@ const PACKAGE_CATEGORY_TO_UI: Record<PackageCategoryId, KnowledgeCategoryId> = {
   backpack: 'sussikotid',
   printing: 'trykk',
   environment: 'keskkond',
+  sustainability: 'keskkond',
   business: 'ariklient',
 }
 

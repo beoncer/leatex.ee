@@ -4,15 +4,13 @@ translationKey: pricing
 locale: et-EE
 slug: logoga-kottide-hind
 title: Kui palju maksavad logoga kotid? Hinda mõjutavad tegurid
-seoTitle: Kui palju maksavad logoga kotid? Hinda mõjutavad tegurid | Leatex
+seoTitle: Kui palju maksavad logoga kotid? Hinnajuhend
 seoDescription: >-
-  Materjal, mõõt, sangad ja konstruktsioon mõjutavad baashinda. Hinda võivad
-  mõjutada trükivärvide arv, trükipinna suurus, ettevalmistus ja trükikohtade
-  arv.
+  Millest kujuneb logoga koti hind? Võrdle koti, trüki, ettevalmistuse, koguse,
+  tarne ja käibemaksu mõju.
 excerpt: >-
-  Materjal, mõõt, sangad ja konstruktsioon mõjutavad baashinda. Hinda võivad
-  mõjutada trükivärvide arv, trükipinna suurus, ettevalmistus ja trükikohtade
-  arv.
+  Millest kujuneb logoga koti hind? Võrdle koti, trüki, ettevalmistuse, koguse,
+  tarne ja käibemaksu mõju.
 category: printing
 tags:
   - logoga kottide hind
@@ -33,43 +31,44 @@ relatedProductCategories:
   - backpack
 relatedArticles:
   - printing-methods
-  - logo-preparation
   - ordering
 author: Leatex
 publishedAt: '2026-03-03'
-updatedAt: '2026-03-03'
+updatedAt: '2026-12-06'
 faq:
-  - question: Kas suurem kogus tähendab alati väiksemat ühikuhinda?
-    answer: 'Sageli võib, kuid hinnastamine sõltub tootest ja tootmisest.'
+  - question: Kas suurem kogus tähendab alati madalamat ühikuhinda?
+    answer: >-
+      Sageli võib ühikuhind väheneda, kuid see sõltub mudelist ja
+      tootmistingimustest.
+  - question: Kas kataloogi alghind sisaldab trükki?
+    answer: >-
+      Kontrolli konkreetse toote kalkulaatorit ja pakkumist; ära eelda, et kõik
+      lisatööd sisalduvad alghinnas.
 cta:
-  title: Leia oma ettevõttele sobiv kotilahendus
-  text: >-
-    Kirjelda soovitud kotti, kogust ja kujundust ning küsi personaalset
-    pakkumist.
+  title: Küsi pakkumist oma ettevõttele
+  text: 'Saada soovitud mudel, kogus ja kujundus ning täpsusta tellimuse tingimused.'
   label: Küsi pakkumist
 ---
-Materjal, mõõt, sangad ja konstruktsioon mõjutavad baashinda. Hinda võivad mõjutada trükivärvide arv, trükipinna suurus, ettevalmistus ja trükikohtade arv.
+Logoga koti hind koosneb tavaliselt koti enda maksumusest ja tellimuse juurde kuuluvatest töödest. Ühikuhinna võrdlemisel tuleb kontrollida, kas pakkumised sisaldavad samu teenuseid ja sama kogust.
 
-## Koti omahind
+## Koti baashind
 
-Materjal, mõõt, sangad ja konstruktsioon mõjutavad baashinda. Võrdle samaväärseid mudeleid, mitte ainult ühikuhinda.
+Materjal, mõõt, sangad, põhjavolt ja viimistlus mõjutavad koti hinda. Leatexi [riidest kottide](/riidest-kotid) ja [paberkottide](/paberkotid) kataloogis saab võrrelda mudeleid ning vaadata kuvatavaid alghindu. Lõplik hind sõltub valikust ja tellimuse tingimustest.
 
-## Trüki maksumus
+## Trükk ja ettevalmistus
 
-Hinda võivad mõjutada trükivärvide arv, trükipinna suurus, ettevalmistus ja trükikohtade arv. Küsi, kas seadistustasu sisaldub pakkumises.
+Hinda võivad mõjutada trükivärvide arv, trükikohtade arv, kujunduse mõõt ja tehnoloogia. Mõne meetodi puhul on ettevalmistus eraldi kulu, teise puhul sisaldub see ühikuhinnas. Küsi, millised tööd pakkumine sisaldab, ning vaata [trükimeetodite võrdlust](/teadmistebaas/siiditrykk-voi-digitrykk).
 
-## Kogukulu
+## Näitlik arvutus
 
-Arvesta koguse, tarne, maksude ja võimalike lisatöödega. Võrdle pakkumisi sama koguse ja tarnekoha alusel. Täpne hind selgub konkreetse päringu põhjal.
+Oletame, et 200 koti baashind on 1 euro tükk, trükk 0,40 eurot tükk ja ühekordne ettevalmistus 30 eurot. Kogusumma enne tarnet ja makse oleks 310 eurot ehk 1,55 eurot koti kohta. Need on üksnes arvutuslikud näidishinnad, mitte Leatexi hinnapakkumine. Sama ettevalmistuskulu jaguneb suurema tiraaži puhul rohkemate ühikute vahel.
 
-## Enne tellimist
+## Võrdle kogukulu
 
-- Milline lahendus vastab kirjeldatud vajadusele?
-- Millised omadused tuleb konkreetse toote puhul üle kontrollida?
-- Kas pakkumine ja kavand on enne tellimist kinnitatud?
+Küsi, kas hind sisaldab transporti, pakendamist ja käibemaksu. Kontrolli, kas hinnapakkumine kehtib soovitud tarneajaks ning kas koguse muutus mõjutab ühikuhinda. Kui tellid mitu kujundust, täpsusta, kas iga kujundus vajab eraldi seadistust.
 
-## Korduma kippuv küsimus
+## Kuidas saada täpne pakkumine?
 
-### Kas suurem kogus tähendab alati väiksemat ühikuhinda?
+Lisa päringusse koti mudel või soovitud omadused, kogus, trükifail, trükikohtade arv ja tarnekoht. Kui eelarve on piiratud, palu võrrelda kahte sobivat mudelit või trükilahendust. [Tellimise juhend](/teadmistebaas/logoga-kottide-tellimine) aitab kõik vajalikud andmed kokku koguda.
 
-Sageli võib, kuid hinnastamine sõltub tootest ja tootmisest.
+[Küsi Leatexilt personaalset pakkumist](/kontakt).
