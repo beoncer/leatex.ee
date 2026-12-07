@@ -90,7 +90,7 @@ const CottonBagsClient = ({
   // Pricing hook
   const { calculateMinimumPrice } = usePricing();
 
-  // Fetch products and content only if server did not provide them
+  // Fetch products/content only if server did not provide products
   useEffect(() => {
     if (initialProducts.length > 0) {
       setLoading(false);
@@ -98,73 +98,64 @@ const CottonBagsClient = ({
     }
     const fetchData = async () => {
       setLoading(true);
-      
-      // First, let's check what types exist in products table
-      const { data: allProducts, error: allProductsError } = await supabase
-        .from("products")
-        .select("type")
-        .not("type", "is", null);
-      
-      
-      // Let's also check what products exist and their types
-      const { data: allProductsWithDetails } = await supabase
-        .from("products")
-        .select("id, name, type, colors, color_images")
-        .limit(10);
-      
+      const fi = isFiMarket();
+      const ui = fi ? getFiUi() : null;
 
-      // Fetch products where type is cotton_bag (riidest-kotid)
       const { data, error } = await supabase
         .from("products")
         .select("*")
         .eq("type", "cotton_bag")
         .order("priority", { ascending: true });
-      
-      let productsData = null;
-      if (data && data.length > 0) {
-        productsData = data;
-      } else {
+
+      if (error) {
+        console.error('Error fetching cotton products:', error);
       }
 
-      // If no cotton_bag products found, set empty array
-      if (!productsData || productsData.length === 0) {
-        productsData = [];
-      }
+      const productsData = localizeProducts(data || []) as Product[];
+      setProducts(productsData);
+      setFilteredProducts(productsData);
 
-      if (productsData) {
-        setProducts(localizeProducts(productsData) as Product[]);
-        setFilteredProducts(productsData);
-      }
-
-      // Fetch page content from product_pages (like design-styles-reference)
       const { data: contentData } = await supabase
         .from("website_content")
         .select("key, value")
         .eq("page", "product_pages");
 
-      if (contentData) {
-        
-        // Get cotton_bag content specifically
-        const cottonBagTitle = contentData.find((row: any) => row.key === "cotton_bag_title")?.value;
-        const cottonBagDescription = contentData.find((row: any) => row.key === "cotton_bag_description")?.value;
-        const cottonBagHighlight = contentData.find((row: any) => row.key === "cotton_bag_highlight")?.value;
-        
+      const rows = localizeContentRows(
+        (contentData || []).map((row: { key: string; value?: string }) => ({
+          ...row,
+          page: 'product_pages',
+        }))
+      );
+      const get = (key: string, fallback: string) =>
+        rows.find((row) => row.key === key)?.value || fallback;
 
-        setHeader(cottonBagTitle || "Riidest Kotid");
-        setHeaderHighlight(cottonBagHighlight || "Riidest");
-        setDescription(cottonBagDescription || "Kvaliteetsed riidest kotid erinevate suuruste ja värvidega. Ideaalne brändinguks ja igapäevaseks kasutamiseks.");
-      } else {
-        // Fallback content
-        setHeader("Riidest Kotid");
-        setHeaderHighlight("Riidest");
-        setDescription("Kvaliteetsed riidest kotid erinevate suuruste ja värvidega. Ideaalne brändinguks ja igapäevaseks kasutamiseks.");
-      }
+      setHeader(
+        get(
+          'cotton_bag_title',
+          initialHeader || (fi ? ui!.catalog.cottonFallback : 'Riidest Kotid')
+        )
+      );
+      setHeaderHighlight(
+        get(
+          'cotton_bag_highlight',
+          initialHeaderHighlight || (fi ? ui!.catalog.cottonFallback : 'Riidest')
+        )
+      );
+      setDescription(
+        get(
+          'cotton_bag_description',
+          initialDescription ||
+            (fi
+              ? 'Laadukkaat kangaskassit eri kokoihin ja väreihin. Ihanteellinen brändäykseen ja arkeen.'
+              : 'Kvaliteetsed riidest kotid erinevate suuruste ja värvidega. Ideaalne brändinguks ja igapäevaseks kasutamiseks.')
+        )
+      );
 
       setLoading(false);
     };
 
     fetchData();
-  }, []);
+  }, [initialProducts.length, initialHeader, initialHeaderHighlight, initialDescription]);
 
   // Apply filters and search
   useEffect(() => {

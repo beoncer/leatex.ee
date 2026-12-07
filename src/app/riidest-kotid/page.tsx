@@ -5,6 +5,9 @@ import CottonBagsClient from './CottonBagsClient'
 import KnowledgeGuidesSection from '@/components/knowledge-base/KnowledgeGuidesSection'
 import { getFiUi, isFiMarket } from '@/lib/market'
 
+// Always fetch products at request time (avoids empty prerender when build-time DB fails)
+export const dynamic = 'force-dynamic'
+
 export async function generateMetadata(): Promise<Metadata> {
   return generatePageMetadata('cotton-bags')
 }

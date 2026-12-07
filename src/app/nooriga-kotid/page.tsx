@@ -5,6 +5,8 @@ import DrawstringBagsClient from './DrawstringBagsClient'
 import KnowledgeGuidesSection from '@/components/knowledge-base/KnowledgeGuidesSection'
 import { getFiUi, isFiMarket } from '@/lib/market'
 
+export const dynamic = 'force-dynamic'
+
 export async function generateMetadata(): Promise<Metadata> {
   return generatePageMetadata('drawstring-bags')
 }

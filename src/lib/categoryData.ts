@@ -1,7 +1,12 @@
-import { supabase } from '@/lib/supabase'
+import { createClient } from '@supabase/supabase-js'
 import { localizeContentRows, localizeProducts, isFiMarket, cmsValue } from '@/lib/market'
 
 export type CategoryKey = 'cotton_bag' | 'paper_bag' | 'drawstring_bag' | 'shoebag'
+
+const supabase = createClient(
+  process.env.NEXT_PUBLIC_SUPABASE_URL!,
+  process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+)
 
 const CONTENT_KEYS: Record<
   CategoryKey,
@@ -44,31 +49,40 @@ const CONTENT_KEYS: Record<
 
 export async function getCategoryPageData(type: CategoryKey) {
   const keys = CONTENT_KEYS[type]
+  const fi = isFiMarket()
 
-  const [{ data: products }, { data: contentData }] = await Promise.all([
-    supabase.from('products').select('*').eq('type', type).order('priority', { ascending: true }),
+  const [{ data: products, error: productsError }, { data: contentData }] = await Promise.all([
+    supabase
+      .from('products')
+      .select('*')
+      .eq('type', type)
+      .order('priority', { ascending: true }),
     supabase.from('website_content').select('key, value').eq('page', 'product_pages'),
   ])
+
+  if (productsError) {
+    console.error(`[categoryData] products fetch failed for ${type}:`, productsError.message)
+  }
 
   const rows = localizeContentRows(
     (contentData || []).map((row) => ({ ...row, page: 'product_pages' }))
   )
   const find = (key: string) => rows.find((row) => row.key === key)?.value
 
-  const fiFallbackTitle = isFiMarket()
+  const fallbackTitle = fi
     ? cmsValue('product_pages', keys.title, keys.fallbackTitle)
     : keys.fallbackTitle
-  const fiFallbackDesc = isFiMarket()
+  const fallbackDesc = fi
     ? cmsValue('product_pages', keys.description, keys.fallbackDescription)
     : keys.fallbackDescription
-  const fiFallbackHighlight = isFiMarket()
+  const fallbackHighlight = fi
     ? cmsValue('product_pages', keys.highlight, keys.fallbackHighlight)
     : keys.fallbackHighlight
 
   return {
     products: localizeProducts(products || []),
-    header: find(keys.title) || fiFallbackTitle,
-    headerHighlight: find(keys.highlight) || fiFallbackHighlight,
-    description: find(keys.description) || fiFallbackDesc,
+    header: find(keys.title) || fallbackTitle,
+    headerHighlight: find(keys.highlight) || fallbackHighlight,
+    description: find(keys.description) || fallbackDesc,
   }
 }
