@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
+import { cmsValue, isFiMarket } from '@/lib/market'
 
 interface TopBarContent {
   leftText: string
@@ -50,13 +51,21 @@ export default function TopBar() {
           .eq('key', 'topbar_phone')
           .single()
 
-        // Use the real content from your database
+        const leftFallback = 'Tasuta ettevalmistus trükiks'
+        const middleFallback = 'Tasuta tarne al.150 €+km tellimusest'
+        const hoursFallback = 'E-R: 9:00 - 17:00'
         setContent({
-          leftText: leftTextData?.value || 'Tasuta ettevalmistus trükiks',
-          middleText: middleTextData?.value || 'Tasuta tarne al.150 €+km tellimusest',
-          openingHours: openingHoursData?.value || 'E-R: 9:00 - 17:00',
+          leftText: isFiMarket()
+            ? cmsValue('global', 'topbar_left_text', leftTextData?.value || leftFallback)
+            : leftTextData?.value || leftFallback,
+          middleText: isFiMarket()
+            ? cmsValue('global', 'topbar_middle_text', middleTextData?.value || middleFallback)
+            : middleTextData?.value || middleFallback,
+          openingHours: isFiMarket()
+            ? cmsValue('global', 'topbar_opening_hours', openingHoursData?.value || hoursFallback)
+            : openingHoursData?.value || hoursFallback,
           email: emailData?.value || 'pavel@leatex.ee',
-          phone: phoneData?.value || '+37259197172'
+          phone: phoneData?.value || '+37259197172',
         })
       } catch (error) {
         console.error('Error in top bar content fetch:', error)

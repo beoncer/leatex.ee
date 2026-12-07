@@ -3,6 +3,7 @@ import { generatePageMetadata } from '@/lib/seo'
 import { getCategoryPageData } from '@/lib/categoryData'
 import ShoeBagsClient from './ShoeBagsClient'
 import KnowledgeGuidesSection from '@/components/knowledge-base/KnowledgeGuidesSection'
+import { getFiUi, isFiMarket } from '@/lib/market'
 
 export async function generateMetadata(): Promise<Metadata> {
   return generatePageMetadata('shoebags')
@@ -10,6 +11,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function ShoeBagsPage() {
   const data = await getCategoryPageData('shoebag')
+  const fi = isFiMarket()
+  const guides = fi ? getFiUi().knowledgeGuidesOnCategories : null
+
   return (
     <>
       <ShoeBagsClient
@@ -20,8 +24,11 @@ export default async function ShoeBagsPage() {
       />
       <KnowledgeGuidesSection
         productHref="/sussikotid"
-        title="Kasulikud nõuanded ja juhendid"
-        description="Juhendid sussikottide valikuks koolidele, spordiklubidele ja üritustele."
+        title={guides?.shoeTitle || 'Kasulikud nõuanded ja juhendid'}
+        description={
+          guides?.shoeDescription ||
+          'Juhendid sussikottide valikuks koolidele, spordiklubidele ja üritustele.'
+        }
       />
     </>
   )

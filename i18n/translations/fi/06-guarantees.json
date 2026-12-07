@@ -1,0 +1,89 @@
+{
+  "note": "Translate visible titles/texts.",
+  "items": [
+    {
+      "id": 14,
+      "title": "Paras hinta markkinoilla",
+      "description": "Tavoitteenamme on tarjota asiakkaillemme markkinoiden kilpailukykyisin hinta. Jos löydät muualta edullisemman tarjouksen, ota meihin yhteyttä – pyrimme tekemään sinulle vielä paremman tarjouksen.",
+      "icon": null,
+      "raw": {
+        "id": 14,
+        "title": "Paras hinta markkinoilla",
+        "description": "Tavoitteenamme on tarjota asiakkaillemme markkinoiden kilpailukykyisin hinta. Jos löydät muualta edullisemman tarjouksen, ota meihin yhteyttä – pyrimme tekemään sinulle vielä paremman tarjouksen.",
+        "order": 1,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Yksilöllinen palvelu",
+      "description": "Jokainen asiakas on meille tärkeä, ja tarjoamme henkilökohtaista neuvontaa kaikissa kysymyksissä. Tiimimme auttaa aina mielellään ja löytää tarpeisiisi parhaan ratkaisun.",
+      "icon": null,
+      "raw": {
+        "id": 15,
+        "title": "Yksilöllinen palvelu",
+        "description": "Jokainen asiakas on meille tärkeä, ja tarjoamme henkilökohtaista neuvontaa kaikissa kysymyksissä. Tiimimme auttaa aina mielellään ja löytää tarpeisiisi parhaan ratkaisun.",
+        "order": 2,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Korkein laatu",
+      "description": "Käytämme vain laadukkaita materiaaleja ja noudatamme tiukkoja tuotantostandardeja. Ekologiset puuvillakassimme ovat kestäviä, turvallisia ja ympäristöystävällisiä.",
+      "icon": null,
+      "raw": {
+        "id": 16,
+        "title": "Korkein laatu",
+        "description": "Käytämme vain laadukkaita materiaaleja ja noudatamme tiukkoja tuotantostandardeja. Ekologiset puuvillakassimme ovat kestäviä, turvallisia ja ympäristöystävällisiä.",
+        "order": 3,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 17,
+      "title": "Mahdollisuus mallikappaleisiin",
+      "description": "Ennen suuremman tilauksen tekemistä voit tilata mallikappaleita ja varmistua siitä, että tuotteidemme laatu ja ominaisuudet vastaavat tarpeitasi.",
+      "icon": null,
+      "raw": {
+        "id": 17,
+        "title": "Mahdollisuus mallikappaleisiin",
+        "description": "Ennen suuremman tilauksen tekemistä voit tilata mallikappaleita ja varmistua siitä, että tuotteidemme laatu ja ominaisuudet vastaavat tarpeitasi.",
+        "order": 4,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 18,
+      "title": "Taattu tyytyväisyys",
+      "description": "Asiakastyytyväisyys on ykkösprioriteettimme. Varmistamme, että jokainen tilaus vastaa odotuksiasi, ja tarvittaessa etsimme yhdessä parhaan ratkaisun.",
+      "icon": null,
+      "raw": {
+        "id": 18,
+        "title": "Taattu tyytyväisyys",
+        "description": "Asiakastyytyväisyys on ykkösprioriteettimme. Varmistamme, että jokainen tilaus vastaa odotuksiasi, ja tarvittaessa etsimme yhdessä parhaan ratkaisun.",
+        "order": 5,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Nopea toimitus",
+      "description": "Toimitamme tilaukset nopeasti ja luotettavasti sovittuun ajankohtaan mennessä. Logistiikkakumppanimme varmistavat, että tilauksesi on perillä ajallaan.",
+      "icon": null,
+      "raw": {
+        "id": 19,
+        "title": "Nopea toimitus",
+        "description": "Toimitamme tilaukset nopeasti ja luotettavasti sovittuun ajankohtaan mennessä. Logistiikkakumppanimme varmistavat, että tilauksesi on perillä ajallaan.",
+        "order": 6,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    }
+  ]
+}

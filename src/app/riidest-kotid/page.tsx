@@ -3,6 +3,7 @@ import { generatePageMetadata } from '@/lib/seo'
 import { getCategoryPageData } from '@/lib/categoryData'
 import CottonBagsClient from './CottonBagsClient'
 import KnowledgeGuidesSection from '@/components/knowledge-base/KnowledgeGuidesSection'
+import { getFiUi, isFiMarket } from '@/lib/market'
 
 export async function generateMetadata(): Promise<Metadata> {
   return generatePageMetadata('cotton-bags')
@@ -10,6 +11,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function CottonBagsPage() {
   const data = await getCategoryPageData('cotton_bag')
+  const fi = isFiMarket()
+  const guides = fi ? getFiUi().knowledgeGuidesOnCategories : null
+
   return (
     <>
       <CottonBagsClient
@@ -20,8 +24,11 @@ export default async function CottonBagsPage() {
       />
       <KnowledgeGuidesSection
         productHref="/riidest-kotid"
-        title="Kasulikud nõuanded ja juhendid"
-        description="Loe, kuidas valida grammkaalu, trükki ja sobivat puuvillakotti oma brändile."
+        title={guides?.cottonTitle || 'Kasulikud nõuanded ja juhendid'}
+        description={
+          guides?.cottonDescription ||
+          'Loe, kuidas valida grammkaalu, trükki ja sobivat puuvillakotti oma brändile.'
+        }
       />
     </>
   )

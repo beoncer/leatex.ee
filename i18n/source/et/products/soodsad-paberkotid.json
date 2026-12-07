@@ -1,0 +1,86 @@
+{
+  "id": "c5fec840-455f-4501-9802-4adde3186b64",
+  "slug": "soodsad-paberkotid",
+  "name": "Soodsad paberkotid",
+  "type": "paper_bag",
+  "model": "2011",
+  "description": "Kvaliteetsed, kuid taskukohased paberkotid, valmistatud 100g kraftpaberist. Saadaval kuues värvitoonis ning sobivad suurepäraselt trükiga personaliseerimiseks. Kompaktne mõõt (24×10×32 cm) teeb neist hea lahenduse väiksemate toodete, kingituste või reklaammaterjalide pakkimiseks.",
+  "long_description": null,
+  "seo_title": "Soodsate paberkotide müük - Leatex",
+  "seo_description": "Soodsad paberkotid 100g kraftpaberist, saadaval 6 värvitoonis. Suurus 24×10×32 cm, ideaalne trükiks ja kingituste pakkimiseks.",
+  "seo_keywords": "soodsad paberkotid, värvilised paberkotid, 100g kraftpaber, trükiga paberkotid, reklaamkotid, Leatex, 24x10x32 paberkott, kingikotid",
+  "material": "100 grammiline kraft paber",
+  "sizes": [
+    "24x10x32cm"
+  ],
+  "colors": [
+    "hele_roheline",
+    "kollane",
+    "royal_sinine",
+    "must",
+    "tume_roheline",
+    "punane"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-must-1758289819151.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-punane-1758289770780.webp",
+    "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-kollane-1758289759226.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-hele_roheline-1758289756703.webp",
+    "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-tume_roheline-1758289767352.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.31,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "hele_roheline",
+  "priority": 40,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T13:50:57.301+00:00",
+  "created_at": "2025-08-13T05:16:11.851821+00:00",
+  "raw": {
+    "id": "c5fec840-455f-4501-9802-4adde3186b64",
+    "type": "paper_bag",
+    "name": "Soodsad paberkotid",
+    "description": "Kvaliteetsed, kuid taskukohased paberkotid, valmistatud 100g kraftpaberist. Saadaval kuues värvitoonis ning sobivad suurepäraselt trükiga personaliseerimiseks. Kompaktne mõõt (24×10×32 cm) teeb neist hea lahenduse väiksemate toodete, kingituste või reklaammaterjalide pakkimiseks.",
+    "image_url": null,
+    "created_at": "2025-08-13T05:16:11.851821+00:00",
+    "updated_at": "2025-09-19T13:50:57.301+00:00",
+    "slug": "soodsad-paberkotid",
+    "colors": [
+      "hele_roheline",
+      "kollane",
+      "royal_sinine",
+      "must",
+      "tume_roheline",
+      "punane"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "24x10x32cm"
+    ],
+    "base_price": 0.31,
+    "material": "100 grammiline kraft paber",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-must-1758289819151.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-punane-1758289770780.webp",
+      "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-kollane-1758289759226.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-hele_roheline-1758289756703.webp",
+      "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/soodsad-paberkotid-tume_roheline-1758289767352.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "hele_roheline",
+    "seo_title": "Soodsate paberkotide müük - Leatex",
+    "seo_description": "Soodsad paberkotid 100g kraftpaberist, saadaval 6 värvitoonis. Suurus 24×10×32 cm, ideaalne trükiks ja kingituste pakkimiseks.",
+    "seo_keywords": "soodsad paberkotid, värvilised paberkotid, 100g kraftpaber, trükiga paberkotid, reklaamkotid, Leatex, 24x10x32 paberkott, kingikotid",
+    "model": "2011",
+    "priority": 40,
+    "size_multipliers": {}
+  }
+}

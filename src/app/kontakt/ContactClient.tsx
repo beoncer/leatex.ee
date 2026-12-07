@@ -6,6 +6,7 @@ import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import PageShell, { PageHero } from "@/components/ui/PageShell";
 import LocalBusinessSchema from "@/components/seo/LocalBusinessSchema";
 import FileUploadField from "@/components/ui/FileUploadField";
+import { getFiUi, hrefPath, isFiMarket, localizeContentRows } from '@/lib/market'
 
 
 const MailIcon = () => (
@@ -41,7 +42,7 @@ type ContactInitialData = {
 const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const [header, setHeader] = useState(initialData?.header || "Kontakt");
+  const [header, setHeader] = useState(initialData?.header || (isFiMarket() ? getFiUi().nav.contact : "Kontakt"));
   const [headerHighlight, setHeaderHighlight] = useState(initialData?.headerHighlight || "");
   const [description, setDescription] = useState(initialData?.description || "");
   const [email, setEmail] = useState(initialData?.email || "pavel@leatex.ee");
@@ -49,7 +50,7 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
   const [address, setAddress] = useState(
     initialData?.address || "Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald"
   );
-  const [formTitle, setFormTitle] = useState(initialData?.formTitle || "Saada sõnum");
+  const [formTitle, setFormTitle] = useState(initialData?.formTitle || (isFiMarket() ? getFiUi().contactForm.sendMessage : "Saada sõnum"));
   const [mapUrl, setMapUrl] = useState(initialData?.mapUrl || "");
 
   const [formData, setFormData] = useState({
@@ -64,47 +65,71 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
 
 
   useEffect(() => {
-    if (initialData) return;
+    const applyRows = (rows: Array<{ key: string; value?: string | null }>) => {
+      const localized = localizeContentRows(rows.map((r) => ({ ...r, page: 'contact' })))
+      const get = (key: string, fallback = '') =>
+        localized.find((row) => row.key === key)?.value || fallback
+      setHeader(get('contact_header', isFiMarket() ? getFiUi().nav.contact : 'Kontakt'))
+      setHeaderHighlight(get('contact_header_highlight'))
+      setDescription(
+        get(
+          'contact_description',
+          isFiMarket()
+            ? 'Tarvitsetko hintatarjouksen, lisätietoja tuotteista tai yksilöllisen ratkaisun? Tiimimme vastaa nopeasti ja auttaa mielellään.'
+            : ''
+        )
+      )
+      setEmail(get('contact_email', 'pavel@leatex.ee'))
+      setPhone(get('contact_phone', '+37259197172'))
+      setAddress(get('contact_address', 'Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald'))
+      setFormTitle(get('contact_form_title', isFiMarket() ? getFiUi().contactForm.sendMessage : 'Saada sõnum'))
+      setMapUrl(get('contact_map_url'))
+    }
+
+    if (initialData && isFiMarket()) {
+      // Re-apply FI overlay even when server sent Estonian CMS values
+      applyRows([
+        { key: 'contact_header', value: initialData.header },
+        { key: 'contact_header_highlight', value: initialData.headerHighlight },
+        { key: 'contact_description', value: initialData.description },
+        { key: 'contact_email', value: initialData.email },
+        { key: 'contact_phone', value: initialData.phone },
+        { key: 'contact_address', value: initialData.address },
+        { key: 'contact_form_title', value: initialData.formTitle },
+        { key: 'contact_map_url', value: initialData.mapUrl },
+      ])
+      return
+    }
+
+    if (initialData) return
 
     const fetchContent = async () => {
       const { data } = await supabase
-        .from("website_content")
-        .select("key, value")
-        .eq("page", "contact");
-      if (data) {
-        setHeader(data.find((row: any) => row.key === "contact_header")?.value || "Kontakt");
-        setHeaderHighlight(data.find((row: any) => row.key === "contact_header_highlight")?.value || "");
-        setDescription(data.find((row: any) => row.key === "contact_description")?.value || "");
-        setEmail(data.find((row: any) => row.key === "contact_email")?.value || "pavel@leatex.ee");
-        setPhone(data.find((row: any) => row.key === "contact_phone")?.value || "+37259197172");
-        setAddress(
-          data.find((row: any) => row.key === "contact_address")?.value ||
-            "Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald"
-        );
-        setFormTitle(data.find((row: any) => row.key === "contact_form_title")?.value || "Saada sõnum");
-        setMapUrl(data.find((row: any) => row.key === "contact_map_url")?.value || "");
-      }
-    };
-    fetchContent();
+        .from('website_content')
+        .select('key, value')
+        .eq('page', 'contact')
+      if (data) applyRows(data)
+    }
+    fetchContent()
   }, [initialData]);
 
   const validateForm = () => {
     const newErrors: {[key: string]: string} = {};
 
     if (!formData.name || formData.name.length < 2) {
-      newErrors.name = "Nimi peab olema vähemalt 2 tähemärki pikk.";
+      newErrors.name = isFiMarket() ? getFiUi().contactForm.nameError : "Nimi peab olema vähemalt 2 tähemärki pikk.";
     }
 
     if (!formData.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
-      newErrors.email = "Palun sisestage korrektne e-posti aadress.";
+      newErrors.email = isFiMarket() ? getFiUi().contactForm.emailError : "Palun sisestage korrektne e-posti aadress.";
     }
 
     if (!formData.phone || formData.phone.length < 5) {
-      newErrors.phone = "Palun sisestage korrektne telefoninumber.";
+      newErrors.phone = isFiMarket() ? getFiUi().contactForm.phoneError : "Palun sisestage korrektne telefoninumber.";
     }
 
     if (!formData.message || formData.message.length < 10) {
-      newErrors.message = "Sõnum peab olema vähemalt 10 tähemärki pikk.";
+      newErrors.message = isFiMarket() ? getFiUi().contactForm.messageError : "Sõnum peab olema vähemalt 10 tähemärki pikk.";
     }
 
     setErrors(newErrors);
@@ -155,7 +180,7 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
       const result = await response.json();
 
       if (result.success) {
-        setSuccessMessage("Sõnum saadetud! Täname teiega ühenduse võtmise eest. Vastame teile peagi.");
+        setSuccessMessage(isFiMarket() ? getFiUi().contactForm.success : "Sõnum saadetud! Täname teiega ühenduse võtmise eest. Vastame teile peagi.");
         setFormData({
           name: "",
           email: "",
@@ -176,7 +201,7 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
         general:
           error instanceof Error && error.message
             ? error.message
-            : 'Sõnumi saatmine ebaõnnestus. Palun proovige uuesti.',
+            : isFiMarket() ? getFiUi().contactForm.error : 'Sõnumi saatmine ebaõnnestus. Palun proovige uuesti.',
       });
     } finally {
       setIsSubmitting(false);
@@ -191,13 +216,13 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
         {header.split(headerHighlight)[1]}
       </>
     ) : (
-      header || "Kontakt"
+      header || (isFiMarket() ? getFiUi().nav.contact : "Kontakt")
     );
 
   const contactRows = [
-    { label: "E-post", value: email, icon: <MailIcon />, href: email ? `mailto:${email}` : undefined },
-    { label: "Telefon", value: phone, icon: <PhoneIcon />, href: phone ? `tel:${phone.replace(/\s/g, "")}` : undefined },
-    { label: "Aadress", value: address, icon: <MapPinIcon /> },
+    { label: isFiMarket() ? getFiUi().contactForm.labelEmail : "E-post", value: email, icon: <MailIcon />, href: email ? `mailto:${email}` : undefined },
+    { label: isFiMarket() ? getFiUi().contactForm.labelPhone : "Telefon", value: phone, icon: <PhoneIcon />, href: phone ? `tel:${phone.replace(/\s/g, "")}` : undefined },
+    { label: isFiMarket() ? getFiUi().contactForm.labelAddress : "Aadress", value: address, icon: <MapPinIcon /> },
   ];
 
   return (
@@ -215,20 +240,26 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
 
       <WorkingBreadcrumb
         items={[
-          { name: "Avaleht", url: "https://www.leatex.ee" },
-          { name: "Kontakt", url: "https://www.leatex.ee/kontakt" },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : "Avaleht", url: "https://www.leatex.ee" },
+          { name: isFiMarket() ? getFiUi().nav.contact : "Kontakt", url: "https://www.leatex.ee/kontakt" },
         ]}
       />
 
-      <PageHero eyebrow="Kontakt" title={titleNode} description={description} />
+      <PageHero eyebrow={isFiMarket() ? getFiUi().contactForm.eyebrow : "Kontakt"} title={titleNode} description={description} />
 
       <div className="overflow-hidden rounded-3xl border border-line bg-canvas/80">
         <div className="grid grid-cols-1 lg:grid-cols-5">
           <aside className="border-b border-line bg-white/70 p-6 md:p-8 lg:col-span-2 lg:border-b-0 lg:border-r">
-            <p className="section-eyebrow">Andmed</p>
-            <h2 className="mt-2 text-xl font-semibold tracking-tight text-ink">Võta ühendust</h2>
+            <p className="section-eyebrow">
+              {isFiMarket() ? getFiUi().contactForm.detailsEyebrow : "Andmed"}
+            </p>
+            <h2 className="mt-2 text-xl font-semibold tracking-tight text-ink">
+              {isFiMarket() ? getFiUi().contactForm.detailsTitle : "Võta ühendust"}
+            </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-              Vastame tööpäeviti tavaliselt ühe tööpäeva jooksul.
+              {isFiMarket()
+                ? getFiUi().contactForm.detailsBody
+                : "Vastame tööpäeviti tavaliselt ühe tööpäeva jooksul."}
             </p>
 
             <ul className="mt-8 space-y-4">
@@ -257,7 +288,7 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
 
           <div className="p-6 md:p-8 lg:col-span-3">
             <h2 className="text-xl font-semibold tracking-tight text-ink md:text-2xl">
-              {formTitle || "Saada sõnum"}
+              {formTitle || (isFiMarket() ? getFiUi().contactForm.sendMessage : "Saada sõnum")}
             </h2>
 
             {successMessage && (
@@ -275,28 +306,30 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
             <form onSubmit={handleSubmit} className="mt-6 space-y-5">
               <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
                 <div>
-                  <label htmlFor="name" className="field-label">Nimi *</label>
+                  <label htmlFor="name" className="field-label">{isFiMarket() ? getFiUi().contactForm.name : "Nimi *"}</label>
                   <input
                     type="text"
                     id="name"
                     name="name"
                     value={formData.name}
                     onChange={handleInputChange}
-                    placeholder="Teie nimi"
+                    placeholder={isFiMarket() ? getFiUi().contactForm.namePlaceholder : "Teie nimi"}
                     className={`field-input ${errors.name ? "border-red-400" : ""}`}
                   />
                   {errors.name && <p className="mt-1.5 text-sm text-red-600">{errors.name}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="field-label">E-post *</label>
+                  <label htmlFor="email" className="field-label">
+                    {isFiMarket() ? getFiUi().contactForm.email : "E-post *"}
+                  </label>
                   <input
                     type="email"
                     id="email"
                     name="email"
                     value={formData.email}
                     onChange={handleInputChange}
-                    placeholder="teie@email.ee"
+                    placeholder={isFiMarket() ? getFiUi().contactForm.emailPlaceholder : "teie@email.ee"}
                     className={`field-input ${errors.email ? "border-red-400" : ""}`}
                   />
                   {errors.email && <p className="mt-1.5 text-sm text-red-600">{errors.email}</p>}
@@ -304,27 +337,29 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
               </div>
 
               <div>
-                <label htmlFor="phone" className="field-label">Telefon *</label>
+                <label htmlFor="phone" className="field-label">
+                  {isFiMarket() ? getFiUi().contactForm.phone : "Telefon *"}
+                </label>
                 <input
                   type="tel"
                   id="phone"
                   name="phone"
                   value={formData.phone}
                   onChange={handleInputChange}
-                  placeholder="+372 ..."
+                  placeholder={isFiMarket() ? getFiUi().contactForm.phonePlaceholder : "+372 ..."}
                   className={`field-input ${errors.phone ? "border-red-400" : ""}`}
                 />
                 {errors.phone && <p className="mt-1.5 text-sm text-red-600">{errors.phone}</p>}
               </div>
 
               <div>
-                <label htmlFor="message" className="field-label">Sõnum *</label>
+                <label htmlFor="message" className="field-label">{isFiMarket() ? getFiUi().contactForm.message : "Sõnum *"}</label>
                 <textarea
                   id="message"
                   name="message"
                   value={formData.message}
                   onChange={handleInputChange}
-                  placeholder="Kuidas saame teid aidata?"
+                  placeholder={isFiMarket() ? getFiUi().contactForm.messagePlaceholder : "Kuidas saame teid aidata?"}
                   rows={6}
                   className={`field-input min-h-[9rem] resize-y ${errors.message ? "border-red-400" : ""}`}
                 />
@@ -342,7 +377,7 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
                 disabled={isSubmitting}
                 className="btn-primary w-full disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto"
               >
-                {isSubmitting ? "Saadan..." : "Saada sõnum"}
+                {isSubmitting ? (isFiMarket() ? getFiUi().contactForm.sending : "Saadan...") : (isFiMarket() ? getFiUi().contactForm.sendMessage : "Saada sõnum")}
               </button>
             </form>
           </div>

@@ -1,0 +1,88 @@
+{
+  "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+  "slug": "promokotid-paberist",
+  "name": "Promokotid paberist",
+  "type": "paper_bag",
+  "model": "2008",
+  "description": "Praktilised ja pilkupüüdvad promokotid, valmistatud 100g kraftpaberist. Saadaval kuues värvitoonis ning ideaalne lahendus üritusteks, reklaamkampaaniateks või kingituste pakkimiseks. Mahukas mõõt (30×17×34 cm) ja trükivõimalus tagavad, et sinu bränd paistab silma.",
+  "long_description": null,
+  "seo_title": "Promokotid paberist - Leatex",
+  "seo_description": "100g kraftpaberist promokotid suuruses 30×17×34 cm. Saadaval 6 värvi. Sobivad üritustele, reklaamiks ja logotrükiks. Parim valik!",
+  "seo_keywords": "promokotid, paberist reklaamkotid, värvilised paberkotid, 100g kraftpaber, trükiga paberkott, ürituste kotid, Leatex, kingikotid",
+  "material": "100 grammiline kraft paber",
+  "sizes": [
+    "30x17x34cm"
+  ],
+  "colors": [
+    "tume_roheline",
+    "tume_sinine",
+    "kollane",
+    "must",
+    "punane",
+    "hele_roheline"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-must-1758290268517.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-punane-1758290271523.webp",
+    "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-kollane-1758290266326.webp",
+    "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-tume_sinine-1758290264173.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-hele_roheline-1758290276153.webp",
+    "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-tume_roheline-1758290258129.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.49,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "kollane",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T13:58:05.994+00:00",
+  "created_at": "2025-08-11T14:51:34.377272+00:00",
+  "raw": {
+    "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+    "type": "paper_bag",
+    "name": "Promokotid paberist",
+    "description": "Praktilised ja pilkupüüdvad promokotid, valmistatud 100g kraftpaberist. Saadaval kuues värvitoonis ning ideaalne lahendus üritusteks, reklaamkampaaniateks või kingituste pakkimiseks. Mahukas mõõt (30×17×34 cm) ja trükivõimalus tagavad, et sinu bränd paistab silma.",
+    "image_url": null,
+    "created_at": "2025-08-11T14:51:34.377272+00:00",
+    "updated_at": "2025-09-19T13:58:05.994+00:00",
+    "slug": "promokotid-paberist",
+    "colors": [
+      "tume_roheline",
+      "tume_sinine",
+      "kollane",
+      "must",
+      "punane",
+      "hele_roheline"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "30x17x34cm"
+    ],
+    "base_price": 0.49,
+    "material": "100 grammiline kraft paber",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-must-1758290268517.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-punane-1758290271523.webp",
+      "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-kollane-1758290266326.webp",
+      "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-tume_sinine-1758290264173.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-hele_roheline-1758290276153.webp",
+      "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/promokotid-paberist-tume_roheline-1758290258129.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "kollane",
+    "seo_title": "Promokotid paberist - Leatex",
+    "seo_description": "100g kraftpaberist promokotid suuruses 30×17×34 cm. Saadaval 6 värvi. Sobivad üritustele, reklaamiks ja logotrükiks. Parim valik!",
+    "seo_keywords": "promokotid, paberist reklaamkotid, värvilised paberkotid, 100g kraftpaber, trükiga paberkott, ürituste kotid, Leatex, kingikotid",
+    "model": "2008",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

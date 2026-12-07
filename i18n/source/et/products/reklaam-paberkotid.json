@@ -1,0 +1,80 @@
+{
+  "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+  "slug": "reklaam-paberkotid",
+  "name": "Pastel paberkotid",
+  "type": "paper_bag",
+  "model": "2003",
+  "description": "Stiilsed ja pehmetes pastelsetes toonides paberkotid sobivad ideaalselt kinkekotiks, üritusteks või bränditud pakkimiseks. Valmistatud tugevast kraftpaberist, keeratud sangadega ja saadaval kolmes elegantses värvitoonis. Sobivad hästi logotrükiks.",
+  "long_description": null,
+  "seo_title": "Pastelsed paberkotid trükiga - Leatex",
+  "seo_description": "Pastelsetes toonides paberkotid keeratud sangadega. Saadaval 3 värvitoonis, sobivad trükiks. Ideaalne lahendus kingitustele ja reklaamiks.",
+  "seo_keywords": "pastelsed paberkotid, värvilised kinkekotid, keeratud sangadega kotid, reklaamkotid trükiga, paberkotid 3 värvi, logoga paberkotid, Leatex, kingikott",
+  "material": "90 grammiline kraft paber",
+  "sizes": [
+    "18x8x22cm",
+    "24x10x32cm"
+  ],
+  "colors": [
+    "roosa",
+    "taevasinine",
+    "hele_roheline"
+  ],
+  "color_images": {
+    "roosa": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/pastel-paberkotid-roosa-1758297700246.webp",
+    "taevasinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/pastel-paberkotid-taevasinine-1758297704859.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/pastel-paberkotid-hele_roheline-1758297707181.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.33,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "hele_roheline",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T16:01:52.266+00:00",
+  "created_at": "2025-08-05T16:22:19.506064+00:00",
+  "raw": {
+    "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+    "type": "paper_bag",
+    "name": "Pastel paberkotid",
+    "description": "Stiilsed ja pehmetes pastelsetes toonides paberkotid sobivad ideaalselt kinkekotiks, üritusteks või bränditud pakkimiseks. Valmistatud tugevast kraftpaberist, keeratud sangadega ja saadaval kolmes elegantses värvitoonis. Sobivad hästi logotrükiks.",
+    "image_url": null,
+    "created_at": "2025-08-05T16:22:19.506064+00:00",
+    "updated_at": "2025-09-19T16:01:52.266+00:00",
+    "slug": "reklaam-paberkotid",
+    "colors": [
+      "roosa",
+      "taevasinine",
+      "hele_roheline"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "18x8x22cm",
+      "24x10x32cm"
+    ],
+    "base_price": 0.33,
+    "material": "90 grammiline kraft paber",
+    "color_images": {
+      "roosa": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/pastel-paberkotid-roosa-1758297700246.webp",
+      "taevasinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/pastel-paberkotid-taevasinine-1758297704859.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/pastel-paberkotid-hele_roheline-1758297707181.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "hele_roheline",
+    "seo_title": "Pastelsed paberkotid trükiga - Leatex",
+    "seo_description": "Pastelsetes toonides paberkotid keeratud sangadega. Saadaval 3 värvitoonis, sobivad trükiks. Ideaalne lahendus kingitustele ja reklaamiks.",
+    "seo_keywords": "pastelsed paberkotid, värvilised kinkekotid, keeratud sangadega kotid, reklaamkotid trükiga, paberkotid 3 värvi, logoga paberkotid, Leatex, kingikott",
+    "model": "2003",
+    "priority": 50,
+    "size_multipliers": {
+      "24x10x32cm": 1.5
+    }
+  }
+}

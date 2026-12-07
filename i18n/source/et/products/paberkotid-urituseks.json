@@ -1,0 +1,86 @@
+{
+  "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+  "slug": "paberkotid-urituseks",
+  "name": "Paberkotid üritusele",
+  "type": "paper_bag",
+  "model": "2012",
+  "description": "Praktilised keskmise suurusega kraftpaberkotid, saadaval kuues värvitoonis. Valmistatud vastupidavast paberist ja keeratud sangadega, mis tagavad mugava kandmise. Suurus 24×10×32 cm sobib ideaalselt toodete, kingituste või reklaammaterjalide pakkimiseks. Trükivalmis pind võimaldab lisada ettevõtte logo või disaini.",
+  "long_description": null,
+  "seo_title": "Paberkotid ürituseks - Leatex",
+  "seo_description": "Keskmise suurusega kraftpaberkotid keeratud sangadega, saadaval 6 värvi. Suurus 24×10×32 cm, trükiks sobiv pind, ideaalne pakend kingitustele või toodetele.",
+  "seo_keywords": "keskmised kraftpaberkotid, värvilised paberkotid, keeratud sangadega kotid, reklaamkotid trükiga, 24x10x32 paberkott, Leatex, keskkonnasõbralik paberkott",
+  "material": "100 grammiline kraft paber",
+  "sizes": [
+    "24x10x32cm"
+  ],
+  "colors": [
+    "punane",
+    "tume_roheline",
+    "must",
+    "hele_roheline",
+    "royal_sinine",
+    "kollane"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-must-1758302768327.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-punane-1758302763873.webp",
+    "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-kollane-1758302777931.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-hele_roheline-1758302770750.webp",
+    "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-tume_roheline-1758302766295.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.31,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "tume_roheline",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T17:28:20.12+00:00",
+  "created_at": "2025-08-13T05:21:36.052174+00:00",
+  "raw": {
+    "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+    "type": "paper_bag",
+    "name": "Paberkotid üritusele",
+    "description": "Praktilised keskmise suurusega kraftpaberkotid, saadaval kuues värvitoonis. Valmistatud vastupidavast paberist ja keeratud sangadega, mis tagavad mugava kandmise. Suurus 24×10×32 cm sobib ideaalselt toodete, kingituste või reklaammaterjalide pakkimiseks. Trükivalmis pind võimaldab lisada ettevõtte logo või disaini.",
+    "image_url": null,
+    "created_at": "2025-08-13T05:21:36.052174+00:00",
+    "updated_at": "2025-09-19T17:28:20.12+00:00",
+    "slug": "paberkotid-urituseks",
+    "colors": [
+      "punane",
+      "tume_roheline",
+      "must",
+      "hele_roheline",
+      "royal_sinine",
+      "kollane"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "24x10x32cm"
+    ],
+    "base_price": 0.31,
+    "material": "100 grammiline kraft paber",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-must-1758302768327.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-punane-1758302763873.webp",
+      "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-kollane-1758302777931.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-hele_roheline-1758302770750.webp",
+      "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/paberkotid-ritusele-tume_roheline-1758302766295.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "tume_roheline",
+    "seo_title": "Paberkotid ürituseks - Leatex",
+    "seo_description": "Keskmise suurusega kraftpaberkotid keeratud sangadega, saadaval 6 värvi. Suurus 24×10×32 cm, trükiks sobiv pind, ideaalne pakend kingitustele või toodetele.",
+    "seo_keywords": "keskmised kraftpaberkotid, värvilised paberkotid, keeratud sangadega kotid, reklaamkotid trükiga, 24x10x32 paberkott, Leatex, keskkonnasõbralik paberkott",
+    "model": "2012",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

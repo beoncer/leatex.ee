@@ -1,16 +1,56 @@
 import React from "react";
 import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
-
+import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
 import { legalPageMetadata } from "@/lib/seo";
+import { cmsValue, getFiUi, hrefPath, isFiMarket } from "@/lib/market";
 
-export const metadata: Metadata = legalPageMetadata(
-  "ostutingimused",
-  "Ostutingimused – tellimine ja müük",
-  "Leatex OÜ ostu- ja müügitingimused: tellimine, hinnapakkumine, tarne, maksmine, vastutus ning kliendi õigused enne tellimuse kinnitamist."
-);
+export async function generateMetadata(): Promise<Metadata> {
+  if (isFiMarket()) {
+    return legalPageMetadata(
+      "ostutingimused",
+      "Tilaus- ja myyntiehdot",
+      "Leatex OÜ:n tilaus- ja myyntiehdot: tilaaminen, hinnat, toimitus, maksaminen ja asiakkaan oikeudet."
+    );
+  }
+  return legalPageMetadata(
+    "ostutingimused",
+    "Ostutingimused – tellimine ja müük",
+    "Leatex OÜ ostu- ja müügitingimused: tellimine, hinnapakkumine, tarne, maksmine, vastutus ning kliendi õigused enne tellimuse kinnitamist."
+  );
+}
 
 const Ostutingimused: React.FC = () => {
+  const fi = isFiMarket();
+  const ui = fi ? getFiUi() : null;
+  const fiTitle = cmsValue("ostutingimused", "ostutingimused_page_title", "Tilaus- ja myyntiehdot");
+  const fiContent = cmsValue("ostutingimused", "ostutingimused_page_content", "");
+
+  if (fi && fiContent) {
+    const contentWithoutH1 = fiContent.replace(/^#\s+.+\n+/, "");
+    return (
+      <div className="min-h-screen bg-white">
+        <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
+          <WorkingBreadcrumb
+            items={[
+              { name: ui!.common.breadcrumbHome, url: "/" },
+              { name: ui!.footer.terms, url: hrefPath("/ostutingimused") },
+            ]}
+          />
+          <header className="mb-8 max-w-3xl md:mb-10">
+            <p className="section-eyebrow">Juridiset</p>
+            <h1 className="mt-2 text-3xl font-semibold tracking-tight text-ink sm:text-4xl md:text-[2.5rem] md:leading-[1.1]">
+              {fiTitle}
+            </h1>
+          </header>
+          <div className="prose-leatex max-w-3xl">
+            <MarkdownContent content={contentWithoutH1} />
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-white">
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">

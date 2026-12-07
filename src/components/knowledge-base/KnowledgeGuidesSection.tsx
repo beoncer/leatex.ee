@@ -2,21 +2,36 @@ import Link from 'next/link'
 import ArticleCard from './ArticleCard'
 import { knowledgeBaseHref, type ProductCategoryHref } from '@/lib/knowledge-base'
 import { getArticlesForProductCategory, getFeaturedArticles } from '@/lib/knowledge-base/server'
+import { getFiKbUi, getFiUi, getMarket, isFiMarket } from '@/lib/market'
+import type { KnowledgeLocale } from '@/lib/knowledge-base'
 
 export default function KnowledgeGuidesSection({
   productHref,
-  eyebrow = 'Nõuanded ja juhendid',
-  title = 'Kasulikku lugemist',
-  description = 'Praktilised nõuanded, mis aitavad valida sinu ettevõttele sobivad kotid ja trükilahendused.',
+  eyebrow,
+  title,
+  description,
 }: {
   productHref?: ProductCategoryHref
   eyebrow?: string
   title?: string
   description?: string
 }) {
+  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
+  const fi = isFiMarket()
+  const kbUi = fi ? getFiKbUi().overview : null
+  const homeUi = fi ? getFiUi().home : null
+
+  const resolvedEyebrow = eyebrow || kbUi?.homepageSection?.eyebrow || homeUi?.knowledgeEyebrow || 'Nõuanded ja juhendid'
+  const resolvedTitle = title || kbUi?.homepageSection?.title || homeUi?.knowledgeTitle || 'Kasulikku lugemist'
+  const resolvedDescription =
+    description ||
+    kbUi?.homepageSection?.description ||
+    homeUi?.knowledgeDescription ||
+    'Praktilised nõuanded, mis aitavad valida sinu ettevõttele sobivad kotid ja trükilahendused.'
+
   const articles = productHref
-    ? getArticlesForProductCategory(productHref, 'et', 3)
-    : getFeaturedArticles('et', 3)
+    ? getArticlesForProductCategory(productHref, locale, 3)
+    : getFeaturedArticles(locale, 3)
 
   if (!articles.length) return null
 
@@ -24,9 +39,9 @@ export default function KnowledgeGuidesSection({
     <section className="section-padding border-b border-line bg-white">
       <div className="container-custom">
         <div className="max-w-2xl">
-          <p className="section-eyebrow">{eyebrow}</p>
-          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">{title}</h2>
-          <p className="mt-3 text-sm leading-relaxed text-ink-soft sm:text-base">{description}</p>
+          <p className="section-eyebrow">{resolvedEyebrow}</p>
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">{resolvedTitle}</h2>
+          <p className="mt-3 text-sm leading-relaxed text-ink-soft sm:text-base">{resolvedDescription}</p>
         </div>
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 md:gap-5">
           {articles.map((article) => (
@@ -34,8 +49,8 @@ export default function KnowledgeGuidesSection({
           ))}
         </div>
         <div className="mt-8">
-          <Link href={knowledgeBaseHref('et')} className="text-sm font-semibold text-accent hover:text-accent-hover">
-            Vaata teadmistebaasi →
+          <Link href={knowledgeBaseHref(locale)} className="text-sm font-semibold text-accent hover:text-accent-hover">
+            {kbUi?.homepageSection?.cta || homeUi?.knowledgeCta || 'Vaata teadmistebaasi →'}
           </Link>
         </div>
       </div>

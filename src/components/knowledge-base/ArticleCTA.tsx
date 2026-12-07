@@ -3,8 +3,9 @@
 import Link from 'next/link'
 import type { KnowledgeCta, ProductCategoryHref } from '@/lib/knowledge-base'
 import { trackEvent } from '@/lib/analytics'
+import { getFiUi, hrefPath, isFiMarket } from '@/lib/market'
 
-const DEFAULT_COPY: Record<string, { title: string; body: string }> = {
+const ET_COPY: Record<string, { title: string; body: string }> = {
   '/riidest-kotid': {
     title: 'Otsid oma ettevõttele logoga puuvillakotte?',
     body: 'Tutvu meie riidest kottide valikuga ja küsi personaalset pakkumist.',
@@ -38,29 +39,48 @@ export default function ArticleCTA({
   placement = 'inline',
   cta,
 }: {
-  productHref?: ProductCategoryHref
+  productHref?: ProductCategoryHref | string
   compact?: boolean
   articleId?: string
   placement?: 'inline' | 'sidebar' | 'overview'
   cta?: KnowledgeCta
 }) {
-  const fallback = DEFAULT_COPY[productHref] || DEFAULT_COPY['/kontakt']
+  const fi = isFiMarket()
+  const fiCopy = fi ? (getFiUi().articleCta as Record<string, { title: string; body: string }>) : null
+  // productHref may already be a FI path; map common FI paths back for copy lookup
+  const etKey =
+    productHref === '/kangaskassit'
+      ? '/riidest-kotid'
+      : productHref === '/paperikassit'
+        ? '/paberkotid'
+        : productHref === '/nyoripussit'
+          ? '/nooriga-kotid'
+          : productHref === '/jumppapussit'
+            ? '/sussikotid'
+            : productHref === '/tuotteet'
+              ? '/tooted'
+              : productHref === '/yhteystiedot'
+                ? '/kontakt'
+                : productHref
+
+  const fallback = (fiCopy && (fiCopy[etKey] || fiCopy['/kontakt'])) || ET_COPY[etKey] || ET_COPY['/kontakt']
   const title = cta?.title || fallback.title
   const body = cta?.text || fallback.body
-  const label = cta?.label || 'Küsi pakkumist'
+  const label = cta?.label || (fi ? getFiUi().common.requestQuote : 'Küsi pakkumist')
 
   const quoteParams = new URLSearchParams({
-    from: 'teadmistebaas',
+    from: fi ? 'tietopankki' : 'teadmistebaas',
     ...(articleId ? { article: articleId } : {}),
-    ...(productHref ? { product: productHref } : {}),
+    ...(productHref ? { product: String(productHref) } : {}),
   })
-  const quoteHref = `/kontakt?${quoteParams.toString()}`
+  const quoteHref = `${hrefPath('/kontakt')}?${quoteParams.toString()}`
+  const catalogHref = hrefPath(etKey === '/kontakt' ? '/tooted' : etKey)
 
   return (
     <aside
       className={`rounded-2xl border border-line bg-canvas ${compact ? 'p-4' : 'p-6 md:p-8'}`}
     >
-      <p className="section-eyebrow">Pakkumine</p>
+      <p className="section-eyebrow">{fi ? getFiUi().common.offer : 'Pakkumine'}</p>
       <h2 className={`mt-2 font-semibold tracking-tight text-ink ${compact ? 'text-lg' : 'text-xl sm:text-2xl'}`}>
         {title}
       </h2>
@@ -80,19 +100,9 @@ export default function ArticleCTA({
         >
           {label}
         </Link>
-        {productHref !== '/kontakt' ? (
-          <Link
-            href={productHref}
-            className="btn-secondary"
-            onClick={() =>
-              trackEvent('article_product_click', {
-                article_id: articleId,
-                cta_placement: placement,
-                product_href: productHref,
-              })
-            }
-          >
-            Vaata tooteid
+        {etKey !== '/kontakt' ? (
+          <Link href={catalogHref} className="btn-secondary">
+            {fi ? getFiUi().common.viewProducts : 'Vaata tooteid'}
           </Link>
         ) : null}
       </div>

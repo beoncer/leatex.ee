@@ -1,0 +1,80 @@
+{
+  "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+  "slug": "riidest-kotid-220g",
+  "name": "Tugevad riidest kotid 220g",
+  "type": "cotton_bag",
+  "model": "1010G",
+  "description": "Vastupidavast 220g puuvillast valmistatud ostukott sobib suurepäraselt igapäevaseks kasutamiseks, reklaamiks või kingituseks. Pikad 70 cm sangad tagavad kandmismugavuse. Saadaval neljas värvitoonis: naturaalne, must, tumesinine ja kuninglik sinine. Ideaalne trükiks.",
+  "long_description": null,
+  "seo_title": "Tugevad riidest kotid - Leatex",
+  "seo_description": "Tugevad 220g puuvillased ostukotid neljas toonis – naturaalne, must, navy blue ja royal blue. Kvaliteetne, korduvkasutatav ja trükisõbralik kandekott.",
+  "seo_keywords": "tugevad puuvillased kotid, 220g kandekott, puuvillane ostukott 220g, must riidest kott, sinine ostukott, naturaalne puuvillakott, reklaamkott trükiga, Leatex",
+  "material": "220 grammiline puuvill",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "naturalne",
+    "must",
+    "tume_sinine",
+    "royal_sinine"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-must-1753539834299.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-naturalne-1753539822065.webp",
+    "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-tume_sinine-1753539840978.webp",
+    "royal_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-royal_sinine-1753539847321.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.88,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "tume_sinine",
+  "priority": 11,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:28:20.577+00:00",
+  "created_at": "2025-07-26T14:25:06.361986+00:00",
+  "raw": {
+    "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+    "type": "cotton_bag",
+    "name": "Tugevad riidest kotid 220g",
+    "description": "Vastupidavast 220g puuvillast valmistatud ostukott sobib suurepäraselt igapäevaseks kasutamiseks, reklaamiks või kingituseks. Pikad 70 cm sangad tagavad kandmismugavuse. Saadaval neljas värvitoonis: naturaalne, must, tumesinine ja kuninglik sinine. Ideaalne trükiks.",
+    "image_url": null,
+    "created_at": "2025-07-26T14:25:06.361986+00:00",
+    "updated_at": "2025-08-17T06:28:20.577+00:00",
+    "slug": "riidest-kotid-220g",
+    "colors": [
+      "naturalne",
+      "must",
+      "tume_sinine",
+      "royal_sinine"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 0.88,
+    "material": "220 grammiline puuvill",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-must-1753539834299.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-naturalne-1753539822065.webp",
+      "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-tume_sinine-1753539840978.webp",
+      "royal_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-riidest-kotid-220g-royal_sinine-1753539847321.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "tume_sinine",
+    "seo_title": "Tugevad riidest kotid - Leatex",
+    "seo_description": "Tugevad 220g puuvillased ostukotid neljas toonis – naturaalne, must, navy blue ja royal blue. Kvaliteetne, korduvkasutatav ja trükisõbralik kandekott.",
+    "seo_keywords": "tugevad puuvillased kotid, 220g kandekott, puuvillane ostukott 220g, must riidest kott, sinine ostukott, naturaalne puuvillakott, reklaamkott trükiga, Leatex",
+    "model": "1010G",
+    "priority": 11,
+    "size_multipliers": {}
+  }
+}

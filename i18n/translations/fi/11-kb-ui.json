@@ -1,0 +1,44 @@
+{
+  "note": "Knowledge Base UI labels and category names.",
+  "overview": {
+    "eyebrow": "Vinkit ja oppaat",
+    "title": "Tietopankki",
+    "description": "Käytännön vinkkejä ja perusteellisia oppaita kasseista, painotekniikoista ja pakkausratkaisuista. Löydä yrityksellesi sopiva ratkaisu.",
+    "featuredHeading": "Nostot",
+    "articlesHeading": "Artikkelit",
+    "searchPlaceholder": "Hae otsikon, aiheen tai hakusanan perusteella…",
+    "resultsLabel": "tulosta",
+    "empty": "Artikkeleita ei löytynyt. Kokeile toista hakua tai kategoriaa.",
+    "clearFilters": "Tyhjennä suodattimet",
+    "backLink": "← Takaisin tietopankkiin",
+    "homepageSection": {
+      "eyebrow": "Vinkit ja oppaat",
+      "title": "Hyödyllistä luettavaa",
+      "description": "Käytännön vinkkejä, joiden avulla valitset yrityksellesi sopivat kassit ja painatusratkaisut.",
+      "cta": "Tutustu tietopankkiin →"
+    }
+  },
+  "categories": {
+    "note": "Package category IDs used in article frontmatter + UI labels",
+    "packageToUi": {
+      "cotton": "riidest-kotid",
+      "paper": "paberkotid",
+      "drawstring": "nooriga-kotid",
+      "backpack": "sussikotid",
+      "printing": "trykk",
+      "environment": "keskkond",
+      "sustainability": "keskkond",
+      "business": "ariklient"
+    },
+    "uiLabels": {
+      "riidest-kotid": "Kangaskassit",
+      "paberkotid": "Paperikassit",
+      "nooriga-kotid": "Nyöripussit",
+      "sussikotid": "Jumppapussit",
+      "trykk": "Painatus ja personointi",
+      "keskkond": "Ympäristö ja kestävyys",
+      "ariklient": "Vinkkejä yritysasiakkaille",
+      "all": "Kaikki artikkelit"
+    }
+  }
+}

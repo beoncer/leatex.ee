@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
+import { isFiMarket, localizeContentRows } from '@/lib/market'
 
 interface FAQ {
   question: string
@@ -15,43 +16,43 @@ interface FAQSectionProps {
 const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
   const [faqs, setFaqs] = useState<FAQ[]>([])
   const [loading, setLoading] = useState(true)
+  const fi = isFiMarket()
 
   useEffect(() => {
     const fetchFAQs = async () => {
       setLoading(true)
       try {
         const categoryMap: Record<string, string> = {
-          'cotton': 'cotton_bag',
-          'paper': 'paper_bag',
-          'drawstring': 'drawstring_bag',
-          'shoebag': 'shoebag'
+          cotton: 'cotton_bag',
+          paper: 'paper_bag',
+          drawstring: 'drawstring_bag',
+          shoebag: 'shoebag',
         }
 
         const fullCategory = categoryMap[category] || category
 
         const { data, error } = await supabase
-          .from("website_content")
-          .select("key, value")
-          .eq("page", "product_pages")
-          .like("key", `%${fullCategory}_faq_%`)
+          .from('website_content')
+          .select('key, value')
+          .eq('page', 'product_pages')
+          .like('key', `%${fullCategory}_faq_%`)
 
         if (error) throw error
 
         const faqArr: FAQ[] = []
+        const rows = localizeContentRows((data || []).map((row) => ({ ...row, page: 'product_pages' })))
 
-        if (data) {
-          data.forEach((row: any) => {
-            const match = row.key.match(new RegExp(`^${fullCategory}_faq_(\\d+)_(question|answer)$`))
-            if (match) {
-              const idx = parseInt(match[1])
-              const type = match[2] as 'question' | 'answer'
-              if (!faqArr[idx]) faqArr[idx] = { question: "", answer: "" }
-              faqArr[idx][type] = row.value
-            }
-          })
+        rows.forEach((row: any) => {
+          const match = row.key.match(new RegExp(`^${fullCategory}_faq_(\\d+)_(question|answer)$`))
+          if (match) {
+            const idx = parseInt(match[1])
+            const type = match[2] as 'question' | 'answer'
+            if (!faqArr[idx]) faqArr[idx] = { question: '', answer: '' }
+            faqArr[idx][type] = row.value
+          }
+        })
 
-          setFaqs(faqArr.filter(faq => faq && (faq.question || faq.answer)))
-        }
+        setFaqs(faqArr.filter((faq) => faq && (faq.question || faq.answer)))
       } catch (error) {
         console.error('Error fetching FAQs:', error)
       } finally {
@@ -69,9 +70,9 @@ const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
   return (
     <section className="mt-12 mb-10 md:mt-14 md:mb-12">
       <div className="rounded-3xl border border-line bg-canvas px-5 py-8 md:px-8 md:py-10">
-        <p className="section-eyebrow">KKK</p>
+        <p className="section-eyebrow">{fi ? 'UKK' : 'KKK'}</p>
         <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-          Korduma kippuvad küsimused
+          {fi ? 'Usein kysytyt kysymykset' : 'Korduma kippuvad küsimused'}
         </h2>
         <div className="mt-6 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-white">
           {faqs.map((faq, index) => (

@@ -1,0 +1,74 @@
+{
+  "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+  "slug": "naturaalsed-puuvillased-kotid",
+  "name": "Loodusvalged puuvillased ostukotid 140g",
+  "type": "cotton_bag",
+  "model": "1000",
+  "description": "Klassikaline loodusvalge puuvillane ostukott on kerge, vastupidav ja keskkonnasõbralik valik igapäevaseks kasutuseks. 140 g/m² OEKO-TEX puuvill ja pikad sangad teevad selle mugavaks ning sobivaks ka logoga trükiks.",
+  "long_description": null,
+  "seo_title": "Loodusvalged puuvillased ostukotid - Leatex",
+  "seo_description": "Loodusvalge puuvillane ostukott pikkade sangadega. 140g/m² OEKO-TEX puuvill, sobib igapäevaseks kandmiseks või reklaamkingituseks. Suurus 38×42 cm.",
+  "seo_keywords": "puuvillane ostukott, loodusvalge kandekott, pikkade sangadega kott, oekotex kott, keskkonnasõbralik kott, reklaamkott, õlakott puuvillast, Leatex kott, 38x42 kott",
+  "material": "140 grammiline puuvill",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/loodusvalged-puuvillased-ostukotid-naturalne-1753374278578.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.46,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 1,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:34:39.824+00:00",
+  "created_at": "2025-07-24T06:10:25.779776+00:00",
+  "raw": {
+    "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+    "type": "cotton_bag",
+    "name": "Loodusvalged puuvillased ostukotid 140g",
+    "description": "Klassikaline loodusvalge puuvillane ostukott on kerge, vastupidav ja keskkonnasõbralik valik igapäevaseks kasutuseks. 140 g/m² OEKO-TEX puuvill ja pikad sangad teevad selle mugavaks ning sobivaks ka logoga trükiks.",
+    "image_url": null,
+    "created_at": "2025-07-24T06:10:25.779776+00:00",
+    "updated_at": "2025-08-17T06:34:39.824+00:00",
+    "slug": "naturaalsed-puuvillased-kotid",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 0.46,
+    "material": "140 grammiline puuvill",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/loodusvalged-puuvillased-ostukotid-naturalne-1753374278578.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1753374419439-eg61w0gssc7.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1753374421152-42b5mlxwwim.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/naturaalne-puuvillane-kott.JPG"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Loodusvalged puuvillased ostukotid - Leatex",
+    "seo_description": "Loodusvalge puuvillane ostukott pikkade sangadega. 140g/m² OEKO-TEX puuvill, sobib igapäevaseks kandmiseks või reklaamkingituseks. Suurus 38×42 cm.",
+    "seo_keywords": "puuvillane ostukott, loodusvalge kandekott, pikkade sangadega kott, oekotex kott, keskkonnasõbralik kott, reklaamkott, õlakott puuvillast, Leatex kott, 38x42 kott",
+    "model": "1000",
+    "priority": 1,
+    "size_multipliers": {
+      "40x45cm": 2
+    }
+  }
+}

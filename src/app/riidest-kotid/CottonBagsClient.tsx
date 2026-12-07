@@ -12,6 +12,7 @@ import GuaranteesSection from "@/components/sections/GuaranteesSection";
 import SizeIndicator from "@/components/product/SizeIndicator";
 import ItemListSchema from "@/components/seo/ItemListSchema";
 import FAQSchema from "@/components/seo/FAQSchema";
+import { getFiUi, hrefPath, isFiMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
 
 // Product interface
 interface Product {
@@ -131,7 +132,7 @@ const CottonBagsClient = ({
       }
 
       if (productsData) {
-        setProducts(productsData);
+        setProducts(localizeProducts(productsData) as Product[]);
         setFilteredProducts(productsData);
       }
 
@@ -251,7 +252,7 @@ const CottonBagsClient = ({
       {/* Structured Data */}
       <>
         <ItemListSchema
-          name={`${header || "Riidest kotid"} - tooted`}
+          name={`${header || (isFiMarket() ? getFiUi().catalog.cottonFallback : "Riidest kotid")} ${isFiMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
           description="Valik kvaliteetseid riidest kotte personaliseeritud trükiga"
           url="https://www.leatex.ee/riidest-kotid"
           items={filteredProducts?.map(product => ({
@@ -264,7 +265,13 @@ const CottonBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={[
+        <FAQSchema faqs={isFiMarket() ? [
+          { question: "Mitkä ovat puuvillakassien tärkeimmät edut?", answer: "Puuvillakassit ovat kestäviä, ympäristöystävällisiä ja uudelleenkäytettäviä." },
+          { question: "Voiko puuvillakasseja pestä?", answer: "Kyllä, puuvillakasseja voi pestä koneessa tai käsin." },
+          { question: "Mitkä painatusmenetelmät sopivat puuvillakasseille?", answer: "Sopivia ovat silkkipaino, lämpösiirto ja brodeeraus." },
+          { question: "Kuinka kauan puuvillakassien tilaus kestää?", answer: "Tuotantoaika on 7–14 arkipäivää määrästä riippuen." },
+          { question: "Mikä on minimimäärä?", answer: "Minimimäärä on yleensä 50 kappaletta." }
+        ] : [
           { question: "Millised on puuvillakottide peamised eelised?", answer: "Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad." },
           { question: "Kas puuvillakotte saab pesta?", answer: "Jah, puuvillakotte saab pesta masinpesu või käsitsi." },
           { question: "Millised trükkimeetodid sobivad puuvillakottidele?", answer: "Sobivad siiditrükk, termotransfer ja brodeeritus." },
@@ -275,14 +282,14 @@ const CottonBagsClient = ({
 
       <WorkingBreadcrumb
         items={[
-          { name: 'Avaleht', url: 'https://www.leatex.ee' },
-          { name: 'Tooted', url: 'https://www.leatex.ee/tooted' },
-          { name: 'Riidest kotid', url: 'https://www.leatex.ee/riidest-kotid' }
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: 'https://www.leatex.ee/tooted' },
+          { name: header || (isFiMarket() ? getFiUi().catalog.cottonFallback : 'Riidest kotid'), url: 'https://www.leatex.ee/riidest-kotid' }
         ]}
       />
 
       <PageHero
-        eyebrow="Tooted"
+        eyebrow={isFiMarket() ? getFiUi().catalog.eyebrow : 'Tooted'}
         title={titleNode}
         description={description}
       />
@@ -291,7 +298,7 @@ const CottonBagsClient = ({
       <div className="mb-4 rounded-2xl border border-line bg-white p-4">
         <input
           type="text"
-          placeholder="Otsi tooteid..."
+          placeholder={isFiMarket() ? getFiUi().common.searchProducts : "Otsi tooteid..."}
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className="field-input"
@@ -311,19 +318,19 @@ const CottonBagsClient = ({
               }}
               className="text-sm font-medium text-accent hover:text-accent-hover"
             >
-              Tühjenda filtrid
+              {isFiMarket() ? getFiUi().common.filtersClear : 'Tühjenda filtrid'}
             </button>
           </div>
         )}
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-2">
-            <label className="field-label">Materjal</label>
+            <label className="field-label">{isFiMarket() ? getFiUi().product.material : "Materjal"}</label>
             <select
               value={selectedMaterial}
               onChange={(e) => setSelectedMaterial(e.target.value)}
               className="field-input"
             >
-              <option value="all">Kõik materjalid</option>
+              <option value="all">{isFiMarket() ? "Kaikki materiaalit" : "Kõik materjalid"}</option>
               {materials.map(material => (
                 <option key={material} value={material}>{material}</option>
               ))}
@@ -331,13 +338,13 @@ const CottonBagsClient = ({
           </div>
 
           <div className="space-y-2">
-            <label className="field-label">Värv</label>
+            <label className="field-label">{isFiMarket() ? getFiUi().product.color : "Värv"}</label>
             <select
               value={selectedColor}
               onChange={(e) => setSelectedColor(e.target.value)}
               className="field-input"
             >
-              <option value="all">Kõik värvid</option>
+              <option value="all">{isFiMarket() ? "Kaikki värit" : "Kõik värvid"}</option>
               {colors.map(color => (
                 <option key={color} value={color}>{color}</option>
               ))}
@@ -345,13 +352,13 @@ const CottonBagsClient = ({
           </div>
 
           <div className="space-y-2">
-            <label className="field-label">Suurus</label>
+            <label className="field-label">{isFiMarket() ? getFiUi().product.size : "Suurus"}</label>
             <select
               value={selectedSize}
               onChange={(e) => setSelectedSize(e.target.value)}
               className="field-input"
             >
-              <option value="all">Kõik suurused</option>
+              <option value="all">{isFiMarket() ? "Kaikki koot" : "Kõik suurused"}</option>
               {sizes.map(size => (
                 <option key={size} value={size}>{size}</option>
               ))}
@@ -359,16 +366,16 @@ const CottonBagsClient = ({
           </div>
 
           <div className="space-y-2">
-            <label className="field-label">Sorteeri</label>
+            <label className="field-label">{isFiMarket() ? getFiUi().product.sort : "Sorteeri"}</label>
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
               className="field-input"
             >
-              <option value="popular">Populaarsed</option>
-              <option value="name">Nimi A-Z</option>
-              <option value="newest">Uusimad</option>
-              <option value="oldest">Vanimad</option>
+              <option value="popular">{isFiMarket() ? getFiUi().product.sortPopular : "Populaarsed"}</option>
+              <option value="name">{isFiMarket() ? getFiUi().catalog.sortName : 'Nimi A-Z'}</option>
+              <option value="newest">{isFiMarket() ? getFiUi().product.sortNewest : "Uusimad"}</option>
+              <option value="oldest">{isFiMarket() ? getFiUi().product.sortOldest : "Vanimad"}</option>
             </select>
           </div>
         </div>
@@ -378,7 +385,7 @@ const CottonBagsClient = ({
       {filteredProducts.length > 0 ? (
         <div>
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-          Riidest kotid – tootevalik
+          {isFiMarket() ? getFiUi().catalog.productRangeCotton : "Riidest kotid – tootevalik"}
         </h2>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:gap-5">
           {filteredProducts.map((product, index) => {
@@ -405,7 +412,7 @@ const CottonBagsClient = ({
             return (
               <Link
                 key={product.id}
-                href={`/tooted/${product.slug}`}
+                href={productHref(product.slug_et || product.slug)}
                 className="card-lift group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white"
               >
                 <div className="relative aspect-square w-full overflow-hidden bg-canvas">
@@ -449,11 +456,11 @@ const CottonBagsClient = ({
                   <div className="mt-auto">
                     {minimumPrice ? (
                       <p className="text-sm font-semibold text-accent sm:text-base">
-                        Alates €{minimumPrice.toFixed(2)}
+                        {(isFiMarket() ? getFiUi().common.fromPrice : "Alates €{price}").replace("{price}", minimumPrice.toFixed(2))}
                       </p>
                     ) : (
                       <p className="text-sm font-medium text-muted sm:text-base">
-                        Küsi pakkumist
+                        {isFiMarket() ? getFiUi().common.requestQuote : "Küsi pakkumist"}
                       </p>
                     )}
                   </div>
@@ -467,8 +474,8 @@ const CottonBagsClient = ({
         <div className="rounded-2xl border border-line bg-canvas px-6 py-16 text-center">
           <p className="text-base text-ink-soft">
             {searchTerm || selectedMaterial !== "all" || selectedColor !== "all" || selectedSize !== "all"
-              ? "Tooteid ei leitud valitud filtritega"
-              : "Hetkel pole tooteid saadaval"}
+              ? (isFiMarket() ? getFiUi().product.noProductsFilters : "Tooteid ei leitud valitud filtritega")
+              : (isFiMarket() ? getFiUi().product.noProducts : "Hetkel pole tooteid saadaval")}
           </p>
           {(searchTerm || selectedMaterial !== "all" || selectedColor !== "all" || selectedSize !== "all") && (
             <button
@@ -480,7 +487,7 @@ const CottonBagsClient = ({
               }}
               className="mt-4 text-sm font-medium text-accent hover:text-accent-hover"
             >
-              Tühjenda filtrid
+              {isFiMarket() ? getFiUi().common.filtersClear : 'Tühjenda filtrid'}
             </button>
           )}
         </div>

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { supabase } from '@/lib/supabase'
 import SmartImage from '@/components/ui/SmartImage'
+import { getFiUi, hrefPath, isFiMarket, localizeProducts, productHref } from '@/lib/market'
 
 type Product = {
   id: string
@@ -64,10 +65,10 @@ export default async function FeaturedProductsSection() {
     if (popularIds?.length) {
       const ids = popularIds.map((p: { product_id: string }) => p.product_id)
       const { data } = await supabase.from('products').select('*').in('id', ids)
-      products = data || []
+      products = localizeProducts(data || []) as Product[]
     } else {
       const { data } = await supabase.from('products').select('*').limit(4)
-      products = data || []
+      products = localizeProducts(data || []) as Product[]
     }
   } catch {
     products = []
@@ -79,14 +80,19 @@ export default async function FeaturedProductsSection() {
     return product.base_price * (mult ?? 0.8)
   }
 
+  const fi = isFiMarket()
+  const ui = fi ? getFiUi() : null
+
   return (
     <section className="section-padding border-b border-line bg-canvas">
       <div className="container-custom">
         <div className="max-w-2xl">
-          <p className="section-eyebrow">Populaarsed tooted</p>
-          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">Populaarsed tooted</h2>
+          <p className="section-eyebrow">{ui?.home.featuredEyebrow || 'Populaarsed tooted'}</p>
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            {ui?.home.featuredTitle || 'Populaarsed tooted'}
+          </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft sm:text-base">
-            Valik meie klientide lemmikuid.
+            {ui?.home.featuredIntro || 'Valik meie klientide lemmikuid.'}
           </p>
         </div>
 
@@ -139,15 +145,17 @@ export default async function FeaturedProductsSection() {
                     )}
 
                     <p className="mt-3 text-sm font-semibold text-accent">
-                      {price !== null ? `Alates €${price.toFixed(2)}` : 'Hind puudub'}
+                      {price !== null
+                        ? (ui?.common.fromPrice || 'Alates €{price}').replace('{price}', price.toFixed(2))
+                        : ui?.common.priceMissing || 'Hind puudub'}
                     </p>
 
                     <div className="mt-auto flex gap-2 pt-4">
-                      <Link href={`/tooted/${product.slug}`} className="btn-secondary flex-1 px-3 py-2 text-sm">
-                        Vaata
+                      <Link href={productHref(product.slug_et || product.slug)} className="btn-secondary flex-1 px-3 py-2 text-sm">
+                        {ui?.common.view || 'Vaata'}
                       </Link>
-                      <Link href="/kontakt" className="btn-primary flex-1 px-3 py-2 text-sm">
-                        Küsi
+                      <Link href={hrefPath('/kontakt')} className="btn-primary flex-1 px-3 py-2 text-sm">
+                        {ui?.common.ask || 'Küsi'}
                       </Link>
                     </div>
                   </div>
@@ -157,17 +165,19 @@ export default async function FeaturedProductsSection() {
           </div>
         ) : (
           <div className="mt-8 rounded-2xl border border-line bg-white px-6 py-10 text-center">
-            <p className="text-ink-soft">Hetkel pole populaarseid tooteid saadaval.</p>
-            <Link href="/tooted" className="btn-primary mt-4">
-              Vaata kõiki tooteid
+            <p className="text-ink-soft">
+              {ui?.home.featuredEmpty || 'Hetkel pole populaarseid tooteid saadaval.'}
+            </p>
+            <Link href={hrefPath('/tooted')} className="btn-primary mt-4">
+              {ui?.common.viewProducts || 'Vaata kõiki tooteid'}
             </Link>
           </div>
         )}
 
         {products.length > 0 && (
           <div className="mt-8">
-            <Link href="/tooted" className="text-sm font-semibold text-accent hover:text-accent-hover">
-              Vaata kõiki tooteid →
+            <Link href={hrefPath('/tooted')} className="text-sm font-semibold text-accent hover:text-accent-hover">
+              {ui?.common.viewAllProducts || 'Vaata kõiki tooteid →'}
             </Link>
           </div>
         )}

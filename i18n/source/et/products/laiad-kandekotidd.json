@@ -1,0 +1,72 @@
+{
+  "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+  "slug": "laiad-kandekotidd",
+  "name": "Laiad kandekotid 220g",
+  "type": "cotton_bag",
+  "model": "1012",
+  "description": "Tugev ja mahukas 220g puuvillane kandekott, mille lai kuju ja 4 cm laiad sangad muudavad selle ideaalseks suuremate esemete, dokumentide või toodete kandmiseks. Looduslik toon ja vastupidav materjal sobivad igapäevaseks kasutamiseks, turunduseks või kingikotiks.\n\n",
+  "long_description": null,
+  "seo_title": "Laiad kandekotid - Leatex",
+  "seo_description": "Mahukas 220g puuvillane ostukott mõõtudega 42×38+10+10 cm. Lai kuju ja tugevad sangad. Looduslik värv ja ideaalne trükiks või reklaamkingituseks.",
+  "seo_keywords": "lai puuvillane kott, 220g kandekott, suur ostukott, 42x38 kott, laia põhjaga kott, tugev trükikott, naturaalne puuvillakott, reklaamkott, Leatex",
+  "material": "220 grammiline puuvill",
+  "sizes": [
+    "42x38x10x10cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/laiad-kandekotid-220g-naturalne-1753540832463.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1.16,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 13,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:25:59.937+00:00",
+  "created_at": "2025-07-26T14:41:41.313929+00:00",
+  "raw": {
+    "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+    "type": "cotton_bag",
+    "name": "Laiad kandekotid 220g",
+    "description": "Tugev ja mahukas 220g puuvillane kandekott, mille lai kuju ja 4 cm laiad sangad muudavad selle ideaalseks suuremate esemete, dokumentide või toodete kandmiseks. Looduslik toon ja vastupidav materjal sobivad igapäevaseks kasutamiseks, turunduseks või kingikotiks.\n\n",
+    "image_url": null,
+    "created_at": "2025-07-26T14:41:41.313929+00:00",
+    "updated_at": "2025-08-17T06:25:59.937+00:00",
+    "slug": "laiad-kandekotidd",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "42x38x10x10cm"
+    ],
+    "base_price": 1.16,
+    "material": "220 grammiline puuvill",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/laiad-kandekotid-220g-naturalne-1753540832463.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/laiad-kandekotid-220g-additional-1753540894178-ao3u6ovyfyl.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/laiad-kandekotid-220g-additional-1753540896946-5bafkwxpxpy.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/laiad-kandekotid-220g-additional-1753540899759-mo7c12x0ox.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Laiad kandekotid - Leatex",
+    "seo_description": "Mahukas 220g puuvillane ostukott mõõtudega 42×38+10+10 cm. Lai kuju ja tugevad sangad. Looduslik värv ja ideaalne trükiks või reklaamkingituseks.",
+    "seo_keywords": "lai puuvillane kott, 220g kandekott, suur ostukott, 42x38 kott, laia põhjaga kott, tugev trükikott, naturaalne puuvillakott, reklaamkott, Leatex",
+    "model": "1012",
+    "priority": 13,
+    "size_multipliers": {}
+  }
+}

@@ -3,6 +3,7 @@ import { generatePageMetadata } from '@/lib/seo'
 import { getCategoryPageData } from '@/lib/categoryData'
 import PaperBagsClient from './PaperBagsClient'
 import KnowledgeGuidesSection from '@/components/knowledge-base/KnowledgeGuidesSection'
+import { getFiUi, isFiMarket } from '@/lib/market'
 
 export async function generateMetadata(): Promise<Metadata> {
   return generatePageMetadata('paper-bags')
@@ -10,6 +11,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function PaperBagsPage() {
   const data = await getCategoryPageData('paper_bag')
+  const fi = isFiMarket()
+  const guides = fi ? getFiUi().knowledgeGuidesOnCategories : null
+
   return (
     <>
       <PaperBagsClient
@@ -20,8 +24,11 @@ export default async function PaperBagsPage() {
       />
       <KnowledgeGuidesSection
         productHref="/paberkotid"
-        title="Kasulikud nõuanded ja juhendid"
-        description="Loe, kuidas valida paberkoti suurust, sangasid, paberitüüpi ja trükilahendust."
+        title={guides?.paperTitle || 'Kasulikud nõuanded ja juhendid'}
+        description={
+          guides?.paperDescription ||
+          'Loe, kuidas valida paberkoti suurust, sangasid, paberitüüpi ja trükilahendust.'
+        }
       />
     </>
   )

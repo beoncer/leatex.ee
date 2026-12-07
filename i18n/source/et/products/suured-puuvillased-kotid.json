@@ -1,0 +1,82 @@
+{
+  "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+  "slug": "suured-puuvillased-kotid",
+  "name": "Suured puuvillased kotid 220g",
+  "type": "cotton_bag",
+  "model": "1011G",
+  "description": "Mahukas ja tugev kandekott, valmistatud 220g puuvillast. Laiendatud küljed ja põhi lisavad mahutavust ning pikad sangad muudavad koti mugavaks kandmiseks. Must toon annab professionaalse ilme. Saadaval ka kolmes muus värvitoonis. Ideaalne reklaamiks või igapäevaseks kasutuseks.",
+  "long_description": null,
+  "seo_title": "Suured puuvillased kotid - Leatex",
+  "seo_description": "Suur must puuvillane kandekott, 220g/m². Laiendatud põhjaga mudel (38×42+10+10 cm), pikkade sangadega. Tugev ja trükivalmis, saadaval neljas värvitoonis.",
+  "seo_keywords": "must puuvillane kott, 220g ostukott, suur kandekott, laiendatud põhjaga kott, tugev puuvillakott, reklaamkott, puuvillane kott trükiks, Leatex kotid, 38x42+10+10",
+  "material": "220 grammiline puuvill",
+  "sizes": [
+    "38x42x10x10cm"
+  ],
+  "colors": [
+    "naturalne",
+    "must",
+    "tume_sinine",
+    "hall",
+    "royal_sinine"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-kotid-220g-must-1753540644602.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-kotid-220g-naturalne-1753540660850.webp",
+    "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-kotid-tume_sinine-1753540539851.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1.55,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 12,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:27:07.942+00:00",
+  "created_at": "2025-07-26T14:36:21.792734+00:00",
+  "raw": {
+    "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+    "type": "cotton_bag",
+    "name": "Suured puuvillased kotid 220g",
+    "description": "Mahukas ja tugev kandekott, valmistatud 220g puuvillast. Laiendatud küljed ja põhi lisavad mahutavust ning pikad sangad muudavad koti mugavaks kandmiseks. Must toon annab professionaalse ilme. Saadaval ka kolmes muus värvitoonis. Ideaalne reklaamiks või igapäevaseks kasutuseks.",
+    "image_url": null,
+    "created_at": "2025-07-26T14:36:21.792734+00:00",
+    "updated_at": "2025-08-17T06:27:07.942+00:00",
+    "slug": "suured-puuvillased-kotid",
+    "colors": [
+      "naturalne",
+      "must",
+      "tume_sinine",
+      "hall",
+      "royal_sinine"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42x10x10cm"
+    ],
+    "base_price": 1.55,
+    "material": "220 grammiline puuvill",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-kotid-220g-must-1753540644602.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-kotid-220g-naturalne-1753540660850.webp",
+      "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-kotid-tume_sinine-1753540539851.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/suured-puuvillased-kotid-220g-additional-1753540722619-blfcput938w.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Suured puuvillased kotid - Leatex",
+    "seo_description": "Suur must puuvillane kandekott, 220g/m². Laiendatud põhjaga mudel (38×42+10+10 cm), pikkade sangadega. Tugev ja trükivalmis, saadaval neljas värvitoonis.",
+    "seo_keywords": "must puuvillane kott, 220g ostukott, suur kandekott, laiendatud põhjaga kott, tugev puuvillakott, reklaamkott, puuvillane kott trükiks, Leatex kotid, 38x42+10+10",
+    "model": "1011G",
+    "priority": 12,
+    "size_multipliers": {}
+  }
+}

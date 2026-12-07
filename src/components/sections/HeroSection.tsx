@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
 import BenefitsPanel from '@/components/BenefitsPanel'
+import { getFiUi, hrefPath, isFiMarket } from '@/lib/market'
 
 const PLACEHOLDER =
   'data:image/svg+xml;charset=utf-8,' +
@@ -11,22 +12,29 @@ const PLACEHOLDER =
 
 export default async function HeroSection() {
   const content = await getSiteContent()
+  const fi = isFiMarket()
+  const ui = fi ? getFiUi() : null
 
-  const title = (content.homepage_title || 'Paberkotid ja puuvillakotid sinu brändile!')
+  const title = (content.homepage_title || ui?.home.heroTitle || 'Paberkotid ja puuvillakotid sinu brändile!')
     .replace(/!+$/, '!')
   const subtitle =
     content.homepage_hero_description ||
+    ui?.home.heroSubtitle ||
     'Keskkonnasõbralikud kotid kohandatud trükiga — ärikingitusteks, poekottideks ja reklaamiks.'
-  const ctaText = content.homepage_hero_button1 || 'Küsi pakkumist'
-  const secondaryCta = content.homepage_hero_button2 || 'Vaata tooteid'
+  const ctaText = content.homepage_hero_button1 || ui?.home.heroPrimary || 'Küsi pakkumist'
+  const secondaryCta = content.homepage_hero_button2 || ui?.home.heroSecondary || 'Vaata tooteid'
   const bannerUrl =
     content.homepage_banner_url ||
     'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/banner/1751137795897-Frame-2@2x.png'
 
   const benefits = {
-    leftText: content.topbar_left_text || 'Tasuta ettevalmistus trükiks',
-    middleText: content.topbar_middle_text || 'Tasuta tarne al. 150 € + km tellimusest',
-    openingHours: content.topbar_opening_hours || 'E–R: 9:00 – 17:00',
+    leftText:
+      content.topbar_left_text ||
+      (fi ? 'Ilmainen painovalmistelu' : 'Tasuta ettevalmistus trükiks'),
+    middleText:
+      content.topbar_middle_text ||
+      (fi ? 'Ilmainen toimitus yli 150 € (alv 0 %) tilauksille' : 'Tasuta tarne al. 150 € + km tellimusest'),
+    openingHours: content.topbar_opening_hours || (fi ? 'Ma–Pe: 9:00 – 17:00' : 'E–R: 9:00 – 17:00'),
     email: content.topbar_email || 'pavel@leatex.ee',
     phone: content.topbar_phone || '+37259197172',
   }
@@ -37,7 +45,7 @@ export default async function HeroSection() {
         <div className="absolute inset-0">
           <Image
             src={bannerUrl}
-            alt="Leatex bränditud kotid ja pakendid"
+            alt={fi ? 'Leatex-brändätyt kassit ja pakkaukset' : 'Leatex bränditud kotid ja pakendid'}
             fill
             priority
             sizes="100vw"
@@ -52,7 +60,7 @@ export default async function HeroSection() {
 
       <div className="relative z-[1] mx-auto grid max-w-7xl items-center gap-7 px-4 pb-7 pt-[5.75rem] sm:gap-9 sm:px-5 sm:pb-10 sm:pt-28 md:gap-11 md:px-8 md:pb-12 md:pt-32 lg:grid-cols-[1fr_auto]">
         <div className="min-w-0">
-          <p className="section-eyebrow">Keskkonnasõbralikud tooted</p>
+          <p className="section-eyebrow">{ui?.home.ecoBadge || 'Keskkonnasõbralikud tooted'}</p>
           <h1 className="mt-2 text-[1.85rem] font-semibold leading-[1.1] tracking-tight text-ink sm:mt-3 sm:text-[2.75rem] sm:leading-[1.05] md:text-[3.25rem] lg:text-[3.5rem]">
             {title}
           </h1>
@@ -60,10 +68,10 @@ export default async function HeroSection() {
             {subtitle}
           </p>
           <div className="mt-5 flex flex-col gap-2.5 sm:mt-7 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
-            <Link href="/kontakt" className="btn-primary w-full sm:w-auto">
+            <Link href={hrefPath('/kontakt')} className="btn-primary w-full sm:w-auto">
               {ctaText}
             </Link>
-            <Link href="/tooted" className="btn-secondary w-full sm:w-auto">
+            <Link href={hrefPath('/tooted')} className="btn-secondary w-full sm:w-auto">
               {secondaryCta}
             </Link>
           </div>

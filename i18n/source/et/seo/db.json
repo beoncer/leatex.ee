@@ -1,0 +1,119 @@
+{
+  "portfolio": {
+    "title": "Leatex Portfoolio - Leatex Tööde Näited",
+    "description": "Vaata meie portfooliot ja näe, milliseid kvaliteetseid kotte ja pakendeid oleme valmistanud meie klientidele.",
+    "keywords": "portfoolio, tööde näited, kotid, pakendid, kliendid",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "blog": {
+    "title": "Leatex blogi – kotitrendid, materjalid ja rohelised valikud",
+    "description": "Loe Leatexi blogist nõuandeid ja uudiseid paberkottide, riidest kottide ja teiste keskkonnasõbralike lahenduste kohta. Hariv sisu teadlikule ettevõtjale.",
+    "keywords": "Leatex blogi, paberkotid, riidest kotid, trükitehnoloogia, keskkonnasõbralikud kotid, kotitrendid, ökotooted, bränditavad kotid, jätkusuutlik pakend, reklaamkotid",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "contact": {
+    "title": "Kontakt - Leatex Kotid ja Pakendidd",
+    "description": "Võta meiega ühendust ja küsi pakkumist kvaliteetsetele kottidele ja pakenditele. Kiire vastus ja professionaalne teenus...",
+    "keywords": "kontakt, pakkumus, kotid, pakendid, professionaalne teenus",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "About us": {
+    "title": "Meist - Leatex Kotid ja Pakendid",
+    "description": "Tutvu meie ettevõttega ja meie missiooniga pakkuda kvaliteetseid kotte ja pakendeid. Aastatepikkune kogemus.",
+    "keywords": "meist, ettevõte, missioon, kogemus, kvaliteet",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "paper-bags": {
+    "title": "Paberkotid trükiga - Leatex",
+    "description": "Paberkotid logoga otse Leatexist. Trükiga paberkotid üritusteks, kingitusteks või igapäevaseks kasutuseks. Keskkonnasõbralik ja professionaalne valik.",
+    "keywords": "paberkotid, logoga paberkotid, trükiga paberkotid, reklaamkotid, ökopakend, keskkonnasõbralik pakkimine, Leatex kotid, kinkekotid, paberkotid ettevõttele",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "admin-products": {
+    "title": "Toodete haldus - Admin",
+    "description": "Toodete haldamise lehekülg administraatori panelis",
+    "keywords": "admin, tooted, haldus, products, management",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "admin": {
+    "title": "Admin Panel - Bagprint",
+    "description": "Admin panel for managing products, content and settings",
+    "keywords": "admin, panel, management, products, content",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "home": {
+    "title": "Paberkotid ja riidest kotid logoga | Leatex",
+    "description": "Leatex pakub kvaliteetseid paberkotte ja puuvillakotte logoga. Keskkonnasõbralikud ja bränditavad lahendused ettevõtetele ja üritustele.",
+    "keywords": "paberkotid, puuvillakotid, logoga kotid, reklaamikotid, trükiga kotid, ökokotid, pakendilahendused, kotid ettevõtetele, Leatex, riidest kotid",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "cotton-bags": {
+    "title": "Riidest kottide müük - Leatex",
+    "description": "Riidest kotid logoga alates väikestest kogustest. Leatex pakub kvaliteetseid ja keskkonnasõbralikke kotte trükiga – sobib reklaamiks ja ärikingituseks.",
+    "keywords": "riidest kotid, logoga riidest kotid, trükiga kotid, reklaamkotid, kangast kotid, puuvillakotid, korduvkasutatavad kotid, Leatex, ökokotid, kotid ettevõttele",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "products": {
+    "title": "Keskkonnasõbralikud kotid ja pakendid ettevõtetele | Leatex",
+    "description": "Leatex pakub ökoloogilisi paberkotte, puuvillakotte ja pakendilahendusi äriklientidele. Trükitavad, loodussõbralikud ja kvaliteetsed tooted.",
+    "keywords": "ökotooted, paberkotid, puuvillakotid, keskkonnasõbralik pakend, trükiga kotid, jätkusuutlik pakend, Leatex, bränditavad kotid, reklaamkotid",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "about": {
+    "title": "Leatex – Paberkotid, puuvillakotid ja rohelised lahendused",
+    "description": "Leatex on Eesti ettevõte, mis pakub bränditavaid ja loodussõbralikke pakendilahendusi. Paberkotid, puuvillakotid ja muud jätkusuutlikud tooted ettevõtetele.",
+    "keywords": "Leatex, meist, ökoloogiline pakend, jätkusuutlik pakend, keskkonnasõbralikud tooted, ettevõtetele, trükiga kotid, paberkotid, puuvillakotid, Eesti tootja",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "drawstring-bags": {
+    "title": "Nööriga Kotid - Leatex",
+    "description": "Leatex pakub nööriga kotte väikeste esemete, kingituste ja näidiste pakkimiseks. Trükiga kotid, mis on kompaktsed, korduvkasutatavad ja bränditavad.",
+    "keywords": "nööriga kotid, väikeste asjade kotid, trükiga kotid, logoga kotid, kinkekotid, proovikotid, bränditavad kotid, Leatex, ökokotid, väikekotid",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  },
+  "shoebags": {
+    "title": "Sussikotid lastele – puuvillased nöörkotid logoga - Leatex",
+    "description": "Tellitavad sussikotid lastele – puuvillased nöörkinnitusega kotid, sobivad kooli, lasteaeda või üritustele. Trükitavad ja keskkonnasõbralikud.",
+    "keywords": "sussikotid, lastekotid, puuvillased kotid, nöörkott lastele, koolikott, logoga sussikott, trükiga kott lastele, Leatex, lastesussikott, üritustekotid",
+    "og_title": null,
+    "og_description": null,
+    "canonical": null,
+    "robots": null
+  }
+}

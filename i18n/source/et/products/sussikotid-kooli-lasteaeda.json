@@ -1,0 +1,75 @@
+{
+  "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+  "slug": "sussikotid-kooli-lasteaeda",
+  "name": "Sussikotid põhaga 140g",
+  "type": "shoebag",
+  "model": "5001",
+  "description": "Kerged ja vastupidavad sussikotid, valmistatud 140g puuvillast. Sobivad ideaalselt kooli, lasteaeda, üritustele või kingituseks. Laiendatud põhjaga (10 cm) mudel mahutab mugavalt vahetusjalanõud või väiksemaid esemeid. Trükitav pind võimaldab lisada logo või sõnumi.",
+  "long_description": null,
+  "seo_title": "Puuvillased sussikotid trükiga – Leatex",
+  "seo_description": "Sussikotid 140g puuvillast, mõõtmetega 38×42×10 cm. Kerged, praktilised ja trükivalmis – sobivad kooli, lasteaeda või reklaamkingiks.",
+  "seo_keywords": "sussikotid, puuvillased sussikotid, trükiga sussikott, koolikott, lasteaia kott, 38x42x10, logoga kott, 140g puuvill, Leatex kotid",
+  "material": "140 grammiline puuvill",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/sussikotid-phaga-140g-naturalne-1758304215340.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1.24,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T17:50:58.386+00:00",
+  "created_at": "2025-08-04T05:02:55.037406+00:00",
+  "raw": {
+    "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+    "type": "shoebag",
+    "name": "Sussikotid põhaga 140g",
+    "description": "Kerged ja vastupidavad sussikotid, valmistatud 140g puuvillast. Sobivad ideaalselt kooli, lasteaeda, üritustele või kingituseks. Laiendatud põhjaga (10 cm) mudel mahutab mugavalt vahetusjalanõud või väiksemaid esemeid. Trükitav pind võimaldab lisada logo või sõnumi.",
+    "image_url": null,
+    "created_at": "2025-08-04T05:02:55.037406+00:00",
+    "updated_at": "2025-09-19T17:50:58.386+00:00",
+    "slug": "sussikotid-kooli-lasteaeda",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 1.24,
+    "material": "140 grammiline puuvill",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/sussikotid-phaga-140g-naturalne-1758304215340.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304235452-clonb70js8h.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304238147-mhulxndkry.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304240227-x4pv2dxeje.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304242530-vke009vhfxc.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304244882-97023c3qucv.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304257015-p9e3hxkuzm.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Puuvillased sussikotid trükiga – Leatex",
+    "seo_description": "Sussikotid 140g puuvillast, mõõtmetega 38×42×10 cm. Kerged, praktilised ja trükivalmis – sobivad kooli, lasteaeda või reklaamkingiks.",
+    "seo_keywords": "sussikotid, puuvillased sussikotid, trükiga sussikott, koolikott, lasteaia kott, 38x42x10, logoga kott, 140g puuvill, Leatex kotid",
+    "model": "5001",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

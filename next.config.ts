@@ -60,6 +60,23 @@ const nextConfig: NextConfig = {
   
   // Webpack optimizations
   webpack: (config, { dev, isServer }) => {
+    if (dev) {
+      config.watchOptions = {
+        ...config.watchOptions,
+        ignored: [
+          '**/node_modules/**',
+          '**/.git/**',
+          '**/i18n/source/**',
+          '**/i18n/for-translators/**',
+          '**/docs/**',
+          '**/1600x900 images/**',
+          '**/knowledge-base/**',
+          '**/leatex-seo-articles-et/**',
+          '**/leatex-editorial-covers/**',
+        ],
+      }
+    }
+
     // Client-only splitChunks — applying browser chunking to the server bundle
     // introduces `self is not defined` during "Collecting page data".
     if (!dev && !isServer) {

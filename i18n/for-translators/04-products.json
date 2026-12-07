@@ -1,0 +1,1051 @@
+{
+  "note": "All products in one file. Translate name, descriptions, SEO, material, color names. Keep id and prefer keeping slug.",
+  "currency": "EUR",
+  "pricesExVat": true,
+  "products": [
+    {
+      "id": "e3ad338a-f274-4e58-8e6a-9d148295ee50",
+      "slug": "eritellimusel-paberkotid",
+      "name": "Eritellimusel paberkotid",
+      "type": "paper_bag",
+      "model": "2002",
+      "description": "Elegantsed ja tugevad lamineeritud paberkotid, loodud spetsiaalselt ettevõtete vajadusi silmas pidades. Valmistatud 170g paberist, saadaval mitmes värvitoonis ja erinevate sangadega. Ideaalne valik premium-klassi reklaamiks, kingituste pakendamiseks või üritustele. Trükivõimalus võimaldab lisada logo või brändisõnumi.",
+      "long_description": null,
+      "seo_title": "Eritellimusel paberkotid trükiga - Leatex",
+      "seo_description": "Lamineeritud paberkotid logoga ettevõtte vajaduste järgi. 170g paber, mitmes värvis ja erinevate sangadega. Stiilne ja vastupidav trükiks sobiv lahendus.",
+      "seo_keywords": "erilahendusega paberkotid, lamineeritud paberkotid, logoga paberkott, reklaamkotid ettevõttele, 170g paberkotid, premium kinkekotid, Leatex eritellimus, trükiga paberkott",
+      "material": "170 grammiline paber",
+      "sizes": [],
+      "colors": [
+        "valge",
+        "punane",
+        "kollane",
+        "oranz",
+        "pehme_kollane",
+        "roosa",
+        "royal_sinine",
+        "taevasinine",
+        "tume_roheline",
+        "tume_sinine",
+        "granate",
+        "must",
+        "hele_roheline",
+        "lilla",
+        "hall"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.5,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "d4162c00-0117-40df-a024-0a43d4595921",
+      "slug": "keskmised-jutekotid",
+      "name": "Keskmised kotid nööriga 150g",
+      "type": "drawstring_bag",
+      "model": "3001",
+      "description": "Praktilised 150g puuvillased nöörkotid väiksemate esemete hoiustamiseks või kinkepakendiks. Saadaval neljas suuruses (9×12, 10×13, 11×15, 12×15 cm) ja viies värvitoonis. Ideaalne logoga personaliseerimiseks – suurepärane lahendus üritustele, kampaaniatele või bränditud kingituseks.",
+      "long_description": null,
+      "seo_title": "Kinni seotuvad puuvillased kotid - Leatex",
+      "seo_description": "Keskmise suurusega nöörkotid 150g puuvillast, suurused 9×12 kuni 12×15 cm. Sobivad väikeste esemete pakendamiseks ja trükiga brändimiseks. Valikus 5 värvi.",
+      "seo_keywords": "keskmised nöörkotid, puuvillane kinkekott, logoga väikekott, trükiga kotid, 150g kotid, väikeste asjade pakend, 9x12 kott, 10x13 kott, 12x15 kott, Leatex",
+      "material": "150 grammiline puuvill",
+      "sizes": [
+        "9x12cm",
+        "10x13cm",
+        "11x15cm",
+        "12x15cm"
+      ],
+      "colors": [
+        "naturalne",
+        "taevasinine",
+        "valge",
+        "must",
+        "punane"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.43,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+      "slug": "velvet-kotid",
+      "name": "Keskmised velvet kotid ",
+      "type": "drawstring_bag",
+      "model": "4001",
+      "description": "Keskmise suurusega sametist kotid sobivad ideaalselt kingituste, toodete või reklaammaterjalide stiilseks pakendamiseks. Pehme ja kvaliteetne materjal annab luksusliku ilme, nöörkinnitus lisab kasutusmugavust. Saadaval neljas elegantses toonis ja sobib ka logoga personaliseerimiseks.",
+      "long_description": null,
+      "seo_title": "Velvet kotid logo võimalusega - Leatex",
+      "seo_description": "Stiilsed sametist kinkekotid väikestele ja keskmise suurusega esemetele. Saadaval neljas värvitoonis, sobivad kingituste või toodete pakendamiseks.\n\n",
+      "seo_keywords": "keskmised sametkotid, kinkekotid sametist, luksuslik pakend, nöörkott kingitustele, reklaamkingitus kott, trükiga sametkotid, pehme kott, Leatex",
+      "material": "180 grammiline velvet",
+      "sizes": [
+        "11x20cm",
+        "12x15cm",
+        "13x18cm",
+        "15x20cm"
+      ],
+      "colors": [
+        "must",
+        "roosa",
+        "valge",
+        "punane"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+      "slug": "laiad-kandekotidd",
+      "name": "Laiad kandekotid 220g",
+      "type": "cotton_bag",
+      "model": "1012",
+      "description": "Tugev ja mahukas 220g puuvillane kandekott, mille lai kuju ja 4 cm laiad sangad muudavad selle ideaalseks suuremate esemete, dokumentide või toodete kandmiseks. Looduslik toon ja vastupidav materjal sobivad igapäevaseks kasutamiseks, turunduseks või kingikotiks.\n\n",
+      "long_description": null,
+      "seo_title": "Laiad kandekotid - Leatex",
+      "seo_description": "Mahukas 220g puuvillane ostukott mõõtudega 42×38+10+10 cm. Lai kuju ja tugevad sangad. Looduslik värv ja ideaalne trükiks või reklaamkingituseks.",
+      "seo_keywords": "lai puuvillane kott, 220g kandekott, suur ostukott, 42x38 kott, laia põhjaga kott, tugev trükikott, naturaalne puuvillakott, reklaamkott, Leatex",
+      "material": "220 grammiline puuvill",
+      "sizes": [
+        "42x38x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+      "slug": "naturaalsed-puuvillased-kotid",
+      "name": "Loodusvalged puuvillased ostukotid 140g",
+      "type": "cotton_bag",
+      "model": "1000",
+      "description": "Klassikaline loodusvalge puuvillane ostukott on kerge, vastupidav ja keskkonnasõbralik valik igapäevaseks kasutuseks. 140 g/m² OEKO-TEX puuvill ja pikad sangad teevad selle mugavaks ning sobivaks ka logoga trükiks.",
+      "long_description": null,
+      "seo_title": "Loodusvalged puuvillased ostukotid - Leatex",
+      "seo_description": "Loodusvalge puuvillane ostukott pikkade sangadega. 140g/m² OEKO-TEX puuvill, sobib igapäevaseks kandmiseks või reklaamkingituseks. Suurus 38×42 cm.",
+      "seo_keywords": "puuvillane ostukott, loodusvalge kandekott, pikkade sangadega kott, oekotex kott, keskkonnasõbralik kott, reklaamkott, õlakott puuvillast, Leatex kott, 38x42 kott",
+      "material": "140 grammiline puuvill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+      "slug": "luhikeste-sangadega-kotid",
+      "name": "Lühikeste sangadega kotid 140g",
+      "type": "cotton_bag",
+      "model": "1000 (S)",
+      "description": "Klassikaline loodusvalge ostukott 140g puuvillast, varustatud lühikeste (35 cm) sangadega. Ideaalne materjalide, kingituste või toodete üleandmiseks üritustel ja messidel. Kerge, praktiline ja trükivalmis.",
+      "long_description": null,
+      "seo_title": "Lühikeste sangadega kotid - Leatex",
+      "seo_description": "Lühikeste sangadega puuvillane kott (38×42 cm), 140g/m². Looduslik toon, sobib trükiks ja on suurepärane valik üritusteks või reklaamiks.",
+      "seo_keywords": "lühikeste sangadega kott, puuvillane ostukott 140g, naturaalne kandekott, reklaamkott, trükiga puuvillakott, 38x42 kott, Leatex, messikott, kingikott",
+      "material": "140 grammiline puuvill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+      "slug": "noorsangaga-paberkotid",
+      "name": "Nöörsangaga pruunid ja valged paberkotid",
+      "type": "paper_bag",
+      "model": "2005",
+      "description": "Kõrgekvaliteedilised pruunid/valged paberkotid, valmistatud 110g kraftpaberist ja varustatud vastupidavate nöörsangadega. Elegantne ja tugev pakendilahendus toodetele, kingitustele või reklaammaterjalidele. Sobib logoga trükkimiseks ning sobib hästi ettevõtte esinduspakendiks.",
+      "long_description": null,
+      "seo_title": "Pruunid paberkotid nöörsangadega - Leatex",
+      "seo_description": "Tugevad pruunid paberkotid nöörsangadega, valmistatud 110g kraftpaberist. Esinduslik ja trükivalmis lahendus kingituste ja toodete pakkimiseks.",
+      "seo_keywords": "paberkotid nöörsangadega, pruun kraftkott, 110g paberkott, reklaamkotid trükiga, esinduslik kinkekott, kraftpaber kotid, Leatex, logoga paberkotid",
+      "material": "110 grammiline kraft paber",
+      "sizes": [
+        "17x7x25cm",
+        "11x9x40cm",
+        "24x9x32cm",
+        "30x10x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.55,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+      "slug": "taaskasutatud-riidest-kotid",
+      "name": "Ostukotid taaskasutatud polüestriga 140g",
+      "type": "cotton_bag",
+      "model": "1002",
+      "description": "Keskkonnasõbralik ostukott, mis ühendab puuvilla ja taaskasutatud polüestri vastupidavuse. Suurus 38×42 cm, 140g/m² materjal, pikad sangad (70 cm) tagavad mugava kandmise. Loodusvalge ja sobib hästi logoga trükkimiseks.",
+      "long_description": null,
+      "seo_title": "Puuvillane ostukott taaskasutatud polüestriga – Leatex",
+      "seo_description": "Puuvillane kandekott, mille koostises on taaskasutatud polüester. Vastupidav, keskkonnasõbralik ja trükivalmis lahendus igapäevaseks kasutuseks.",
+      "seo_keywords": "taaskasutatud polüestriga kott, puuvillane ostukott, loodusvalge kandekott, keskkonnasõbralik kott, trükiga kott, pika sangaga kott, 38x42 kott, Leatex",
+      "material": "140 grammiline puuvill + polüester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.78,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+      "slug": "paberkotid-urituseks",
+      "name": "Paberkotid üritusele",
+      "type": "paper_bag",
+      "model": "2012",
+      "description": "Praktilised keskmise suurusega kraftpaberkotid, saadaval kuues värvitoonis. Valmistatud vastupidavast paberist ja keeratud sangadega, mis tagavad mugava kandmise. Suurus 24×10×32 cm sobib ideaalselt toodete, kingituste või reklaammaterjalide pakkimiseks. Trükivalmis pind võimaldab lisada ettevõtte logo või disaini.",
+      "long_description": null,
+      "seo_title": "Paberkotid ürituseks - Leatex",
+      "seo_description": "Keskmise suurusega kraftpaberkotid keeratud sangadega, saadaval 6 värvi. Suurus 24×10×32 cm, trükiks sobiv pind, ideaalne pakend kingitustele või toodetele.",
+      "seo_keywords": "keskmised kraftpaberkotid, värvilised paberkotid, keeratud sangadega kotid, reklaamkotid trükiga, 24x10x32 paberkott, Leatex, keskkonnasõbralik paberkott",
+      "material": "100 grammiline kraft paber",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "punane",
+        "tume_roheline",
+        "must",
+        "hele_roheline",
+        "royal_sinine",
+        "kollane"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+      "slug": "reklaam-paberkotid",
+      "name": "Pastel paberkotid",
+      "type": "paper_bag",
+      "model": "2003",
+      "description": "Stiilsed ja pehmetes pastelsetes toonides paberkotid sobivad ideaalselt kinkekotiks, üritusteks või bränditud pakkimiseks. Valmistatud tugevast kraftpaberist, keeratud sangadega ja saadaval kolmes elegantses värvitoonis. Sobivad hästi logotrükiks.",
+      "long_description": null,
+      "seo_title": "Pastelsed paberkotid trükiga - Leatex",
+      "seo_description": "Pastelsetes toonides paberkotid keeratud sangadega. Saadaval 3 värvitoonis, sobivad trükiks. Ideaalne lahendus kingitustele ja reklaamiks.",
+      "seo_keywords": "pastelsed paberkotid, värvilised kinkekotid, keeratud sangadega kotid, reklaamkotid trükiga, paberkotid 3 värvi, logoga paberkotid, Leatex, kingikott",
+      "material": "90 grammiline kraft paber",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x32cm"
+      ],
+      "colors": [
+        "roosa",
+        "taevasinine",
+        "hele_roheline"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.33,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+      "slug": "premium-paberkotid-noorsangadega",
+      "name": "Premium paberkotid nöörsangadega",
+      "type": "paper_bag",
+      "model": "2009",
+      "description": "Eksklusiivse välimusega premium paberkotid, valmistatud tugevast 110g paberist. Vastupidavad nöörsangad ja kolmes toonis viimistlus annavad kotile luksusliku ilme. Sobivad ideaalselt kinkepakendiks, üritustele või bränditud reklaamkotiks. Võimalik trükkida logo või disain.",
+      "long_description": null,
+      "seo_title": "Premium paberkotid nöörsangadega - Leatex",
+      "seo_description": "Kvaliteetsed premium paberkotid nöörsangadega, valmistatud 110g paberist. Saadaval 3 värvi, sobivad trükiks ja kinkepakendiks.",
+      "seo_keywords": "premium paberkotid, nöörsangadega kotid, luksuslik paberkott, 110g paberkott, kinkekotid, reklaamkotid trükiga, Leatex, kvaliteetsed paberkotid",
+      "material": "110 grammiline kraft paber",
+      "sizes": [
+        "30x10x40cm",
+        "17x7x25cm",
+        "24x9x32cm",
+        "11x9x40cm"
+      ],
+      "colors": [
+        "royal_sinine",
+        "tume_roheline",
+        "must",
+        "tume_sinine"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.62,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+      "slug": "promokotid-paberist",
+      "name": "Promokotid paberist",
+      "type": "paper_bag",
+      "model": "2008",
+      "description": "Praktilised ja pilkupüüdvad promokotid, valmistatud 100g kraftpaberist. Saadaval kuues värvitoonis ning ideaalne lahendus üritusteks, reklaamkampaaniateks või kingituste pakkimiseks. Mahukas mõõt (30×17×34 cm) ja trükivõimalus tagavad, et sinu bränd paistab silma.",
+      "long_description": null,
+      "seo_title": "Promokotid paberist - Leatex",
+      "seo_description": "100g kraftpaberist promokotid suuruses 30×17×34 cm. Saadaval 6 värvi. Sobivad üritustele, reklaamiks ja logotrükiks. Parim valik!",
+      "seo_keywords": "promokotid, paberist reklaamkotid, värvilised paberkotid, 100g kraftpaber, trükiga paberkott, ürituste kotid, Leatex, kingikotid",
+      "material": "100 grammiline kraft paber",
+      "sizes": [
+        "30x17x34cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "tume_sinine",
+        "kollane",
+        "must",
+        "punane",
+        "hele_roheline"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.49,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "f60da90f-2c8a-4157-96bf-76f416a51c69",
+      "slug": "pruunid-paberkotid",
+      "name": "Pruunid paberkotid 90g",
+      "type": "paper_bag",
+      "model": "2001",
+      "description": "Klassikalised pruunid kraftpaberkotid keeratud sangadega on vastupidav ja keskkonnasõbralik valik toodete pakkimiseks, reklaamiks või kingitusteks. Valmistatud 90g kraftpaberist ja sobivad ideaalselt ka trükiga personaliseerimiseks.",
+      "long_description": null,
+      "seo_title": "Pruunide paberkotide müük - Leatex",
+      "seo_description": "Pruunid kraftpaberkotid keeratud sangadega. 90g paber, tugev ja trükiks sobiv. Ideaalne loodussõbralik pakend toodetele või reklaamkingiks.",
+      "seo_keywords": "pruunid paberkotid, kraftkotid, keeratud sangadega kott, paberkott reklaamiks, 90g kraftpaber, pruun kinkekott, looduslik paberkott, Leatex kotid",
+      "material": "90 grammiline kraft paber",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.19,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+      "slug": "puuvillased-kotidd",
+      "name": "Puuvillased kotid 180g",
+      "type": "cotton_bag",
+      "model": "1007",
+      "description": "Vastupidav 180 g/m² puuvillane ostukott, mis sobib suurepäraselt igapäevaseks kasutamiseks. OEKO-TEX sertifitseeritud looduslik materjal tagab ohutuse ja kvaliteedi. Pikkade 70 cm sangadega mugav kanda nii käes kui õlal. Hea valik trükiks ja reklaamiks.",
+      "long_description": null,
+      "seo_title": "Puuvillased kotid trükiga - Leatex",
+      "seo_description": "Kvaliteetne puuvillane kandekott, 180g/m² kangas, OEKO-TEX sertifikaadiga. Vastupidav ja keskkonnasõbralik lahendus trükiga kasutamiseks. Suurus 38×42 cm.",
+      "seo_keywords": "puuvillane ostukott 180g, tugev kandekott, oeko-tex kott, naturaalne puuvillakott, reklaamkott, trükiga kott, 38x42 kott, Leatex kotid, keskkonnasõbralik ostukott",
+      "material": "180 grammiline puuvill",
+      "sizes": [],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+      "slug": "puuvillased-seljakotid",
+      "name": "Puuvillased seljakotid 140g",
+      "type": "shoebag",
+      "model": "5000",
+      "description": "Kerge ja vastupidav 140g puuvillast nöörkott, mida saab kanda seljakotina. Sobib suurepäraselt üritustele, kingituseks või reklaamkandjaks. Looduslik toon ja trükivõimalus muudavad selle ideaalseks bränditud lahenduseks.",
+      "long_description": null,
+      "seo_title": "Puuvillased seljakotid - trükki võimalusega - Leatex",
+      "seo_description": "Naturaalset tooni puuvillane nöörkott seljakotina, 140g kangas. Suurus 38×46 cm. Kerge, korduvkasutatav ja sobib logotrükiks.",
+      "seo_keywords": "puuvillane nöörkott, seljakott puuvillast, trükiga seljakott, naturaalne nöörkott, 38x46 kott, reklaamkott, logoga seljakott, 140g kott, Leatex",
+      "material": "140 grammiline puuvill",
+      "sizes": [
+        "38x46cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c5fec840-455f-4501-9802-4adde3186b64",
+      "slug": "soodsad-paberkotid",
+      "name": "Soodsad paberkotid",
+      "type": "paper_bag",
+      "model": "2011",
+      "description": "Kvaliteetsed, kuid taskukohased paberkotid, valmistatud 100g kraftpaberist. Saadaval kuues värvitoonis ning sobivad suurepäraselt trükiga personaliseerimiseks. Kompaktne mõõt (24×10×32 cm) teeb neist hea lahenduse väiksemate toodete, kingituste või reklaammaterjalide pakkimiseks.",
+      "long_description": null,
+      "seo_title": "Soodsate paberkotide müük - Leatex",
+      "seo_description": "Soodsad paberkotid 100g kraftpaberist, saadaval 6 värvitoonis. Suurus 24×10×32 cm, ideaalne trükiks ja kingituste pakkimiseks.",
+      "seo_keywords": "soodsad paberkotid, värvilised paberkotid, 100g kraftpaber, trükiga paberkotid, reklaamkotid, Leatex, 24x10x32 paberkott, kingikotid",
+      "material": "100 grammiline kraft paber",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "kollane",
+        "royal_sinine",
+        "must",
+        "tume_roheline",
+        "punane"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+      "slug": "sussikotid-kooli-lasteaeda",
+      "name": "Sussikotid põhaga 140g",
+      "type": "shoebag",
+      "model": "5001",
+      "description": "Kerged ja vastupidavad sussikotid, valmistatud 140g puuvillast. Sobivad ideaalselt kooli, lasteaeda, üritustele või kingituseks. Laiendatud põhjaga (10 cm) mudel mahutab mugavalt vahetusjalanõud või väiksemaid esemeid. Trükitav pind võimaldab lisada logo või sõnumi.",
+      "long_description": null,
+      "seo_title": "Puuvillased sussikotid trükiga – Leatex",
+      "seo_description": "Sussikotid 140g puuvillast, mõõtmetega 38×42×10 cm. Kerged, praktilised ja trükivalmis – sobivad kooli, lasteaeda või reklaamkingiks.",
+      "seo_keywords": "sussikotid, puuvillased sussikotid, trükiga sussikott, koolikott, lasteaia kott, 38x42x10, logoga kott, 140g puuvill, Leatex kotid",
+      "material": "140 grammiline puuvill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+      "slug": "suured-puuvillased-kotid",
+      "name": "Suured puuvillased kotid 220g",
+      "type": "cotton_bag",
+      "model": "1011G",
+      "description": "Mahukas ja tugev kandekott, valmistatud 220g puuvillast. Laiendatud küljed ja põhi lisavad mahutavust ning pikad sangad muudavad koti mugavaks kandmiseks. Must toon annab professionaalse ilme. Saadaval ka kolmes muus värvitoonis. Ideaalne reklaamiks või igapäevaseks kasutuseks.",
+      "long_description": null,
+      "seo_title": "Suured puuvillased kotid - Leatex",
+      "seo_description": "Suur must puuvillane kandekott, 220g/m². Laiendatud põhjaga mudel (38×42+10+10 cm), pikkade sangadega. Tugev ja trükivalmis, saadaval neljas värvitoonis.",
+      "seo_keywords": "must puuvillane kott, 220g ostukott, suur kandekott, laiendatud põhjaga kott, tugev puuvillakott, reklaamkott, puuvillane kott trükiks, Leatex kotid, 38x42+10+10",
+      "material": "220 grammiline puuvill",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "hall",
+        "royal_sinine"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.55,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "af502b57-237d-447a-bcd8-487269374956",
+      "slug": "suured-nooriga-kotid",
+      "name": "Suured puuvillased nöörkotid 150g",
+      "type": "drawstring_bag",
+      "model": "3003",
+      "description": "Vastupidavad 150g puuvillased nöörkotid, sobivad suuremate esemete, reisitarvikute või pesu hoiustamiseks. Saadaval viies suuruses (13×27, 18×24, 22×30, 26×35, 30×40 cm) ja viies värvitoonis. Kerge, taaskasutatav ja võimalus lisada ettevõtte logo – ideaalne lahendus reisimiseks, majutusasutustele või bränditud kinkepakendiks.",
+      "long_description": null,
+      "seo_title": "Puuvillased pesukotid - Leatex",
+      "seo_description": "Puuvillased suured nöörkotid suuruses 13×27 kuni 30×40 cm. Valmistatud 150g kangast, sobivad pesuks või reisimiseks. Saadaval 5 värvitoonis ja trükitavad.",
+      "seo_keywords": "suured nöörkotid, puuvillane pesukott, reisikott puuvillast, 150g kangast kotid, bränditavad pesukotid, 30x40 kott, trükiga kotid, Leatex kotid, ökokotid, reisitarvikute kott",
+      "material": "150 grammiline puuvill",
+      "sizes": [
+        "13x27cm",
+        "15x20cm",
+        "13x37cm",
+        "18x24cm",
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge",
+        "must",
+        "punane",
+        "taevasinine"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+      "slug": "suured-riidest-kandekotid",
+      "name": "Suured riidest kandekotid 180g",
+      "type": "cotton_bag",
+      "model": "1009",
+      "description": "Tugevast 180g puuvillast valmistatud mahukas ostukott, millel on laiendatud põhi ja küljed. Loodusvalge toon ja 70 cm pikkused sangad muudavad selle ideaalseks igapäevaseks kasutamiseks, poeskäikudeks või reklaamkandjaks. Sobib hästi logotrükiks.",
+      "long_description": null,
+      "seo_title": "Mahukad riidest kotid - Leatex",
+      "seo_description": "Suur 180g puuvillane kandekott laiendatud põhjaga. Looduslik värv, mõõdud 38×42+10+10 cm. Vastupidav ja trükisõbralik valik ettevõttele.",
+      "seo_keywords": "suur puuvillane ostukott, lai põhjaga kott, 180g kandekott, naturaalne puuvillakott, trükiga reklaamkott, keskkonnasõbralik kott, 38x42+10+10, Leatex kotid",
+      "material": "180 grammiline puuvill",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.93,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+      "slug": "sametkotid-logoga-esemetele",
+      "name": "Suured sametkotid kingitustele",
+      "type": "drawstring_bag",
+      "model": "4002",
+      "description": "Stiilsed ja mahukad sametist kotid, sobivad suuremate kingituste, toodete või kampaaniamaterjalide esitlemiseks. Pehme luksuslik sametmaterjal koos praktilise nöörkinnitusega. Saadaval viies värvitoonis ja võimalik trükkida sinu ettevõtte logo või sõnum.",
+      "long_description": null,
+      "seo_title": "Sametkotide müük - trükiga - Leatex",
+      "seo_description": "Mahukad sametist kinkekotid trükivõimalusega. Sobivad suuremate esemete või kingituste pakendamiseks. Saadaval 5 värvitoonis, pehme ja esinduslik.",
+      "seo_keywords": "suured sametkotid, sametist kinkekotid, trükiga kotid, reklaamkotid, nööriga sametkotid, luksuslik pakend, logoga kinkekotid, Leatex, kingituste kotid",
+      "material": "180 grammiline velvet",
+      "sizes": [
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+      "slug": "suured-riidekotid",
+      "name": "Suured Twill riidekotid 240g",
+      "type": "cotton_bag",
+      "model": "1011",
+      "description": "Vastupidavast 240 g/m² puuvillast ostukott põhjaga igapäevaseks kasutamiseks, üritusteks ja kinkimiseks. Pikad 70 cm sangad teevad kandmise mugavaks nii õlal kui käes. Saadaval kahes toonis: naturaalne, must. Ideaalne trükiks.",
+      "long_description": null,
+      "seo_title": "Suured riidekotid - Leatex",
+      "seo_description": "Vastupidav 240 g/m² puuvillakott suurendatud mahuga: 38×42×10cm põhjaga. 70 cm sangad. Sobib trükiks. Kiire tarne – Leatex.",
+      "seo_keywords": "suured riidest kotid",
+      "material": "240 grammiline twill",
+      "sizes": [
+        "38x42x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.45,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+      "slug": "suured-kangast-kotid",
+      "name": "Suured öko kotid 140g",
+      "type": "cotton_bag",
+      "model": "1005",
+      "description": "Praktiline puuvillane ostukott laiendatud küljepaneelidega, mis mahutab rohkem kui klassikaline mudel. Valmistatud 140 g/m² OEKO-TEX puuvillast ning saadaval kahes värvitoonis – naturaalne ja must. Pikkade 70 cm sangadega sobib ideaalselt igapäevaseks kasutuseks ja logoga trükkimiseks.",
+      "long_description": null,
+      "seo_title": "Suured öko kotid - Leatex",
+      "seo_description": "Puuvillane kandekott laiendatud põhjaga (38×42+10+10 cm), OEKO-TEX sertifitseeritud. Saadaval naturaalses ja mustas toonis. Mahukas ja trükivalmis.",
+      "seo_keywords": "laiendatud puuvillane kott, kandekott must või naturaalne, suur puuvillakott, oeko-tex ostukott, trükiga reklaamkott, 38x42+10+10 kott, Leatex kotid, mahukas ostukott",
+      "material": "140 grammiline puuvill",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.95,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+      "slug": "umbertoodeldud-riidest-kotid",
+      "name": "Suured ümbertöödeldud kotid 140g",
+      "type": "cotton_bag",
+      "model": "1006",
+      "description": "Mahukas ja keskkonnasõbralik kandekott, valmistatud puuvilla ja taaskasutatud polüestri segust. Laiendatud põhja ja külgedega mudel mahutab rohkem ning sobib ideaalselt messidele, poodlemiseks või reklaamkingituseks. Looduslik värv, 140 g/m² kangas ja pikad sangad muudavad selle mugavaks ja trükisõbralikuks valikuks.",
+      "long_description": null,
+      "seo_title": "Suur puuvillane kott ümbertöödeldud materjalist - Leatex",
+      "seo_description": "Mahukas puuvillane ostukott taaskasutatud polüestriga. Laiendatud küljed (38×42+10+10 cm), looduslik toon ja trükivalmis pind. Tugev ja jätkusuutlik valik.",
+      "seo_keywords": "suur puuvillane ostukott, ümbertöödeldud kott, lai põhjaga kott, taaskasutatud polüester, reklaamkott, keskkonnasõbralik kott, 38x42+10+10, Leatex, mahukas kandekott",
+      "material": "140 grammiline puuvill + polüester",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "badges": [],
+      "base_price_eur_ex_vat": 1.18,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c803cd70-dc5a-48e3-8afd-3574e3ff1450",
+      "slug": "logoga-paberkotid",
+      "name": "Tugevad kraft paberkotid 100g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Vastupidavad paberkotid 100–110g kraftpaberist, mis sobivad suurepäraselt toodete pakendamiseks, reklaamiks või kinkimiseks. Klassikaline pruun/valge värv ja tugev konstruktsioon tagavad hea kandevõime. Saadaval neljas erinevas suuruses vastavalt vajadusele. Sobivad ka logoga trükkimiseks.",
+      "long_description": null,
+      "seo_title": "Tugevad pruunid kraft paberkotid - Leatex",
+      "seo_description": "100–110g pruunid kraftpaberkotid neljas suuruses. Tugevad, naturaalsed ja trükiks sobivad – ideaalne pakend tootele või reklaamiks. Trükki võimalusega\n\n",
+      "seo_keywords": "tugevad paberkotid, kraftpaber kotid, pruunid reklaamkotid, paberkotid trükiga, 100g paberkott, 110g kraftkott, Leatex, paberkotid eri suuruses",
+      "material": "100 grammiline kraft paber",
+      "sizes": [
+        "18x8x22cm",
+        "30x12x40cm",
+        "35x15x40cm",
+        "24x10x34cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+      "slug": "riidest-kotid-220g",
+      "name": "Tugevad riidest kotid 220g",
+      "type": "cotton_bag",
+      "model": "1010G",
+      "description": "Vastupidavast 220g puuvillast valmistatud ostukott sobib suurepäraselt igapäevaseks kasutamiseks, reklaamiks või kingituseks. Pikad 70 cm sangad tagavad kandmismugavuse. Saadaval neljas värvitoonis: naturaalne, must, tumesinine ja kuninglik sinine. Ideaalne trükiks.",
+      "long_description": null,
+      "seo_title": "Tugevad riidest kotid - Leatex",
+      "seo_description": "Tugevad 220g puuvillased ostukotid neljas toonis – naturaalne, must, navy blue ja royal blue. Kvaliteetne, korduvkasutatav ja trükisõbralik kandekott.",
+      "seo_keywords": "tugevad puuvillased kotid, 220g kandekott, puuvillane ostukott 220g, must riidest kott, sinine ostukott, naturaalne puuvillakott, reklaamkott trükiga, Leatex",
+      "material": "220 grammiline puuvill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "royal_sinine"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.88,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+      "slug": "tugevad-puuvillased-sussikotid",
+      "name": "Tugevad sussikotid 220g",
+      "type": "shoebag",
+      "model": "5002",
+      "description": "Vastupidavad 220g puuvillast sussikotid sobivad suurepäraselt igapäevaseks kandmiseks koolis, lasteaias või trennikotina. Saadaval kahes värvitoonis – naturaalne ja must. Kottidele on võimalik lisada trükk, mis teeb neist ka suurepärase reklaamtoote või kingituse.",
+      "long_description": null,
+      "seo_title": "Tugevad puuvillast sussikotid - Leatex",
+      "seo_description": "Puuvillased seljakotid 220g kangast, saadaval mustas ja naturaalses toonis. Vastupidavad ja trükiks sobivad – hea valik kooli või reklaamiks.",
+      "seo_keywords": "tugevad sussikotid, 220g puuvill, must sussikott, naturaalne sussikott, trükiga kotid, koolikott, reklaamkott, puuvillane kott logoga, Leatex",
+      "material": "220 grammiline puuvill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.75,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+      "slug": "paberkotide-muuk",
+      "name": "Tugevad valged paberkotid 110g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Kvaliteetsed ja vastupidavad valged kraftpaberkotid, valmistatud 110g paberist. Sobivad suurepäraselt toodete, kingituste või reklaammaterjalide pakendamiseks. Valge pind sobib hästi logotrükiks ning neli erinevat suurust tagavad paindlikkuse igaks otstarbeks.",
+      "long_description": null,
+      "seo_title": "Valged paberkotid firma logoga - Leatex",
+      "seo_description": "Valged kraftpaberkotid, valmistatud 100–110g paberist. Saadaval neljas suuruses. Vastupidavad ja trükkiks valmis, pakendikingitusteks või toodetele.",
+      "seo_keywords": "valged paberkotid, tugevad kraftkotid, 100g paberkott, 110g valge kott, reklaamkotid trükiga, paberkotid 4 suuruses, Leatex, logoga paberkotid",
+      "material": "110 grammiline kraft paber",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x34cm",
+        "30x12x40cm",
+        "35x15x40cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.35,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+      "slug": "puuvillasest-riidest-kotid",
+      "name": "Twill Riidest kotid 240g",
+      "type": "cotton_bag",
+      "model": "1010",
+      "description": "Paksust 240 g/m² puuvillast valmistatud kott on loodud kestma. Õlakandmiseks sobivad 70 cm sangad, tugev materjal ja puhas pind teevad sellest täiusliku trükikoti. Värvid: naturaalne, must, tumesinine, punane.",
+      "long_description": null,
+      "seo_title": "Puuvillasest riidest kotid - Leatex",
+      "seo_description": "Vastupidavad 240 g/m² puuvillast ostukotid trükiga. 70 cm sangad, neli värvitooni (naturaalne, must, tumesinine, punane). Kiire tarne – Leatex.",
+      "seo_keywords": "riidest kotid, tugevad kotid, puuvillased kotid",
+      "material": "240 grammiline twill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "punane",
+        "tume_sinine"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "df4b4a04-fe5b-4734-aaec-817ab9f15493",
+      "slug": "valged-paberkotid",
+      "name": "Valged paberkotid 90g",
+      "type": "paper_bag",
+      "model": "2000",
+      "description": "Lihtsad ja stiilsed valged paberkotid, valmistatud 90g tugevast kraftpaberist. Keeratud sangad tagavad parema vastupidavuse ning sobivad nii toodete pakendamiseks, reklaamiks kui ka kingitusteks. Trükivõimalusega pind võimaldab lisada brändi logo või kujunduse.",
+      "long_description": null,
+      "seo_title": "Valged paberkotid keeratud sangadega",
+      "seo_description": "Valged kraftpaberkotid keeratud sangadega, 90g paber. Tugev ja trükiks sobiv kott toodete pakendamiseks või reklaamiks.",
+      "seo_keywords": "valged paberkotid, keeratud sangadega paberkotid, kraftkott valge, reklaamkotid paberist, 90g paberkott, paberkott logoga, Leatex kotid, kingikott",
+      "material": "90 grammiline kraft paber",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+      "slug": "kraft-paberkotid-muuk",
+      "name": "Väikesed kraft paberkotid",
+      "type": "paper_bag",
+      "model": "2013",
+      "description": "Kompaktsed ja vastupidavad väikesed kraftpaberkotid, valmistatud 100g paberist. Keeratud sangad tagavad mugava kandmise. Saadaval kuues värvitoonis ning sobivad ideaalselt väikeste toodete, kingituste või reklaammaterjalide pakkimiseks. Trükivalmis pind ja hulgimüügivõimalus teevad neist suurepärase valiku ettevõtetele.",
+      "long_description": null,
+      "seo_title": "Väikeste paberkotide hulgimüük trükiga - Leatex",
+      "seo_description": "Väikesed 100g kraftpaberkotid keeratud sangadega, saadaval 6 värvi. Suurus 18×8×22 cm, trükiks sobiv ja hulgimüügis saadaval.",
+      "seo_keywords": "väikesed kraftpaberkotid, värvilised paberkotid, hulgimüük paberkotid, 100g paberkott, keeratud sangadega kott, trükiga paberkott, Leatex",
+      "material": "100 grammiline kraft paber",
+      "sizes": [
+        "18x8x22cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "hele_roheline",
+        "must",
+        "punane",
+        "royal_sinine",
+        "kollane"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.28,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ec807d22-07da-4527-b4ef-7cb899205db4",
+      "slug": "vaiksed-kotid-nooriga",
+      "name": "Väiksed kotid nööriga 150g",
+      "type": "drawstring_bag",
+      "model": "3000",
+      "description": "Kompaktne ja kerge 150g puuvillast nöörkott, sobib suurepäraselt väikeste esemete, ehete, proovipakkide või kingituste pakendamiseks. Suurus 6×8 cm, saadaval viies erinevas värvitoonis. Mugav, taaskasutatav ja bränditav valik üritustele või toodetega kaasamiseks.\n\n",
+      "long_description": null,
+      "seo_title": "Väiksed kotid nööriga - Leatex",
+      "seo_description": "Puuvillased nöörkotid suuruses 6×8 cm. Valmistatud 150g kangast, sobivad väikeste esemete pakendamiseks. Saadaval viies värvitoonis, trükisõbralik ja korduvkasutatav.",
+      "seo_keywords": "väike nöörkott, puuvillane kinkekott, 6x8 cm kotid, 150g puuvillakott, värvilised nöörkotid, trükiga väikekotid, proovipakendi kott, Leatex, väiksed riidest kotid",
+      "material": "150 grammiline puuvill",
+      "sizes": [
+        "6x8cm",
+        "8x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "punane",
+        "taevasinine",
+        "valge",
+        "must"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.38,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+      "slug": "logoga-sametkotid-kingutestele",
+      "name": "Väiksed sametkotid kingitustele",
+      "type": "drawstring_bag",
+      "model": "4000",
+      "description": "Elegantne ja pehme väike sametkott sobib ideaalselt kingituste, ehete või väikeste toodete pakendamiseks. Valmistatud 150g kangast ning saadaval viies erinevas värvitoonis. Nöörkinnitus lisab praktilisust ja luksuslikku tunnet. Sobib ka logoga personaliseerimiseks.",
+      "long_description": null,
+      "seo_title": "Väiksed sametkotid kingitustele - Leatex",
+      "seo_description": "Pehmed ja kompaktsed sametist kinkekotid, 150g kangas. Sobivad väikestele esemetele ja kingitustele. Saadaval 5 värvitoonis. Luksuslik ja trükivalmis.",
+      "seo_keywords": "sametist kinkekotid, väike sametkott, kingikott, ehted kott, pehme nöörkott, reklaamkingitused, trükiga kinkekott, 150g sametkott, Leatex, kingikotid",
+      "material": "180 grammiline velvet",
+      "sizes": [
+        "6x8cm",
+        "8x10cm",
+        "9x12cm",
+        "10x13cm",
+        "11x14cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+      "slug": "varvilised-kraft-paberkotid-logoga",
+      "name": "Värvilised kraft paberkotid",
+      "type": "paper_bag",
+      "model": "2007",
+      "description": "Keskkonnasõbralikud ja vastupidavad värvilised kraftpaberkotid, valmistatud 100g ökopaberist. Saadaval kuues toonis, sobivad ideaalselt toodete pakkimiseks, üritustele või kinkekottideks. Mahukas mõõt (30×17×42 cm) ja trükivõimalus muudavad need praktiliseks ja visuaalselt atraktiivseks lahenduseks.",
+      "long_description": null,
+      "seo_title": "Värvilised kraft paberkotid - Leatex",
+      "seo_description": "100g öko kraft paberist värvilised paberkotid, suurus 30×17×42 cm. Saadaval 6 toonis, sobivad trükiks, kingitustele ja üritustele.",
+      "seo_keywords": "värvilised kraftpaberkotid, ökopaberkotid, reklaamkotid värvilised, 100g paberkott, trükiga paberkott, keskkonnasõbralik kott, Leatex, 30x17x42 paberkott",
+      "material": "100 grammiline kraft paber",
+      "sizes": [
+        "30x17x42cm"
+      ],
+      "colors": [
+        "kollane",
+        "punane",
+        "tume_sinine",
+        "hele_roheline",
+        "must",
+        "tume_roheline"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.53,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+      "slug": "riidest-kotide-muuk",
+      "name": "Värvilised ostukotid 140g",
+      "type": "cotton_bag",
+      "model": "1001",
+      "description": "Praktiline ja pilkupüüdev puuvillane ostukott igapäevaseks kasutuseks. Valmistatud 140 g/m² puuvillast ning saadaval üheksas värvitoonis. Pikkade sangadega (70 cm) kott sobib mugavalt õlal kandmiseks ja logoga trükkimiseks.",
+      "long_description": null,
+      "seo_title": "Värvilised puuvillased ostukotid – 9 tooni - Leatex",
+      "seo_description": "Puuvillased ostukotid 9 eri värvitoonis. 140g/m² kangas, pikkade sangadega ja sobilik logotrükiks. Ideaalne igapäevaseks kasutamiseks või reklaamiks.",
+      "seo_keywords": "värvilised puuvillased kotid, kandekotid 9 värvi, trükiga ostukott, reklaamkott, puuvillane kott, pika sangaga kott, värviline riidest kott, Leatex",
+      "material": "140 grammiline puuvill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "punane",
+        "oranz",
+        "kollane",
+        "must",
+        "royal_sinine",
+        "hall",
+        "hele_roheline",
+        "granate",
+        "lilla"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.75,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+      "slug": "varvilised-paberkotid-uritustele",
+      "name": "Värvilised paberkotid üritustele",
+      "type": "paper_bag",
+      "model": "2006",
+      "description": "Keskkonnasõbralikud ja pilkupüüdvad paberkotid üritustele, kampaaniatele või kingituste pakkimiseks. Valmistatud 100g kraftpaberist ning saadaval kuues värvitoonis. Mahukas formaat (35×15×40 cm) sobib hästi esindusmaterjalide, toodete või kinkekomplektide jaoks. Suurepärane valik, kui otsid trükivalmis ja visuaalselt mõjuvat lahendust.",
+      "long_description": null,
+      "seo_title": "Värvilised paberkotid üritustele - Leatex",
+      "seo_description": "Värvilised ökopaberkotid üritustele ja kingitustele. Valmistatud 100g kraftpaberist, suurus 35×15×40 cm, saadaval 6 värvitoonis. Trükiks sobiv.\n\n",
+      "seo_keywords": "värvilised paberkotid, ökopaberkotid, ürituste kotid, reklaamkotid värvilised, kraftpaberist kotid, trükiga paberkott, Leatex, kingikotid üritustele",
+      "material": "100 grammiline kraft paber",
+      "sizes": [
+        "35x15x40cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "tume_roheline",
+        "oranz",
+        "lilla",
+        "punane",
+        "kollane"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.79,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "35c3fbbd-94ef-415f-84ab-6d1ec1119178",
+      "slug": "varviliste-sangadega-puuvillased-kotid",
+      "name": "Värviliste saangadega kotid 140g",
+      "type": "cotton_bag",
+      "model": "1004",
+      "description": "Stiilne puuvillane ostukott loodusvalge põhitooniga ja värviliste sangadega (must, tumesinine, punane, kuninglik sinine). Valmistatud 140 g/m² OEKO-TEX sertifitseeritud puuvillast, pikkade 70 cm sangadega mugavaks kandmiseks. Saadaval neljas erinevas värvikombinatsioonis. Sobib ideaalselt logoga trükkimiseks.",
+      "long_description": null,
+      "seo_title": "Värviliste sangadega kotid - Leatex",
+      "seo_description": "Oeko-Tex puuvillane ostukott loodusliku põhivärviga ja värviliste sangadega. 38×42 cm, 140g. Saadaval 4 sangatoonis. Trükisõbralik ja keskkonnasõbralik.",
+      "seo_keywords": "puuvillane ostukott, mustade sangadega kott, kontrastsed sangad, oeko-tex kott, loodusvalge puuvillakott, trükiga reklaamkott, 38x42 kott, Leatex kotid",
+      "material": "140 grammiline puuvill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "must",
+        "tume_sinine",
+        "punane",
+        "royal_sinine"
+      ],
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.57,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+      "slug": "umbertoodeldud-plastikust-kotid",
+      "name": "Ümbertöödeldud plastikust kotid 180g",
+      "type": "cotton_bag",
+      "model": "1008",
+      "description": "Stiilne ja vastupidav hall ostukott, valmistatud 180g taaskasutatud puuvilla ja polüestri segust. Pikkade 70 cm sangadega mugav igapäevaseks kandmiseks. Keskkonnasõbralik ja trükisõbralik valik teadlikule ettevõttele või üritusele.",
+      "long_description": null,
+      "seo_title": "Ümbertöödeldud plastikust kotid - Leatex",
+      "seo_description": "Taaskasutatud materjalidest valmistatud hall kandekott (38×42 cm). 180g kangas puuvilla ja ümbertöödeldud plastikust. Vastupidav, keskkonnasõbralik ja sobilik trükiks.",
+      "seo_keywords": "hall ostukott, taaskasutatud puuvill, ümbertöödeldud polüester, 180g kott, trükiga reklaamkott, keskkonnasõbralik kandekott, Leatex, puuvillane kott hall",
+      "material": "180 grammiline puuvill + polüester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "hall"
+      ],
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.58,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    }
+  ]
+}

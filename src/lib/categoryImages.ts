@@ -11,6 +11,10 @@ export const CATEGORY_IMAGE_BY_HREF: Record<string, string> = {
   '/paberkotid': CATEGORY_IMAGES.paber,
   '/nooriga-kotid': CATEGORY_IMAGES.nooriga,
   '/sussikotid': CATEGORY_IMAGES.sussi,
+  '/kangaskassit': CATEGORY_IMAGES.riidest,
+  '/paperikassit': CATEGORY_IMAGES.paber,
+  '/nyoripussit': CATEGORY_IMAGES.nooriga,
+  '/jumppapussit': CATEGORY_IMAGES.sussi,
 }
 
 export function categoryImageForLink(link: string, fallback = '') {

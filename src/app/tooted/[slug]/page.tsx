@@ -5,6 +5,7 @@ import { generateProductMetadata } from '@/lib/seo'
 import ProductDetailClient from './ProductDetailClient'
 import ProductSchema from '@/components/seo/ProductSchema'
 import OrderingFAQStructuredData from '@/components/seo/OrderingFAQStructuredData'
+import { localizeProduct, localizeProducts, resolveProductSlug } from '@/lib/market'
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
 const supabaseServiceKey =
@@ -17,7 +18,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>
 }): Promise<Metadata> {
   const { slug } = await params
-  return generateProductMetadata(slug)
+  return generateProductMetadata(resolveProductSlug(slug))
 }
 
 export default async function ProductDetailPage({
@@ -26,12 +27,13 @@ export default async function ProductDetailPage({
   params: Promise<{ slug: string }>
 }) {
   const { slug } = await params
+  const etSlug = resolveProductSlug(slug)
 
   try {
     const { data: product, error } = await supabase
       .from('products')
       .select('*')
-      .eq('slug', slug)
+      .eq('slug', etSlug)
       .single()
 
     if (error || !product) {
@@ -42,15 +44,21 @@ export default async function ProductDetailPage({
       .from('products')
       .select('id, name, slug, image_url, image, base_price, type')
       .eq('type', product.type)
-      .neq('slug', slug)
+      .neq('slug', etSlug)
       .order('priority', { ascending: false })
       .limit(4)
 
+    const localized = localizeProduct(product)
+    const localizedRelated = localizeProducts(related || [])
+
     return (
       <>
-        <ProductSchema product={product} />
+        <ProductSchema product={localized || product} />
         <OrderingFAQStructuredData />
-        <ProductDetailClient initialProduct={product} relatedProducts={related || []} />
+        <ProductDetailClient
+          initialProduct={localized || product}
+          relatedProducts={localizedRelated}
+        />
       </>
     )
   } catch (error) {

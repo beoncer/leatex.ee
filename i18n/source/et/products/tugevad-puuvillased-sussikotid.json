@@ -1,0 +1,79 @@
+{
+  "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+  "slug": "tugevad-puuvillased-sussikotid",
+  "name": "Tugevad sussikotid 220g",
+  "type": "shoebag",
+  "model": "5002",
+  "description": "Vastupidavad 220g puuvillast sussikotid sobivad suurepäraselt igapäevaseks kandmiseks koolis, lasteaias või trennikotina. Saadaval kahes värvitoonis – naturaalne ja must. Kottidele on võimalik lisada trükk, mis teeb neist ka suurepärase reklaamtoote või kingituse.",
+  "long_description": null,
+  "seo_title": "Tugevad puuvillast sussikotid - Leatex",
+  "seo_description": "Puuvillased seljakotid 220g kangast, saadaval mustas ja naturaalses toonis. Vastupidavad ja trükiks sobivad – hea valik kooli või reklaamiks.",
+  "seo_keywords": "tugevad sussikotid, 220g puuvill, must sussikott, naturaalne sussikott, trükiga kotid, koolikott, reklaamkott, puuvillane kott logoga, Leatex",
+  "material": "220 grammiline puuvill",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "naturalne",
+    "must"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-sussikotid-220g-must-1758304301161.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-sussikotid-220g-naturalne-1758304290643.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1.75,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T17:52:42.663+00:00",
+  "created_at": "2025-08-04T05:05:45.865648+00:00",
+  "raw": {
+    "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+    "type": "shoebag",
+    "name": "Tugevad sussikotid 220g",
+    "description": "Vastupidavad 220g puuvillast sussikotid sobivad suurepäraselt igapäevaseks kandmiseks koolis, lasteaias või trennikotina. Saadaval kahes värvitoonis – naturaalne ja must. Kottidele on võimalik lisada trükk, mis teeb neist ka suurepärase reklaamtoote või kingituse.",
+    "image_url": null,
+    "created_at": "2025-08-04T05:05:45.865648+00:00",
+    "updated_at": "2025-09-19T17:52:42.663+00:00",
+    "slug": "tugevad-puuvillased-sussikotid",
+    "colors": [
+      "naturalne",
+      "must"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 1.75,
+    "material": "220 grammiline puuvill",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-sussikotid-220g-must-1758304301161.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-sussikotid-220g-naturalne-1758304290643.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304333350-fpe86dnwpz8.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304340147-favhyu81rvq.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304343202-7pyyrdf6zym.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304350376-0cge9x0z970k.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304354284-tz0ymbyaf5.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304359686-ap5jb7r3m8.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Tugevad puuvillast sussikotid - Leatex",
+    "seo_description": "Puuvillased seljakotid 220g kangast, saadaval mustas ja naturaalses toonis. Vastupidavad ja trükiks sobivad – hea valik kooli või reklaamiks.",
+    "seo_keywords": "tugevad sussikotid, 220g puuvill, must sussikott, naturaalne sussikott, trükiga kotid, koolikott, reklaamkott, puuvillane kott logoga, Leatex",
+    "model": "5002",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

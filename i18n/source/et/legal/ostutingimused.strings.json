@@ -1,0 +1,23 @@
+[
+  "react",
+  "next",
+  "@/components/ui/WorkingBreadcrumb",
+  "@/lib/seo",
+  "ostutingimused",
+  "Ostutingimused – tellimine ja müük",
+  "Leatex OÜ ostu- ja müügitingimused: tellimine, hinnapakkumine, tarne, maksmine, vastutus ning kliendi õigused enne tellimuse kinnitamist.",
+  "min-h-screen bg-white",
+  "container-custom pb-14 pt-6 md:pb-16 md:pt-8",
+  "Avaleht",
+  "Ostutingimused",
+  "mb-8 max-w-3xl md:mb-10",
+  "prose-leatex max-w-3xl space-y-2",
+  "mt-3 grid gap-4 md:grid-cols-2",
+  "mt-1 text-sm text-ink-soft",
+  "mt-3 grid gap-4 md:grid-cols-2",
+  "mt-2 text-sm",
+  "mt-2 text-sm",
+  "mailto:pavel@leatex.ee",
+  "mt-2 text-sm",
+  "!mt-10 border-t border-line pt-6 text-sm text-muted"
+]

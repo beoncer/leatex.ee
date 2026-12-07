@@ -1,0 +1,84 @@
+{
+  "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+  "slug": "logoga-sametkotid-kingutestele",
+  "name": "Väiksed sametkotid kingitustele",
+  "type": "drawstring_bag",
+  "model": "4000",
+  "description": "Elegantne ja pehme väike sametkott sobib ideaalselt kingituste, ehete või väikeste toodete pakendamiseks. Valmistatud 150g kangast ning saadaval viies erinevas värvitoonis. Nöörkinnitus lisab praktilisust ja luksuslikku tunnet. Sobib ka logoga personaliseerimiseks.",
+  "long_description": null,
+  "seo_title": "Väiksed sametkotid kingitustele - Leatex",
+  "seo_description": "Pehmed ja kompaktsed sametist kinkekotid, 150g kangas. Sobivad väikestele esemetele ja kingitustele. Saadaval 5 värvitoonis. Luksuslik ja trükivalmis.",
+  "seo_keywords": "sametist kinkekotid, väike sametkott, kingikott, ehted kott, pehme nöörkott, reklaamkingitused, trükiga kinkekott, 150g sametkott, Leatex, kingikotid",
+  "material": "180 grammiline velvet",
+  "sizes": [
+    "6x8cm",
+    "8x10cm",
+    "9x12cm",
+    "10x13cm",
+    "11x14cm"
+  ],
+  "colors": [
+    "must",
+    "valge",
+    "punane",
+    "roosa"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/viksed-sametkotid-kingitustele-must-1754839073544.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "must",
+  "priority": 4,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-10T15:18:08.296+00:00",
+  "created_at": "2025-08-04T04:35:18.308367+00:00",
+  "raw": {
+    "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+    "type": "drawstring_bag",
+    "name": "Väiksed sametkotid kingitustele",
+    "description": "Elegantne ja pehme väike sametkott sobib ideaalselt kingituste, ehete või väikeste toodete pakendamiseks. Valmistatud 150g kangast ning saadaval viies erinevas värvitoonis. Nöörkinnitus lisab praktilisust ja luksuslikku tunnet. Sobib ka logoga personaliseerimiseks.",
+    "image_url": null,
+    "created_at": "2025-08-04T04:35:18.308367+00:00",
+    "updated_at": "2025-08-10T15:18:08.296+00:00",
+    "slug": "logoga-sametkotid-kingutestele",
+    "colors": [
+      "must",
+      "valge",
+      "punane",
+      "roosa"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "6x8cm",
+      "8x10cm",
+      "9x12cm",
+      "10x13cm",
+      "11x14cm"
+    ],
+    "base_price": 1,
+    "material": "180 grammiline velvet",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/viksed-sametkotid-kingitustele-must-1754839073544.webp"
+    },
+    "size_images": {
+      "6x8cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/viksed-sametkotid-kingitustele-6x8cm.webp"
+    },
+    "additional_images": [],
+    "main_color": "must",
+    "seo_title": "Väiksed sametkotid kingitustele - Leatex",
+    "seo_description": "Pehmed ja kompaktsed sametist kinkekotid, 150g kangas. Sobivad väikestele esemetele ja kingitustele. Saadaval 5 värvitoonis. Luksuslik ja trükivalmis.",
+    "seo_keywords": "sametist kinkekotid, väike sametkott, kingikott, ehted kott, pehme nöörkott, reklaamkingitused, trükiga kinkekott, 150g sametkott, Leatex, kingikotid",
+    "model": "4000",
+    "priority": 4,
+    "size_multipliers": {}
+  }
+}

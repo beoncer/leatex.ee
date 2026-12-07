@@ -1,0 +1,72 @@
+{
+  "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+  "slug": "luhikeste-sangadega-kotid",
+  "name": "Lühikeste sangadega kotid 140g",
+  "type": "cotton_bag",
+  "model": "1000 (S)",
+  "description": "Klassikaline loodusvalge ostukott 140g puuvillast, varustatud lühikeste (35 cm) sangadega. Ideaalne materjalide, kingituste või toodete üleandmiseks üritustel ja messidel. Kerge, praktiline ja trükivalmis.",
+  "long_description": null,
+  "seo_title": "Lühikeste sangadega kotid - Leatex",
+  "seo_description": "Lühikeste sangadega puuvillane kott (38×42 cm), 140g/m². Looduslik toon, sobib trükiks ja on suurepärane valik üritusteks või reklaamiks.",
+  "seo_keywords": "lühikeste sangadega kott, puuvillane ostukott 140g, naturaalne kandekott, reklaamkott, trükiga puuvillakott, 38x42 kott, Leatex, messikott, kingikott",
+  "material": "140 grammiline puuvill",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/lhikeste-sangadega-kotid-140g-naturalne-1753540283477.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.46,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 7,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:31:41.271+00:00",
+  "created_at": "2025-07-26T14:32:02.624107+00:00",
+  "raw": {
+    "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+    "type": "cotton_bag",
+    "name": "Lühikeste sangadega kotid 140g",
+    "description": "Klassikaline loodusvalge ostukott 140g puuvillast, varustatud lühikeste (35 cm) sangadega. Ideaalne materjalide, kingituste või toodete üleandmiseks üritustel ja messidel. Kerge, praktiline ja trükivalmis.",
+    "image_url": null,
+    "created_at": "2025-07-26T14:32:02.624107+00:00",
+    "updated_at": "2025-08-17T06:31:41.271+00:00",
+    "slug": "luhikeste-sangadega-kotid",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 0.46,
+    "material": "140 grammiline puuvill",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/lhikeste-sangadega-kotid-140g-naturalne-1753540283477.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/lhikeste-sangadega-kotid-140g-additional-1753540314900-8ec9nju5fn3.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/lhikeste-sangadega-kotid-140g-additional-1753540317930-obgv0tak1cp.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/lhikeste-sangadega-kotid-140g-additional-1753540320482-8dx89ixpyg6.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Lühikeste sangadega kotid - Leatex",
+    "seo_description": "Lühikeste sangadega puuvillane kott (38×42 cm), 140g/m². Looduslik toon, sobib trükiks ja on suurepärane valik üritusteks või reklaamiks.",
+    "seo_keywords": "lühikeste sangadega kott, puuvillane ostukott 140g, naturaalne kandekott, reklaamkott, trükiga puuvillakott, 38x42 kott, Leatex, messikott, kingikott",
+    "model": "1000 (S)",
+    "priority": 7,
+    "size_multipliers": {}
+  }
+}

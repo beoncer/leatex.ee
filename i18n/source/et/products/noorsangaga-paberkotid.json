@@ -1,0 +1,89 @@
+{
+  "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+  "slug": "noorsangaga-paberkotid",
+  "name": "Nöörsangaga pruunid ja valged paberkotid",
+  "type": "paper_bag",
+  "model": "2005",
+  "description": "Kõrgekvaliteedilised pruunid/valged paberkotid, valmistatud 110g kraftpaberist ja varustatud vastupidavate nöörsangadega. Elegantne ja tugev pakendilahendus toodetele, kingitustele või reklaammaterjalidele. Sobib logoga trükkimiseks ning sobib hästi ettevõtte esinduspakendiks.",
+  "long_description": null,
+  "seo_title": "Pruunid paberkotid nöörsangadega - Leatex",
+  "seo_description": "Tugevad pruunid paberkotid nöörsangadega, valmistatud 110g kraftpaberist. Esinduslik ja trükivalmis lahendus kingituste ja toodete pakkimiseks.",
+  "seo_keywords": "paberkotid nöörsangadega, pruun kraftkott, 110g paberkott, reklaamkotid trükiga, esinduslik kinkekott, kraftpaber kotid, Leatex, logoga paberkotid",
+  "material": "110 grammiline kraft paber",
+  "sizes": [
+    "17x7x25cm",
+    "11x9x40cm",
+    "24x9x32cm",
+    "30x10x40cm"
+  ],
+  "colors": [
+    "naturalne",
+    "valge"
+  ],
+  "color_images": {
+    "valge": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/nrsangaga-pruunid-paberkotid-valge-1758302179660.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/nrsangaga-pruunid-paberkotid-naturalne-1758302167326.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.55,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "valge",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T17:18:20.039+00:00",
+  "created_at": "2025-08-06T15:08:47.997407+00:00",
+  "raw": {
+    "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+    "type": "paper_bag",
+    "name": "Nöörsangaga pruunid ja valged paberkotid",
+    "description": "Kõrgekvaliteedilised pruunid/valged paberkotid, valmistatud 110g kraftpaberist ja varustatud vastupidavate nöörsangadega. Elegantne ja tugev pakendilahendus toodetele, kingitustele või reklaammaterjalidele. Sobib logoga trükkimiseks ning sobib hästi ettevõtte esinduspakendiks.",
+    "image_url": null,
+    "created_at": "2025-08-06T15:08:47.997407+00:00",
+    "updated_at": "2025-09-19T17:18:20.039+00:00",
+    "slug": "noorsangaga-paberkotid",
+    "colors": [
+      "naturalne",
+      "valge"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "17x7x25cm",
+      "11x9x40cm",
+      "24x9x32cm",
+      "30x10x40cm"
+    ],
+    "base_price": 0.55,
+    "material": "110 grammiline kraft paber",
+    "color_images": {
+      "valge": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/nrsangaga-pruunid-paberkotid-valge-1758302179660.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/nrsangaga-pruunid-paberkotid-naturalne-1758302167326.webp"
+    },
+    "size_images": {
+      "11x9x40cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/nrsangaga-pruunid-paberkotid-11x9x40cm.webp",
+      "17x7x25cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/nrsangaga-pruunid-paberkotid-17x7x25cm.webp",
+      "24x9x32cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/nrsangaga-pruunid-paberkotid-24x9x32cm.webp"
+    },
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758302240011-2ea70v3mjs3.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758302247363-z498lanvisg.webp"
+    ],
+    "main_color": "valge",
+    "seo_title": "Pruunid paberkotid nöörsangadega - Leatex",
+    "seo_description": "Tugevad pruunid paberkotid nöörsangadega, valmistatud 110g kraftpaberist. Esinduslik ja trükivalmis lahendus kingituste ja toodete pakkimiseks.",
+    "seo_keywords": "paberkotid nöörsangadega, pruun kraftkott, 110g paberkott, reklaamkotid trükiga, esinduslik kinkekott, kraftpaber kotid, Leatex, logoga paberkotid",
+    "model": "2005",
+    "priority": 50,
+    "size_multipliers": {
+      "11x9x40cm": 1.4,
+      "24x9x32cm": 1.5,
+      "30x10x40cm": 1.95
+    }
+  }
+}

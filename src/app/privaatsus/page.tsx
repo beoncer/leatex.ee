@@ -1,16 +1,56 @@
 import React from "react";
 import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
-
+import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
 import { legalPageMetadata } from "@/lib/seo";
+import { cmsValue, getFiUi, hrefPath, isFiMarket } from "@/lib/market";
 
-export const metadata: Metadata = legalPageMetadata(
-  "privaatsus",
-  "Privaatsuspoliitika – isikuandmete kaitse",
-  "Loe Leatex OÜ privaatsuspoliitikat: milliseid isikuandmeid kogume, kuidas neid kasutame ja kaitseame ning millised on sinu õigused GDPR alusel."
-);
+export async function generateMetadata(): Promise<Metadata> {
+  if (isFiMarket()) {
+    return legalPageMetadata(
+      "privaatsus",
+      "Tietosuojaseloste – henkilötietojen suoja",
+      "Lue Leatex OÜ:n tietosuojaseloste: mitä henkilötietoja keräämme, miten käytämme ja suojaamme niitä sekä mitkä oikeudet rekisteröidyllä on GDPR:n nojalla."
+    );
+  }
+  return legalPageMetadata(
+    "privaatsus",
+    "Privaatsuspoliitika – isikuandmete kaitse",
+    "Loe Leatex OÜ privaatsuspoliitikat: milliseid isikuandmeid kogume, kuidas neid kasutame ja kaitseame ning millised on sinu õigused GDPR alusel."
+  );
+}
 
 const Privaatsus: React.FC = () => {
+  const fi = isFiMarket();
+  const ui = fi ? getFiUi() : null;
+  const fiTitle = cmsValue("privaatsus", "privaatsus_page_title", "Tietosuojaseloste");
+  const fiContent = cmsValue("privaatsus", "privaatsus_page_content", "");
+
+  if (fi && fiContent) {
+    const contentWithoutH1 = fiContent.replace(/^#\s+.+\n+/, "");
+    return (
+      <div className="min-h-screen bg-white">
+        <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
+          <WorkingBreadcrumb
+            items={[
+              { name: ui!.common.breadcrumbHome, url: "/" },
+              { name: ui!.footer.privacy, url: hrefPath("/privaatsus") },
+            ]}
+          />
+          <header className="mb-8 max-w-3xl md:mb-10">
+            <p className="section-eyebrow">Juridiset</p>
+            <h1 className="mt-2 text-3xl font-semibold tracking-tight text-ink sm:text-4xl md:text-[2.5rem] md:leading-[1.1]">
+              {fiTitle}
+            </h1>
+          </header>
+          <div className="prose-leatex max-w-3xl">
+            <MarkdownContent content={contentWithoutH1} />
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-white">
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">

@@ -1,0 +1,177 @@
+{
+  "note": "Translate title/description/keywords. Keep route keys stable.",
+  "db": {
+    "portfolio": {
+      "title": "Leatex portfolio – esimerkkejä töistämme",
+      "description": "Tutustu portfolioomme ja katso, millaisia laadukkaita kasseja ja pakkauksia olemme valmistaneet asiakkaillemme.",
+      "keywords": "portfolio, referenssit, työnäytteet, kassit, pakkaukset, asiakkaat",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "blog": {
+      "title": "Leatex-blogi – kassitrendit, materiaalit ja vihreät valinnat",
+      "description": "Leatex-blogista löydät vinkkejä ja uutisia paperikasseista, kangaskasseista ja muista ympäristöystävällisistä ratkaisuista vastuulliselle yrittäjälle.",
+      "keywords": "Leatex blogi, paperikassit, kangaskassit, painotekniikka, ympäristöystävälliset kassit, kassitrendit, ekotuotteet, brändättävät kassit, kestävä pakkaus, mainoskassit",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "contact": {
+      "title": "Yhteystiedot – Leatex kassit ja pakkaukset",
+      "description": "Ota meihin yhteyttä ja pyydä tarjous laadukkaista kasseista ja pakkauksista. Nopea vastaus ja ammattitaitoinen palvelu.",
+      "keywords": "yhteystiedot, tarjous, kassit, pakkaukset, ammattitaitoinen palvelu",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "About us": {
+      "title": "Meistä – Leatex kassit ja pakkaukset",
+      "description": "Tutustu yritykseemme ja missioomme tarjota laadukkaita kasseja ja pakkauksia. Vuosien kokemus.",
+      "keywords": "meistä, yritys, missio, kokemus, laatu",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "paper-bags": {
+      "title": "Paperikassit logolla ja painatuksella | Leatex",
+      "description": "Paperikassit logolla suoraan Leatexilta. Painetut paperikassit tapahtumiin, lahjoiksi ja päivittäiseen käyttöön. Ympäristöystävällinen valinta.",
+      "keywords": "paperikassit, paperikassit logolla, painetut paperikassit, paperikassi, mainoskassit, ekopakkaus, ympäristöystävällinen pakkaus, Leatex kassit, lahjakassit, paperikassit yrityksille",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin-products": {
+      "title": "Tuotteiden hallinta - Admin",
+      "description": "Tuotteiden hallintasivu ylläpitäjän paneelissa",
+      "keywords": "admin, tuotteet, hallinta, products, management",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin": {
+      "title": "Hallintapaneeli - Bagprint",
+      "description": "Hallintapaneeli tuotteiden, sisällön ja asetusten hallintaan",
+      "keywords": "admin, hallintapaneeli, hallinta, tuotteet, sisältö",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "home": {
+      "title": "Paperikassit ja kangaskassit logolla | Leatex",
+      "description": "Leatex tarjoaa laadukkaita paperikasseja ja puuvillakasseja logolla. Ympäristöystävälliset ja brändättävät ratkaisut yrityksille ja tapahtumiin.",
+      "keywords": "paperikassit, puuvillakassit, logokassit, mainoskassit, painetut kassit, ekokassit, pakkausratkaisut, kassit yrityksille, Leatex, kangaskassit",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "cotton-bags": {
+      "title": "Kangaskassit logolla | Leatex",
+      "description": "Kangaskassit logolla jo pienistä määristä alkaen. Leatex tarjoaa laadukkaita ja ympäristöystävällisiä painettuja kasseja mainontaan ja yrityslahjoiksi.",
+      "keywords": "kangaskassit, kangaskassit logolla, kangaskassi, painetut kassit, mainoskassit, puuvillakassit, kestokassit, Leatex, ekokassit, kassit yrityksille",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "products": {
+      "title": "Ekologiset kassit ja pakkaukset yrityksille | Leatex",
+      "description": "Leatex tarjoaa ekologisia paperikasseja, puuvillakasseja ja pakkausratkaisuja yritysasiakkaille. Painettavat, luontoystävälliset ja laadukkaat tuotteet.",
+      "keywords": "ekotuotteet, paperikassit, puuvillakassit, ympäristöystävällinen pakkaus, painetut kassit, kestävä pakkaus, Leatex, brändättävät kassit, mainoskassit",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "about": {
+      "title": "Leatex – paperikassit, puuvillakassit ja vihreät ratkaisut",
+      "description": "Leatex on virolainen yritys, joka tarjoaa brändättäviä ja ekologisia pakkausratkaisuja: paperikassit, puuvillakassit ja muut kestävät tuotteet yrityksille.",
+      "keywords": "Leatex, meistä, ekologinen pakkaus, kestävä pakkaus, ympäristöystävälliset tuotteet, yrityksille, painetut kassit, paperikassit, puuvillakassit, virolainen valmistaja",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "drawstring-bags": {
+      "title": "Nyöripussit logolla | Leatex",
+      "description": "Leatex tarjoaa nyöripusseja pienille tavaroille, lahjoille ja näytteille. Painetut pussit ovat kompakteja, uudelleenkäytettäviä ja brändättäviä.",
+      "keywords": "nyöripussit, nyöripussi, jumppapussit, kiristysnauhapussit, nyöripussit logolla, painetut pussit, lahjapussit, näytepussit, brändättävät pussit, Leatex, ekopussit",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "shoebags": {
+      "title": "Jumppapussit lapsille – puuvillaiset pussit logolla | Leatex",
+      "description": "Jumppapussit lapsille tilauksesta – puuvillaiset kiristysnauhapussit kouluun, päiväkotiin tai tapahtumiin. Painettavat ja ympäristöystävälliset.",
+      "keywords": "jumppapussit, sisäkenkäpussi, lasten pussit, puuvillapussit, jumppapussi lapsille, koulupussi, jumppapussi logolla, painettu pussi lapsille, Leatex, tapahtumapussit",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    }
+  },
+  "fallbacks": {
+    "home": {
+      "title": "Paperikassit ja kangaskassit logolla",
+      "description": "Leatex tarjoaa laadukkaita paperikasseja ja puuvillakasseja logolla. Ympäristöystävälliset ja brändätyt pakkausratkaisut Suomessa.",
+      "keywords": "paperikassit, kangaskassit, logokassit, Leatex"
+    },
+    "about": {
+      "title": "Meistä",
+      "description": "Leatex on virolainen yritys, joka tarjoaa brändättäviä ja luontoystävällisiä pakkausratkaisuja – paperikasseja, puuvillakasseja ja paljon muuta.",
+      "keywords": "Leatex, meistä, virolaiset pakkaukset"
+    },
+    "contact": {
+      "title": "Yhteystiedot – Leatex kassit ja pakkaukset",
+      "description": "Ota meihin yhteyttä ja pyydä tarjous laadukkaista kasseista ja pakkauksista. Nopea vastaus ja henkilökohtainen palvelu.",
+      "keywords": "yhteystiedot, tarjous, Leatex"
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "description": "Tutustu Leatexin toteuttamiin töihin – brändättyjä kasseja ja pakkauksia eri yrityksille.",
+      "keywords": "portfolio, referenssit, brändätyt kassit"
+    },
+    "products": {
+      "title": "Ympäristöystävälliset kassit ja pakkaukset yrityksille",
+      "description": "Leatex tarjoaa ekologisia paperikasseja, puuvillakasseja ja pakkausratkaisuja yritysasiakkaille. Painatus logollasi ja viestilläsi.",
+      "keywords": "tuotteet, kassit, pakkaukset, yrityksille"
+    },
+    "paper-bags": {
+      "title": "Paperikassit logolla",
+      "description": "Laadukkaat paperikassit logolla – kraft- ja värivaihtoehdot brändättyyn pakkaamiseen.",
+      "keywords": "paperikassit, kraft, paperikassi logolla"
+    },
+    "cotton-bags": {
+      "title": "Kangaskassit logolla",
+      "description": "Kangaskassit logolla jo pienistä määristä alkaen. Kestävät ja luontoystävälliset puuvillakassit.",
+      "keywords": "kangaskassit, puuvillakassit, tote"
+    },
+    "drawstring-bags": {
+      "title": "Nyöripussit",
+      "description": "Kätevät nyöripussit logolla – täydellisiä tapahtumiin, urheiluun ja lahjapakkauksiksi.",
+      "keywords": "nyöripussit, drawstring, kiristysnauhapussit"
+    },
+    "shoebags": {
+      "title": "Jumppapussit",
+      "description": "Puuvillaiset jumppapussit lapsille ja aikuisille – kiristysnauhalla ja brändättävinä.",
+      "keywords": "jumppapussit, jumppapussi, lapsille"
+    },
+    "knowledge_base": {
+      "title": "Tietopankki – vinkkejä kasseihin ja painatukseen",
+      "description": "Käytännön vinkkejä ja oppaita kasseista, painotekniikoista ja pakkausratkaisuista. Löydä yrityksellesi sopiva ratkaisu."
+    },
+    "product_not_found": {
+      "title": "Tuotetta ei löytynyt",
+      "description": "Valitettavasti etsimääsi tuotetta ei löytynyt. Tutustu muihin laadukkaisiin kasseihin ja pakkauksiin."
+    }
+  }
+}

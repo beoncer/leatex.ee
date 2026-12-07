@@ -1,0 +1,90 @@
+{
+  "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+  "slug": "premium-paberkotid-noorsangadega",
+  "name": "Premium paberkotid nöörsangadega",
+  "type": "paper_bag",
+  "model": "2009",
+  "description": "Eksklusiivse välimusega premium paberkotid, valmistatud tugevast 110g paberist. Vastupidavad nöörsangad ja kolmes toonis viimistlus annavad kotile luksusliku ilme. Sobivad ideaalselt kinkepakendiks, üritustele või bränditud reklaamkotiks. Võimalik trükkida logo või disain.",
+  "long_description": null,
+  "seo_title": "Premium paberkotid nöörsangadega - Leatex",
+  "seo_description": "Kvaliteetsed premium paberkotid nöörsangadega, valmistatud 110g paberist. Saadaval 3 värvi, sobivad trükiks ja kinkepakendiks.",
+  "seo_keywords": "premium paberkotid, nöörsangadega kotid, luksuslik paberkott, 110g paberkott, kinkekotid, reklaamkotid trükiga, Leatex, kvaliteetsed paberkotid",
+  "material": "110 grammiline kraft paber",
+  "sizes": [
+    "30x10x40cm",
+    "17x7x25cm",
+    "24x9x32cm",
+    "11x9x40cm"
+  ],
+  "colors": [
+    "royal_sinine",
+    "tume_roheline",
+    "must",
+    "tume_sinine"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-must-1758296657138.webp",
+    "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-tume_sinine-1758296684074.webp",
+    "royal_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-royal_sinine-1758296593372.webp",
+    "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-tume_roheline-1758296576228.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.62,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "tume_roheline",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T15:45:00.891+00:00",
+  "created_at": "2025-08-13T05:04:28.867615+00:00",
+  "raw": {
+    "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+    "type": "paper_bag",
+    "name": "Premium paberkotid nöörsangadega",
+    "description": "Eksklusiivse välimusega premium paberkotid, valmistatud tugevast 110g paberist. Vastupidavad nöörsangad ja kolmes toonis viimistlus annavad kotile luksusliku ilme. Sobivad ideaalselt kinkepakendiks, üritustele või bränditud reklaamkotiks. Võimalik trükkida logo või disain.",
+    "image_url": null,
+    "created_at": "2025-08-13T05:04:28.867615+00:00",
+    "updated_at": "2025-09-19T15:45:00.891+00:00",
+    "slug": "premium-paberkotid-noorsangadega",
+    "colors": [
+      "royal_sinine",
+      "tume_roheline",
+      "must",
+      "tume_sinine"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "30x10x40cm",
+      "17x7x25cm",
+      "24x9x32cm",
+      "11x9x40cm"
+    ],
+    "base_price": 0.62,
+    "material": "110 grammiline kraft paber",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-must-1758296657138.webp",
+      "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-tume_sinine-1758296684074.webp",
+      "royal_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-royal_sinine-1758296593372.webp",
+      "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/premium-paberkotid-nrsangadega-tume_roheline-1758296576228.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "tume_roheline",
+    "seo_title": "Premium paberkotid nöörsangadega - Leatex",
+    "seo_description": "Kvaliteetsed premium paberkotid nöörsangadega, valmistatud 110g paberist. Saadaval 3 värvi, sobivad trükiks ja kinkepakendiks.",
+    "seo_keywords": "premium paberkotid, nöörsangadega kotid, luksuslik paberkott, 110g paberkott, kinkekotid, reklaamkotid trükiga, Leatex, kvaliteetsed paberkotid",
+    "model": "2009",
+    "priority": 50,
+    "size_multipliers": {
+      "11x9x40cm": 1.5,
+      "24x9x32cm": 1.5,
+      "30x10x40cm": 2.8
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+  "slug": "kraft-paberkotid-muuk",
+  "name": "Väikesed kraft paberkotid",
+  "type": "paper_bag",
+  "model": "2013",
+  "description": "Kompaktsed ja vastupidavad väikesed kraftpaberkotid, valmistatud 100g paberist. Keeratud sangad tagavad mugava kandmise. Saadaval kuues värvitoonis ning sobivad ideaalselt väikeste toodete, kingituste või reklaammaterjalide pakkimiseks. Trükivalmis pind ja hulgimüügivõimalus teevad neist suurepärase valiku ettevõtetele.",
+  "long_description": null,
+  "seo_title": "Väikeste paberkotide hulgimüük trükiga - Leatex",
+  "seo_description": "Väikesed 100g kraftpaberkotid keeratud sangadega, saadaval 6 värvi. Suurus 18×8×22 cm, trükiks sobiv ja hulgimüügis saadaval.",
+  "seo_keywords": "väikesed kraftpaberkotid, värvilised paberkotid, hulgimüük paberkotid, 100g paberkott, keeratud sangadega kott, trükiga paberkott, Leatex",
+  "material": "100 grammiline kraft paber",
+  "sizes": [
+    "18x8x22cm"
+  ],
+  "colors": [
+    "tume_roheline",
+    "hele_roheline",
+    "must",
+    "punane",
+    "royal_sinine",
+    "kollane"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-must-1758290022747.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-punane-1758290025716.webp",
+    "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-kollane-1758290031946.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-hele_roheline-1758290020717.webp",
+    "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-tume_roheline-1758290017806.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.28,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "punane",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T13:53:56.789+00:00",
+  "created_at": "2025-08-13T05:25:43.728693+00:00",
+  "raw": {
+    "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+    "type": "paper_bag",
+    "name": "Väikesed kraft paberkotid",
+    "description": "Kompaktsed ja vastupidavad väikesed kraftpaberkotid, valmistatud 100g paberist. Keeratud sangad tagavad mugava kandmise. Saadaval kuues värvitoonis ning sobivad ideaalselt väikeste toodete, kingituste või reklaammaterjalide pakkimiseks. Trükivalmis pind ja hulgimüügivõimalus teevad neist suurepärase valiku ettevõtetele.",
+    "image_url": null,
+    "created_at": "2025-08-13T05:25:43.728693+00:00",
+    "updated_at": "2025-09-19T13:53:56.789+00:00",
+    "slug": "kraft-paberkotid-muuk",
+    "colors": [
+      "tume_roheline",
+      "hele_roheline",
+      "must",
+      "punane",
+      "royal_sinine",
+      "kollane"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "18x8x22cm"
+    ],
+    "base_price": 0.28,
+    "material": "100 grammiline kraft paber",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-must-1758290022747.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-punane-1758290025716.webp",
+      "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-kollane-1758290031946.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-hele_roheline-1758290020717.webp",
+      "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vikesed-kraft-paberkotid-tume_roheline-1758290017806.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "punane",
+    "seo_title": "Väikeste paberkotide hulgimüük trükiga - Leatex",
+    "seo_description": "Väikesed 100g kraftpaberkotid keeratud sangadega, saadaval 6 värvi. Suurus 18×8×22 cm, trükiks sobiv ja hulgimüügis saadaval.",
+    "seo_keywords": "väikesed kraftpaberkotid, värvilised paberkotid, hulgimüük paberkotid, 100g paberkott, keeratud sangadega kott, trükiga paberkott, Leatex",
+    "model": "2013",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

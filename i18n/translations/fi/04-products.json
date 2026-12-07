@@ -1,0 +1,1299 @@
+{
+  "note": "All products in one file. Translate name, descriptions, SEO, material, color names. Keep id and prefer keeping slug. colors = internal Estonian keys (do not change, used for image lookup); color_labels = Finnish display names.",
+  "currency": "EUR",
+  "pricesExVat": true,
+  "products": [
+    {
+      "id": "e3ad338a-f274-4e58-8e6a-9d148295ee50",
+      "slug": "eritellimusel-paberkotid",
+      "slug_fi": "paperikassit-tilaustyona",
+      "name": "Paperikassit tilaustyönä",
+      "type": "paper_bag",
+      "model": "2002",
+      "description": "Tyylikkäät ja tukevat laminoidut paperikassit, jotka on suunniteltu erityisesti yritysten tarpeisiin. Valmistettu 170 g/m² paperista, ja saatavana useissa väreissä sekä erilaisilla kahvoilla. Erinomainen valinta premium-tason markkinointiin, lahjapakkauksiksi tai tapahtumiin. Kasseihin voi painattaa yrityksesi logon tai brändiviestin.",
+      "long_description": null,
+      "seo_title": "Paperikassit tilaustyönä painatuksella – Leatex",
+      "seo_description": "Laminoidut logopaperikassit yrityksesi tarpeisiin. 170 g/m² paperi, useita värejä ja kahvavaihtoehtoja. Tyylikäs ja kestävä ratkaisu painatukseen.",
+      "seo_keywords": "paperikassit tilaustyönä, laminoidut paperikassit, paperikassi logolla, mainoskassit yrityksille, 170 g paperikassit, premium-lahjakassit, logokassit, painetut paperikassit, Leatex",
+      "material": "170 g/m² paperi",
+      "sizes": [],
+      "colors": [
+        "valge",
+        "punane",
+        "kollane",
+        "oranz",
+        "pehme_kollane",
+        "roosa",
+        "royal_sinine",
+        "taevasinine",
+        "tume_roheline",
+        "tume_sinine",
+        "granate",
+        "must",
+        "hele_roheline",
+        "lilla",
+        "hall"
+      ],
+      "color_labels": {
+        "valge": "valkoinen",
+        "punane": "punainen",
+        "kollane": "keltainen",
+        "oranz": "oranssi",
+        "pehme_kollane": "vaaleankeltainen",
+        "roosa": "vaaleanpunainen",
+        "royal_sinine": "kuninkaansininen",
+        "taevasinine": "taivaansininen",
+        "tume_roheline": "tummanvihreä",
+        "tume_sinine": "tummansininen",
+        "granate": "viininpunainen",
+        "must": "musta",
+        "hele_roheline": "vaaleanvihreä",
+        "lilla": "liila",
+        "hall": "harmaa"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.5,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "d4162c00-0117-40df-a024-0a43d4595921",
+      "slug": "keskmised-jutekotid",
+      "slug_fi": "keskikokoiset-nyoripussit",
+      "name": "Keskikokoiset nyöripussit 150 g",
+      "type": "drawstring_bag",
+      "model": "3001",
+      "description": "Käytännölliset 150 g/m² puuvillaiset nyöripussit pienten tavaroiden säilytykseen tai lahjapakkaukseksi. Saatavana neljässä koossa (9×12, 10×13, 11×15 ja 12×15 cm) ja viidessä värissä. Pussit on helppo personoida logollasi – erinomainen valinta tapahtumiin, kampanjoihin ja brändättyihin lahjoihin.",
+      "long_description": null,
+      "seo_title": "Puuvillaiset nyöripussit logolla – Leatex",
+      "seo_description": "Keskikokoiset nyöripussit 150 g/m² puuvillasta, koot 9×12–12×15 cm. Sopivat pienten tuotteiden pakkaamiseen ja logopainatukseen. Valittavana 5 väriä.",
+      "seo_keywords": "nyöripussit logolla, puuvillainen lahjapussi, pieni logopussi, painetut pussit, 150 g puuvillapussit, pienten tuotteiden pakkaus, 9x12 pussi, 10x13 pussi, 12x15 pussi, Leatex",
+      "material": "150 g/m² puuvilla",
+      "sizes": [
+        "9x12cm",
+        "10x13cm",
+        "11x15cm",
+        "12x15cm"
+      ],
+      "colors": [
+        "naturalne",
+        "taevasinine",
+        "valge",
+        "must",
+        "punane"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "taevasinine": "taivaansininen",
+        "valge": "valkoinen",
+        "must": "musta",
+        "punane": "punainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.43,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+      "slug": "velvet-kotid",
+      "slug_fi": "samettipussit",
+      "name": "Keskikokoiset samettipussit",
+      "type": "drawstring_bag",
+      "model": "4001",
+      "description": "Keskikokoiset samettipussit sopivat erinomaisesti lahjojen, tuotteiden tai mainosmateriaalien tyylikkääseen pakkaamiseen. Pehmeä ja laadukas materiaali luo ylellisen vaikutelman, ja nyörikiinnitys tekee pussista helppokäyttöisen. Saatavana neljässä tyylikkäässä sävyssä, ja pussit voi personoida logollasi.",
+      "long_description": null,
+      "seo_title": "Samettipussit logolla – Leatex",
+      "seo_description": "Tyylikkäät samettiset lahjapussit pienille ja keskikokoisille tuotteille. Saatavana neljässä värissä – sopivat lahjojen ja tuotteiden pakkaamiseen.",
+      "seo_keywords": "samettipussit, samettiset lahjapussit, ylellinen pakkaus, nyöripussi lahjoille, mainoslahjapussi, painetut samettipussit, samettipussi logolla, Leatex",
+      "material": "180 g/m² sametti",
+      "sizes": [
+        "11x20cm",
+        "12x15cm",
+        "13x18cm",
+        "15x20cm"
+      ],
+      "colors": [
+        "must",
+        "roosa",
+        "valge",
+        "punane"
+      ],
+      "color_labels": {
+        "must": "musta",
+        "roosa": "vaaleanpunainen",
+        "valge": "valkoinen",
+        "punane": "punainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+      "slug": "laiad-kandekotidd",
+      "slug_fi": "leveat-kangaskassit",
+      "name": "Leveät kangaskassit 220 g",
+      "type": "cotton_bag",
+      "model": "1012",
+      "description": "Tukeva ja tilava 220 g/m² puuvillakassi, jonka leveä malli ja 4 cm leveät kahvat tekevät siitä ihanteellisen suurempien tavaroiden, asiakirjojen tai tuotteiden kantamiseen. Luonnonvärinen sävy ja kestävä materiaali sopivat arkikäyttöön, markkinointiin ja lahjakassiksi.",
+      "long_description": null,
+      "seo_title": "Leveät kangaskassit logolla – Leatex",
+      "seo_description": "Tilava 220 g/m² puuvillainen ostoskassi, koko 42×38+10+10 cm. Leveä malli ja tukevat kahvat. Luonnonvärinen, sopii painatukseen ja mainoslahjaksi.",
+      "seo_keywords": "leveä puuvillakassi, 220 g kangaskassi, iso ostoskassi, pohjallinen kangaskassi, tukeva logokassi, luonnonvärinen puuvillakassi, mainoskassi, kangaskassi painatuksella, Leatex",
+      "material": "220 g/m² puuvilla",
+      "sizes": [
+        "42x38x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+      "slug": "naturaalsed-puuvillased-kotid",
+      "slug_fi": "luonnonvalkoiset-puuvillakassit",
+      "name": "Luonnonvalkoiset puuvillakassit 140 g",
+      "type": "cotton_bag",
+      "model": "1000",
+      "description": "Klassinen luonnonvalkoinen puuvillainen ostoskassi on kevyt, kestävä ja ympäristöystävällinen valinta arkeen. 140 g/m² OEKO-TEX-sertifioitu puuvilla ja pitkät kahvat tekevät kassista mukavan kantaa, ja se sopii erinomaisesti logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Luonnonvalkoiset puuvillakassit logolla – Leatex",
+      "seo_description": "Luonnonvalkoinen puuvillainen ostoskassi pitkillä kahvoilla. 140 g/m² OEKO-TEX-puuvilla, sopii arkikäyttöön tai mainoslahjaksi. Koko 38×42 cm.",
+      "seo_keywords": "puuvillakassit, kangaskassit logolla, luonnonvalkoinen kangaskassi, pitkäkahvainen kassi, OEKO-TEX kassi, ympäristöystävällinen kassi, mainoskassi, olkakassi puuvillaa, 38x42 kassi, Leatex",
+      "material": "140 g/m² puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+      "slug": "luhikeste-sangadega-kotid",
+      "slug_fi": "lyhytkahvaiset-kangaskassit",
+      "name": "Lyhytkahvaiset kangaskassit 140 g",
+      "type": "cotton_bag",
+      "model": "1000 (S)",
+      "description": "Klassinen luonnonvalkoinen ostoskassi 140 g/m² puuvillasta lyhyillä (35 cm) kahvoilla. Ihanteellinen materiaalien, lahjojen tai tuotteiden jakamiseen tapahtumissa ja messuilla. Kevyt, käytännöllinen ja valmis painatukseen.",
+      "long_description": null,
+      "seo_title": "Lyhytkahvaiset kangaskassit – Leatex",
+      "seo_description": "Lyhytkahvainen puuvillakassi (38×42 cm), 140 g/m². Luonnonvärinen, sopii painatukseen – erinomainen valinta tapahtumiin ja markkinointiin.",
+      "seo_keywords": "lyhytkahvainen kassi, puuvillainen ostoskassi 140 g, luonnonvärinen kangaskassi, mainoskassi, kangaskassi painatuksella, 38x42 kassi, messukassi, lahjakassi, Leatex",
+      "material": "140 g/m² puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+      "slug": "noorsangaga-paberkotid",
+      "slug_fi": "paperikassit-nyorikahvoilla",
+      "name": "Ruskeat ja valkoiset paperikassit nyörikahvoilla",
+      "type": "paper_bag",
+      "model": "2005",
+      "description": "Laadukkaat ruskeat tai valkoiset paperikassit 110 g/m² kraftpaperista kestävillä nyörikahvoilla. Tyylikäs ja tukeva pakkausratkaisu tuotteille, lahjoille tai mainosmateriaaleille. Sopii logopainatukseen ja toimii edustavana yrityspakkauksena.",
+      "long_description": null,
+      "seo_title": "Ruskeat paperikassit nyörikahvoilla – Leatex",
+      "seo_description": "Tukevat ruskeat paperikassit nyörikahvoilla, 110 g/m² kraftpaperia. Edustava ja painatusvalmis ratkaisu lahjojen ja tuotteiden pakkaamiseen.",
+      "seo_keywords": "paperikassit nyörikahvoilla, ruskea kraftpaperikassi, kraftpaperikassit, 110 g paperikassi, painetut mainoskassit, edustava lahjakassi, paperikassit logolla, logokassit, Leatex",
+      "material": "110 g/m² kraftpaperi",
+      "sizes": [
+        "17x7x25cm",
+        "11x9x40cm",
+        "24x9x32cm",
+        "30x10x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "valge": "valkoinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.55,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+      "slug": "taaskasutatud-riidest-kotid",
+      "slug_fi": "kierratyspolyesteri-ostoskassit",
+      "name": "Ostoskassit kierrätyspolyesterillä 140 g",
+      "type": "cotton_bag",
+      "model": "1002",
+      "description": "Ympäristöystävällinen ostoskassi, joka yhdistää puuvillan ja kierrätetyn polyesterin kestävyyden. Koko 38×42 cm, materiaali 140 g/m², ja pitkät (70 cm) kahvat tekevät kantamisesta mukavaa. Luonnonvalkoinen ja sopii hyvin logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Puuvillakassi kierrätyspolyesterillä – Leatex",
+      "seo_description": "Puuvillainen kangaskassi, jonka materiaalissa on kierrätettyä polyesteriä. Kestävä, ympäristöystävällinen ja painatusvalmis ratkaisu arkikäyttöön.",
+      "seo_keywords": "kierrätyspolyesteri kassi, puuvillainen ostoskassi, luonnonvalkoinen kangaskassi, ympäristöystävällinen kassi, kangaskassi painatuksella, pitkäkahvainen kassi, 38x42 kassi, Leatex",
+      "material": "140 g/m² puuvilla + polyesteri",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.78,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+      "slug": "paberkotid-urituseks",
+      "slug_fi": "paperikassit-tapahtumiin",
+      "name": "Paperikassit tapahtumiin",
+      "type": "paper_bag",
+      "model": "2012",
+      "description": "Käytännölliset keskikokoiset kraftpaperikassit kuudessa värissä. Valmistettu kestävästä paperista kierretyin kahvoin, jotka tekevät kantamisesta mukavaa. Koko 24×10×32 cm sopii erinomaisesti tuotteiden, lahjojen tai mainosmateriaalien pakkaamiseen. Painatusvalmiiseen pintaan voi lisätä yrityksesi logon tai oman suunnittelun.",
+      "long_description": null,
+      "seo_title": "Paperikassit tapahtumiin – Leatex",
+      "seo_description": "Keskikokoiset kraftpaperikassit kierretyin kahvoin, 6 väriä. Koko 24×10×32 cm, painatukseen sopiva pinta – ihanteellinen pakkaus lahjoille ja tuotteille.",
+      "seo_keywords": "kraftpaperikassit, värilliset paperikassit, kierretyt kahvat, painetut mainoskassit, 24x10x32 paperikassi, tapahtumakassit, ympäristöystävällinen paperikassi, paperikassit logolla, Leatex",
+      "material": "100 g/m² kraftpaperi",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "punane",
+        "tume_roheline",
+        "must",
+        "hele_roheline",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "punane": "punainen",
+        "tume_roheline": "tummanvihreä",
+        "must": "musta",
+        "hele_roheline": "vaaleanvihreä",
+        "royal_sinine": "kuninkaansininen",
+        "kollane": "keltainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+      "slug": "reklaam-paberkotid",
+      "slug_fi": "pastellivariset-paperikassit",
+      "name": "Pastellinväriset paperikassit",
+      "type": "paper_bag",
+      "model": "2003",
+      "description": "Tyylikkäät, pehmeissä pastellisävyissä olevat paperikassit sopivat erinomaisesti lahjakasseiksi, tapahtumiin ja brändättyyn pakkaamiseen. Valmistettu tukevasta kraftpaperista kierretyin kahvoin, saatavana kolmessa tyylikkäässä värissä. Sopivat hyvin logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Pastellinväriset paperikassit painatuksella – Leatex",
+      "seo_description": "Pastellisävyiset paperikassit kierretyin kahvoin. Saatavana 3 värissä, sopivat painatukseen. Ihanteellinen ratkaisu lahjoille ja markkinointiin.",
+      "seo_keywords": "pastelliset paperikassit, värilliset lahjakassit, kierretyt kahvat, painetut mainoskassit, paperikassit logolla, logokassit, lahjakassi, Leatex",
+      "material": "90 g/m² kraftpaperi",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x32cm"
+      ],
+      "colors": [
+        "roosa",
+        "taevasinine",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "roosa": "vaaleanpunainen",
+        "taevasinine": "taivaansininen",
+        "hele_roheline": "vaaleanvihreä"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.33,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+      "slug": "premium-paberkotid-noorsangadega",
+      "slug_fi": "premium-paperikassit",
+      "name": "Premium-paperikassit nyörikahvoilla",
+      "type": "paper_bag",
+      "model": "2009",
+      "description": "Eksklusiivisen näköiset premium-paperikassit tukevasta 110 g/m² paperista. Kestävät nyörikahvat ja tyylikäs viimeistely antavat kassille ylellisen ilmeen. Sopivat erinomaisesti lahjapakkaukseksi, tapahtumiin tai brändätyksi mainoskassiksi. Kasseihin voi painattaa logon tai oman suunnittelun.",
+      "long_description": null,
+      "seo_title": "Premium-paperikassit nyörikahvoilla – Leatex",
+      "seo_description": "Laadukkaat premium-paperikassit nyörikahvoilla, 110 g/m² paperia. Saatavana 4 värissä, sopivat painatukseen ja lahjapakkaukseksi.",
+      "seo_keywords": "premium-paperikassit, nyörikahvaiset kassit, ylellinen paperikassi, 110 g paperikassi, lahjakassit, painetut mainoskassit, paperikassit logolla, Leatex",
+      "material": "110 g/m² kraftpaperi",
+      "sizes": [
+        "30x10x40cm",
+        "17x7x25cm",
+        "24x9x32cm",
+        "11x9x40cm"
+      ],
+      "colors": [
+        "royal_sinine",
+        "tume_roheline",
+        "must",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "royal_sinine": "kuninkaansininen",
+        "tume_roheline": "tummanvihreä",
+        "must": "musta",
+        "tume_sinine": "tummansininen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.62,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+      "slug": "promokotid-paberist",
+      "slug_fi": "mainoskassit-paperista",
+      "name": "Mainoskassit paperista",
+      "type": "paper_bag",
+      "model": "2008",
+      "description": "Käytännölliset ja huomiota herättävät mainoskassit 100 g/m² kraftpaperista. Saatavana kuudessa värissä – ihanteellinen ratkaisu tapahtumiin, mainoskampanjoihin ja lahjojen pakkaamiseen. Tilava koko (30×17×34 cm) ja painatusmahdollisuus varmistavat, että brändisi erottuu.",
+      "long_description": null,
+      "seo_title": "Mainoskassit paperista – Leatex",
+      "seo_description": "Mainoskassit 100 g/m² kraftpaperista, koko 30×17×34 cm. Saatavana 6 värissä. Sopivat tapahtumiin, markkinointiin ja logopainatukseen.",
+      "seo_keywords": "mainoskassit, paperiset mainoskassit, värilliset paperikassit, 100 g kraftpaperi, painettu paperikassi, tapahtumakassit, logokassit, lahjakassit, Leatex",
+      "material": "100 g/m² kraftpaperi",
+      "sizes": [
+        "30x17x34cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "tume_sinine",
+        "kollane",
+        "must",
+        "punane",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "tume_roheline": "tummanvihreä",
+        "tume_sinine": "tummansininen",
+        "kollane": "keltainen",
+        "must": "musta",
+        "punane": "punainen",
+        "hele_roheline": "vaaleanvihreä"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.49,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "f60da90f-2c8a-4157-96bf-76f416a51c69",
+      "slug": "pruunid-paberkotid",
+      "slug_fi": "ruskeat-paperikassit",
+      "name": "Ruskeat paperikassit 90 g",
+      "type": "paper_bag",
+      "model": "2001",
+      "description": "Klassiset ruskeat kraftpaperikassit kierretyin kahvoin ovat kestävä ja ympäristöystävällinen valinta tuotteiden pakkaamiseen, markkinointiin tai lahjoihin. Valmistettu 90 g/m² kraftpaperista, ja ne sopivat erinomaisesti myös painatuksella personointiin.",
+      "long_description": null,
+      "seo_title": "Ruskeat kraftpaperikassit – Leatex",
+      "seo_description": "Ruskeat kraftpaperikassit kierretyin kahvoin. Tukeva 90 g/m² paperi, sopii painatukseen. Ympäristöystävällinen pakkaus tuotteille ja mainoslahjoille.",
+      "seo_keywords": "ruskeat paperikassit, kraftpaperikassit, kierretyt kahvat, mainospaperikassi, 90 g kraftpaperi, ruskea lahjakassi, paperikassit logolla, Leatex",
+      "material": "90 g/m² kraftpaperi",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.19,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+      "slug": "puuvillased-kotidd",
+      "slug_fi": "puuvillakassit-180g",
+      "name": "Puuvillakassit 180 g",
+      "type": "cotton_bag",
+      "model": "1007",
+      "description": "Kestävä 180 g/m² puuvillainen ostoskassi, joka sopii erinomaisesti arkikäyttöön. OEKO-TEX-sertifioitu luonnonmateriaali takaa turvallisuuden ja laadun. Pitkien 70 cm kahvojen ansiosta kassia on mukava kantaa sekä kädessä että olalla. Hyvä valinta painatukseen ja markkinointiin.",
+      "long_description": null,
+      "seo_title": "Puuvillakassit painatuksella – Leatex",
+      "seo_description": "Laadukas puuvillakassi, 180 g/m² kangas, OEKO-TEX-sertifioitu. Kestävä ja ympäristöystävällinen ratkaisu painatukseen. Koko 38×42 cm.",
+      "seo_keywords": "puuvillakassit, puuvillainen ostoskassi 180 g, tukeva kangaskassi, OEKO-TEX kassi, luonnonvärinen puuvillakassi, mainoskassi, kangaskassi painatuksella, kangaskassit logolla, 38x42 kassi, Leatex",
+      "material": "180 g/m² puuvilla",
+      "sizes": [],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+      "slug": "puuvillased-seljakotid",
+      "slug_fi": "puuvillaiset-jumppapussit",
+      "name": "Puuvillaiset jumppapussit 140 g",
+      "type": "shoebag",
+      "model": "5000",
+      "description": "Kevyt ja kestävä 140 g/m² puuvillainen nyöripussi, jota kannetaan reppuna. Sopii erinomaisesti tapahtumiin, lahjaksi tai mainostuotteeksi. Luonnonvärinen sävy ja painatusmahdollisuus tekevät siitä ihanteellisen brändätyn ratkaisun.",
+      "long_description": null,
+      "seo_title": "Puuvillaiset jumppapussit painatuksella – Leatex",
+      "seo_description": "Luonnonvärinen puuvillainen nyörireppu eli jumppapussi, 140 g/m² kangas. Koko 38×46 cm. Kevyt, uudelleenkäytettävä ja sopii logopainatukseen.",
+      "seo_keywords": "jumppapussit, jumppapussi logolla, puuvillainen nyörireppu, nyöripussi reppu, painettu jumppapussi, luonnonvärinen jumppapussi, 38x46 pussi, mainostuote, 140 g puuvilla, Leatex",
+      "material": "140 g/m² puuvilla",
+      "sizes": [
+        "38x46cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c5fec840-455f-4501-9802-4adde3186b64",
+      "slug": "soodsad-paberkotid",
+      "slug_fi": "edulliset-paperikassit",
+      "name": "Edulliset paperikassit",
+      "type": "paper_bag",
+      "model": "2011",
+      "description": "Laadukkaat mutta edulliset paperikassit 100 g/m² kraftpaperista. Saatavana kuudessa värissä, ja ne sopivat erinomaisesti painatuksella personointiin. Kompakti koko (24×10×32 cm) tekee niistä hyvän ratkaisun pienempien tuotteiden, lahjojen tai mainosmateriaalien pakkaamiseen.",
+      "long_description": null,
+      "seo_title": "Edulliset paperikassit logolla – Leatex",
+      "seo_description": "Edulliset paperikassit 100 g/m² kraftpaperista, saatavana 6 värissä. Koko 24×10×32 cm – ihanteellinen painatukseen ja lahjojen pakkaamiseen.",
+      "seo_keywords": "edulliset paperikassit, värilliset paperikassit, 100 g kraftpaperi, painetut paperikassit, mainoskassit, paperikassit logolla, 24x10x32 paperikassi, lahjakassit, Leatex",
+      "material": "100 g/m² kraftpaperi",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "kollane",
+        "royal_sinine",
+        "must",
+        "tume_roheline",
+        "punane"
+      ],
+      "color_labels": {
+        "hele_roheline": "vaaleanvihreä",
+        "kollane": "keltainen",
+        "royal_sinine": "kuninkaansininen",
+        "must": "musta",
+        "tume_roheline": "tummanvihreä",
+        "punane": "punainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+      "slug": "sussikotid-kooli-lasteaeda",
+      "slug_fi": "jumppapussit-kouluun-ja-paivakotiin",
+      "name": "Pohjalliset jumppapussit 140 g",
+      "type": "shoebag",
+      "model": "5001",
+      "description": "Kevyet ja kestävät jumppapussit 140 g/m² puuvillasta. Sopivat erinomaisesti kouluun, päiväkotiin, tapahtumiin tai lahjaksi. Levennetyn (10 cm) pohjan ansiosta pussiin mahtuvat kätevästi sisäkengät tai muut pienet tavarat. Painettavaan pintaan voi lisätä logon tai viestin.",
+      "long_description": null,
+      "seo_title": "Puuvillaiset jumppapussit painatuksella – Leatex",
+      "seo_description": "Jumppapussit 140 g/m² puuvillasta, koko 38×42×10 cm. Kevyet, käytännölliset ja painatusvalmiit – sopivat kouluun, päiväkotiin tai mainoslahjaksi.",
+      "seo_keywords": "jumppapussit, puuvillaiset jumppapussit, painettu jumppapussi, koulupussi, päiväkotipussi, sisäkenkäpussi, 38x42x10, pussi logolla, 140 g puuvilla, Leatex",
+      "material": "140 g/m² puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+      "slug": "suured-puuvillased-kotid",
+      "slug_fi": "isot-puuvillakassit",
+      "name": "Isot puuvillakassit 220 g",
+      "type": "cotton_bag",
+      "model": "1011G",
+      "description": "Tilava ja tukeva kangaskassi 220 g/m² puuvillasta. Levennetyt sivut ja pohja lisäävät tilavuutta, ja pitkät kahvat tekevät kassista mukavan kantaa. Musta sävy antaa ammattimaisen ilmeen – saatavana myös luonnonvärisenä, tummansinisenä, harmaana ja kuninkaansinisenä. Ihanteellinen markkinointiin ja arkikäyttöön.",
+      "long_description": null,
+      "seo_title": "Isot puuvillakassit logolla – Leatex",
+      "seo_description": "Iso puuvillakassi, 220 g/m². Pohjallinen malli (38×42+10+10 cm) pitkillä kahvoilla. Tukeva ja painatusvalmis, saatavana viidessä värissä.",
+      "seo_keywords": "musta puuvillakassi, 220 g ostoskassi, iso kangaskassi, pohjallinen kangaskassi, tukeva puuvillakassi, mainoskassi, kangaskassi painatuksella, kangaskassit logolla, 38x42+10+10, Leatex",
+      "material": "220 g/m² puuvilla",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "hall",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "must": "musta",
+        "tume_sinine": "tummansininen",
+        "hall": "harmaa",
+        "royal_sinine": "kuninkaansininen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.55,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "af502b57-237d-447a-bcd8-487269374956",
+      "slug": "suured-nooriga-kotid",
+      "slug_fi": "isot-nyoripussit",
+      "name": "Isot puuvillaiset nyöripussit 150 g",
+      "type": "drawstring_bag",
+      "model": "3003",
+      "description": "Kestävät 150 g/m² puuvillaiset nyöripussit suurempien tavaroiden, matkatarvikkeiden tai pyykin säilytykseen. Saatavana useissa koissa (13×27–30×40 cm) ja viidessä värissä. Kevyt, uudelleenkäytettävä ja yrityksesi logolla painettavissa – ihanteellinen ratkaisu matkailuun, majoitusyrityksille tai brändätyksi lahjapakkaukseksi.",
+      "long_description": null,
+      "seo_title": "Puuvillaiset pyykkipussit logolla – Leatex",
+      "seo_description": "Isot puuvillaiset nyöripussit, koot 13×27–30×40 cm. 150 g/m² kangas, sopivat pyykille tai matkoille. Saatavana 5 värissä, painettavissa.",
+      "seo_keywords": "isot nyöripussit, puuvillainen pyykkipussi, matkapussi puuvillaa, 150 g kangaspussit, brändätyt pyykkipussit, 30x40 pussi, painetut pussit, ekopussit, matkatarvikepussi, Leatex",
+      "material": "150 g/m² puuvilla",
+      "sizes": [
+        "13x27cm",
+        "15x20cm",
+        "13x37cm",
+        "18x24cm",
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge",
+        "must",
+        "punane",
+        "taevasinine"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "valge": "valkoinen",
+        "must": "musta",
+        "punane": "punainen",
+        "taevasinine": "taivaansininen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+      "slug": "suured-riidest-kandekotid",
+      "slug_fi": "isot-kangaskassit",
+      "name": "Isot kangaskassit 180 g",
+      "type": "cotton_bag",
+      "model": "1009",
+      "description": "Tilava ostoskassi tukevasta 180 g/m² puuvillasta, levennetyllä pohjalla ja sivuilla. Luonnonvalkoinen sävy ja 70 cm pitkät kahvat tekevät siitä ihanteellisen arkikäyttöön, kauppareissuille tai mainostuotteeksi. Sopii hyvin logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Tilavat kangaskassit – Leatex",
+      "seo_description": "Iso 180 g/m² puuvillakassi levennetyllä pohjalla. Luonnonvärinen, koko 38×42+10+10 cm. Kestävä ja painatukseen sopiva valinta yrityksille.",
+      "seo_keywords": "iso puuvillainen ostoskassi, pohjallinen kangaskassi, 180 g kangaskassi, luonnonvärinen puuvillakassi, painettu mainoskassi, ympäristöystävällinen kassi, 38x42+10+10, kangaskassit logolla, Leatex",
+      "material": "180 g/m² puuvilla",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.93,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+      "slug": "sametkotid-logoga-esemetele",
+      "slug_fi": "isot-samettipussit",
+      "name": "Isot samettipussit lahjoille",
+      "type": "drawstring_bag",
+      "model": "4002",
+      "description": "Tyylikkäät ja tilavat samettipussit suurempien lahjojen, tuotteiden tai kampanjamateriaalien esittelyyn. Pehmeä, ylellinen sametti yhdistettynä käytännölliseen nyörikiinnitykseen. Saatavana neljässä värissä, ja pussiin voi painattaa yrityksesi logon tai viestin.",
+      "long_description": null,
+      "seo_title": "Samettipussit painatuksella – Leatex",
+      "seo_description": "Tilavat samettiset lahjapussit painatusmahdollisuudella. Sopivat suurempien tuotteiden ja lahjojen pakkaamiseen. Saatavana 4 värissä – pehmeä ja edustava.",
+      "seo_keywords": "isot samettipussit, samettiset lahjapussit, painetut pussit, mainospussit, nyörillinen samettipussi, ylellinen pakkaus, lahjapussit logolla, lahjapussit, Leatex",
+      "material": "180 g/m² sametti",
+      "sizes": [
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "musta",
+        "valge": "valkoinen",
+        "punane": "punainen",
+        "roosa": "vaaleanpunainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+      "slug": "suured-riidekotid",
+      "slug_fi": "isot-twill-kangaskassit",
+      "name": "Isot twill-kangaskassit 240 g",
+      "type": "cotton_bag",
+      "model": "1011",
+      "description": "Kestävä pohjallinen ostoskassi 240 g/m² puuvillasta arkikäyttöön, tapahtumiin ja lahjaksi. Pitkät 70 cm kahvat tekevät kantamisesta mukavaa sekä olalla että kädessä. Saatavana kahdessa sävyssä: luonnonvärinen ja musta. Ihanteellinen painatukseen.",
+      "long_description": null,
+      "seo_title": "Isot kangaskassit – Leatex",
+      "seo_description": "Kestävä 240 g/m² puuvillakassi lisätilalla: 38×42 cm ja 10 cm pohja. 70 cm kahvat. Sopii painatukseen. Nopea toimitus – Leatex.",
+      "seo_keywords": "isot kangaskassit, twill-kangaskassi, 240 g puuvillakassi, pohjallinen kangaskassi, kangaskassit logolla, kangaskassi painatuksella, Leatex",
+      "material": "240 g/m² twill-puuvilla",
+      "sizes": [
+        "38x42x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "must": "musta"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.45,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+      "slug": "suured-kangast-kotid",
+      "slug_fi": "isot-ekokassit",
+      "name": "Isot ekokassit 140 g",
+      "type": "cotton_bag",
+      "model": "1005",
+      "description": "Käytännöllinen puuvillainen ostoskassi levennetyillä sivupaneeleilla – tilavampi kuin klassinen malli. Valmistettu 140 g/m² OEKO-TEX-puuvillasta, ja saatavana kahdessa värissä: luonnonvärinen ja musta. Pitkien 70 cm kahvojen ansiosta sopii erinomaisesti arkikäyttöön ja logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Isot ekokassit logolla – Leatex",
+      "seo_description": "Pohjallinen puuvillakassi (38×42+10+10 cm), OEKO-TEX-sertifioitu. Saatavana luonnonvärisenä ja mustana. Tilava ja painatusvalmis.",
+      "seo_keywords": "pohjallinen puuvillakassi, musta tai luonnonvärinen kangaskassi, iso puuvillakassi, OEKO-TEX ostoskassi, painettu mainoskassi, 38x42+10+10 kassi, ekokassit, tilava ostoskassi, Leatex",
+      "material": "140 g/m² puuvilla",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "must": "musta"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.95,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+      "slug": "umbertoodeldud-riidest-kotid",
+      "slug_fi": "isot-kierratysmateriaalikassit",
+      "name": "Isot kierrätysmateriaalikassit 140 g",
+      "type": "cotton_bag",
+      "model": "1006",
+      "description": "Tilava ja ympäristöystävällinen kangaskassi puuvillan ja kierrätetyn polyesterin sekoitteesta. Levennetyn pohjan ja sivujen ansiosta kassiin mahtuu enemmän, ja se sopii erinomaisesti messuille, ostoksille tai mainoslahjaksi. Luonnonvärinen sävy, 140 g/m² kangas ja pitkät kahvat tekevät siitä mukavan ja painatukseen sopivan valinnan.",
+      "long_description": null,
+      "seo_title": "Iso puuvillakassi kierrätysmateriaalista – Leatex",
+      "seo_description": "Tilava puuvillainen ostoskassi kierrätyspolyesterillä. Levennetyt sivut (38×42+10+10 cm), luonnonvärinen ja painatusvalmis. Kestävä ja vastuullinen valinta.",
+      "seo_keywords": "iso puuvillainen ostoskassi, kierrätyskassi, pohjallinen kangaskassi, kierrätetty polyesteri, mainoskassi, ympäristöystävällinen kassi, 38x42+10+10, tilava kangaskassi, Leatex",
+      "material": "140 g/m² puuvilla + polyesteri",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen"
+      },
+      "badges": [],
+      "base_price_eur_ex_vat": 1.18,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c803cd70-dc5a-48e3-8afd-3574e3ff1450",
+      "slug": "logoga-paberkotid",
+      "slug_fi": "kraftpaperikassit-logolla",
+      "name": "Tukevat kraftpaperikassit 100 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Kestävät paperikassit 100–110 g/m² kraftpaperista – erinomaisia tuotteiden pakkaamiseen, markkinointiin ja lahjoihin. Klassinen ruskea tai valkoinen väri ja tukeva rakenne takaavat hyvän kantokyvyn. Saatavana neljässä eri koossa tarpeen mukaan. Sopivat myös logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Tukevat ruskeat kraftpaperikassit – Leatex",
+      "seo_description": "Ruskeat 100–110 g/m² kraftpaperikassit neljässä koossa. Tukevat, luonnonläheiset ja painatukseen sopivat – ihanteellinen pakkaus tuotteille ja markkinointiin.",
+      "seo_keywords": "tukevat paperikassit, kraftpaperikassit, ruskeat mainoskassit, painetut paperikassit, 100 g paperikassi, 110 g kraftpaperikassi, paperikassit logolla, logokassit, Leatex",
+      "material": "100 g/m² kraftpaperi",
+      "sizes": [
+        "18x8x22cm",
+        "30x12x40cm",
+        "35x15x40cm",
+        "24x10x34cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "valge": "valkoinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+      "slug": "riidest-kotid-220g",
+      "slug_fi": "tukevat-kangaskassit-220g",
+      "name": "Tukevat kangaskassit 220 g",
+      "type": "cotton_bag",
+      "model": "1010G",
+      "description": "Kestävä 220 g/m² puuvillainen ostoskassi sopii erinomaisesti arkikäyttöön, markkinointiin tai lahjaksi. Pitkät 70 cm kahvat tekevät kantamisesta mukavaa. Saatavana neljässä värissä: luonnonvärinen, musta, tummansininen ja kuninkaansininen. Ihanteellinen painatukseen.",
+      "long_description": null,
+      "seo_title": "Tukevat kangaskassit logolla – Leatex",
+      "seo_description": "Tukevat 220 g/m² puuvillakassit: luonnonvärinen, musta, tummansininen ja kuninkaansininen. Laadukas, uudelleenkäytettävä ja painatukseen sopiva.",
+      "seo_keywords": "tukevat puuvillakassit, 220 g kangaskassi, puuvillainen ostoskassi 220 g, musta kangaskassi, sininen ostoskassi, luonnonvärinen puuvillakassi, kangaskassi painatuksella, Leatex",
+      "material": "220 g/m² puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "must": "musta",
+        "tume_sinine": "tummansininen",
+        "royal_sinine": "kuninkaansininen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.88,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+      "slug": "tugevad-puuvillased-sussikotid",
+      "slug_fi": "tukevat-jumppapussit",
+      "name": "Tukevat jumppapussit 220 g",
+      "type": "shoebag",
+      "model": "5002",
+      "description": "Kestävät 220 g/m² puuvillaiset jumppapussit sopivat erinomaisesti päivittäiseen käyttöön koulussa, päiväkodissa tai treenikassina. Saatavana kahdessa värissä: luonnonvärinen ja musta. Pusseihin voi lisätä painatuksen, mikä tekee niistä myös erinomaisen mainostuotteen tai lahjan.",
+      "long_description": null,
+      "seo_title": "Tukevat puuvillaiset jumppapussit – Leatex",
+      "seo_description": "Puuvillaiset jumppapussit 220 g/m² kankaasta, mustana tai luonnonvärisenä. Kestävät ja painatukseen sopivat – hyvä valinta kouluun tai markkinointiin.",
+      "seo_keywords": "tukevat jumppapussit, 220 g puuvilla, musta jumppapussi, luonnonvärinen jumppapussi, jumppapussit, painetut pussit, koulupussi, mainospussi, puuvillapussi logolla, Leatex",
+      "material": "220 g/m² puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "must": "musta"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.75,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+      "slug": "paberkotide-muuk",
+      "slug_fi": "valkoiset-paperikassit-110g",
+      "name": "Tukevat valkoiset paperikassit 110 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Laadukkaat ja kestävät valkoiset kraftpaperikassit 110 g/m² paperista. Sopivat erinomaisesti tuotteiden, lahjojen tai mainosmateriaalien pakkaamiseen. Valkoinen pinta toimii hyvin logopainatuksessa, ja neljä eri kokoa tarjoavat joustavuutta jokaiseen käyttötarkoitukseen.",
+      "long_description": null,
+      "seo_title": "Valkoiset paperikassit yrityksen logolla – Leatex",
+      "seo_description": "Valkoiset kraftpaperikassit 100–110 g/m² paperista, saatavana neljässä koossa. Kestävät ja painatusvalmiit – lahjapakkauksiin ja tuotteille.",
+      "seo_keywords": "valkoiset paperikassit, tukevat kraftpaperikassit, 100 g paperikassi, 110 g valkoinen kassi, painetut mainoskassit, paperikassit 4 koossa, paperikassit logolla, Leatex",
+      "material": "110 g/m² kraftpaperi",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x34cm",
+        "30x12x40cm",
+        "35x15x40cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "valkoinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.35,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+      "slug": "puuvillasest-riidest-kotid",
+      "slug_fi": "twill-kangaskassit",
+      "name": "Twill-kangaskassit 240 g",
+      "type": "cotton_bag",
+      "model": "1010",
+      "description": "Paksusta 240 g/m² puuvillasta valmistettu kassi on tehty kestämään. Olalla kannettavat 70 cm kahvat, tukeva materiaali ja tasainen pinta tekevät siitä täydellisen painatuskassin. Värit: luonnonvärinen, musta, tummansininen ja punainen.",
+      "long_description": null,
+      "seo_title": "Puuvillaiset kangaskassit – Leatex",
+      "seo_description": "Kestävät 240 g/m² puuvillakassit painatuksella. 70 cm kahvat, neljä väriä (luonnonvärinen, musta, tummansininen, punainen). Nopea toimitus – Leatex.",
+      "seo_keywords": "kangaskassit, tukevat kangaskassit, puuvillakassit, twill-kassit, kangaskassit logolla, Leatex",
+      "material": "240 g/m² twill-puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "punane",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "must": "musta",
+        "punane": "punainen",
+        "tume_sinine": "tummansininen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "df4b4a04-fe5b-4734-aaec-817ab9f15493",
+      "slug": "valged-paberkotid",
+      "slug_fi": "valkoiset-paperikassit",
+      "name": "Valkoiset paperikassit 90 g",
+      "type": "paper_bag",
+      "model": "2000",
+      "description": "Yksinkertaiset ja tyylikkäät valkoiset paperikassit tukevasta 90 g/m² kraftpaperista. Kierretyt kahvat parantavat kestävyyttä, ja kassit sopivat niin tuotteiden pakkaamiseen, markkinointiin kuin lahjoihinkin. Painatukseen sopivaan pintaan voi lisätä brändisi logon tai suunnittelun.",
+      "long_description": null,
+      "seo_title": "Valkoiset paperikassit kierretyin kahvoin – Leatex",
+      "seo_description": "Valkoiset kraftpaperikassit kierretyin kahvoin, 90 g/m² paperi. Tukeva ja painatukseen sopiva kassi tuotteiden pakkaamiseen tai markkinointiin.",
+      "seo_keywords": "valkoiset paperikassit, paperikassit kierretyin kahvoin, valkoinen kraftpaperikassi, paperiset mainoskassit, 90 g paperikassi, paperikassi logolla, lahjakassi, Leatex",
+      "material": "90 g/m² kraftpaperi",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "valkoinen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+      "slug": "kraft-paberkotid-muuk",
+      "slug_fi": "pienet-kraftpaperikassit",
+      "name": "Pienet kraftpaperikassit",
+      "type": "paper_bag",
+      "model": "2013",
+      "description": "Kompaktit ja kestävät pienet kraftpaperikassit 100 g/m² paperista. Kierretyt kahvat tekevät kantamisesta mukavaa. Saatavana kuudessa värissä, ja ne sopivat erinomaisesti pienten tuotteiden, lahjojen tai mainosmateriaalien pakkaamiseen. Painatusvalmis pinta ja tukkuhinnat tekevät niistä erinomaisen valinnan yrityksille.",
+      "long_description": null,
+      "seo_title": "Pienet paperikassit painatuksella tukusta – Leatex",
+      "seo_description": "Pienet 100 g/m² kraftpaperikassit kierretyin kahvoin, 6 väriä. Koko 18×8×22 cm, sopivat painatukseen ja saatavana tukkuna.",
+      "seo_keywords": "pienet kraftpaperikassit, värilliset paperikassit, paperikassit tukusta, 100 g paperikassi, kierretyt kahvat, painettu paperikassi, paperikassit logolla, Leatex",
+      "material": "100 g/m² kraftpaperi",
+      "sizes": [
+        "18x8x22cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "hele_roheline",
+        "must",
+        "punane",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "tume_roheline": "tummanvihreä",
+        "hele_roheline": "vaaleanvihreä",
+        "must": "musta",
+        "punane": "punainen",
+        "royal_sinine": "kuninkaansininen",
+        "kollane": "keltainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.28,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ec807d22-07da-4527-b4ef-7cb899205db4",
+      "slug": "vaiksed-kotid-nooriga",
+      "slug_fi": "pienet-nyoripussit",
+      "name": "Pienet nyöripussit 150 g",
+      "type": "drawstring_bag",
+      "model": "3000",
+      "description": "Kompakti ja kevyt 150 g/m² puuvillainen nyöripussi sopii erinomaisesti pienten tavaroiden, korujen, näytepakkausten tai lahjojen pakkaamiseen. Koot 6×8 ja 8×10 cm, saatavana viidessä eri värissä. Kätevä, uudelleenkäytettävä ja brändättävä valinta tapahtumiin tai tuotteiden mukaan.",
+      "long_description": null,
+      "seo_title": "Pienet nyöripussit logolla – Leatex",
+      "seo_description": "Puuvillaiset nyöripussit 6×8 ja 8×10 cm, 150 g/m² kangas. Pienten tuotteiden pakkaamiseen. 5 väriä, painatukseen sopiva ja uudelleenkäytettävä.",
+      "seo_keywords": "pieni nyöripussi, puuvillainen lahjapussi, 6x8 cm pussit, 150 g puuvillapussi, värilliset nyöripussit, painetut pikkupussit, näytepakkauspussi, kangaspussit logolla, Leatex",
+      "material": "150 g/m² puuvilla",
+      "sizes": [
+        "6x8cm",
+        "8x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "punane",
+        "taevasinine",
+        "valge",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "luonnonvärinen",
+        "punane": "punainen",
+        "taevasinine": "taivaansininen",
+        "valge": "valkoinen",
+        "must": "musta"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.38,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+      "slug": "logoga-sametkotid-kingutestele",
+      "slug_fi": "pienet-samettipussit",
+      "name": "Pienet samettipussit lahjoille",
+      "type": "drawstring_bag",
+      "model": "4000",
+      "description": "Tyylikäs ja pehmeä pieni samettipussi sopii erinomaisesti lahjojen, korujen tai pienten tuotteiden pakkaamiseen. Saatavana viidessä koossa ja neljässä värissä. Nyörikiinnitys lisää käytännöllisyyttä ja ylellistä tuntua. Pussin voi myös personoida logollasi.",
+      "long_description": null,
+      "seo_title": "Pienet samettipussit lahjoille – Leatex",
+      "seo_description": "Pehmeät ja kompaktit samettiset lahjapussit pienille tuotteille ja lahjoille. Saatavana 4 värissä ja 5 koossa. Ylellinen ja painatusvalmis.",
+      "seo_keywords": "samettiset lahjapussit, pieni samettipussi, lahjapussi, korupussi, pehmeä nyöripussi, mainoslahjat, painettu lahjapussi, samettipussi logolla, Leatex",
+      "material": "180 g/m² sametti",
+      "sizes": [
+        "6x8cm",
+        "8x10cm",
+        "9x12cm",
+        "10x13cm",
+        "11x14cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "musta",
+        "valge": "valkoinen",
+        "punane": "punainen",
+        "roosa": "vaaleanpunainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+      "slug": "varvilised-kraft-paberkotid-logoga",
+      "slug_fi": "variliset-kraftpaperikassit",
+      "name": "Värilliset kraftpaperikassit",
+      "type": "paper_bag",
+      "model": "2007",
+      "description": "Ympäristöystävälliset ja kestävät värilliset kraftpaperikassit 100 g/m² ekopaperista. Saatavana kuudessa sävyssä – sopivat erinomaisesti tuotteiden pakkaamiseen, tapahtumiin tai lahjakasseiksi. Tilava koko (30×17×42 cm) ja painatusmahdollisuus tekevät niistä käytännöllisen ja näyttävän ratkaisun.",
+      "long_description": null,
+      "seo_title": "Värilliset kraftpaperikassit logolla – Leatex",
+      "seo_description": "Värilliset paperikassit 100 g/m² eko-kraftpaperista, koko 30×17×42 cm. Saatavana 6 sävyssä – sopivat painatukseen, lahjoille ja tapahtumiin.",
+      "seo_keywords": "värilliset kraftpaperikassit, ekopaperikassit, värilliset mainoskassit, 100 g paperikassi, painettu paperikassi, ympäristöystävällinen kassi, 30x17x42 paperikassi, paperikassit logolla, Leatex",
+      "material": "100 g/m² kraftpaperi",
+      "sizes": [
+        "30x17x42cm"
+      ],
+      "colors": [
+        "kollane",
+        "punane",
+        "tume_sinine",
+        "hele_roheline",
+        "must",
+        "tume_roheline"
+      ],
+      "color_labels": {
+        "kollane": "keltainen",
+        "punane": "punainen",
+        "tume_sinine": "tummansininen",
+        "hele_roheline": "vaaleanvihreä",
+        "must": "musta",
+        "tume_roheline": "tummanvihreä"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.53,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+      "slug": "riidest-kotide-muuk",
+      "slug_fi": "variliset-ostoskassit",
+      "name": "Värilliset ostoskassit 140 g",
+      "type": "cotton_bag",
+      "model": "1001",
+      "description": "Käytännöllinen ja huomiota herättävä puuvillainen ostoskassi arkikäyttöön. Valmistettu 140 g/m² puuvillasta, ja saatavana yhdeksässä värissä. Pitkien (70 cm) kahvojen ansiosta kassia on mukava kantaa olalla, ja se sopii erinomaisesti logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Värilliset puuvillakassit – 9 väriä – Leatex",
+      "seo_description": "Puuvillaiset ostoskassit 9 eri värissä. 140 g/m² kangas, pitkät kahvat ja sopii logopainatukseen. Ihanteellinen arkikäyttöön tai markkinointiin.",
+      "seo_keywords": "värilliset puuvillakassit, kangaskassit 9 väriä, painettu ostoskassi, mainoskassi, puuvillakassi, pitkäkahvainen kassi, värillinen kangaskassi, kangaskassit logolla, Leatex",
+      "material": "140 g/m² puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "punane",
+        "oranz",
+        "kollane",
+        "must",
+        "royal_sinine",
+        "hall",
+        "hele_roheline",
+        "granate",
+        "lilla"
+      ],
+      "color_labels": {
+        "punane": "punainen",
+        "oranz": "oranssi",
+        "kollane": "keltainen",
+        "must": "musta",
+        "royal_sinine": "kuninkaansininen",
+        "hall": "harmaa",
+        "hele_roheline": "vaaleanvihreä",
+        "granate": "viininpunainen",
+        "lilla": "liila"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.75,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+      "slug": "varvilised-paberkotid-uritustele",
+      "slug_fi": "variliset-paperikassit",
+      "name": "Värilliset paperikassit tapahtumiin",
+      "type": "paper_bag",
+      "model": "2006",
+      "description": "Ympäristöystävälliset ja huomiota herättävät paperikassit tapahtumiin, kampanjoihin tai lahjojen pakkaamiseen. Valmistettu 100 g/m² kraftpaperista, saatavana kuudessa värissä. Tilava koko (35×15×40 cm) sopii hyvin esitemateriaaleille, tuotteille tai lahjapakkauksille. Erinomainen valinta, kun etsit painatusvalmista ja näyttävää ratkaisua.",
+      "long_description": null,
+      "seo_title": "Värilliset paperikassit tapahtumiin – Leatex",
+      "seo_description": "Värilliset ekopaperikassit tapahtumiin ja lahjoille. 100 g/m² kraftpaperia, koko 35×15×40 cm, saatavana 6 värissä. Sopivat painatukseen.",
+      "seo_keywords": "värilliset paperikassit, ekopaperikassit, tapahtumakassit, värilliset mainoskassit, kraftpaperikassit, painettu paperikassi, paperikassit logolla, lahjakassit tapahtumiin, Leatex",
+      "material": "100 g/m² kraftpaperi",
+      "sizes": [
+        "35x15x40cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "tume_roheline",
+        "oranz",
+        "lilla",
+        "punane",
+        "kollane"
+      ],
+      "color_labels": {
+        "hele_roheline": "vaaleanvihreä",
+        "tume_roheline": "tummanvihreä",
+        "oranz": "oranssi",
+        "lilla": "liila",
+        "punane": "punainen",
+        "kollane": "keltainen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.79,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "35c3fbbd-94ef-415f-84ab-6d1ec1119178",
+      "slug": "varviliste-sangadega-puuvillased-kotid",
+      "slug_fi": "kangaskassit-varillisilla-kahvoilla",
+      "name": "Kangaskassit värillisillä kahvoilla 140 g",
+      "type": "cotton_bag",
+      "model": "1004",
+      "description": "Tyylikäs puuvillainen ostoskassi, jossa on luonnonvalkoinen runko ja kontrastiväriset kahvat. Valmistettu 140 g/m² OEKO-TEX-sertifioidusta puuvillasta, ja pitkät 70 cm kahvat tekevät kantamisesta mukavaa. Kahvojen värivaihtoehdot: musta, tummansininen, punainen ja kuninkaansininen. Sopii erinomaisesti logopainatukseen.",
+      "long_description": null,
+      "seo_title": "Kangaskassit värillisillä kahvoilla – Leatex",
+      "seo_description": "OEKO-TEX-puuvillakassi luonnonvalkoisella rungolla ja värillisillä kahvoilla. 38×42 cm, 140 g/m², 4 kahvaväriä. Painatukseen sopiva ja ympäristöystävällinen.",
+      "seo_keywords": "puuvillainen ostoskassi, mustat kahvat kassi, kontrastikahvat, OEKO-TEX kassi, luonnonvalkoinen puuvillakassi, painettu mainoskassi, 38x42 kassi, kangaskassit logolla, Leatex",
+      "material": "140 g/m² puuvilla",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "must",
+        "tume_sinine",
+        "punane",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "must": "musta",
+        "tume_sinine": "tummansininen",
+        "punane": "punainen",
+        "royal_sinine": "kuninkaansininen"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.57,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+      "slug": "umbertoodeldud-plastikust-kotid",
+      "slug_fi": "kierratysmuovikassit",
+      "name": "Kassit kierrätysmuovista 180 g",
+      "type": "cotton_bag",
+      "model": "1008",
+      "description": "Tyylikäs ja kestävä harmaa ostoskassi kierrätetyn puuvillan ja polyesterin sekoitteesta, 180 g/m². Pitkien 70 cm kahvojen ansiosta kassia on mukava kantaa joka päivä. Ympäristöystävällinen ja painatukseen sopiva valinta vastuulliselle yritykselle tai tapahtumaan.",
+      "long_description": null,
+      "seo_title": "Kassit kierrätysmuovista – Leatex",
+      "seo_description": "Harmaa kangaskassi kierrätysmateriaaleista (38×42 cm). 180 g/m² kangas puuvillasta ja kierrätysmuovista. Kestävä, ympäristöystävällinen ja painettava.",
+      "seo_keywords": "harmaa ostoskassi, kierrätetty puuvilla, kierrätyspolyesteri, kierrätysmuovikassi, 180 g kassi, painettu mainoskassi, ympäristöystävällinen kangaskassi, harmaa puuvillakassi, Leatex",
+      "material": "180 g/m² puuvilla + polyesteri",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "hall"
+      ],
+      "color_labels": {
+        "hall": "harmaa"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.58,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    }
+  ]
+}

@@ -6,6 +6,7 @@ import { supabase } from '@/lib/supabase'
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
 import PageShell, { PageHero } from '@/components/ui/PageShell'
 import SmartImage from '@/components/ui/SmartImage'
+import { getFiUi, isFiMarket, localizePortfolioCategory } from '@/lib/market'
 
 interface PortfolioItem {
   id: string
@@ -118,7 +119,11 @@ export default function PortfolioClient({
         }
       } catch (error) {
         console.error('Error fetching portfolio data:', error)
-        setError('Portfoolio andmeid ei õnnestunud laadida. Palun proovige hiljem uuesti.')
+        setError(
+          isFiMarket()
+            ? getFiUi().portfolioPage.loadError
+            : 'Portfoolio andmeid ei õnnestunud laadida. Palun proovige hiljem uuesti.'
+        )
       } finally {
         setLoading(false)
       }
@@ -148,7 +153,7 @@ export default function PortfolioClient({
         {pageContent.header.split(pageContent.headerHighlight)[1]}
       </>
     ) : (
-      pageContent?.header || 'Portfoolio'
+      pageContent?.header || (isFiMarket() ? getFiUi().portfolioPage.headerFallback : 'Portfoolio')
     )
 
   if (loading) {
@@ -170,13 +175,15 @@ export default function PortfolioClient({
     return (
       <PageShell>
         <div className="py-16 text-center">
-          <h2 className="text-2xl font-semibold text-ink">Viga</h2>
+          <h2 className="text-2xl font-semibold text-ink">
+            {isFiMarket() ? getFiUi().portfolioPage.error : 'Viga'}
+          </h2>
           <p className="mt-3 text-sm text-red-600">{error}</p>
           <button
             onClick={() => window.location.reload()}
             className="btn-primary mt-6"
           >
-            Proovi uuesti
+            {isFiMarket() ? getFiUi().portfolioPage.tryAgain : 'Proovi uuesti'}
           </button>
         </div>
       </PageShell>
@@ -189,13 +196,13 @@ export default function PortfolioClient({
     <PageShell>
       <WorkingBreadcrumb
         items={[
-          { name: 'Avaleht', url: 'https://www.leatex.ee' },
-          { name: 'Portfoolio', url: 'https://www.leatex.ee/portfoolio' },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
+          { name: isFiMarket() ? getFiUi().portfolioPage.breadcrumb : 'Portfoolio', url: 'https://www.leatex.ee/portfoolio' },
         ]}
       />
 
       <PageHero
-        eyebrow="Tööd"
+        eyebrow={isFiMarket() ? getFiUi().portfolioPage.eyebrow : 'Tööd'}
         title={titleNode}
         description={pageContent?.description || 'Vaadake meie tehtud töid ja projekte'}
       />
@@ -209,7 +216,7 @@ export default function PortfolioClient({
           }`}
           onClick={() => handleCategoryFilter('all')}
         >
-          Kõik
+          {isFiMarket() ? getFiUi().portfolioPage.all : 'Kõik'}
         </button>
         {categories.map((category) => (
           <button
@@ -221,7 +228,7 @@ export default function PortfolioClient({
             }`}
             onClick={() => handleCategoryFilter(category)}
           >
-            {category}
+            {localizePortfolioCategory(category)}
           </button>
         ))}
       </div>
@@ -250,16 +257,12 @@ export default function PortfolioClient({
                   />
                 </div>
                 <span className="absolute left-3 top-3 rounded-full bg-accent-soft px-2.5 py-1 text-xs font-semibold text-accent">
-                  {item.category || 'Üldine'}
+                  {localizePortfolioCategory(item.category) ||
+                    (isFiMarket() ? getFiUi().portfolioPage.general : 'Üldine')}
                 </span>
               </button>
               <div className="border-t border-line p-5">
                 <h2 className="text-base font-semibold text-ink">{item.title}</h2>
-                {item.description && (
-                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-ink-soft">
-                    {item.description}
-                  </p>
-                )}
                 {item.tags && (
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {item.tags.split(',').map((tag, index) => (
@@ -277,7 +280,7 @@ export default function PortfolioClient({
                   onClick={() => setSelectedImage(item)}
                   className="btn-secondary mt-4 w-full text-sm"
                 >
-                  Vaata pilti
+                  {isFiMarket() ? getFiUi().portfolioPage.viewImage : 'Vaata pilti'}
                 </button>
               </div>
             </article>
@@ -285,20 +288,26 @@ export default function PortfolioClient({
         </div>
       ) : (
         <div className="rounded-2xl border border-line bg-canvas py-16 text-center">
-          <h3 className="text-lg font-semibold text-ink">Portfoolio elemente ei leitud</h3>
-          <p className="mt-2 text-sm text-ink-soft">Proovige muuta filtrit</p>
+          <h3 className="text-lg font-semibold text-ink">
+            {isFiMarket() ? getFiUi().portfolioPage.emptyTitle : 'Portfoolio elemente ei leitud'}
+          </h3>
+          <p className="mt-2 text-sm text-ink-soft">
+            {isFiMarket() ? getFiUi().portfolioPage.emptyBody : 'Proovige muuta filtrit'}
+          </p>
           <button
             onClick={() => setCategoryFilter('all')}
             className="btn-primary mt-6"
           >
-            Näita kõiki
+            {isFiMarket() ? getFiUi().portfolioPage.showAll : 'Näita kõiki'}
           </button>
         </div>
       )}
 
       {pageContent?.achievementsTitle && pageContent?.achievements.length > 0 && (
         <section className="mt-12 rounded-3xl border border-line bg-canvas px-5 py-8 md:mt-14 md:px-8 md:py-10">
-          <p className="section-eyebrow">Saavutused</p>
+          <p className="section-eyebrow">
+            {isFiMarket() ? getFiUi().portfolioPage.achievements : 'Saavutused'}
+          </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
             {pageContent.achievementsTitle}
           </h2>
@@ -349,7 +358,7 @@ export default function PortfolioClient({
               <button
                 onClick={() => setSelectedImage(null)}
                 className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white text-ink hover:border-accent hover:text-accent"
-                aria-label="Sulge"
+                aria-label={isFiMarket() ? getFiUi().portfolioPage.close : 'Sulge'}
               >
                 ×
               </button>
@@ -369,12 +378,10 @@ export default function PortfolioClient({
               </div>
               <div className="border-t border-line p-5 md:p-6">
                 <span className="inline-flex rounded-full bg-accent-soft px-2.5 py-1 text-xs font-semibold text-accent">
-                  {selectedImage.category || 'Üldine'}
+                  {localizePortfolioCategory(selectedImage.category) ||
+                    (isFiMarket() ? getFiUi().portfolioPage.general : 'Üldine')}
                 </span>
                 <h2 className="mt-3 text-xl font-semibold text-ink md:text-2xl">{selectedImage.title}</h2>
-                {selectedImage.description && (
-                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">{selectedImage.description}</p>
-                )}
                 {selectedImage.tags && (
                   <div className="mt-4 flex flex-wrap gap-1.5">
                     {selectedImage.tags.split(',').map((tag, index) => (

@@ -12,6 +12,7 @@ import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 import SmartImage from '@/components/ui/SmartImage';
 import FileUploadField from '@/components/ui/FileUploadField';
+import { getFiUi, isFiMarket, productHref } from '@/lib/market'
 
 
 interface Product {
@@ -25,6 +26,7 @@ interface Product {
   base_price: number;
   colors?: string[];
   color_images?: Record<string, string>;
+  color_labels?: Record<string, string>;
   main_color?: string;
   size_multipliers?: Record<string, number>;
   priority?: number;
@@ -55,19 +57,21 @@ interface ProductDetailClientProps {
 }
 
 function categoryFromType(type?: string) {
+  const fi = isFiMarket()
+  const ui = fi ? getFiUi() : null
   switch (type) {
     case 'cotton_bag':
     case 'cotton':
-      return { name: 'Riidest kotid', href: '/riidest-kotid' }
+      return { name: ui?.catalog.cottonFallback || 'Riidest kotid', href: '/riidest-kotid' }
     case 'paper_bag':
     case 'paper':
-      return { name: 'Paberkotid', href: '/paberkotid' }
+      return { name: ui?.catalog.paperFallback || 'Paberkotid', href: '/paberkotid' }
     case 'drawstring_bag':
     case 'drawstring':
-      return { name: 'Nööriga kotid', href: '/nooriga-kotid' }
+      return { name: ui?.catalog.drawstringFallback || 'Nööriga kotid', href: '/nooriga-kotid' }
     case 'shoebag':
     case 'shoe_bag':
-      return { name: 'Sussikotid', href: '/sussikotid' }
+      return { name: ui?.catalog.shoeFallback || 'Sussikotid', href: '/sussikotid' }
     default:
       return null
   }
@@ -106,17 +110,30 @@ export default function ProductDetailClient({
 
   // Handle inquiry form submission
   const handleInquirySubmit = async () => {
-    // Validate required fields
-    if (!name.trim() || !email.trim() || !phone.trim() || !message.trim()) {
-      setSubmitMessage("Palun täitke kõik väljad.");
+    const fi = isFiMarket()
+    const ui = fi ? getFiUi() : null
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!name.trim() || name.trim().length < 2) {
+      setSubmitMessage(ui?.productDetail.validationName || "Palun täitke kõik väljad.");
       setTimeout(() => setSubmitMessage(""), 3000);
       return;
     }
 
-    // Validate email format
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
-      setSubmitMessage("Palun sisestage korrektne e-posti aadress.");
+    if (!email.trim() || !emailRegex.test(email)) {
+      setSubmitMessage(ui?.productDetail.validationEmail || "Palun sisestage korrektne e-posti aadress.");
+      setTimeout(() => setSubmitMessage(""), 3000);
+      return;
+    }
+
+    if (!phone.trim() || phone.trim().length < 5) {
+      setSubmitMessage(ui?.productDetail.validationPhone || "Palun sisestage korrektne telefoninumber.");
+      setTimeout(() => setSubmitMessage(""), 3000);
+      return;
+    }
+
+    if (!message.trim() || message.trim().length < 10) {
+      setSubmitMessage(ui?.productDetail.validationMessage || "Palun täitke kõik väljad.");
       setTimeout(() => setSubmitMessage(""), 3000);
       return;
     }
@@ -151,7 +168,15 @@ export default function ProductDetailClient({
           size: selectedSize,
           color: selectedColor,
           printType: printType === 'with' ? 'with_print' : 'without_print',
-          printDetails: printType === 'with' ? `${colorCount} värv trükk` : undefined,
+          printDetails:
+            printType === 'with'
+              ? (fi
+                  ? (colorCount === 1
+                      ? getFiUi().product.colorsCountOne
+                      : getFiUi().product.colorsCountMany
+                    ).replace('{n}', String(colorCount))
+                  : `${colorCount} värv trükk`)
+              : undefined,
           unitPrice: currentPrice.pricePerItem,
           totalPrice: currentPrice.totalPrice,
           printCost: currentPrice.printCost,
@@ -167,7 +192,11 @@ export default function ProductDetailClient({
       const result = await response.json();
 
       if (result.success) {
-        setSubmitMessage("Päring saadetud! Võtame teiega peagi ühendust.");
+        setSubmitMessage(
+          isFiMarket()
+            ? getFiUi().contactForm.success
+            : "Päring saadetud! Võtame teiega peagi ühendust."
+        );
         // Clear form
         setName("");
         setEmail("");
@@ -180,7 +209,11 @@ export default function ProductDetailClient({
       }
     } catch (error) {
       console.error('Error sending inquiry:', error);
-      setSubmitMessage("Päringu saatmine ebaõnnestus. Palun proovige uuesti.");
+      setSubmitMessage(
+        isFiMarket()
+          ? getFiUi().contactForm.error
+          : "Päringu saatmine ebaõnnestus. Palun proovige uuesti."
+      );
       setTimeout(() => setSubmitMessage(""), 5000);
     } finally {
       setIsSubmitting(false);
@@ -299,6 +332,11 @@ export default function ProductDetailClient({
 
   // Get color label for display
   const getColorLabel = (colorValue: string) => {
+    if (product?.color_labels?.[colorValue]) return product.color_labels[colorValue];
+    if (product?.color_labels?.[colorValue.toLowerCase()]) {
+      return product.color_labels[colorValue.toLowerCase()];
+    }
+
     const colorValueLower = colorValue.toLowerCase();
     
     return colorValueLower === 'naturalne' ? 'Naturalne' :
@@ -394,12 +432,16 @@ export default function ProductDetailClient({
     return (
       <div className="min-h-screen bg-white">
         <div className="container-custom pb-14 pt-6 text-center md:pb-16 md:pt-8">
-          <h2 className="mb-3 text-2xl font-semibold text-ink">Toodet ei leitud</h2>
+          <h2 className="mb-3 text-2xl font-semibold text-ink">
+            {isFiMarket() ? getFiUi().common.notFoundProductTitle : 'Toodet ei leitud'}
+          </h2>
           <p className="mb-8 text-ink-soft">
-            Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi tooteid.
+            {isFiMarket()
+              ? getFiUi().common.notFoundProductBody
+              : 'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi tooteid.'}
           </p>
           <Link href="/tooted" className="btn-primary">
-            Tagasi toodete juurde
+            {isFiMarket() ? getFiUi().common.backToProducts : 'Tagasi toodete juurde'}
           </Link>
         </div>
       </div>
@@ -411,8 +453,8 @@ export default function ProductDetailClient({
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
         <WorkingBreadcrumb
           items={[
-            { name: 'Avaleht', url: 'https://www.leatex.ee' },
-            { name: 'Tooted', url: 'https://www.leatex.ee/tooted' },
+            { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
+            { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: 'https://www.leatex.ee/tooted' },
             ...(categoryFromType(product.type)
               ? [
                   {
@@ -480,7 +522,7 @@ export default function ProductDetailClient({
 
               {product.model && (
                 <p className="mt-1.5 text-sm text-ink-soft sm:text-base">
-                  Mudel: {product.model}
+                  {isFiMarket() ? getFiUi().product.model : 'Mudel'}: {product.model}
                 </p>
               )}
 
@@ -501,7 +543,7 @@ export default function ProductDetailClient({
               {product.sizes && product.sizes.length > 0 && (
                 <div>
                   <label className="field-label" htmlFor="product-size">
-                    Suurus
+                    {isFiMarket() ? getFiUi().product.size : 'Suurus'}
                   </label>
                   <select
                     id="product-size"
@@ -509,7 +551,7 @@ export default function ProductDetailClient({
                     onChange={(e) => setSelectedSize(e.target.value)}
                     className="field-input"
                   >
-                    <option value="">Vali suurus</option>
+                    <option value="">{isFiMarket() ? getFiUi().product.chooseSize : 'Vali suurus'}</option>
                     {product.sizes.map((size) => (
                       <option key={size} value={size}>
                         {size}
@@ -524,6 +566,7 @@ export default function ProductDetailClient({
                   colors={product.colors}
                   selectedColor={selectedColor}
                   onColorSelect={setSelectedColor}
+                  colorLabels={product.color_labels}
                 />
               )}
             </div>
@@ -531,13 +574,13 @@ export default function ProductDetailClient({
             {/* Price calculator */}
             <div className="rounded-2xl border border-line bg-canvas p-4 sm:p-5">
               <h2 className="mb-4 text-base font-semibold text-ink sm:text-lg">
-                Arvuta hind
+                {isFiMarket() ? getFiUi().product.calculatePrice : 'Arvuta hind'}
               </h2>
 
               <div className="space-y-4">
                 <div>
                   <label className="field-label" htmlFor="product-quantity">
-                    Kogus
+                    {isFiMarket() ? getFiUi().product.quantity : 'Kogus'}
                   </label>
                   <input
                     id="product-quantity"
@@ -545,14 +588,14 @@ export default function ProductDetailClient({
                     min="1"
                     value={quantity}
                     onChange={(e) => setQuantity(e.target.value)}
-                    placeholder="Sisestage soovitud kogus"
+                    placeholder={isFiMarket() ? getFiUi().product.qtyPlaceholder : 'Sisestage soovitud kogus'}
                     className="field-input"
                   />
                 </div>
 
                 <div>
                   <label className="field-label" htmlFor="product-print-type">
-                    Trüki tüüp
+                    {isFiMarket() ? getFiUi().product.printType : 'Trüki tüüp'}
                   </label>
                   <select
                     id="product-print-type"
@@ -560,15 +603,15 @@ export default function ProductDetailClient({
                     onChange={(e) => setPrintType(e.target.value)}
                     className="field-input"
                   >
-                    <option value="without">Ilma trükita</option>
-                    <option value="with">Trükiga</option>
+                    <option value="without">{isFiMarket() ? getFiUi().product.noPrint : 'Ilma trükita'}</option>
+                    <option value="with">{isFiMarket() ? getFiUi().product.withPrint : 'Trükiga'}</option>
                   </select>
                 </div>
 
                 {printType === 'with' && (
                   <div>
                     <label className="field-label" htmlFor="product-color-count">
-                      Värvide arv
+                      {isFiMarket() ? getFiUi().product.colors : 'Värvide arv'}
                     </label>
                     <select
                       id="product-color-count"
@@ -578,7 +621,12 @@ export default function ProductDetailClient({
                     >
                       {[1, 2, 3, 4, 5, 6, 7, 8].map((count) => (
                         <option key={count} value={count.toString()}>
-                          {count} värv{count > 1 ? 'i' : ''}
+                          {isFiMarket()
+                            ? (count === 1
+                                ? getFiUi().product.colorsCountOne
+                                : getFiUi().product.colorsCountMany
+                              ).replace('{n}', String(count))
+                            : `${count} värv${count > 1 ? 'i' : ''}`}
                         </option>
                       ))}
                     </select>
@@ -591,31 +639,37 @@ export default function ProductDetailClient({
                       <div className="space-y-1 text-xs text-ink-soft sm:text-sm">
                         {priceResult.breakdown.discount > 0 && (
                           <div className="flex justify-between text-accent">
-                            <span>Koguse allahindlus:</span>
+                            <span>
+                              {isFiMarket() ? getFiUi().product.quantityDiscount : 'Koguse allahindlus'}:
+                            </span>
                             <span>-€{priceResult.breakdown.discount.toFixed(2)}</span>
                           </div>
                         )}
                         {priceResult.printCost > 0 && (
                           <div className="flex justify-between">
-                            <span>Trükikulu:</span>
+                            <span>
+                              {isFiMarket() ? getFiUi().product.printCost : 'Trükikulu'}:
+                            </span>
                             <span>€{priceResult.printCost.toFixed(2)}</span>
                           </div>
                         )}
                       </div>
                       <div className="mt-2 flex items-center justify-between border-t border-line pt-2 text-xs text-ink-soft sm:text-sm">
-                        <span>Hind/tk:</span>
+                        <span>{isFiMarket() ? getFiUi().product.pricePerItem : 'Hind/tk'}:</span>
                         <span className="font-semibold text-ink">
                           €{priceResult.pricePerItem.toFixed(2)}
                         </span>
                       </div>
                       <div className="mt-1 flex items-center justify-between text-base font-semibold text-ink sm:text-lg">
-                        <span>Kokku:</span>
+                        <span>{isFiMarket() ? getFiUi().product.total : 'Kokku'}:</span>
                         <span>€{priceResult.totalPrice.toFixed(2)}</span>
                       </div>
                     </>
                   )}
                   <p className="mt-2 text-xs text-muted">
-                    * Hinnad on indikatiivsed ja ei sisalda käibemaksu
+                    {isFiMarket()
+                      ? getFiUi().product.priceNote
+                      : '* Hinnad on indikatiivsed ja ei sisalda käibemaksu'}
                   </p>
                 </div>
               </div>
@@ -625,13 +679,13 @@ export default function ProductDetailClient({
             <div className="space-y-3 sm:space-y-4">
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <input
-                  placeholder="Nimi*"
+                  placeholder={isFiMarket() ? getFiUi().contactForm.name : 'Nimi*'}
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   className="field-input"
                 />
                 <input
-                  placeholder="E-mail*"
+                  placeholder={isFiMarket() ? getFiUi().contactForm.email : 'E-mail*'}
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -640,14 +694,14 @@ export default function ProductDetailClient({
               </div>
 
               <input
-                placeholder="Telefoninumber*"
+                placeholder={isFiMarket() ? getFiUi().contactForm.phone : 'Telefoninumber*'}
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 className="field-input"
               />
 
               <textarea
-                placeholder="Lisainformatsioon*"
+                placeholder={isFiMarket() ? getFiUi().contactForm.message : 'Lisainformatsioon*'}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 className="field-input min-h-[100px] resize-none"
@@ -656,7 +710,7 @@ export default function ProductDetailClient({
               <FileUploadField
                 files={files}
                 onChange={setFiles}
-                label="Lisa failid (logo, makett, joonis)"
+                label={isFiMarket() ? getFiUi().product.addFiles : 'Lisa failid (logo, makett, joonis)'}
               />
 
               <button
@@ -665,7 +719,9 @@ export default function ProductDetailClient({
                 disabled={isSubmitting}
                 className="btn-primary w-full disabled:cursor-not-allowed disabled:opacity-50"
               >
-                {isSubmitting ? 'Saadetakse...' : 'Küsi pakkumist'}
+                {isSubmitting
+                  ? (isFiMarket() ? getFiUi().productDetail.sending : 'Saadetakse...')
+                  : (isFiMarket() ? getFiUi().common.requestQuote : 'Küsi pakkumist')}
               </button>
 
               {submitMessage && (
@@ -673,7 +729,10 @@ export default function ProductDetailClient({
                   className={`rounded-xl border px-3 py-2.5 text-center text-sm ${
                     submitMessage.includes('ebaõnnestus') ||
                     submitMessage.includes('täitke') ||
-                    submitMessage.includes('korrektne')
+                    submitMessage.includes('korrektne') ||
+                    submitMessage.includes('epäonnistui') ||
+                    submitMessage.includes('oltava') ||
+                    submitMessage.includes('kelvollinen')
                       ? 'border-accent/30 bg-accent-soft text-accent'
                       : 'border-line bg-canvas text-ink'
                   }`}
@@ -683,7 +742,9 @@ export default function ProductDetailClient({
               )}
 
               <p className="text-center text-xs leading-relaxed text-muted">
-                Tellimus läheb töösse ainult peale pakkumise ja digitaalse mustandi kinnitust.
+                {isFiMarket()
+                  ? getFiUi().product.orderNote
+                  : 'Tellimus läheb töösse ainult peale pakkumise ja digitaalse mustandi kinnitust.'}
               </p>
             </div>
           </div>
@@ -698,13 +759,15 @@ export default function ProductDetailClient({
         {relatedProducts.length > 0 ? (
           <section className="mt-12 md:mt-14">
             <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-              Seotud tooted
+              {isFiMarket()
+                ? getFiUi().productDetail.relatedProducts
+                : 'Seotud tooted'}
             </h2>
             <div className="mt-5 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-5">
               {relatedProducts.map((item) => (
                 <Link
                   key={item.id}
-                  href={`/tooted/${item.slug}`}
+                  href={productHref(item.slug_et || item.slug)}
                   className="card-lift group overflow-hidden rounded-2xl border border-line bg-canvas"
                 >
                   <div className="relative aspect-square overflow-hidden bg-white">

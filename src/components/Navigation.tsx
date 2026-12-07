@@ -3,23 +3,43 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { hrefPath, isFiMarket, getFiUi } from '@/lib/market'
 
 const showBlog = process.env.NEXT_PUBLIC_SHOW_BLOG === 'true'
 
-const NAV_ITEMS = [
-  { name: 'Avaleht', href: '/' },
-  { name: 'Tooted', href: '/tooted' },
-  { name: 'Portfoolio', href: '/portfoolio' },
-  { name: 'Teadmistebaas', href: '/teadmistebaas' },
-  ...(showBlog ? [{ name: 'Blogi', href: '/blogi' }] : []),
-  { name: 'Meist', href: '/meist' },
-  { name: 'Kontakt', href: '/kontakt' },
-]
+function navItems() {
+  if (isFiMarket()) {
+    const ui = getFiUi().nav
+    return [
+      { name: ui.home, href: hrefPath('/') },
+      { name: ui.products, href: hrefPath('/tooted') },
+      { name: ui.portfolio, href: hrefPath('/portfoolio') },
+      { name: ui.knowledgeBase, href: hrefPath('/teadmistebaas') },
+      ...(showBlog ? [{ name: ui.blog, href: hrefPath('/blogi') }] : []),
+      { name: ui.about, href: hrefPath('/meist') },
+      { name: ui.contact, href: hrefPath('/kontakt') },
+    ]
+  }
+  return [
+    { name: 'Avaleht', href: '/' },
+    { name: 'Tooted', href: '/tooted' },
+    { name: 'Portfoolio', href: '/portfoolio' },
+    { name: 'Teadmistebaas', href: '/teadmistebaas' },
+    ...(showBlog ? [{ name: 'Blogi', href: '/blogi' }] : []),
+    { name: 'Meist', href: '/meist' },
+    { name: 'Kontakt', href: '/kontakt' },
+  ]
+}
 
 export default function Navigation() {
   const pathname = usePathname()
   const isHome = pathname === '/'
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const items = navItems()
+  const quoteLabel = isFiMarket() ? getFiUi().nav.requestQuote : 'Küsi pakkumist'
+  const contactHref = hrefPath('/kontakt')
+  const openLabel = isFiMarket() ? 'Avaa valikko' : 'Ava menüü'
+  const closeLabel = isFiMarket() ? 'Sulje valikko' : 'Sulge menüü'
 
   useEffect(() => {
     if (!isMenuOpen) return
@@ -48,7 +68,7 @@ export default function Navigation() {
         </Link>
 
         <nav className="hidden items-center gap-7 text-[15px] text-ink-soft lg:flex">
-          {NAV_ITEMS.map((item) => (
+          {items.map((item) => (
             <Link
               key={item.name}
               href={item.href}
@@ -60,15 +80,15 @@ export default function Navigation() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2">
-          <Link href="/kontakt" className="btn-primary hidden px-4 py-2 text-sm lg:inline-flex">
-            Küsi pakkumist
+          <Link href={contactHref} className="btn-primary hidden px-4 py-2 text-sm lg:inline-flex">
+            {quoteLabel}
           </Link>
           <button
             type="button"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line text-ink lg:hidden"
             aria-expanded={isMenuOpen}
-            aria-label={isMenuOpen ? 'Sulge menüü' : 'Ava menüü'}
+            aria-label={isMenuOpen ? closeLabel : openLabel}
           >
             <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               {isMenuOpen ? (
@@ -84,7 +104,7 @@ export default function Navigation() {
       {isMenuOpen && (
         <div className="border-t border-line bg-white lg:hidden">
           <div className="container-custom flex flex-col gap-1 py-4">
-            {NAV_ITEMS.map((item) => (
+            {items.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
@@ -94,8 +114,8 @@ export default function Navigation() {
                 {item.name}
               </Link>
             ))}
-            <Link href="/kontakt" className="btn-primary mt-2 w-full" onClick={() => setIsMenuOpen(false)}>
-              Küsi pakkumist
+            <Link href={contactHref} className="btn-primary mt-2 w-full" onClick={() => setIsMenuOpen(false)}>
+              {quoteLabel}
             </Link>
           </div>
         </div>

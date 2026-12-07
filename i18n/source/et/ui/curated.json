@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Avaleht",
+    "products": "Tooted",
+    "portfolio": "Portfoolio",
+    "knowledgeBase": "Teadmistebaas",
+    "blog": "Blogi",
+    "about": "Meist",
+    "contact": "Kontakt",
+    "requestQuote": "Küsi pakkumist"
+  },
+  "footer": {
+    "servicesHeading": "Teenused",
+    "legalHeading": "Õiguslik",
+    "quickLinksHeading": "Kiirlingid",
+    "privacy": "Privaatsuspoliitika",
+    "terms": "Ostutingimused",
+    "copyright": "© {year} Leatex. Kõik õigused kaitstud.",
+    "blurb": "Kvaliteetsed trükiteenused ja pakendilahendused. Pakume professionaalset teenust ja kõrge kvaliteeti.",
+    "cottonBags": "Riidest kotid",
+    "paperBags": "Paberkotid",
+    "drawstringBags": "Nööriga kotid",
+    "shoeBags": "Sussikotid"
+  },
+  "common": {
+    "breadcrumbHome": "Avaleht",
+    "loading": "Laadimine…",
+    "notFoundProductTitle": "Toodet ei leitud",
+    "notFoundProductBody": "Kahjuks ei leidnud me otsitud toodet.",
+    "viewProducts": "Vaata tooteid",
+    "requestQuote": "Küsi pakkumist",
+    "fromPrice": "Alates €{price}",
+    "askPrice": "Küsi pakkumist",
+    "filtersClear": "Tühjenda filtrid",
+    "search": "Otsi",
+    "previous": "Eelmine",
+    "next": "Järgmine",
+    "readingTime": "{minutes} min lugemist",
+    "updated": "Uuendatud {date}"
+  },
+  "product": {
+    "size": "Suurus",
+    "chooseSize": "Vali suurus",
+    "color": "Värv",
+    "chooseColor": "Vali värv",
+    "calculatePrice": "Arvuta hind",
+    "quantity": "Kogus",
+    "printType": "Trüki tüüp",
+    "noPrint": "Ilma trükita",
+    "withPrint": "Trükiga",
+    "pricePerItem": "Hind/tk",
+    "total": "Kokku",
+    "priceNote": "* Hinnad on indikatiivsed ja ei sisalda käibemaksu",
+    "addFiles": "Lisa failid (logo, makett, joonis)",
+    "fileHint": "PDF, PNG, JPG, WEBP, SVG, AI, EPS, ZIP, DOC/DOCX jt. Max 3 faili, kuni 4 MB / fail.",
+    "orderNote": "Tellimus läheb töösse ainult peale pakkumise ja digitaalse mustandi kinnitust.",
+    "technicalDetails": "Tehnilised andmed",
+    "material": "Materjal",
+    "sizes": "Suurused",
+    "colors": "Värvid",
+    "badges": "Märgised",
+    "model": "Mudel",
+    "orderingFaq": "Tellimisprotsessi KKK"
+  },
+  "contactForm": {
+    "name": "Nimi*",
+    "email": "E-mail*",
+    "phone": "Telefoninumber*",
+    "message": "Lisainformatsioon*",
+    "submit": "Küsi pakkumist",
+    "sendMessage": "Saada sõnum"
+  },
+  "catalog": {
+    "sortNewest": "Uusimad",
+    "sortOldest": "Vanimad",
+    "noProductsFilters": "Tooteid ei leitud valitud filtritega",
+    "noProducts": "Hetkel pole tooteid saadaval",
+    "productRangeCotton": "Riidest kotid – tootevalik",
+    "productRangePaper": "Paberkotid – tootevalik",
+    "productRangeDrawstring": "Nööriga kotid – tootevalik",
+    "productRangeShoe": "Sussikotid – tootevalik"
+  },
+  "knowledgeGuidesOnCategories": {
+    "cottonTitle": "Kasulikud nõuanded ja juhendid",
+    "cottonDescription": "Loe, kuidas valida grammkaalu, trükki ja sobivat puuvillakotti oma brändile.",
+    "paperTitle": "Kasulikud nõuanded ja juhendid",
+    "paperDescription": "Loe, kuidas valida paberkoti suurust, sangasid, paberitüüpi ja trükilahendust.",
+    "drawstringTitle": "Kasulikud nõuanded ja juhendid",
+    "drawstringDescription": "Praktilised nõuanded nööriga kottide materjalide, kasutusvõimaluste ja trüki kohta.",
+    "shoeTitle": "Kasulikud nõuanded ja juhendid",
+    "shoeDescription": "Juhendid sussikottide valikuks koolidele, spordiklubidele ja üritustele."
+  }
+}

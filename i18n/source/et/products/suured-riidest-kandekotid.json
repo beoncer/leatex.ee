@@ -1,0 +1,72 @@
+{
+  "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+  "slug": "suured-riidest-kandekotid",
+  "name": "Suured riidest kandekotid 180g",
+  "type": "cotton_bag",
+  "model": "1009",
+  "description": "Tugevast 180g puuvillast valmistatud mahukas ostukott, millel on laiendatud põhi ja küljed. Loodusvalge toon ja 70 cm pikkused sangad muudavad selle ideaalseks igapäevaseks kasutamiseks, poeskäikudeks või reklaamkandjaks. Sobib hästi logotrükiks.",
+  "long_description": null,
+  "seo_title": "Mahukad riidest kotid - Leatex",
+  "seo_description": "Suur 180g puuvillane kandekott laiendatud põhjaga. Looduslik värv, mõõdud 38×42+10+10 cm. Vastupidav ja trükisõbralik valik ettevõttele.",
+  "seo_keywords": "suur puuvillane ostukott, lai põhjaga kott, 180g kandekott, naturaalne puuvillakott, trükiga reklaamkott, keskkonnasõbralik kott, 38x42+10+10, Leatex kotid",
+  "material": "180 grammiline puuvill",
+  "sizes": [
+    "38x42x10x10cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-riidest-kandekotid-180g-naturalne-1753539470176.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.93,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 10,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:29:05.806+00:00",
+  "created_at": "2025-07-26T14:18:50.252411+00:00",
+  "raw": {
+    "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+    "type": "cotton_bag",
+    "name": "Suured riidest kandekotid 180g",
+    "description": "Tugevast 180g puuvillast valmistatud mahukas ostukott, millel on laiendatud põhi ja küljed. Loodusvalge toon ja 70 cm pikkused sangad muudavad selle ideaalseks igapäevaseks kasutamiseks, poeskäikudeks või reklaamkandjaks. Sobib hästi logotrükiks.",
+    "image_url": null,
+    "created_at": "2025-07-26T14:18:50.252411+00:00",
+    "updated_at": "2025-08-17T06:29:05.806+00:00",
+    "slug": "suured-riidest-kandekotid",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42x10x10cm"
+    ],
+    "base_price": 0.93,
+    "material": "180 grammiline puuvill",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-riidest-kandekotid-180g-naturalne-1753539470176.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/suured-riidest-kandekotid-180g-additional-1753539613966-peohx1pmmg.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/suured-riidest-kandekotid-180g-additional-1753539616654-2mg1g088zwr.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/suured-riidest-kandekotid-180g-additional-1753539618619-jnzebcax62g.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Mahukad riidest kotid - Leatex",
+    "seo_description": "Suur 180g puuvillane kandekott laiendatud põhjaga. Looduslik värv, mõõdud 38×42+10+10 cm. Vastupidav ja trükisõbralik valik ettevõttele.",
+    "seo_keywords": "suur puuvillane ostukott, lai põhjaga kott, 180g kandekott, naturaalne puuvillakott, trükiga reklaamkott, keskkonnasõbralik kott, 38x42+10+10, Leatex kotid",
+    "model": "1009",
+    "priority": 10,
+    "size_multipliers": {}
+  }
+}

@@ -1,0 +1,16 @@
+[
+  "react",
+  "next",
+  "@/components/ui/WorkingBreadcrumb",
+  "@/lib/seo",
+  "privaatsus",
+  "Privaatsuspoliitika – isikuandmete kaitse",
+  "Loe Leatex OÜ privaatsuspoliitikat: milliseid isikuandmeid kogume, kuidas neid kasutame ja kaitseame ning millised on sinu õigused GDPR alusel.",
+  "min-h-screen bg-white",
+  "container-custom pb-14 pt-6 md:pb-16 md:pt-8",
+  "Avaleht",
+  "Privaatsuspoliitika",
+  "mb-8 max-w-3xl md:mb-10",
+  "prose-leatex max-w-3xl space-y-2",
+  "!mt-10 border-t border-line pt-6 text-sm text-muted"
+]

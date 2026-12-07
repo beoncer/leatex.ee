@@ -1,0 +1,68 @@
+{
+  "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+  "slug": "umbertoodeldud-riidest-kotid",
+  "name": "Suured ümbertöödeldud kotid 140g",
+  "type": "cotton_bag",
+  "model": "1006",
+  "description": "Mahukas ja keskkonnasõbralik kandekott, valmistatud puuvilla ja taaskasutatud polüestri segust. Laiendatud põhja ja külgedega mudel mahutab rohkem ning sobib ideaalselt messidele, poodlemiseks või reklaamkingituseks. Looduslik värv, 140 g/m² kangas ja pikad sangad muudavad selle mugavaks ja trükisõbralikuks valikuks.",
+  "long_description": null,
+  "seo_title": "Suur puuvillane kott ümbertöödeldud materjalist - Leatex",
+  "seo_description": "Mahukas puuvillane ostukott taaskasutatud polüestriga. Laiendatud küljed (38×42+10+10 cm), looduslik toon ja trükivalmis pind. Tugev ja jätkusuutlik valik.",
+  "seo_keywords": "suur puuvillane ostukott, ümbertöödeldud kott, lai põhjaga kott, taaskasutatud polüester, reklaamkott, keskkonnasõbralik kott, 38x42+10+10, Leatex, mahukas kandekott",
+  "material": "140 grammiline puuvill + polüester",
+  "sizes": [
+    "38x42x10x10cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-mbertdeldud-kotid-naturalne-1753535180729.webp"
+  },
+  "badges": [],
+  "base_price": 1.18,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 8,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:30:36.278+00:00",
+  "created_at": "2025-07-26T13:06:56.271912+00:00",
+  "raw": {
+    "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+    "type": "cotton_bag",
+    "name": "Suured ümbertöödeldud kotid 140g",
+    "description": "Mahukas ja keskkonnasõbralik kandekott, valmistatud puuvilla ja taaskasutatud polüestri segust. Laiendatud põhja ja külgedega mudel mahutab rohkem ning sobib ideaalselt messidele, poodlemiseks või reklaamkingituseks. Looduslik värv, 140 g/m² kangas ja pikad sangad muudavad selle mugavaks ja trükisõbralikuks valikuks.",
+    "image_url": null,
+    "created_at": "2025-07-26T13:06:56.271912+00:00",
+    "updated_at": "2025-08-17T06:30:36.278+00:00",
+    "slug": "umbertoodeldud-riidest-kotid",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [],
+    "sizes": [
+      "38x42x10x10cm"
+    ],
+    "base_price": 1.18,
+    "material": "140 grammiline puuvill + polüester",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-mbertdeldud-kotid-naturalne-1753535180729.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/suured-mbertdeldud-kotid-additional-1753535209225-zlujqcyh27d.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/suured-mbertdeldud-kotid-additional-1753535212385-nq48eld7y8d.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/suured-mbertdeldud-kotid-additional-1753535215033-ujkxlkt3ixe.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Suur puuvillane kott ümbertöödeldud materjalist - Leatex",
+    "seo_description": "Mahukas puuvillane ostukott taaskasutatud polüestriga. Laiendatud küljed (38×42+10+10 cm), looduslik toon ja trükivalmis pind. Tugev ja jätkusuutlik valik.",
+    "seo_keywords": "suur puuvillane ostukott, ümbertöödeldud kott, lai põhjaga kott, taaskasutatud polüester, reklaamkott, keskkonnasõbralik kott, 38x42+10+10, Leatex, mahukas kandekott",
+    "model": "1006",
+    "priority": 8,
+    "size_multipliers": {}
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+  "slug": "varvilised-paberkotid-uritustele",
+  "name": "Värvilised paberkotid üritustele",
+  "type": "paper_bag",
+  "model": "2006",
+  "description": "Keskkonnasõbralikud ja pilkupüüdvad paberkotid üritustele, kampaaniatele või kingituste pakkimiseks. Valmistatud 100g kraftpaberist ning saadaval kuues värvitoonis. Mahukas formaat (35×15×40 cm) sobib hästi esindusmaterjalide, toodete või kinkekomplektide jaoks. Suurepärane valik, kui otsid trükivalmis ja visuaalselt mõjuvat lahendust.",
+  "long_description": null,
+  "seo_title": "Värvilised paberkotid üritustele - Leatex",
+  "seo_description": "Värvilised ökopaberkotid üritustele ja kingitustele. Valmistatud 100g kraftpaberist, suurus 35×15×40 cm, saadaval 6 värvitoonis. Trükiks sobiv.\n\n",
+  "seo_keywords": "värvilised paberkotid, ökopaberkotid, ürituste kotid, reklaamkotid värvilised, kraftpaberist kotid, trükiga paberkott, Leatex, kingikotid üritustele",
+  "material": "100 grammiline kraft paber",
+  "sizes": [
+    "35x15x40cm"
+  ],
+  "colors": [
+    "hele_roheline",
+    "tume_roheline",
+    "oranz",
+    "lilla",
+    "punane",
+    "kollane"
+  ],
+  "color_images": {
+    "lilla": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-lilla-1758298313274.webp",
+    "oranz": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-oranz-1758298240069.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-punane-1758298327395.webp",
+    "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-kollane-1758298329671.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-hele_roheline-1758298235597.webp",
+    "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-tume_roheline-1758298237906.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.79,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "oranz",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T16:12:24.961+00:00",
+  "created_at": "2025-08-07T05:26:04.774084+00:00",
+  "raw": {
+    "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+    "type": "paper_bag",
+    "name": "Värvilised paberkotid üritustele",
+    "description": "Keskkonnasõbralikud ja pilkupüüdvad paberkotid üritustele, kampaaniatele või kingituste pakkimiseks. Valmistatud 100g kraftpaberist ning saadaval kuues värvitoonis. Mahukas formaat (35×15×40 cm) sobib hästi esindusmaterjalide, toodete või kinkekomplektide jaoks. Suurepärane valik, kui otsid trükivalmis ja visuaalselt mõjuvat lahendust.",
+    "image_url": null,
+    "created_at": "2025-08-07T05:26:04.774084+00:00",
+    "updated_at": "2025-09-19T16:12:24.961+00:00",
+    "slug": "varvilised-paberkotid-uritustele",
+    "colors": [
+      "hele_roheline",
+      "tume_roheline",
+      "oranz",
+      "lilla",
+      "punane",
+      "kollane"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "35x15x40cm"
+    ],
+    "base_price": 0.79,
+    "material": "100 grammiline kraft paber",
+    "color_images": {
+      "lilla": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-lilla-1758298313274.webp",
+      "oranz": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-oranz-1758298240069.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-punane-1758298327395.webp",
+      "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-kollane-1758298329671.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-hele_roheline-1758298235597.webp",
+      "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-paberkotid-ritustele-tume_roheline-1758298237906.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "oranz",
+    "seo_title": "Värvilised paberkotid üritustele - Leatex",
+    "seo_description": "Värvilised ökopaberkotid üritustele ja kingitustele. Valmistatud 100g kraftpaberist, suurus 35×15×40 cm, saadaval 6 värvitoonis. Trükiks sobiv.\n\n",
+    "seo_keywords": "värvilised paberkotid, ökopaberkotid, ürituste kotid, reklaamkotid värvilised, kraftpaberist kotid, trükiga paberkott, Leatex, kingikotid üritustele",
+    "model": "2006",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

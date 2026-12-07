@@ -38,7 +38,7 @@ export const KNOWLEDGE_CATEGORIES: KnowledgeCategory[] = [
     label: {
       et: 'Nööriga kotid',
       en: 'Drawstring bags',
-      fi: 'Kiristysnauhakassit',
+      fi: 'Nyöripussit',
       lv: 'Maisiņi ar auklu',
       lt: 'Maišeliai su virvute',
       sv: 'Dragsko-påsar',
@@ -51,7 +51,7 @@ export const KNOWLEDGE_CATEGORIES: KnowledgeCategory[] = [
     label: {
       et: 'Sussikotid',
       en: 'Shoe bags',
-      fi: 'Kenkäkassit',
+      fi: 'Jumppapussit',
       lv: 'Apavu maisiņi',
       lt: 'Batų maišeliai',
       sv: 'Skopåsar',

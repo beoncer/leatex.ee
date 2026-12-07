@@ -1,0 +1,88 @@
+{
+  "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+  "slug": "varvilised-kraft-paberkotid-logoga",
+  "name": "Värvilised kraft paberkotid",
+  "type": "paper_bag",
+  "model": "2007",
+  "description": "Keskkonnasõbralikud ja vastupidavad värvilised kraftpaberkotid, valmistatud 100g ökopaberist. Saadaval kuues toonis, sobivad ideaalselt toodete pakkimiseks, üritustele või kinkekottideks. Mahukas mõõt (30×17×42 cm) ja trükivõimalus muudavad need praktiliseks ja visuaalselt atraktiivseks lahenduseks.",
+  "long_description": null,
+  "seo_title": "Värvilised kraft paberkotid - Leatex",
+  "seo_description": "100g öko kraft paberist värvilised paberkotid, suurus 30×17×42 cm. Saadaval 6 toonis, sobivad trükiks, kingitustele ja üritustele.",
+  "seo_keywords": "värvilised kraftpaberkotid, ökopaberkotid, reklaamkotid värvilised, 100g paberkott, trükiga paberkott, keskkonnasõbralik kott, Leatex, 30x17x42 paberkott",
+  "material": "100 grammiline kraft paber",
+  "sizes": [
+    "30x17x42cm"
+  ],
+  "colors": [
+    "kollane",
+    "punane",
+    "tume_sinine",
+    "hele_roheline",
+    "must",
+    "tume_roheline"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-must-1758298712292.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-punane-1758298705006.webp",
+    "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-kollane-1758298702889.webp",
+    "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-tume_sinine-1758298707122.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-hele_roheline-1758298710006.webp",
+    "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-tume_roheline-1758298715366.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.53,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "must",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T16:18:40.596+00:00",
+  "created_at": "2025-08-11T14:45:23.227463+00:00",
+  "raw": {
+    "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+    "type": "paper_bag",
+    "name": "Värvilised kraft paberkotid",
+    "description": "Keskkonnasõbralikud ja vastupidavad värvilised kraftpaberkotid, valmistatud 100g ökopaberist. Saadaval kuues toonis, sobivad ideaalselt toodete pakkimiseks, üritustele või kinkekottideks. Mahukas mõõt (30×17×42 cm) ja trükivõimalus muudavad need praktiliseks ja visuaalselt atraktiivseks lahenduseks.",
+    "image_url": null,
+    "created_at": "2025-08-11T14:45:23.227463+00:00",
+    "updated_at": "2025-09-19T16:18:40.596+00:00",
+    "slug": "varvilised-kraft-paberkotid-logoga",
+    "colors": [
+      "kollane",
+      "punane",
+      "tume_sinine",
+      "hele_roheline",
+      "must",
+      "tume_roheline"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "30x17x42cm"
+    ],
+    "base_price": 0.53,
+    "material": "100 grammiline kraft paber",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-must-1758298712292.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-punane-1758298705006.webp",
+      "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-kollane-1758298702889.webp",
+      "tume_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-tume_sinine-1758298707122.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-hele_roheline-1758298710006.webp",
+      "tume_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-kraft-paberkotid-tume_roheline-1758298715366.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "must",
+    "seo_title": "Värvilised kraft paberkotid - Leatex",
+    "seo_description": "100g öko kraft paberist värvilised paberkotid, suurus 30×17×42 cm. Saadaval 6 toonis, sobivad trükiks, kingitustele ja üritustele.",
+    "seo_keywords": "värvilised kraftpaberkotid, ökopaberkotid, reklaamkotid värvilised, 100g paberkott, trükiga paberkott, keskkonnasõbralik kott, Leatex, 30x17x42 paberkott",
+    "model": "2007",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

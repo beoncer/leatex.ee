@@ -1,0 +1,103 @@
+{
+  "id": "af502b57-237d-447a-bcd8-487269374956",
+  "slug": "suured-nooriga-kotid",
+  "name": "Suured puuvillased nöörkotid 150g",
+  "type": "drawstring_bag",
+  "model": "3003",
+  "description": "Vastupidavad 150g puuvillased nöörkotid, sobivad suuremate esemete, reisitarvikute või pesu hoiustamiseks. Saadaval viies suuruses (13×27, 18×24, 22×30, 26×35, 30×40 cm) ja viies värvitoonis. Kerge, taaskasutatav ja võimalus lisada ettevõtte logo – ideaalne lahendus reisimiseks, majutusasutustele või bränditud kinkepakendiks.",
+  "long_description": null,
+  "seo_title": "Puuvillased pesukotid - Leatex",
+  "seo_description": "Puuvillased suured nöörkotid suuruses 13×27 kuni 30×40 cm. Valmistatud 150g kangast, sobivad pesuks või reisimiseks. Saadaval 5 värvitoonis ja trükitavad.",
+  "seo_keywords": "suured nöörkotid, puuvillane pesukott, reisikott puuvillast, 150g kangast kotid, bränditavad pesukotid, 30x40 kott, trükiga kotid, Leatex kotid, ökokotid, reisitarvikute kott",
+  "material": "150 grammiline puuvill",
+  "sizes": [
+    "13x27cm",
+    "15x20cm",
+    "13x37cm",
+    "18x24cm",
+    "22x30cm",
+    "26x35cm",
+    "30x40cm"
+  ],
+  "colors": [
+    "naturalne",
+    "valge",
+    "must",
+    "punane",
+    "taevasinine"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-must-1753966797306.webp",
+    "valge": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-valge-1753966795521.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-punane-1753966799363.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-naturalne-1753966793356.webp",
+    "taevasinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-taevasinine-1753966801343.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.66,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 3,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-19T16:24:04.161+00:00",
+  "created_at": "2025-07-31T13:01:02.518268+00:00",
+  "raw": {
+    "id": "af502b57-237d-447a-bcd8-487269374956",
+    "type": "drawstring_bag",
+    "name": "Suured puuvillased nöörkotid 150g",
+    "description": "Vastupidavad 150g puuvillased nöörkotid, sobivad suuremate esemete, reisitarvikute või pesu hoiustamiseks. Saadaval viies suuruses (13×27, 18×24, 22×30, 26×35, 30×40 cm) ja viies värvitoonis. Kerge, taaskasutatav ja võimalus lisada ettevõtte logo – ideaalne lahendus reisimiseks, majutusasutustele või bränditud kinkepakendiks.",
+    "image_url": null,
+    "created_at": "2025-07-31T13:01:02.518268+00:00",
+    "updated_at": "2025-08-19T16:24:04.161+00:00",
+    "slug": "suured-nooriga-kotid",
+    "colors": [
+      "naturalne",
+      "valge",
+      "must",
+      "punane",
+      "taevasinine"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "13x27cm",
+      "15x20cm",
+      "13x37cm",
+      "18x24cm",
+      "22x30cm",
+      "26x35cm",
+      "30x40cm"
+    ],
+    "base_price": 0.66,
+    "material": "150 grammiline puuvill",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-must-1753966797306.webp",
+      "valge": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-valge-1753966795521.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-punane-1753966799363.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-naturalne-1753966793356.webp",
+      "taevasinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-puuvillased-nrkotid-150g-taevasinine-1753966801343.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "naturalne",
+    "seo_title": "Puuvillased pesukotid - Leatex",
+    "seo_description": "Puuvillased suured nöörkotid suuruses 13×27 kuni 30×40 cm. Valmistatud 150g kangast, sobivad pesuks või reisimiseks. Saadaval 5 värvitoonis ja trükitavad.",
+    "seo_keywords": "suured nöörkotid, puuvillane pesukott, reisikott puuvillast, 150g kangast kotid, bränditavad pesukotid, 30x40 kott, trükiga kotid, Leatex kotid, ökokotid, reisitarvikute kott",
+    "model": "3003",
+    "priority": 3,
+    "size_multipliers": {
+      "13x37cm": 1.2,
+      "15x20cm": 1.1,
+      "18x24cm": 1.3,
+      "22x30cm": 1.5,
+      "26x35cm": 1.7,
+      "30x40cm": 1.9
+    }
+  }
+}

@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
+import { getFiUi, isFiMarket } from '@/lib/market'
 
 interface FAQ {
   question: string
@@ -41,7 +42,7 @@ const OrderingFAQSection = () => {
   return (
     <div className="mt-6 rounded-2xl border border-line bg-canvas p-4 md:p-5">
       <h3 className="text-base font-semibold text-ink">
-        Tellimisprotsessi KKK
+        {isFiMarket() ? getFiUi().product.orderingFaq : 'Tellimisprotsessi KKK'}
       </h3>
       {loading ? (
         <div className="mt-4 space-y-3">

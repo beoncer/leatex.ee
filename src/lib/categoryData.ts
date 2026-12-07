@@ -1,4 +1,5 @@
 import { supabase } from '@/lib/supabase'
+import { localizeContentRows, localizeProducts, isFiMarket, cmsValue } from '@/lib/market'
 
 export type CategoryKey = 'cotton_bag' | 'paper_bag' | 'drawstring_bag' | 'shoebag'
 
@@ -49,12 +50,25 @@ export async function getCategoryPageData(type: CategoryKey) {
     supabase.from('website_content').select('key, value').eq('page', 'product_pages'),
   ])
 
-  const find = (key: string) => contentData?.find((row) => row.key === key)?.value
+  const rows = localizeContentRows(
+    (contentData || []).map((row) => ({ ...row, page: 'product_pages' }))
+  )
+  const find = (key: string) => rows.find((row) => row.key === key)?.value
+
+  const fiFallbackTitle = isFiMarket()
+    ? cmsValue('product_pages', keys.title, keys.fallbackTitle)
+    : keys.fallbackTitle
+  const fiFallbackDesc = isFiMarket()
+    ? cmsValue('product_pages', keys.description, keys.fallbackDescription)
+    : keys.fallbackDescription
+  const fiFallbackHighlight = isFiMarket()
+    ? cmsValue('product_pages', keys.highlight, keys.fallbackHighlight)
+    : keys.fallbackHighlight
 
   return {
-    products: products || [],
-    header: find(keys.title) || keys.fallbackTitle,
-    headerHighlight: find(keys.highlight) || keys.fallbackHighlight,
-    description: find(keys.description) || keys.fallbackDescription,
+    products: localizeProducts(products || []),
+    header: find(keys.title) || fiFallbackTitle,
+    headerHighlight: find(keys.highlight) || fiFallbackHighlight,
+    description: find(keys.description) || fiFallbackDesc,
   }
 }

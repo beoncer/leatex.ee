@@ -21,21 +21,25 @@ import {
   hreflangForTranslationKey,
 } from '@/lib/knowledge-base/server'
 import { SITE_URL } from '@/lib/site'
+import { getFiUi, getMarket, hrefPath, isFiMarket } from '@/lib/market'
+import type { KnowledgeLocale } from '@/lib/knowledge-base'
 
 type Props = { params: Promise<{ slug: string }> }
 
 export function generateStaticParams() {
-  return getAllArticles({ locale: 'et' }).map((article) => ({ slug: article.slug }))
+  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
+  return getAllArticles({ locale }).map((article) => ({ slug: article.slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
-  const article = getArticleBySlug(slug, 'et')
+  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
+  const article = getArticleBySlug(slug, locale)
   if (!article) {
     return { title: 'Artiklit ei leitud', robots: { index: false, follow: true } }
   }
 
-  const canonical = `${SITE_URL}${knowledgeArticleHref(article.slug, 'et')}`
+  const canonical = `${SITE_URL}${knowledgeArticleHref(article.slug, locale)}`
   const ogImage = article.coverImage.startsWith('http')
     ? article.coverImage
     : `${SITE_URL}${article.coverImage}`
@@ -50,14 +54,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: article.seoDescription,
     alternates: {
       canonical,
-      languages: Object.keys(languages).length ? languages : { et: canonical, 'x-default': canonical },
+      languages: Object.keys(languages).length
+        ? languages
+        : { [locale]: canonical, 'x-default': canonical },
     },
     openGraph: {
       title: article.seoTitle,
       description: article.seoDescription,
       url: canonical,
       siteName: 'Leatex',
-      locale: 'et_EE',
+      locale: locale === 'fi' ? 'fi_FI' : 'et_EE',
       type: 'article',
       publishedTime: article.publishedAt || undefined,
       modifiedTime: article.updatedAt || article.publishedAt || undefined,
@@ -75,14 +81,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function KnowledgeArticlePage({ params }: Props) {
   const { slug } = await params
-  const article = getArticleBySlug(slug, 'et')
+  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
+  const article = getArticleBySlug(slug, locale)
   if (!article) notFound()
 
   const related = getRelatedArticles(article, 3)
-  const productHref = article.relatedProductCategories[0] || '/kontakt'
-  const pageUrl = `${SITE_URL}${knowledgeArticleHref(article.slug, 'et')}`
+  const productHrefRaw = article.relatedProductCategories[0] || '/kontakt'
+  const productHref = hrefPath(productHrefRaw)
+  const pageUrl = `${SITE_URL}${knowledgeArticleHref(article.slug, locale)}`
   const datePublished = article.publishedAt || undefined
   const dateModified = article.updatedAt || article.publishedAt || undefined
+  const fi = isFiMarket()
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -94,7 +103,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
       : `${SITE_URL}${article.coverImage}`,
     ...(datePublished ? { datePublished } : {}),
     ...(dateModified ? { dateModified } : {}),
-    inLanguage: 'et',
+    inLanguage: locale,
     author: { '@type': 'Organization', name: article.author },
     publisher: {
       '@type': 'Organization',
@@ -112,12 +121,12 @@ export default async function KnowledgeArticlePage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Avaleht', item: SITE_URL },
+      { '@type': 'ListItem', position: 1, name: fi ? 'Etusivu' : 'Avaleht', item: SITE_URL },
       {
         '@type': 'ListItem',
         position: 2,
-        name: 'Teadmistebaas',
-        item: `${SITE_URL}${knowledgeBaseHref('et')}`,
+        name: fi ? 'Tietopankki' : 'Teadmistebaas',
+        item: `${SITE_URL}${knowledgeBaseHref(locale)}`,
       },
       { '@type': 'ListItem', position: 3, name: article.title, item: pageUrl },
     ],
@@ -171,8 +180,8 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
       <WorkingBreadcrumb
         items={[
-          { name: 'Avaleht', url: SITE_URL },
-          { name: 'Teadmistebaas', url: `${SITE_URL}${knowledgeBaseHref('et')}` },
+          { name: fi ? 'Etusivu' : 'Avaleht', url: SITE_URL },
+          { name: fi ? 'Tietopankki' : 'Teadmistebaas', url: `${SITE_URL}${knowledgeBaseHref(locale)}` },
           { name: article.title, url: pageUrl },
         ]}
       />
@@ -180,7 +189,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
       <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-10 xl:gap-14">
         <article>
           <p className="text-xs font-semibold uppercase tracking-wide text-accent">
-            {categoryLabel(article.category, 'et')}
+            {categoryLabel(article.category, locale)}
           </p>
           <h1 className="mt-2 max-w-3xl text-3xl font-semibold tracking-tight text-ink sm:text-4xl md:text-[2.5rem] md:leading-[1.1]">
             {article.title}
@@ -200,11 +209,13 @@ export default async function KnowledgeArticlePage({ params }: Props) {
             {updated ? (
               <>
                 <span aria-hidden>·</span>
-                <span>Uuendatud {updated}</span>
+                <span>{fi ? 'Päivitetty' : 'Uuendatud'} {updated}</span>
               </>
             ) : null}
             <span aria-hidden>·</span>
-            <span>{article.readingTimeMinutes} min lugemist</span>
+            <span>
+              {article.readingTimeMinutes} {fi ? 'min lukuaika' : 'min lugemist'}
+            </span>
           </div>
 
           <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-canvas md:mt-10">
@@ -230,7 +241,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
           {article.faq && article.faq.length > 0 ? (
             <section className="mx-auto mt-12 max-w-[46rem]">
               <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-                Korduma kippuvad küsimused
+                {fi ? 'Usein kysytyt kysymykset' : 'Korduma kippuvad küsimused'}
               </h2>
               <div className="mt-5 space-y-3">
                 {article.faq.map((item) => (
@@ -250,7 +261,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
           {article.sources && article.sources.length > 0 ? (
             <section className="mx-auto mt-10 max-w-[46rem]">
-              <h2 className="text-lg font-semibold text-ink">Allikad ja viited</h2>
+              <h2 className="text-lg font-semibold text-ink">{fi ? 'Lähteet' : 'Allikad ja viited'}</h2>
               <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
                 {article.sources.map((source) => (
                   <li key={source}>{source}</li>
@@ -272,10 +283,10 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
           <div className="mt-10">
             <Link
-              href={knowledgeBaseHref('et')}
+              href={knowledgeBaseHref(locale)}
               className="text-sm font-semibold text-accent hover:text-accent-hover"
             >
-              ← Tagasi teadmistebaasi
+              {fi ? '← Takaisin tietopankkiin' : '← Tagasi teadmistebaasi'}
             </Link>
           </div>
         </article>
@@ -286,7 +297,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
               <ArticleToc headings={article.headings} />
             </div>
             <div className="rounded-2xl border border-line bg-white p-5">
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted">Tooted</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted">
+                {fi ? getFiUi().common.breadcrumbProducts : 'Tooted'}
+              </p>
               <ul className="mt-3 space-y-2">
                 {article.relatedProductCategories.map((href) => (
                   <li key={href}>
@@ -295,14 +308,14 @@ export default async function KnowledgeArticlePage({ params }: Props) {
                       className="text-sm font-medium text-ink-soft hover:text-accent"
                     >
                       {href === '/riidest-kotid'
-                        ? 'Riidest kotid'
+                        ? (fi ? getFiUi().catalog.cottonFallback : 'Riidest kotid')
                         : href === '/paberkotid'
-                          ? 'Paberkotid'
+                          ? (fi ? getFiUi().catalog.paperFallback : 'Paberkotid')
                           : href === '/nooriga-kotid'
-                            ? 'Nööriga kotid'
+                            ? (fi ? getFiUi().catalog.drawstringFallback : 'Nööriga kotid')
                             : href === '/sussikotid'
-                              ? 'Sussikotid'
-                              : 'Kõik tooted'}
+                              ? (fi ? getFiUi().catalog.shoeFallback : 'Sussikotid')
+                              : (fi ? getFiUi().common.allProducts : 'Kõik tooted')}
                     </Link>
                   </li>
                 ))}

@@ -1,4 +1,6 @@
 import { createClient } from '@supabase/supabase-js'
+import { localizeContentMap, localizeProduct, localizeProducts } from '@/lib/market'
+import { resolveProductSlug } from '@/lib/market'
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
 const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
@@ -43,7 +45,7 @@ function setCachedQuery(key: string, data: any) {
 export async function getProducts() {
   const cacheKey = 'products'
   const cached = getCachedQuery(cacheKey)
-  if (cached) return cached
+  if (cached) return localizeProducts(cached)
 
   try {
     const { data, error } = await supabase
@@ -55,7 +57,7 @@ export async function getProducts() {
     if (error) throw error
     
     setCachedQuery(cacheKey, data)
-    return data
+    return localizeProducts(data)
   } catch (error) {
     console.error('Error fetching products:', error)
     return []
@@ -64,21 +66,22 @@ export async function getProducts() {
 
 // Optimized product by slug with caching
 export async function getProductBySlug(slug: string) {
-  const cacheKey = `product-${slug}`
+  const etSlug = resolveProductSlug(slug)
+  const cacheKey = `product-${etSlug}`
   const cached = getCachedQuery(cacheKey)
-  if (cached) return cached
+  if (cached) return localizeProduct(cached)
 
   try {
     const { data, error } = await supabase
       .from('products')
       .select('*')
-      .eq('slug', slug)
+      .eq('slug', etSlug)
       .single()
 
     if (error) throw error
     
     setCachedQuery(cacheKey, data)
-    return data
+    return localizeProduct(data)
   } catch (error) {
     console.error('Error fetching product:', error)
     return null
@@ -106,7 +109,11 @@ export async function getPopularProducts() {
     if (error) throw error
     
     setCachedQuery(cacheKey, data)
-    return data
+    return Array.isArray(data)
+      ? data.map((row: any) =>
+          row?.products ? { ...row, products: localizeProduct(row.products) } : row
+        )
+      : data
   } catch (error) {
     console.error('Error fetching popular products:', error)
     return []
@@ -117,7 +124,7 @@ export async function getPopularProducts() {
 export async function getSiteContent() {
   const cacheKey = 'site-content'
   const cached = getCachedQuery(cacheKey)
-  if (cached) return cached
+  if (cached) return localizeContentMap(cached)
 
   try {
     const { data, error } = await supabase
@@ -133,7 +140,7 @@ export async function getSiteContent() {
     }, {} as Record<string, string>)
     
     setCachedQuery(cacheKey, content)
-    return content
+    return localizeContentMap(content)
   } catch (error) {
     console.error('Error fetching site content:', error)
     return {}

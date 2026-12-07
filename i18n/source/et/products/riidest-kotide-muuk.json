@@ -1,0 +1,96 @@
+{
+  "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+  "slug": "riidest-kotide-muuk",
+  "name": "Värvilised ostukotid 140g",
+  "type": "cotton_bag",
+  "model": "1001",
+  "description": "Praktiline ja pilkupüüdev puuvillane ostukott igapäevaseks kasutuseks. Valmistatud 140 g/m² puuvillast ning saadaval üheksas värvitoonis. Pikkade sangadega (70 cm) kott sobib mugavalt õlal kandmiseks ja logoga trükkimiseks.",
+  "long_description": null,
+  "seo_title": "Värvilised puuvillased ostukotid – 9 tooni - Leatex",
+  "seo_description": "Puuvillased ostukotid 9 eri värvitoonis. 140g/m² kangas, pikkade sangadega ja sobilik logotrükiks. Ideaalne igapäevaseks kasutamiseks või reklaamiks.",
+  "seo_keywords": "värvilised puuvillased kotid, kandekotid 9 värvi, trükiga ostukott, reklaamkott, puuvillane kott, pika sangaga kott, värviline riidest kott, Leatex",
+  "material": "140 grammiline puuvill",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "punane",
+    "oranz",
+    "kollane",
+    "must",
+    "royal_sinine",
+    "hall",
+    "hele_roheline",
+    "granate",
+    "lilla"
+  ],
+  "color_images": {
+    "hall": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-hall-1753514023840.webp",
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-must-1753513949635.webp",
+    "oranz": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-oranz-1753513963735.webp",
+    "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-punane-1753513957225.webp",
+    "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-kollane-1753513973049.webp",
+    "royal_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-royal_sinine-1753514018090.webp",
+    "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-hele_roheline-1753514032243.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.75,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "must",
+  "priority": 2,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:34:29.169+00:00",
+  "created_at": "2025-07-24T06:20:36.66168+00:00",
+  "raw": {
+    "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+    "type": "cotton_bag",
+    "name": "Värvilised ostukotid 140g",
+    "description": "Praktiline ja pilkupüüdev puuvillane ostukott igapäevaseks kasutuseks. Valmistatud 140 g/m² puuvillast ning saadaval üheksas värvitoonis. Pikkade sangadega (70 cm) kott sobib mugavalt õlal kandmiseks ja logoga trükkimiseks.",
+    "image_url": null,
+    "created_at": "2025-07-24T06:20:36.66168+00:00",
+    "updated_at": "2025-08-17T06:34:29.169+00:00",
+    "slug": "riidest-kotide-muuk",
+    "colors": [
+      "punane",
+      "oranz",
+      "kollane",
+      "must",
+      "royal_sinine",
+      "hall",
+      "hele_roheline",
+      "granate",
+      "lilla"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 0.75,
+    "material": "140 grammiline puuvill",
+    "color_images": {
+      "hall": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-hall-1753514023840.webp",
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-must-1753513949635.webp",
+      "oranz": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-oranz-1753513963735.webp",
+      "punane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-punane-1753513957225.webp",
+      "kollane": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-kollane-1753513973049.webp",
+      "royal_sinine": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-royal_sinine-1753514018090.webp",
+      "hele_roheline": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/vrvilised-ostukotid-hele_roheline-1753514032243.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "must",
+    "seo_title": "Värvilised puuvillased ostukotid – 9 tooni - Leatex",
+    "seo_description": "Puuvillased ostukotid 9 eri värvitoonis. 140g/m² kangas, pikkade sangadega ja sobilik logotrükiks. Ideaalne igapäevaseks kasutamiseks või reklaamiks.",
+    "seo_keywords": "värvilised puuvillased kotid, kandekotid 9 värvi, trükiga ostukott, reklaamkott, puuvillane kott, pika sangaga kott, värviline riidest kott, Leatex",
+    "model": "1001",
+    "priority": 2,
+    "size_multipliers": {}
+  }
+}

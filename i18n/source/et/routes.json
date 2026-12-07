@@ -1,0 +1,66 @@
+[
+  {
+    "path": "/",
+    "name": "Avaleht"
+  },
+  {
+    "path": "/tooted",
+    "name": "Tooted"
+  },
+  {
+    "path": "/riidest-kotid",
+    "name": "Riidest kotid"
+  },
+  {
+    "path": "/paberkotid",
+    "name": "Paberkotid"
+  },
+  {
+    "path": "/nooriga-kotid",
+    "name": "Nööriga kotid"
+  },
+  {
+    "path": "/sussikotid",
+    "name": "Sussikotid"
+  },
+  {
+    "path": "/teadmistebaas",
+    "name": "Teadmistebaas"
+  },
+  {
+    "path": "/teadmistebaas/[slug]",
+    "name": "Teadmistebaasi artikkel"
+  },
+  {
+    "path": "/tooted/[slug]",
+    "name": "Toote detail"
+  },
+  {
+    "path": "/portfoolio",
+    "name": "Portfoolio"
+  },
+  {
+    "path": "/meist",
+    "name": "Meist"
+  },
+  {
+    "path": "/kontakt",
+    "name": "Kontakt"
+  },
+  {
+    "path": "/blogi",
+    "name": "Blogi"
+  },
+  {
+    "path": "/blogi/[slug]",
+    "name": "Blogipostitus"
+  },
+  {
+    "path": "/privaatsus",
+    "name": "Privaatsuspoliitika"
+  },
+  {
+    "path": "/ostutingimused",
+    "name": "Ostutingimused"
+  }
+]

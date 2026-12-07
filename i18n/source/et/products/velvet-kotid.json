@@ -1,0 +1,80 @@
+{
+  "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+  "slug": "velvet-kotid",
+  "name": "Keskmised velvet kotid ",
+  "type": "drawstring_bag",
+  "model": "4001",
+  "description": "Keskmise suurusega sametist kotid sobivad ideaalselt kingituste, toodete või reklaammaterjalide stiilseks pakendamiseks. Pehme ja kvaliteetne materjal annab luksusliku ilme, nöörkinnitus lisab kasutusmugavust. Saadaval neljas elegantses toonis ja sobib ka logoga personaliseerimiseks.",
+  "long_description": null,
+  "seo_title": "Velvet kotid logo võimalusega - Leatex",
+  "seo_description": "Stiilsed sametist kinkekotid väikestele ja keskmise suurusega esemetele. Saadaval neljas värvitoonis, sobivad kingituste või toodete pakendamiseks.\n\n",
+  "seo_keywords": "keskmised sametkotid, kinkekotid sametist, luksuslik pakend, nöörkott kingitustele, reklaamkingitus kott, trükiga sametkotid, pehme kott, Leatex",
+  "material": "180 grammiline velvet",
+  "sizes": [
+    "11x20cm",
+    "12x15cm",
+    "13x18cm",
+    "15x20cm"
+  ],
+  "colors": [
+    "must",
+    "roosa",
+    "valge",
+    "punane"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/keskmised-velvet-kotid-must-1754838967152.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "must",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-10T15:18:40.774+00:00",
+  "created_at": "2025-08-04T04:40:57.746373+00:00",
+  "raw": {
+    "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+    "type": "drawstring_bag",
+    "name": "Keskmised velvet kotid ",
+    "description": "Keskmise suurusega sametist kotid sobivad ideaalselt kingituste, toodete või reklaammaterjalide stiilseks pakendamiseks. Pehme ja kvaliteetne materjal annab luksusliku ilme, nöörkinnitus lisab kasutusmugavust. Saadaval neljas elegantses toonis ja sobib ka logoga personaliseerimiseks.",
+    "image_url": null,
+    "created_at": "2025-08-04T04:40:57.746373+00:00",
+    "updated_at": "2025-08-10T15:18:40.774+00:00",
+    "slug": "velvet-kotid",
+    "colors": [
+      "must",
+      "roosa",
+      "valge",
+      "punane"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "11x20cm",
+      "12x15cm",
+      "13x18cm",
+      "15x20cm"
+    ],
+    "base_price": 1,
+    "material": "180 grammiline velvet",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/keskmised-velvet-kotid-must-1754838967152.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "must",
+    "seo_title": "Velvet kotid logo võimalusega - Leatex",
+    "seo_description": "Stiilsed sametist kinkekotid väikestele ja keskmise suurusega esemetele. Saadaval neljas värvitoonis, sobivad kingituste või toodete pakendamiseks.\n\n",
+    "seo_keywords": "keskmised sametkotid, kinkekotid sametist, luksuslik pakend, nöörkott kingitustele, reklaamkingitus kott, trükiga sametkotid, pehme kott, Leatex",
+    "model": "4001",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

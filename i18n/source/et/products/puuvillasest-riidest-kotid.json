@@ -1,0 +1,81 @@
+{
+  "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+  "slug": "puuvillasest-riidest-kotid",
+  "name": "Twill Riidest kotid 240g",
+  "type": "cotton_bag",
+  "model": "1010",
+  "description": "Paksust 240 g/m² puuvillast valmistatud kott on loodud kestma. Õlakandmiseks sobivad 70 cm sangad, tugev materjal ja puhas pind teevad sellest täiusliku trükikoti. Värvid: naturaalne, must, tumesinine, punane.",
+  "long_description": null,
+  "seo_title": "Puuvillasest riidest kotid - Leatex",
+  "seo_description": "Vastupidavad 240 g/m² puuvillast ostukotid trükiga. 70 cm sangad, neli värvitooni (naturaalne, must, tumesinine, punane). Kiire tarne – Leatex.",
+  "seo_keywords": "riidest kotid, tugevad kotid, puuvillased kotid",
+  "material": "240 grammiline twill",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "naturalne",
+    "must",
+    "punane",
+    "tume_sinine"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/twill-riidest-kotid-240g-must-1760013675096.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/twill-riidest-kotid-240g-naturalne-1760007444831.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "must",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-10-27T15:19:06.527+00:00",
+  "created_at": "2025-10-09T11:15:42.823605+00:00",
+  "raw": {
+    "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+    "type": "cotton_bag",
+    "name": "Twill Riidest kotid 240g",
+    "description": "Paksust 240 g/m² puuvillast valmistatud kott on loodud kestma. Õlakandmiseks sobivad 70 cm sangad, tugev materjal ja puhas pind teevad sellest täiusliku trükikoti. Värvid: naturaalne, must, tumesinine, punane.",
+    "image_url": null,
+    "created_at": "2025-10-09T11:15:42.823605+00:00",
+    "updated_at": "2025-10-27T15:19:06.527+00:00",
+    "slug": "puuvillasest-riidest-kotid",
+    "colors": [
+      "naturalne",
+      "must",
+      "punane",
+      "tume_sinine"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 1,
+    "material": "240 grammiline twill",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/twill-riidest-kotid-240g-must-1760013675096.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/twill-riidest-kotid-240g-naturalne-1760007444831.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760008512023-2vwdcggfxzb.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760008515066-wpoibqj6acb.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760008526666-o0thljsqc98.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760008531262-s6ezpj41qim.webp"
+    ],
+    "main_color": "must",
+    "seo_title": "Puuvillasest riidest kotid - Leatex",
+    "seo_description": "Vastupidavad 240 g/m² puuvillast ostukotid trükiga. 70 cm sangad, neli värvitooni (naturaalne, must, tumesinine, punane). Kiire tarne – Leatex.",
+    "seo_keywords": "riidest kotid, tugevad kotid, puuvillased kotid",
+    "model": "1010",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

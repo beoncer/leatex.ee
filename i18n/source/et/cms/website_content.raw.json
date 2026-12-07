@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "46eb9fb7-1b0c-4b1d-aaee-3844a8a4c826",
+    "key": "product_category_1_image",
+    "value": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/riidestkotid-logoga.webp",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "ea97da1a-ce9a-41a3-a24a-75608488c5fb",
+    "key": "homepage_hero_button1",
+    "value": "Küsi pakkumist",
+    "page": "home",
+    "created_at": "2025-05-23T19:16:14.284301+00:00",
+    "updated_at": "2025-05-23T19:16:14.284301+00:00",
+    "link": null
+  },
+  {
+    "id": "bf3f75d0-47de-458c-ab51-cab4fd932747",
+    "key": "why_choose_us_1_icon",
+    "value": "check",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "ce4834b9-7d49-4aef-bceb-21a4aa538f2f",
+    "key": "why_choose_us_1_text",
+    "value": "Kasutame ainult kvaliteetseid materjale et tagada meie toodete vastupidavus ja esteetiline välimus.",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "b4f70363-7914-40ba-a7ec-2bc469c02f5e",
+    "key": "why_choose_us_2_icon",
+    "value": "dollar",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "c6f8beb0-b475-4e77-af4d-ce3cea300c5f",
+    "key": "why_choose_us_2_title",
+    "value": "Konkurentsivõimelised hinnad",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "e91fcd06-0c21-4600-a709-4eaff42190e1",
+    "key": "why_choose_us_2_text",
+    "value": "Pakume parimaid hindu säilitades samal ajal toote kõrge kvaliteedi ja klienditeeninduse.",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "0eb00e24-8344-49d5-85bb-8d67dbeaf460",
+    "key": "why_choose_us_3_icon",
+    "value": "users",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "a460a6a7-02f9-496d-989a-de846608fc56",
+    "key": "why_choose_us_3_title",
+    "value": "Personaalne teenindus",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "f027eea6-e6d9-461e-a373-135278285eee",
+    "key": "why_choose_us_3_text",
+    "value": "Iga klient on meile oluline. Pakume personaalset lähenemist ja professionaalset nõustamist.",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "0eb6caa7-6964-4f19-a1b3-ccce99f1b5df",
+    "key": "why_choose_us_title",
+    "value": "Miks just meie",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "46d7bd7b-2d8c-4f09-bdb7-157cfd699822",
+    "key": "why_choose_us_1_title",
+    "value": "Kõrge kvaliteet ja kiire tarne",
+    "page": "home",
+    "created_at": "2025-05-24T21:03:28.289129+00:00",
+    "updated_at": "2025-05-24T21:03:28.289129+00:00",
+    "link": null
+  },
+  {
+    "id": "c4e6900d-bb26-403f-af40-cf9d5367bf83",
+    "key": "product_categories_title",
+    "value": "Meie tooted",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "583e0521-a3b1-480c-87f0-ee372113e125",
+    "key": "product_category_1_name",
+    "value": "Riidest kotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "9bd412f5-9734-497b-993c-1510be14fc61",
+    "key": "product_category_1_button",
+    "value": "Vaata tooteid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "ac838a52-a264-4bef-93e2-14bf2ffbaa97",
+    "key": "product_category_2_name",
+    "value": "Paberkotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "73ba4187-3663-4e70-8311-2d1965326b99",
+    "key": "product_category_2_button",
+    "value": "Vaata tooteid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "93a80d3d-cb24-49dc-85bf-4894690fe0a3",
+    "key": "product_category_3_name",
+    "value": "Nööriga kotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "e6b26fd9-6d2c-48cc-8050-eb48200e1639",
+    "key": "product_category_4_name",
+    "value": "Sussikotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "b1d849bb-e32a-4148-abda-a1a6e6ce4efa",
+    "key": "product_category_4_button",
+    "value": "Vaata tooteid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "d142318a-3f62-412e-95b6-d6543a9c0b55",
+    "key": "product_category_1_link",
+    "value": "/riidest-kotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "5159bca2-e2dc-4ecb-a28b-3e457ae0f4fb",
+    "key": "topbar_email",
+    "value": "pavel@leatex.ee\n",
+    "page": "global",
+    "created_at": "2025-05-24T12:38:47.401615+00:00",
+    "updated_at": "2025-05-24T12:38:47.401615+00:00",
+    "link": null
+  },
+  {
+    "id": "a1aa4e45-41e6-41a3-8ee5-9c1320150ae7",
+    "key": "cta_title",
+    "value": "Saa pakkumist ühe tööpäeva jooksul!",
+    "page": "home",
+    "created_at": "2025-05-25T20:21:24.682159+00:00",
+    "updated_at": "2025-05-25T20:21:24.682159+00:00",
+    "link": null
+  },
+  {
+    "id": "c99e362b-b48f-4856-9d0d-88b873a1b1ed",
+    "key": "topbar_middle_text",
+    "value": "Tasuta tarne al.150 €+km tellimusest",
+    "page": "global",
+    "created_at": "2025-05-24T12:40:21.529472+00:00",
+    "updated_at": "2025-05-24T12:40:21.529472+00:00",
+    "link": null
+  },
+  {
+    "id": "43133a4c-711e-444d-be47-ee0aaad7bea8",
+    "key": "homepage_banner_url",
+    "value": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/banner/1751138136385-Frame-4@2x.png",
+    "page": "homepage",
+    "created_at": "2025-06-08T17:29:49.101896+00:00",
+    "updated_at": "2025-06-08T17:29:49.101896+00:00",
+    "link": null
+  },
+  {
+    "id": "44dc8740-e7fb-403b-8b60-988fb3f5caec",
+    "key": "product_category_3_image",
+    "value": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/noorigakotid.webp",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "2cc2aaf8-277f-4cf4-b6d6-fa5b5e543056",
+    "key": "homepage_title",
+    "value": "Paberkotid ja puuvillakotid sinu brändile!!",
+    "page": "home",
+    "created_at": "2025-05-23T18:59:57.793266+00:00",
+    "updated_at": "2025-05-23T18:59:57.793266+00:00",
+    "link": null
+  },
+  {
+    "id": "fb6b95d0-63ad-4ee7-adfb-6815fdd934cd",
+    "key": "cta_button_link",
+    "value": "/inquiry",
+    "page": "home",
+    "created_at": "2025-05-25T20:21:24.682159+00:00",
+    "updated_at": "2025-05-25T20:21:24.682159+00:00",
+    "link": null
+  },
+  {
+    "id": "db8ea780-61f1-4b1e-9586-3fd578d3f3df",
+    "key": "topbar_left_text",
+    "value": "Tasuta ettevalmistus trükiks",
+    "page": "global",
+    "created_at": "2025-05-24T12:37:49.409444+00:00",
+    "updated_at": "2025-05-24T12:37:49.409444+00:00",
+    "link": null
+  },
+  {
+    "id": "64a0fec5-3c35-42e4-b981-4edfd985bf01",
+    "key": "cta_description",
+    "value": "Täida lühike päringuvorm ja anname sulle kiirelt personaalse hinna.",
+    "page": "home",
+    "created_at": "2025-05-25T20:21:24.682159+00:00",
+    "updated_at": "2025-05-25T20:21:24.682159+00:00",
+    "link": null
+  },
+  {
+    "id": "f91dd8f2-9ee8-4c54-931a-20f1b779b03e",
+    "key": "cta_button_text",
+    "value": "Küsi hinnapakkumist",
+    "page": "home",
+    "created_at": "2025-05-25T20:21:24.682159+00:00",
+    "updated_at": "2025-05-25T20:21:24.682159+00:00",
+    "link": null
+  },
+  {
+    "id": "30f32685-6f1d-4175-9c1b-0db53bfa4516",
+    "key": "loh_pidr",
+    "value": "asdasd",
+    "page": "products",
+    "created_at": "2025-05-25T20:49:12.765937+00:00",
+    "updated_at": "2025-05-25T20:49:12.765937+00:00",
+    "link": null
+  },
+  {
+    "id": "e7824c8e-2e79-4d0d-a746-15975475ac63",
+    "key": "paper_bag_faq_1_question",
+    "value": "Kas paberkotid on keskkonnasõbralikud?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "2d6dfa18-f2a7-4678-8bfa-1aef040bf07b",
+    "key": "paper_bag_faq_1_answer",
+    "value": "Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad. Need on suurepärane keskkonnasõbralik alternatiiv plastikkottidele.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "0e203d41-a895-4bc2-a444-28133292a0ab",
+    "key": "guarantees_description",
+    "value": "Meie eesmärk on muuta trükiga reklaamkottide tellimine lihtsaks ja muretuks. Alustame sobiva toote leidmisest, aitame kujunduse ja tehnilise poolega ning hoolitseme selle eest, et valmistoode jõuaks sinuni täpselt ja õigeaegselt.",
+    "page": "tooted",
+    "created_at": "2025-06-11T15:58:10.139583+00:00",
+    "updated_at": "2025-06-11T15:58:13.692+00:00",
+    "link": null
+  },
+  {
+    "id": "7d458363-09d7-4b63-976a-8e77f8151c02",
+    "key": "ordering_faq_0_question",
+    "value": "Kuidas ma saan oma tellimuse esitada?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "7da5d237-2d8c-4ad7-a46e-06cd1a93e4f9",
+    "key": "tooted_page_description",
+    "value": "Leatex pakub valikut keskkonnasõbralikke ja taaskasutatavatest materjalidest valmistatud tooteid, mis on loodud vastutustundlikuks pakendamiseks ja turunduseks. Toodete disain ja kvaliteet aitavad sinu brändil silma paista – loodust säästes.",
+    "page": "tooted",
+    "created_at": "2025-06-09T16:48:22.679976+00:00",
+    "updated_at": "2025-06-09T16:48:22.679976+00:00",
+    "link": null
+  },
+  {
+    "id": "ae97cb5d-ed92-478f-8ce6-28f07c504ccb",
+    "key": "tooted_blog_section_title",
+    "value": "Mõned kasulikud artiklid",
+    "page": "tooted",
+    "created_at": "2025-06-09T16:48:46.172749+00:00",
+    "updated_at": "2025-06-09T16:48:46.172749+00:00",
+    "link": null
+  },
+  {
+    "id": "4221c601-37a0-4348-b44e-c1ed40e1b630",
+    "key": "navbar_logo_url",
+    "value": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/logo/1749743318066-OberHaus-logo_OG.png",
+    "page": "global",
+    "created_at": "2025-06-08T17:51:10.066952+00:00",
+    "updated_at": "2025-06-08T17:51:10.066952+00:00",
+    "link": null
+  },
+  {
+    "id": "105bb66e-3599-448d-bb5c-9df7ee6b4b62",
+    "key": "ordering_faq_0_answer",
+    "value": "Tellimuse esitamiseks täitke meie veebilehe päringuvormi vajaliku tootega. Saatke oma kontaktandmed ja toote üksikasjad ning me võtame teiega 24 tunni jooksul ühendust personaalse hinnapakkumise ja tellimuse kinnitamiseks.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "1de57b58-65f5-483f-be08-d86bb945881c",
+    "key": "ordering_faq_1_question",
+    "value": "Kas saan tellida tootenäidiseid?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "aed1f98d-0310-4c70-bd5d-8530c1ae28b7",
+    "key": "product_category_4_image",
+    "value": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/sussikotid.webp",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "5cd5de76-0d33-4a1b-b6ba-620849dc544c",
+    "key": "product_category_2_image",
+    "value": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/product%20categories/paberkotid-logoga.webp",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "5512b09d-e544-4452-ba93-5aa7e30e37ec",
+    "key": "product_category_3_button",
+    "value": "Vaata tooteid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "7ab24711-537f-459d-b648-35f2a3c2c68a",
+    "key": "topbar_phone",
+    "value": "+37259197172\n",
+    "page": "global",
+    "created_at": "2025-05-24T12:38:27.196401+00:00",
+    "updated_at": "2025-05-24T12:38:27.196401+00:00",
+    "link": null
+  },
+  {
+    "id": "3675b7b3-3cf7-4955-9a09-7dfd438e4703",
+    "key": "topbar_opening_hours",
+    "value": "E-R: 9:00 - 17:00",
+    "page": "global",
+    "created_at": "2025-05-24T12:39:03.195062+00:00",
+    "updated_at": "2025-05-24T12:39:03.195062+00:00",
+    "link": null
+  },
+  {
+    "id": "072cc96f-9f5b-4f37-a81d-24e6f763daa0",
+    "key": "product_category_2_link",
+    "value": "/paberkotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "cf496d81-d0bd-4ff8-8f22-9cfe89f15d01",
+    "key": "homepage_hero_button2",
+    "value": "Tutvu lähemalt",
+    "page": "home",
+    "created_at": "2025-05-23T19:16:26.402091+00:00",
+    "updated_at": "2025-05-23T19:16:26.402091+00:00",
+    "link": "/tooted"
+  },
+  {
+    "id": "1485e37e-c73b-446d-9070-f55c85571f72",
+    "key": "product_category_3_link",
+    "value": "/nooriga-kotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "7c3b1d48-edda-4309-a678-50a384978961",
+    "key": "tooted_page_heading",
+    "value": "Keskkonnasõbralikud tooted sinu brändile",
+    "page": "tooted",
+    "created_at": "2025-06-12T14:30:16.597127+00:00",
+    "updated_at": "2025-06-12T14:30:16.597127+00:00",
+    "link": null
+  },
+  {
+    "id": "662de3b6-42e0-4790-9761-39137d48cd9f",
+    "key": "guarantees_heading",
+    "value": "Meie garantiid",
+    "page": "tooted",
+    "created_at": "2025-06-11T15:58:10.073108+00:00",
+    "updated_at": "2025-06-11T15:58:13.627+00:00",
+    "link": null
+  },
+  {
+    "id": "0a6f70d9-e054-4cb8-a1c7-b02ccee79835",
+    "key": "product_category_4_link",
+    "value": "/sussikotid",
+    "page": "home",
+    "created_at": "2025-05-24T22:00:54.503691+00:00",
+    "updated_at": "2025-05-24T22:00:54.503691+00:00",
+    "link": null
+  },
+  {
+    "id": "9a14dd3a-04cf-4f87-b6a8-e5fa925ae715",
+    "key": "homepage_hero_description",
+    "value": "Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks. Personaalne disain, vastupidavus ja kiire tarne üle Eesti.",
+    "page": "home",
+    "created_at": "2025-05-23T19:10:52.744451+00:00",
+    "updated_at": "2025-05-23T19:10:52.744451+00:00",
+    "link": null
+  },
+  {
+    "id": "d22bc2bf-638f-4a95-b9bf-e78117191474",
+    "key": "blog_header",
+    "value": "Blogi – uudised ja nõuanded keskkonnasõbralikest kottidest",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "65a7277b-0a49-43ab-8962-146be1f4a2b5",
+    "key": "blog_header_highlight",
+    "value": "kottidest",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "e32c1717-6575-4304-98e3-8ae3b13275c6",
+    "key": "ordering_faq_4_answer",
+    "value": "Pakume mitmesuguseid trükkimise tehnikaid: siiditrükk (kuni 8 värvi), digitaalne trükk täisvärviliste disainide jaoks, ning soojapresstrükk väiksematele kogustele. Valik sõltub materjalist, kogusest ja soovitud kvaliteedist.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "bcee38d9-18eb-486d-9846-bfafa9447ee8",
+    "key": "paper_bag_faq_2_question",
+    "value": "Millised trükimeetodid sobivad paberkottidele?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "0ca7282f-0a3d-44ee-9c97-852e26c28590",
+    "key": "shoebag_faq_0_question",
+    "value": "Milleks on sussikotid mõeldud?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "1ea543e8-b71c-4274-94d3-adb0b1136870",
+    "key": "shoebag_faq_0_answer",
+    "value": "Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks. Need kaitsevad teisi esemeid mustuse eest ja hoiavad sussid eraldi.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "d561af35-0e90-4a19-8413-0c51f5578221",
+    "key": "shoebag_faq_1_question",
+    "value": "Millised suurused on saadaval?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "977496a6-743d-4ab0-8cbd-7c5a7cc97001",
+    "key": "shoebag_faq_2_question",
+    "value": "Kas sussikotid on hingavad?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "129d558a-5341-4fc6-85fa-8719336d7592",
+    "key": "ordering_faq_1_answer",
+    "value": "Jah, saadame meeleldi füüsilisi tootenäidiseid, et saaksite materjali kvaliteeti ja värvust hinnata. Näidised saadetakse tavaliselt 2-3 tööpäeva jooksul. Väiksemad näidised on tasuta, suuremad võivad nõuda väikest tasu.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "0573518a-b11a-486a-9486-94ccec723168",
+    "key": "ordering_faq_2_question",
+    "value": "Kas saan näha oma disaini eelvaatet enne tootmist?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "1c9dea47-9ea3-4ee0-9dcc-08f7e98c17bb",
+    "key": "blog_description",
+    "value": "Leatexi blogist leiad kasulikku infot kotimaailmast: materjalidest, trükitehnoloogiatest, trendidest ja jätkusuutlikest valikutest. Kui otsid inspiratsiooni või soovid paremini mõista, milline kott sobib sinu ettevõttele, oled õiges kohas.",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "d1daf2ea-5005-42a9-8467-65ab79c02086",
+    "key": "ordering_faq_2_answer",
+    "value": "Kindlasti! Enne tootmise alustamist saadame teile digitaalse eelvaate, mis näitab täpselt, kuidas teie disain tootel välja näeb. Saate teha vajalikud muudatused enne lõpliku kinnituse andmist.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "29e1b9a1-d996-4be0-8f25-69374eb95aaf",
+    "key": "portfolio_header",
+    "value": "Portfoolio – valminud kotid meie klientidele",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "d4d06a22-993b-476e-a2ef-705d8311cb0b",
+    "key": "meist_header_highlight",
+    "value": "pakendilahendused",
+    "page": "meist",
+    "created_at": "2025-06-13T13:52:54.188659+00:00",
+    "updated_at": "2025-06-13T13:52:54.188659+00:00",
+    "link": null
+  },
+  {
+    "id": "ae13ec48-a80e-44ea-bb7d-7e8f780d63e4",
+    "key": "meist_stat_1_value",
+    "value": "7+",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "06e2fe84-2d77-429d-a80d-2751d8be9616",
+    "key": "meist_stat_1_label",
+    "value": "Aastat kogemust",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "77798cee-a859-4093-9010-c438c7795bc7",
+    "key": "blog_cta_title",
+    "value": "Arutame?",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "491a4470-9b5c-4f82-b90c-2c217ef4caf0",
+    "key": "blog_cta_subtitle",
+    "value": "Võta ühendust meiega",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "517d2525-2d6a-45fb-8a12-bb58eb622387",
+    "key": "blog_cta_phone",
+    "value": "+37259197172",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "8f282def-6afe-4ba0-abc4-1530a5183276",
+    "key": "blog_cta_phone_hours",
+    "value": "E-R 9:00 - 17:00",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "33f4444a-41cc-431a-be01-0ebacce9c4db",
+    "key": "meist_stat_2_value",
+    "value": "2",
+    "page": "meist",
+    "created_at": "2025-06-13T13:44:15.883704+00:00",
+    "updated_at": "2025-06-13T13:44:15.883704+00:00",
+    "link": null
+  },
+  {
+    "id": "d3480f22-626d-4a6f-964f-df430a1f167d",
+    "key": "meist_stat_2_label",
+    "value": "Riiki",
+    "page": "meist",
+    "created_at": "2025-06-13T13:44:15.883704+00:00",
+    "updated_at": "2025-06-13T13:44:15.883704+00:00",
+    "link": null
+  },
+  {
+    "id": "bf52d5f8-3d11-4d64-8036-ac34fbe13089",
+    "key": "ordering_faq_3_question",
+    "value": "Millised on maksetingimused?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "4b1ded5e-ca58-4beb-8b6f-9cfe627d8ec1",
+    "key": "blog_cta_button",
+    "value": "Kirjuta",
+    "page": "blog",
+    "created_at": "2025-06-13T16:27:18.244482+00:00",
+    "updated_at": "2025-06-13T16:27:18.244482+00:00",
+    "link": null
+  },
+  {
+    "id": "05bca792-9851-4142-bc98-8e3498c2eeca",
+    "key": "contact_header",
+    "value": "Võta meiega ühendust",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "599c754d-0500-416d-8922-3d2eb73c1fa9",
+    "key": "contact_header_highlight",
+    "value": "ühendust",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "eba02161-b13a-4348-b9b3-8576f9d2b82c",
+    "key": "meist_stat_3_value",
+    "value": "999+",
+    "page": "meist",
+    "created_at": "2025-06-13T13:44:15.883704+00:00",
+    "updated_at": "2025-06-13T13:44:15.883704+00:00",
+    "link": null
+  },
+  {
+    "id": "54ca4e8b-03be-458d-8bdb-29c6e2eefbc4",
+    "key": "meist_stat_3_label",
+    "value": "Rahuolevat klienti",
+    "page": "meist",
+    "created_at": "2025-06-13T13:44:15.883704+00:00",
+    "updated_at": "2025-06-13T13:44:15.883704+00:00",
+    "link": null
+  },
+  {
+    "id": "a9981025-9a43-4661-897b-2b1104917a1d",
+    "key": "meist_promise_1_icon",
+    "value": "check",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "79dd1e1c-f559-459c-a7b8-79709ae83c78",
+    "key": "meist_promise_1_title",
+    "value": "Parima hinna garantii",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "6674c04b-2c37-4b71-aba3-05497e075529",
+    "key": "ordering_faq_3_answer",
+    "value": "Uutelt klientidelt nõuame 100% ettemaksu tellimuse kinnitamisel, püsiklientidelt 50%. Suuremate tellimuste puhul võime pakkuda paindlikumaid maksetingimusi.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "1cadb566-60d0-4b47-b233-9097ec3ba9b4",
+    "key": "portfolio_header_highlight",
+    "value": "kotid",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "d8cc1547-56a0-4a09-9772-92f6644c1033",
+    "key": "portfolio_description",
+    "value": "Tutvu valikuga Leatexi valmistatud kottidest – paberkotid, riidest kotid, sussikotid ja nöörkinnitusega kotid. Kõik tooted on trükiga kohandatud vastavalt kliendi soovidele ning valmistatud kvaliteetsetest ja keskkonnasõbralikest materjalidest.",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "25b3c9dc-b8d0-42cb-bb7d-7b833a1d297c",
+    "key": "ordering_faq_4_question",
+    "value": "Millised on trükkimise võimalused?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "33279ca3-6fd7-4e2a-bc91-3922923f0f8e",
+    "key": "ordering_faq_5_question",
+    "value": "Kui kiiresti tellimus valmib?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "4e45bd82-54c6-4024-81a1-d7aefc30e6a9",
+    "key": "portfolio_achievements_title",
+    "value": "Meie saavutused numbrites",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "dd0d18e8-e763-4605-8e5b-2fdebb9b8798",
+    "key": "portfolio_achievements_description",
+    "value": "Oleme uhked oma saavutuste üle, mis näitavad meie pühendumust kvaliteetsele teenindusele ja klientide rahulolule.",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "1755ed22-cd99-4f91-a057-e7aed79225ec",
+    "key": "cotton_bag_title",
+    "value": "Riidest kotid – vastupidav ja loodussõbralik valik",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "74f934ab-ad6f-48ba-8c6a-0244e95bbea7",
+    "key": "contact_map_url",
+    "value": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d179.41545455899612!2d24.54073681741067!3d59.418827795397476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4692965b00a89ce5%3A0x7116248de73af570!2sLillem%C3%A4e%20tee%2011%2C%20Rannam%C3%B5isa%2C%2076906%20Harju%20maakond%2C%20Estonia!5e0!3m2!1sen!2sfi!4v1758477615589!5m2!1sen!2sfi",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "4ba9910f-fab3-4454-bf23-044ad17998af",
+    "key": "contact_description",
+    "value": "Kas soovid hinnapakkumist, lisainfot toodete kohta või isikupärastatud lahendust? Meie meeskond vastab kiiresti ja abivalmilt.",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "9353eaab-fc80-44c9-a9f9-1738b81bc894",
+    "key": "contact_email",
+    "value": "pavel@leatex.ee",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "ba455e55-4c20-49a9-aeac-51e4e7967598",
+    "key": "contact_phone",
+    "value": "+37259197172",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "2534767f-3b0f-4ae2-b177-03142b6d623f",
+    "key": "contact_address",
+    "value": "Kookon Tabasalu 1. Lillemäe tee 1, 76906, Rannamõisa küla, Harku vald",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "6cb5baa3-072c-414d-a5f4-67738ad2879f",
+    "key": "contact_form_title",
+    "value": "Saada meile sõnum",
+    "page": "contact",
+    "created_at": "2025-06-13T16:35:04.479006+00:00",
+    "updated_at": "2025-06-13T16:35:04.479006+00:00",
+    "link": null
+  },
+  {
+    "id": "3c85c6da-70ba-4359-bc4f-4f9a2022aa88",
+    "key": "meist_promise_3_icon",
+    "value": "heart",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "05a1ddf4-d612-495d-86d5-bde29b830b64",
+    "key": "meist_promise_3_title",
+    "value": "Hea kvaliteet",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "348c8d7d-020b-4bdd-b0a3-9d3281bced72",
+    "key": "cotton_bag_description",
+    "value": "Leatexi riidest kotid on valmistatud vastupidavast ja taaskasutatavast materjalist ning sobivad suurepäraselt igapäevaseks kasutuseks, kinkimiseks või ärikingituseks. Kõiki mudeleid saab personaliseerida sinu ettevõtte logo või disainiga.",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "574ba326-8d83-4f8d-8191-7c210bc67bcc",
+    "key": "cotton_bag_highlight",
+    "value": "Riidest kotid",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "f73a19ed-233d-4635-95f6-42a4f0e5ba5a",
+    "key": "ordering_faq_5_answer",
+    "value": "Tootmisaeg sõltub tellimuse mahust ja keerukusest. Tavaliselt on trükiga tooted valmis 7-14 tööpäeva jooksul. Kiireloomuliste tellimuste puhul võime pakkuda kiirendatud teenust lisatasu eest.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "bb13e11f-7c0a-4394-8918-218d4dee8c31",
+    "key": "cotton_bag_seo_title",
+    "value": "Riidest kottide müük - Leatex",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "409b052f-685f-4bc8-a486-8002a2085471",
+    "key": "ordering_faq_6_question",
+    "value": "Milline on minimaalne tellimuskogus?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "a9485c85-2263-4827-97c9-1f1e6f03e3e5",
+    "key": "ordering_faq_6_answer",
+    "value": "Minimaalne tellimuskogus trükiga toodete puhul on tavaliselt 50 tükki. Väiksemaid koguseid saame toota kõrgema ühikuhinnaga. Trükita toodete puhul ei ole minimaalset kogust.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "30d3d76e-ed4e-4f54-a857-1206e65a9655",
+    "key": "ordering_faq_7_question",
+    "value": "Millises formaadis peab disainifail olema?",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "fccabd05-8872-4c61-ab3c-b4be015616d7",
+    "key": "ordering_faq_7_answer",
+    "value": "Eelistame vektorfaile (AI, EPS, PDF) kõrgeima kvaliteedi tagamiseks. Aktsepteerime ka kõrgresolutsioonilisi rasterfaile (PNG, JPG). Vajadusel aitame failide ettevalmistamisel.",
+    "page": "product_faq",
+    "created_at": "2025-07-26T17:43:35.321574+00:00",
+    "updated_at": "2025-07-26T17:43:35.321574+00:00",
+    "link": null
+  },
+  {
+    "id": "8fa05003-0018-4159-a2d9-77d61ca5013f",
+    "key": "meist_promise_1_text",
+    "value": "Pakume alati parimat hinda. Kui leiad mujalt odavama pakkumise, teeme sulle veelgi parema!",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "8e5dd989-389a-46d4-9563-6b074738e3e6",
+    "key": "meist_promise_2_icon",
+    "value": "user",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "e17ac78f-ddc8-457e-a45b-bc29174200ae",
+    "key": "meist_promise_2_title",
+    "value": "Personaalne teenindus",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "493dcf07-164f-4799-b75e-83cf8caa89ac",
+    "key": "meist_promise_2_text",
+    "value": "Iga klient on meile oluline. Vastame kiiresti ja aitame igas küsimuses.",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "7fa24927-e9f9-4524-a50e-a83eb8fc038b",
+    "key": "meist_promise_3_text",
+    "value": "Meie kotid on valmistatud parimatest materjalidest, tagades vastupidavuse ja keskkonnasõbralikkuse.",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "ea0f8081-1325-4579-b857-0ef9b695b6f9",
+    "key": "meist_promise_4_icon",
+    "value": "globe",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "4ed691b9-8b29-4dd6-9a68-05c8ce44e57d",
+    "key": "meist_promise_4_title",
+    "value": "Õigeaegne kohaletoimetamine",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "5341ffbf-eb2e-432e-8578-f6cd7152198a",
+    "key": "cotton_bag_seo_description",
+    "value": "Riidest kotid logoga alates väikestest kogustest. Leatex pakub kvaliteetseid ja keskkonnasõbralikke kotte trükiga – sobib reklaamiks ja ärikingituseks.",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "7f4f163a-e969-48e1-829c-438555ae843d",
+    "key": "cotton_bag_faq_3_answer",
+    "value": "Tavaline tarneaeg on 7-14 tööpäeva, sõltuvalt kogusest ja trüki keerukusest. Kiireloomuliste tellimuste puhul võime pakkuda kiiremat täitmist.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "13c26bee-d1f3-4cc6-a5b6-609d29c137ab",
+    "key": "cotton_bag_faq_4_answer",
+    "value": "Minimaalne tellimiskogus sõltub toote tüübist ja trükimeetodist. Tavaliselt alates 50 tükist, kuid võime arutada ka väiksemaid koguseid.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "817e96c5-1a9f-4175-be9e-ec16b2d5901b",
+    "key": "paper_bag_title",
+    "value": "Paberkotid logoga – stiilne ja keskkonnasõbralik valik",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "58b9a902-629a-444e-aed2-31b21f213427",
+    "key": "paper_bag_description",
+    "value": "Leatexi paberkotid sobivad suurepäraselt toodete pakkimiseks, ürituste jaoks või ärikingitusteks. Kõik kotid on trükivõimalusega ja valmistatud vastutustundlikult valitud materjalidest.",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "ba695875-7219-49f1-883e-a0c4880e7822",
+    "key": "paper_bag_highlight",
+    "value": "Paberkotid",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "79e2442b-6cde-4a7d-aa29-5a28cb38d357",
+    "key": "paper_bag_seo_title",
+    "value": "Paberkotid trükiga - Leatex",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "8d3c4f69-1334-4bc6-93a5-5cb5e308495a",
+    "key": "paper_bag_seo_description",
+    "value": "Paberkotid logoga otse Leatexist. Trükiga paberkotid üritusteks, kingitusteks või igapäevaseks kasutuseks. Keskkonnasõbralik ja professionaalne valik.",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "cd86192c-d3ed-4d4f-834e-55de43ec16da",
+    "key": "paper_bag_faq_0_question",
+    "value": "Millised paberkotid on kõige vastupidavamad?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "909da348-9db4-4bad-8ee7-8e456cee4d15",
+    "key": "meist_promise_4_text",
+    "value": "Tagame kiire ja täpse tarne – saad oma kotid alati õigel ajal kätte.",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "c9948c7c-1f79-4141-896a-a07b3aeed33a",
+    "key": "paper_bag_faq_0_answer",
+    "value": "Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks. Need on valmistatud kvaliteetsest paksust paberist.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "0ab78f34-18f5-4eb5-8ea5-09fd0b030b7c",
+    "key": "meist_promise_5_icon",
+    "value": "star",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "b574dbe3-e24f-4fbf-a41d-00be020b1f2f",
+    "key": "meist_promise_5_title",
+    "value": "Rahulolu garantii",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "1f376849-2a83-44e1-8673-c0e18278b76f",
+    "key": "meist_promise_5_text",
+    "value": "Seisame oma toodete ja teenuste eest. Kui sa pole rahul, leiame lahenduse!",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "034483aa-1315-4a7a-a994-73b1a22b7362",
+    "key": "meist_promise_6_icon",
+    "value": "thumbs-up",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "7c59f581-212c-47f1-9ff4-4d02d7b5381e",
+    "key": "paper_bag_faq_3_question",
+    "value": "Kas paberkotte saab personaliseerida?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "6d3ffc3f-1d76-43c0-abd0-d554b623d2d5",
+    "key": "paper_bag_faq_3_answer",
+    "value": "Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad. Saame luua unikaalse disaini teie brändile.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "7e29e8f3-ea8b-42a2-a33c-c3ea90fff846",
+    "key": "paper_bag_faq_4_question",
+    "value": "Millised on paberkottide hoiutingimused?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "dfc8be75-605a-45ed-afc8-a087e6289749",
+    "key": "paper_bag_faq_4_answer",
+    "value": "Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest. Õige hoiustamise korral säilivad need pikka aega oma kvaliteeti.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "fa7d1587-b956-4dc6-a2f9-4d597ec904e2",
+    "key": "drawstring_bag_title",
+    "value": "Nööriga kotid logoga – praktiline ja trükivalmis lahendus",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "061e6ebf-b65d-4cb0-8082-31e545178ab5",
+    "key": "drawstring_bag_description",
+    "value": "Leatexi nööriga kotid on kompaktsed ja praktilised – ideaalsed väikeste esemete, kingituste või tootenäidiste pakkimiseks.",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "3a92d1f6-32ac-4086-a27d-0d432f7a7786",
+    "key": "drawstring_bag_seo_title",
+    "value": "Nööriga kotid - Mugavad seljakotid",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "5dbd4e74-980c-44f9-92ea-f63eff451007",
+    "key": "drawstring_bag_seo_description",
+    "value": "Mugavad nööriga kotid spordivahenditele ja väikestele esemetele.",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "fa6df8bc-7346-44e8-9b39-91a7e5abf030",
+    "key": "drawstring_bag_faq_0_question",
+    "value": "Milleks sobivad nööriga kotid kõige paremini?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "dfd5d9b3-0135-497c-b830-742e3679d8e1",
+    "key": "drawstring_bag_faq_0_answer",
+    "value": "Nööriga kotid sobivad suurepäraselt spordivahendite, jalanõude, rõivaste ja väikeste esemete hoiustamiseks. Need on mugavad seljakotina kandmiseks.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "9ddbe7e0-129d-43b0-91ae-7bcc5c351819",
+    "key": "drawstring_bag_faq_1_question",
+    "value": "Millised materjalid on saadaval?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "fb63ccba-69b5-494a-9d28-1397858e7a30",
+    "key": "drawstring_bag_faq_2_question",
+    "value": "Kas nöörid on reguleeritavad?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "12709bb7-1a25-4408-af30-a0c44a0af51d",
+    "key": "shoebag_seo_description",
+    "value": "",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "b5c34ae0-a0e3-4e98-ab6f-ba38bea719ee",
+    "key": "meist_promise_6_title",
+    "value": "Näidised",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "f78a9ec9-9125-44a4-837d-c42fce67df8e",
+    "key": "meist_promise_6_text",
+    "value": "Soovi korral saadame enne tellimust näidised, et saaksid veenduda kvaliteedis.",
+    "page": "meist",
+    "created_at": "2025-06-13T13:47:34.866681+00:00",
+    "updated_at": "2025-06-13T13:47:34.866681+00:00",
+    "link": null
+  },
+  {
+    "id": "beed839d-a3f9-42c8-89c4-ecce46780a1d",
+    "key": "meist_cta_title",
+    "value": "Valmis oma projekti alustama?",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "56301b8e-5963-4e49-9720-09c802963f68",
+    "key": "meist_cta_text",
+    "value": "Arutame su ideid ja loome koos midagi ainulaadset, mis esindab su brändi parimal viisil.",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "fd8aad22-3b82-4954-874f-cd36b351f01b",
+    "key": "meist_cta_button",
+    "value": "Küsi pakkumist",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "c2f07441-3b25-46dd-bf25-d5b634695bb6",
+    "key": "meist_mission_title",
+    "value": "Meie missioon",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "65b75ae8-0973-4407-ade0-90d2c78a1f6a",
+    "key": "meist_mission_text_1",
+    "value": "Oleme pühendunud sellele, et pakkuda plastkottidele keskkonnasõbralikke alternatiive. Usume, et iga väike samm aitab luua tervema planeedi järgmistele põlvkondadele. Meie valikus on ainult hoolikalt valitud materjalidest kotid, mis on vastupidavad ja stiilsed.\n\nMeie meeskond hoolitseb selle eest, et iga klient saaks personaalset teenindust ja parima võimaliku kogemuse. Oleme uhked oma kiire tarne, paindlike lahenduste ja ausa suhtluse üle.",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "c9e8489a-e347-4dd6-96cd-fca653cdce4a",
+    "key": "portfolio_achievement_1_value",
+    "value": "7+",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "abbf3506-e43c-4535-87ca-0c3fa8057865",
+    "key": "portfolio_achievement_1_label",
+    "value": "Aastat kogemust",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "2077b0d0-9097-4621-8b0f-143478dff02f",
+    "key": "portfolio_achievement_2_value",
+    "value": "99%",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "acfbcb60-8215-41eb-842e-65a6ffe0a479",
+    "key": "portfolio_achievement_2_label",
+    "value": "Rahuolu",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "08788a2d-4a25-4756-b0ea-3913cca45200",
+    "key": "portfolio_achievement_3_value",
+    "value": "50,000+",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "d2081af4-5a94-4181-a153-e9cdf775451a",
+    "key": "portfolio_achievement_3_label",
+    "value": "Valmistatud kotti",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "555ef525-4eed-4d8f-9711-2b2dac44c085",
+    "key": "portfolio_achievement_4_value",
+    "value": "1,000+",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "032be04b-4198-4010-9a93-b990fce58944",
+    "key": "portfolio_achievement_4_label",
+    "value": "Unikaalset disaini",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "f4efd91b-a3f5-4136-9f70-96064d83c9d3",
+    "key": "cotton_bag_faq_0_question",
+    "value": "Millised on puuvillakottide peamised eelised?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "f64a4282-22fb-4449-a93a-ae296d08bec5",
+    "key": "cotton_bag_faq_0_answer",
+    "value": "Puuvillakotid on keskkonnasõbralikud, vastupidavad ja korduvkasutatavad. Need sobivad hästi igapäevaseks kasutamiseks ja on ideaalsed brändi reklaamimiseks.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "0411df29-b94b-4fed-ba2a-d97de00ec658",
+    "key": "cotton_bag_faq_1_question",
+    "value": "Kas puuvillakotte saab pesta?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "c34e484b-025f-446a-afab-b661b2dedc2c",
+    "key": "cotton_bag_faq_1_answer",
+    "value": "Jah, puuvillakotte saab pesta masinpesu või käsitsi. Soovitame kasutada külma vett ja õrna pesuvahendi, et säilitada koti kvaliteet ja trükk.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "b7bc4b55-4f0c-405a-ba8d-2ff403f520f6",
+    "key": "cotton_bag_faq_2_question",
+    "value": "Millised trükimeetodid sobivad puuvillakottidele?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "81b37aff-c74a-4dd2-97e9-19fc87e8724f",
+    "key": "cotton_bag_faq_2_answer",
+    "value": "Puuvillakottidele sobivad hästi siittrükk, termotransfer ja brodeeritus. Valime parima meetodi sõltuvalt disainist ja kogusest.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "09350a88-9a73-41c2-8ae7-0b3e3ce58009",
+    "key": "cotton_bag_faq_3_question",
+    "value": "Kui kaua kestab puuvillakottide tellimine?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "bb51fdd3-4b57-4c8f-92da-75e24b606860",
+    "key": "cotton_bag_faq_4_question",
+    "value": "Mis on minimaalne tellimiskogus?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "ce1e5cc4-531e-4ba7-87c6-f49511cba9b0",
+    "key": "paper_bag_faq_2_answer",
+    "value": "Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel. Valime parima meetodi sõltuvalt koti tüübist ja disainist.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "381b2980-0fe0-4a7a-9b38-fa410d95679a",
+    "key": "drawstring_bag_highlight",
+    "value": "kotid",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "3919f0bd-6998-4e6c-85a9-4ed40f902898",
+    "key": "drawstring_bag_faq_1_answer",
+    "value": "Pakume nööriga kotte erinevatest materjalidest: puuvill, polüester, nonwoven ja jute. Iga materjal omab erinevaid omadusi ja hinda.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "115d6dae-c0e9-4c5f-94e4-fd9d6d5bf973",
+    "key": "drawstring_bag_faq_2_answer",
+    "value": "Jah, enamik meie nööriga kotte on varustatud reguleeritavate nööridega, mis muudab kandmise mugavamaks ja võimaldab kohandada seljarihma pikkust.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "a04dc628-46bb-4021-87ed-48972f11f020",
+    "key": "drawstring_bag_faq_3_question",
+    "value": "Millised on trükivõimalused nööriga kottidel?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "93740a8f-421c-45bf-b155-d2594c480431",
+    "key": "drawstring_bag_faq_3_answer",
+    "value": "Pakume siittrükki, termotransferit ja brodeeritust. Trükiala sõltub koti suurusest, kuid tavaliselt saab trükkida nii ees- kui tagaküljele.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "f4fcb8a6-e710-4738-a7af-c32ee0a2efd8",
+    "key": "drawstring_bag_faq_4_question",
+    "value": "Kas nööriga kotid sobivad lastele?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "4092d973-f20a-4996-aa2a-24ad55c284a4",
+    "key": "drawstring_bag_faq_4_answer",
+    "value": "Jah, nööriga kotid on suurepärane valik lastele - need on kerged, ohutud ja lihtsad kasutada. Saadaval erinevates värvides ja suurustes.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "9dadaa07-5f03-474c-aad5-aeb5e11438de",
+    "key": "shoebag_title",
+    "value": "Sussikotid lastele – puuvillased nöörkinnitusega kotid",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "073ee9ae-4fba-43c9-b4d8-d55f989cdfe6",
+    "key": "shoebag_description",
+    "value": "Leatexi sussikotid on valmistatud pehmest ja vastupidavast puuvillast ning sobivad ideaalselt koolilastele, lasteaedadesse, üritustele ja laagritesse.",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "dae87172-fcf7-481c-91a1-94d76c438c6e",
+    "key": "shoebag_highlight",
+    "value": "puuvillased",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "ef349640-cfc7-4d42-87ac-403061fcf9cd",
+    "key": "portfolio_cta_title",
+    "value": "Valmis oma projekti alustama?",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "bc70962c-3154-487a-91d3-a3a02b88ac12",
+    "key": "portfolio_cta_text",
+    "value": "Arutame su ideid ja loome koos midagi ainulaadset, mis esindab su brändi parimal viisil.",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "056fef43-403f-46a9-81fb-58373705620a",
+    "key": "portfolio_cta_button",
+    "value": "Küsi pakkumist",
+    "page": "portfolio",
+    "created_at": "2025-06-13T14:17:55.92931+00:00",
+    "updated_at": "2025-06-13T14:17:55.92931+00:00",
+    "link": null
+  },
+  {
+    "id": "8f5f6feb-f74d-4f88-99b0-fd425988dce7",
+    "key": "shoebag_seo_title",
+    "value": "",
+    "page": "product_pages",
+    "created_at": "2025-06-13T16:45:55.880825+00:00",
+    "updated_at": "2025-06-13T16:45:55.880825+00:00",
+    "link": null
+  },
+  {
+    "id": "ba868257-07f5-42c7-91cb-4442b5995985",
+    "key": "shoebag_faq_1_answer",
+    "value": "Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni. Saadaval ka eritellimusel vastavalt teie vajadustele.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "7e0d3d77-687d-4d73-8e48-518fea9b8d84",
+    "key": "shoebag_faq_2_answer",
+    "value": "Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust ja takistavad ebameeldiva lõhna tekkimist.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "7afb13f2-a8d5-4db7-be0b-d00efd25f28b",
+    "key": "shoebag_faq_3_question",
+    "value": "Kas sussikotte saab pesta?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "b07fd354-2ba4-4c42-b3ae-9bce6051b176",
+    "key": "shoebag_faq_3_answer",
+    "value": "Enamikku sussikotte saab pesta masinpesu või käsitsi. Soovitame kontrollida pesujuhendit igal kindlal koti tüübil.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "d01e8bd4-dc17-4a9d-b9bf-6c6e216c064a",
+    "key": "shoebag_faq_4_question",
+    "value": "Millised on personaliseerimise võimalused?",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "a2f4d325-49f3-43a7-b350-f57974825d7b",
+    "key": "shoebag_faq_4_answer",
+    "value": "Saame trükkida logosid, nimesid või muid tekste. Sussikotid sobivad hästi spordiklubidele, hotellidele ja isikliku kasutuse jaoks.",
+    "page": "product_pages",
+    "created_at": "2025-06-18T13:30:58.147752+00:00",
+    "updated_at": "2025-06-18T13:30:58.147752+00:00",
+    "link": null
+  },
+  {
+    "id": "fdaf0b8e-33f9-442d-8dbc-8d66ba0ba15e",
+    "key": "meist_header",
+    "value": "Leatex – jätkusuutlikud pakendilahendused ettevõtetele",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "ab327b22-49d3-491d-8b75-d74870e00e8f",
+    "key": "meist_description",
+    "value": "Leatex on Eesti ettevõte, mis pakub keskkonnasõbralikke ja trükivõimalusega pakendilahendusi äriklientidele. Meie tootevalikusse kuuluvad paberkotid, puuvillakotid ja muud loodussõbralikud valikud, mis aitavad ettevõtetel pakkuda stiilset ja vastutustundlikku pakendit",
+    "page": "meist",
+    "created_at": "2025-06-13T13:42:38.097591+00:00",
+    "updated_at": "2025-06-13T13:42:38.097591+00:00",
+    "link": null
+  },
+  {
+    "id": "4f936149-7dca-41f2-926e-f74d0bb3b8bf",
+    "key": "privaatsus_page_title",
+    "value": "Privaatsuspoliitika",
+    "page": "privaatsus",
+    "created_at": "2025-07-29T11:20:44.942532+00:00",
+    "updated_at": "2025-07-29T11:20:44.942532+00:00",
+    "link": null
+  },
+  {
+    "id": "4acee3d0-78fa-4ad8-897d-77c78d7d1d58",
+    "key": "privaatsus_page_content",
+    "value": "# Privaatsuspoliitika\n\nOleme võtnud endale kohustuse kaitsta klientide ja kasutajate privaatsust. Sellest lähtuvalt oleme koostanud käesolevad privaatsuspoliitika põhimõtted, mis käsitlevad kliendi andmete kogumist, kasutamist, avaldamist, edastamist ja talletamist. Meie tegevus internetis on kooskõlas kõigi asjakohaste tegevuste ja vastavate Euroopa Liidu õigusaktide ja Eesti Vabariigi seadustega.\n\n## ISIKUANDMETE KOGUMINE JA KASUTAMINE\n\nIsikuandmed on andmed, mida Leatex OÜ kogub üksikisiku tuvastamiseks või temaga ühenduse võtmiseks. Isikuandmete kogumine võib toimuda kliendi nõusolekul järgnevatel viisidel:\n\n- Kontaktandmete (sh teie nimi, postiaadress, telefoninumber, e-posti aadress) esitamisel meie veebilehel\n- Veebilehe kasutamisel kliendi kontoinfost või küpsiste (cookies) kaudu ostu või tellimuse pärimise sooritamisel meie e-poes  \n- Pakkumise taotluse esitamisel\n\n## ISIKUANDMETE KAITSE\n\nLeatex OÜ rakendab kõiki ettevaatusabinõusid (sh administratiivsed, tehnilised ja füüsilised meetmed) kliendi isikuandmete kaitsmiseks.\n\n## KONTAKTANDMED\n\n**Ettevõte:** Leatex OÜ  \n**E-post:** pavel@leatex.ee\n\nKõigi privaatsuspoliitika või andmetöötluse kohta tekkivate küsimuste või muredega palume võtta meiega ühendust.",
+    "page": "privaatsus",
+    "created_at": "2025-07-29T11:20:44.942532+00:00",
+    "updated_at": "2025-07-29T11:20:44.942532+00:00",
+    "link": null
+  },
+  {
+    "id": "c9962e1e-1ad2-4b69-8b1b-75efb982e95c",
+    "key": "ostutingimused_page_title",
+    "value": "Tellimise ja Müügitingimused",
+    "page": "ostutingimused",
+    "created_at": "2025-07-29T11:20:44.942532+00:00",
+    "updated_at": "2025-07-29T11:20:44.942532+00:00",
+    "link": null
+  },
+  {
+    "id": "604b862b-a082-413e-93cb-461657b6f703",
+    "key": "ostutingimused_page_content",
+    "value": "# Tellimise ja Müügitingimused\n\nNeed müügitingimused kehtivad kõikidele tellimustele ja müügitehingutele, mis sõlmitakse Leatex OÜ-ga. Tellimuse esitamisega kinnitab klient, et on tutvunud tingimustega ja nõustub nendega.\n\n## 1. ÜLDINFO\n\n**Müüja:** Leatex OÜ  \n**Kontakt:** pavel@leatex.ee  \n**Tegevusala:** Kotid ja pakendite valmistamine koos trükiteenusega\n\n## 2. MAKSEKORRALDUS\n\n**Standard tingimused:**\n- Ettemakse: uutele klientidele 100% tellimuse kinnitamisel, püsiklientidele 50%\n- Lõppmakse: enne kauba väljastamist või tarnet\n- Makseperiood: 14 kalendripäeva arve koostamisest\n\n## 3. TRANSPORT JA TARNEKULUD\n\n**Tasuta tarne:**\n- Tellimused alates 150€ Eesti piires\n- Ühele tarneaadressile\n\n## KONTAKT\n\n**Leatex OÜ**  \nE-post: pavel@leatex.ee\n\nOleme alati valmis selgitama tingimusi ja leidma parimaid lahendusi teie projektide jaoks.",
+    "page": "ostutingimused",
+    "created_at": "2025-07-29T11:20:44.942532+00:00",
+    "updated_at": "2025-07-29T11:20:44.942532+00:00",
+    "link": null
+  }
+]

@@ -1,3 +1,5 @@
+import { getFiUi, isFiMarket } from '@/lib/market'
+
 interface BenefitsPanelProps {
   leftText: string
   middleText: string
@@ -13,11 +15,13 @@ export default function BenefitsPanel({
   email,
   phone,
 }: BenefitsPanelProps) {
+  const fi = isFiMarket()
+  const ui = fi ? getFiUi() : null
   const items = [
     leftText,
     middleText,
-    'Kiire tarne 3–4 päeva jooksul',
-    'Parima hinna garantii',
+    fi ? ui!.benefits.fastDelivery : 'Kiire tarne 3–4 päeva jooksul',
+    fi ? ui!.benefits.bestPrice : 'Parima hinna garantii',
   ].filter(Boolean)
 
   return (
@@ -40,11 +44,9 @@ export default function BenefitsPanel({
           </div>
           <div className="min-w-0">
             <p className="text-[15px] font-semibold leading-snug text-ink sm:text-base">
-              Kiire ja mugav teenus
+              {fi ? ui!.benefits.title : 'Kiire ja mugav teenus'}
             </p>
-            <p className="mt-1 text-sm leading-snug text-ink-soft">
-              {openingHours}
-            </p>
+            <p className="mt-1 text-sm leading-snug text-ink-soft">{openingHours}</p>
           </div>
         </div>
       </div>

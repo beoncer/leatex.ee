@@ -1,0 +1,55 @@
+{
+  "home": {
+    "title": "Paberkotid ja riidest kotid logoga",
+    "description": "Leatex pakub kvaliteetseid paberkotte ja puuvillakotte logoga. Keskkonnasõbralikud ja bränditud pakendilahendused Eestis.",
+    "keywords": "paberkotid, riidest kotid, logoga kotid, Leatex"
+  },
+  "about": {
+    "title": "Meist",
+    "description": "Leatex on Eesti ettevõte, mis pakub bränditavaid ja loodussõbralikke pakendilahendusi – paberkotid, puuvillakotid ja rohkem.",
+    "keywords": "Leatex, meist, Eesti pakendid"
+  },
+  "contact": {
+    "title": "Kontakt - Leatex kotid ja pakendid",
+    "description": "Võta meiega ühendust ja küsi pakkumist kvaliteetsetele kottidele ja pakenditele. Kiire vastus ja personaalne teenindus.",
+    "keywords": "kontakt, pakkumine, Leatex"
+  },
+  "portfolio": {
+    "title": "Portfoolio",
+    "description": "Vaata Leatexi teostatud töid – bränditud kotid ja pakendid erinevatele ettevõtetele.",
+    "keywords": "portfoolio, näidised, bränditud kotid"
+  },
+  "products": {
+    "title": "Keskkonnasõbralikud kotid ja pakendid ettevõtetele",
+    "description": "Leatex pakub ökoloogilisi paberkotte, puuvillakotte ja pakendilahendusi äriklientidele. Trükk sinu logo ja sõnumiga.",
+    "keywords": "tooted, kotid, pakendid, ettevõtetele"
+  },
+  "paper-bags": {
+    "title": "Paberkotid logoga",
+    "description": "Kvaliteetsed paberkotid logoga – kraft ja värvilised lahendused bränditud pakendamiseks.",
+    "keywords": "paberkotid, kraft, logoga kott"
+  },
+  "cotton-bags": {
+    "title": "Riidest kottide müük",
+    "description": "Riidest kotid logoga alates väikestest kogustest. Vastupidavad ja loodussõbralikud puuvillakotid.",
+    "keywords": "riidest kotid, puuvillakotid, tote"
+  },
+  "drawstring-bags": {
+    "title": "Nööriga kotid",
+    "description": "Mugavad nööriga kotid logoga – ideaalsed üritustele, spordiks ja kinkepakendiks.",
+    "keywords": "nööriga kotid, drawstring, paelaga kotid"
+  },
+  "shoebags": {
+    "title": "Sussikotid",
+    "description": "Puuvillased sussikotid lastele ja täiskasvanutele – nöörkinnitusega ja bränditavad.",
+    "keywords": "sussikotid, kingakotid, lastele"
+  },
+  "knowledge_base": {
+    "title": "Teadmistebaas – nõuanded kottidele ja trükile",
+    "description": "Praktilised nõuanded ja juhendid kottide, trükitehnoloogiate ning pakendilahenduste kohta. Leia oma ettevõttele sobiv lahendus."
+  },
+  "product_not_found": {
+    "title": "Toodet ei leitud",
+    "description": "Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi kvaliteetseid kotte ja pakendeid."
+  }
+}

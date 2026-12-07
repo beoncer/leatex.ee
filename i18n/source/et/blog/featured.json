@@ -1,0 +1,20 @@
+[
+  {
+    "id": "2ee32952-27f1-4e2a-9f41-842d42020996",
+    "title": "Riidest kotid - Keskkonnasõbralik valik",
+    "excerpt": "Avasta, miks riidest kotid on parim ökoloogiline valik. Puuvillased kotid logoga trükiga müügiks.",
+    "image_url": "https://images.unsplash.com/photo-1517022812141-23620dba5c23?w=800&auto=format&fit=crop",
+    "read_time": "6 min",
+    "created_at": "2025-07-28T16:26:01.359958+00:00",
+    "updated_at": "2025-07-28T16:26:01.359958+00:00"
+  },
+  {
+    "id": "a5dbeb02-79c1-485f-ab5f-27e7ebc4c8fe",
+    "title": "Paberkotid - Klassikaline pakendilahendus",
+    "excerpt": "Tutvuge paberkottide maailmaga! Kraft kotid ja trükitud lahendused ettevõtetele.",
+    "image_url": "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&auto=format&fit=crop",
+    "read_time": "7 min",
+    "created_at": "2025-07-28T16:26:01.359958+00:00",
+    "updated_at": "2025-07-28T16:26:01.359958+00:00"
+  }
+]

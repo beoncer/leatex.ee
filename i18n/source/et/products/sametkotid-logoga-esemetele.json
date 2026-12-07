@@ -1,0 +1,78 @@
+{
+  "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+  "slug": "sametkotid-logoga-esemetele",
+  "name": "Suured sametkotid kingitustele",
+  "type": "drawstring_bag",
+  "model": "4002",
+  "description": "Stiilsed ja mahukad sametist kotid, sobivad suuremate kingituste, toodete või kampaaniamaterjalide esitlemiseks. Pehme luksuslik sametmaterjal koos praktilise nöörkinnitusega. Saadaval viies värvitoonis ja võimalik trükkida sinu ettevõtte logo või sõnum.",
+  "long_description": null,
+  "seo_title": "Sametkotide müük - trükiga - Leatex",
+  "seo_description": "Mahukad sametist kinkekotid trükivõimalusega. Sobivad suuremate esemete või kingituste pakendamiseks. Saadaval 5 värvitoonis, pehme ja esinduslik.",
+  "seo_keywords": "suured sametkotid, sametist kinkekotid, trükiga kotid, reklaamkotid, nööriga sametkotid, luksuslik pakend, logoga kinkekotid, Leatex, kingituste kotid",
+  "material": "180 grammiline velvet",
+  "sizes": [
+    "22x30cm",
+    "26x35cm",
+    "30x40cm"
+  ],
+  "colors": [
+    "must",
+    "valge",
+    "punane",
+    "roosa"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-sametkotid-kingitustele-must-1754839189621.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "must",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-10T15:21:05.588+00:00",
+  "created_at": "2025-08-04T04:43:27.449646+00:00",
+  "raw": {
+    "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+    "type": "drawstring_bag",
+    "name": "Suured sametkotid kingitustele",
+    "description": "Stiilsed ja mahukad sametist kotid, sobivad suuremate kingituste, toodete või kampaaniamaterjalide esitlemiseks. Pehme luksuslik sametmaterjal koos praktilise nöörkinnitusega. Saadaval viies värvitoonis ja võimalik trükkida sinu ettevõtte logo või sõnum.",
+    "image_url": null,
+    "created_at": "2025-08-04T04:43:27.449646+00:00",
+    "updated_at": "2025-08-10T15:21:05.588+00:00",
+    "slug": "sametkotid-logoga-esemetele",
+    "colors": [
+      "must",
+      "valge",
+      "punane",
+      "roosa"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "22x30cm",
+      "26x35cm",
+      "30x40cm"
+    ],
+    "base_price": 1,
+    "material": "180 grammiline velvet",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-sametkotid-kingitustele-must-1754839189621.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "must",
+    "seo_title": "Sametkotide müük - trükiga - Leatex",
+    "seo_description": "Mahukad sametist kinkekotid trükivõimalusega. Sobivad suuremate esemete või kingituste pakendamiseks. Saadaval 5 värvitoonis, pehme ja esinduslik.",
+    "seo_keywords": "suured sametkotid, sametist kinkekotid, trükiga kotid, reklaamkotid, nööriga sametkotid, luksuslik pakend, logoga kinkekotid, Leatex, kingituste kotid",
+    "model": "4002",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

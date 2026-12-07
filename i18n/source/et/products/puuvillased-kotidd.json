@@ -1,0 +1,64 @@
+{
+  "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+  "slug": "puuvillased-kotidd",
+  "name": "Puuvillased kotid 180g",
+  "type": "cotton_bag",
+  "model": "1007",
+  "description": "Vastupidav 180 g/m² puuvillane ostukott, mis sobib suurepäraselt igapäevaseks kasutamiseks. OEKO-TEX sertifitseeritud looduslik materjal tagab ohutuse ja kvaliteedi. Pikkade 70 cm sangadega mugav kanda nii käes kui õlal. Hea valik trükiks ja reklaamiks.",
+  "long_description": null,
+  "seo_title": "Puuvillased kotid trükiga - Leatex",
+  "seo_description": "Kvaliteetne puuvillane kandekott, 180g/m² kangas, OEKO-TEX sertifikaadiga. Vastupidav ja keskkonnasõbralik lahendus trükiga kasutamiseks. Suurus 38×42 cm.",
+  "seo_keywords": "puuvillane ostukott 180g, tugev kandekott, oeko-tex kott, naturaalne puuvillakott, reklaamkott, trükiga kott, 38x42 kott, Leatex kotid, keskkonnasõbralik ostukott",
+  "material": "180 grammiline puuvill",
+  "sizes": [],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/puuvillased-kotid-180g-naturalne-1753538998657.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.66,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 9,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:29:40.668+00:00",
+  "created_at": "2025-07-26T14:10:55.154652+00:00",
+  "raw": {
+    "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+    "type": "cotton_bag",
+    "name": "Puuvillased kotid 180g",
+    "description": "Vastupidav 180 g/m² puuvillane ostukott, mis sobib suurepäraselt igapäevaseks kasutamiseks. OEKO-TEX sertifitseeritud looduslik materjal tagab ohutuse ja kvaliteedi. Pikkade 70 cm sangadega mugav kanda nii käes kui õlal. Hea valik trükiks ja reklaamiks.",
+    "image_url": null,
+    "created_at": "2025-07-26T14:10:55.154652+00:00",
+    "updated_at": "2025-08-17T06:29:40.668+00:00",
+    "slug": "puuvillased-kotidd",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [],
+    "base_price": 0.66,
+    "material": "180 grammiline puuvill",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/puuvillased-kotid-180g-naturalne-1753538998657.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "naturalne",
+    "seo_title": "Puuvillased kotid trükiga - Leatex",
+    "seo_description": "Kvaliteetne puuvillane kandekott, 180g/m² kangas, OEKO-TEX sertifikaadiga. Vastupidav ja keskkonnasõbralik lahendus trükiga kasutamiseks. Suurus 38×42 cm.",
+    "seo_keywords": "puuvillane ostukott 180g, tugev kandekott, oeko-tex kott, naturaalne puuvillakott, reklaamkott, trükiga kott, 38x42 kott, Leatex kotid, keskkonnasõbralik ostukott",
+    "model": "1007",
+    "priority": 9,
+    "size_multipliers": {}
+  }
+}

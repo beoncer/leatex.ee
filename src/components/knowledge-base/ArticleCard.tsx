@@ -1,9 +1,14 @@
 import Link from 'next/link'
 import SmartImage from '@/components/ui/SmartImage'
 import { categoryLabel, knowledgeArticleHref, type KnowledgeArticle } from '@/lib/knowledge-base'
+import { getFiUi, isFiMarket } from '@/lib/market'
 
 export default function ArticleCard({ article }: { article: KnowledgeArticle }) {
   const href = knowledgeArticleHref(article.slug, article.locale)
+  const fi = isFiMarket() || article.locale === 'fi'
+  const reading = fi
+    ? getFiUi().common.readingTime.replace('{minutes}', String(article.readingTimeMinutes))
+    : `${article.readingTimeMinutes} min lugemist`
 
   return (
     <Link
@@ -31,9 +36,7 @@ export default function ArticleCard({ article }: { article: KnowledgeArticle }) 
         <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-ink-soft">
           {article.excerpt}
         </p>
-        <p className="mt-4 text-xs font-medium text-muted">
-          {article.readingTimeMinutes} min lugemist
-        </p>
+        <p className="mt-4 text-xs font-medium text-muted">{reading}</p>
       </div>
     </Link>
   )

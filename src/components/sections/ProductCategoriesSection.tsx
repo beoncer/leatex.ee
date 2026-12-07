@@ -2,34 +2,36 @@ import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
 import SmartImage from '@/components/ui/SmartImage'
 import { CATEGORY_IMAGES, categoryImageForLink } from '@/lib/categoryImages'
+import { hrefPath, isFiMarket } from '@/lib/market'
 
 export default async function ProductCategoriesSection() {
   const content = await getSiteContent()
+  const fi = isFiMarket()
 
   const categories = [
     {
-      name: content.product_category_1_name || 'Riidest kotid',
+      name: content.product_category_1_name || (fi ? 'Kangaskassit' : 'Riidest kotid'),
       image: categoryImageForLink('/riidest-kotid', CATEGORY_IMAGES.riidest),
-      link: content.product_category_1_link || '/riidest-kotid',
-      buttonText: content.product_category_1_button || 'Vaata tooteid',
+      link: hrefPath(content.product_category_1_link || '/riidest-kotid'),
+      buttonText: content.product_category_1_button || (fi ? 'Katso tuotteet' : 'Vaata tooteid'),
     },
     {
-      name: content.product_category_2_name || 'Paberkotid',
+      name: content.product_category_2_name || (fi ? 'Paperikassit' : 'Paberkotid'),
       image: categoryImageForLink('/paberkotid', CATEGORY_IMAGES.paber),
-      link: content.product_category_2_link || '/paberkotid',
-      buttonText: content.product_category_2_button || 'Vaata tooteid',
+      link: hrefPath(content.product_category_2_link || '/paberkotid'),
+      buttonText: content.product_category_2_button || (fi ? 'Katso tuotteet' : 'Vaata tooteid'),
     },
     {
-      name: content.product_category_3_name || 'Nööriga kotid',
+      name: content.product_category_3_name || (fi ? 'Nyöripussit' : 'Nööriga kotid'),
       image: categoryImageForLink('/nooriga-kotid', CATEGORY_IMAGES.nooriga),
-      link: content.product_category_3_link || '/nooriga-kotid',
-      buttonText: content.product_category_3_button || 'Vaata tooteid',
+      link: hrefPath(content.product_category_3_link || '/nooriga-kotid'),
+      buttonText: content.product_category_3_button || (fi ? 'Katso tuotteet' : 'Vaata tooteid'),
     },
     {
-      name: content.product_category_4_name || 'Sussikotid',
+      name: content.product_category_4_name || (fi ? 'Jumppapussit' : 'Sussikotid'),
       image: categoryImageForLink('/sussikotid', CATEGORY_IMAGES.sussi),
-      link: content.product_category_4_link || '/sussikotid',
-      buttonText: content.product_category_4_button || 'Vaata tooteid',
+      link: hrefPath(content.product_category_4_link || '/sussikotid'),
+      buttonText: content.product_category_4_button || (fi ? 'Katso tuotteet' : 'Vaata tooteid'),
     },
   ].map((category) => ({
     ...category,
@@ -40,10 +42,14 @@ export default async function ProductCategoriesSection() {
     <section className="section-padding border-b border-line bg-white">
       <div className="container-custom">
         <div className="max-w-2xl">
-          <p className="section-eyebrow">Tootekategooriad</p>
-          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">Meie tooted</h2>
+          <p className="section-eyebrow">{fi ? 'Tuotekategoriat' : 'Tootekategooriad'}</p>
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            {content.product_categories_title || (fi ? 'Tuotteemme' : 'Meie tooted')}
+          </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft sm:text-base">
-            Avasta meie valik kotte ja pakendeid kohandatud trükiga.
+            {fi
+              ? 'Tutustu valikoimaamme: kasseja ja pakkauksia logopainatuksella.'
+              : 'Avasta meie valik kotte ja pakendeid kohandatud trükiga.'}
           </p>
         </div>
 
@@ -77,8 +83,8 @@ export default async function ProductCategoriesSection() {
         </div>
 
         <div className="mt-8">
-          <Link href="/tooted" className="text-sm font-semibold text-accent hover:text-accent-hover">
-            Vaata kõiki tooteid →
+          <Link href={hrefPath('/tooted')} className="text-sm font-semibold text-accent hover:text-accent-hover">
+            {fi ? 'Katso kaikki tuotteet →' : 'Vaata kõiki tooteid →'}
           </Link>
         </div>
       </div>

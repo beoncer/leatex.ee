@@ -1,0 +1,18 @@
+{
+  "eyebrow": "Nõuanded ja juhendid",
+  "title": "Teadmistebaas",
+  "description": "Praktilised nõuanded ja põhjalikud juhendid kottide, trükitehnoloogiate ning pakendilahenduste kohta. Leia oma ettevõttele sobiv lahendus.",
+  "featuredHeading": "Esiletoodud",
+  "articlesHeading": "Artiklid",
+  "searchPlaceholder": "Otsi pealkirja, teema või märksõna järgi…",
+  "resultsLabel": "tulemust",
+  "empty": "Artikleid ei leitud. Proovi teist otsingut või kategooriat.",
+  "clearFilters": "Tühjenda filtrid",
+  "backLink": "← Tagasi teadmistebaasi",
+  "homepageSection": {
+    "eyebrow": "Nõuanded ja juhendid",
+    "title": "Kasulikku lugemist",
+    "description": "Praktilised nõuanded, mis aitavad valida sinu ettevõttele sobivad kotid ja trükilahendused.",
+    "cta": "Vaata teadmistebaasi →"
+  }
+}

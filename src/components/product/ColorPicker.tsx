@@ -1,17 +1,20 @@
 'use client';
 
 import React from 'react';
+import { getFiUi, isFiMarket } from '@/lib/market';
 
 interface ColorPickerProps {
   selectedColor: string | null;
   colors: string[];
   onColorSelect: (color: string) => void;
+  colorLabels?: Record<string, string>;
 }
 
 const ColorPicker: React.FC<ColorPickerProps> = ({
   selectedColor,
   colors = [],
   onColorSelect,
+  colorLabels,
 }) => {
   // Color mapping function (same as design-styles-reference)
   const getColorStyle = (colorValue: string) => {
@@ -37,8 +40,30 @@ const ColorPicker: React.FC<ColorPickerProps> = ({
 
   // Get color label for display
   const getColorLabel = (colorValue: string) => {
+    if (colorLabels?.[colorValue]) return colorLabels[colorValue];
+    if (colorLabels?.[colorValue.toLowerCase()]) return colorLabels[colorValue.toLowerCase()];
+
     const colorValueLower = colorValue.toLowerCase();
-    
+    const fiLabels: Record<string, string> = {
+      naturalne: 'Luonnonväri',
+      punane: 'Punainen',
+      must: 'Musta',
+      valge: 'Valkoinen',
+      hall: 'Harmaa',
+      roosa: 'Vaaleanpunainen',
+      lilla: 'Violetti',
+      royal_sinine: 'Royal-sininen',
+      taevasinine: 'Taivaansininen',
+      tume_sinine: 'Tummansininen',
+      hele_roheline: 'Vaaleanvihreä',
+      tume_roheline: 'Tummanvihreä',
+      kollane: 'Keltainen',
+      pehme_kollane: 'Pehmeä keltainen',
+      oranz: 'Oranssi',
+      granate: 'Granaatinpunainen',
+    }
+    if (isFiMarket() && fiLabels[colorValueLower]) return fiLabels[colorValueLower]
+
     return colorValueLower === 'naturalne' ? 'Naturalne' :
       colorValueLower === 'punane' ? 'Punane' :
       colorValueLower === 'must' ? 'Must' :
@@ -64,7 +89,7 @@ const ColorPicker: React.FC<ColorPickerProps> = ({
   return (
     <div>
       <label className="field-label" htmlFor="product-color">
-        Värv
+        {isFiMarket() ? getFiUi().product.color : 'Värv'}
       </label>
       <select
         id="product-color"
@@ -72,7 +97,7 @@ const ColorPicker: React.FC<ColorPickerProps> = ({
         onChange={(e) => onColorSelect(e.target.value)}
         className="field-input"
       >
-        <option value="">Vali värv</option>
+        <option value="">{isFiMarket() ? getFiUi().product.chooseColor : 'Vali värv'}</option>
         {colors.map((color) => (
           <option key={color} value={color}>
             {getColorLabel(color)}

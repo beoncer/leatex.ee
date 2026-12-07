@@ -1,0 +1,75 @@
+{
+  "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+  "slug": "suured-riidekotid",
+  "name": "Suured Twill riidekotid 240g",
+  "type": "cotton_bag",
+  "model": "1011",
+  "description": "Vastupidavast 240 g/m² puuvillast ostukott põhjaga igapäevaseks kasutamiseks, üritusteks ja kinkimiseks. Pikad 70 cm sangad teevad kandmise mugavaks nii õlal kui käes. Saadaval kahes toonis: naturaalne, must. Ideaalne trükiks.",
+  "long_description": null,
+  "seo_title": "Suured riidekotid - Leatex",
+  "seo_description": "Vastupidav 240 g/m² puuvillakott suurendatud mahuga: 38×42×10cm põhjaga. 70 cm sangad. Sobib trükiks. Kiire tarne – Leatex.",
+  "seo_keywords": "suured riidest kotid",
+  "material": "240 grammiline twill",
+  "sizes": [
+    "38x42x10cm"
+  ],
+  "colors": [
+    "naturalne",
+    "must"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-twill-riidekotid-240g-must-1760013631944.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1.45,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "must",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-10-27T15:17:45.217+00:00",
+  "created_at": "2025-10-09T12:25:04.206659+00:00",
+  "raw": {
+    "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+    "type": "cotton_bag",
+    "name": "Suured Twill riidekotid 240g",
+    "description": "Vastupidavast 240 g/m² puuvillast ostukott põhjaga igapäevaseks kasutamiseks, üritusteks ja kinkimiseks. Pikad 70 cm sangad teevad kandmise mugavaks nii õlal kui käes. Saadaval kahes toonis: naturaalne, must. Ideaalne trükiks.",
+    "image_url": null,
+    "created_at": "2025-10-09T12:25:04.206659+00:00",
+    "updated_at": "2025-10-27T15:17:45.217+00:00",
+    "slug": "suured-riidekotid",
+    "colors": [
+      "naturalne",
+      "must"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42x10cm"
+    ],
+    "base_price": 1.45,
+    "material": "240 grammiline twill",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-twill-riidekotid-240g-must-1760013631944.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760012625029-wbs2mvwdg2p.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760012628599-li6v750z5r.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760012642901-ir9q97iig.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1760012645581-3274op7dmeq.webp"
+    ],
+    "main_color": "must",
+    "seo_title": "Suured riidekotid - Leatex",
+    "seo_description": "Vastupidav 240 g/m² puuvillakott suurendatud mahuga: 38×42×10cm põhjaga. 70 cm sangad. Sobib trükiks. Kiire tarne – Leatex.",
+    "seo_keywords": "suured riidest kotid",
+    "model": "1011",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

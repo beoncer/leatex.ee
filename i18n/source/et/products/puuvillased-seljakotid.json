@@ -1,0 +1,75 @@
+{
+  "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+  "slug": "puuvillased-seljakotid",
+  "name": "Puuvillased seljakotid 140g",
+  "type": "shoebag",
+  "model": "5000",
+  "description": "Kerge ja vastupidav 140g puuvillast nöörkott, mida saab kanda seljakotina. Sobib suurepäraselt üritustele, kingituseks või reklaamkandjaks. Looduslik toon ja trükivõimalus muudavad selle ideaalseks bränditud lahenduseks.",
+  "long_description": null,
+  "seo_title": "Puuvillased seljakotid - trükki võimalusega - Leatex",
+  "seo_description": "Naturaalset tooni puuvillane nöörkott seljakotina, 140g kangas. Suurus 38×46 cm. Kerge, korduvkasutatav ja sobib logotrükiks.",
+  "seo_keywords": "puuvillane nöörkott, seljakott puuvillast, trükiga seljakott, naturaalne nöörkott, 38x46 kott, reklaamkott, logoga seljakott, 140g kott, Leatex",
+  "material": "140 grammiline puuvill",
+  "sizes": [
+    "38x46cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/puuvillased-seljakotid-140g-naturalne-1758304112678.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 1.16,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T17:49:25.113+00:00",
+  "created_at": "2025-08-04T04:58:44.199042+00:00",
+  "raw": {
+    "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+    "type": "shoebag",
+    "name": "Puuvillased seljakotid 140g",
+    "description": "Kerge ja vastupidav 140g puuvillast nöörkott, mida saab kanda seljakotina. Sobib suurepäraselt üritustele, kingituseks või reklaamkandjaks. Looduslik toon ja trükivõimalus muudavad selle ideaalseks bränditud lahenduseks.",
+    "image_url": null,
+    "created_at": "2025-08-04T04:58:44.199042+00:00",
+    "updated_at": "2025-09-19T17:49:25.113+00:00",
+    "slug": "puuvillased-seljakotid",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x46cm"
+    ],
+    "base_price": 1.16,
+    "material": "140 grammiline puuvill",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/puuvillased-seljakotid-140g-naturalne-1758304112678.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304148724-w7f10rh4k9e.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304152463-lfeh9umjdf8.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304154772-wjz68e4bwf.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304157279-uemrdwgsdzg.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304159698-wi060m2kk4m.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1758304162818-0ex630v351jd.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Puuvillased seljakotid - trükki võimalusega - Leatex",
+    "seo_description": "Naturaalset tooni puuvillane nöörkott seljakotina, 140g kangas. Suurus 38×46 cm. Kerge, korduvkasutatav ja sobib logotrükiks.",
+    "seo_keywords": "puuvillane nöörkott, seljakott puuvillast, trükiga seljakott, naturaalne nöörkott, 38x46 kott, reklaamkott, logoga seljakott, 140g kott, Leatex",
+    "model": "5000",
+    "priority": 50,
+    "size_multipliers": {}
+  }
+}

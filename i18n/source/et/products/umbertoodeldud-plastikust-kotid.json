@@ -1,0 +1,76 @@
+{
+  "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+  "slug": "umbertoodeldud-plastikust-kotid",
+  "name": "Ümbertöödeldud plastikust kotid 180g",
+  "type": "cotton_bag",
+  "model": "1008",
+  "description": "Stiilne ja vastupidav hall ostukott, valmistatud 180g taaskasutatud puuvilla ja polüestri segust. Pikkade 70 cm sangadega mugav igapäevaseks kandmiseks. Keskkonnasõbralik ja trükisõbralik valik teadlikule ettevõttele või üritusele.",
+  "long_description": null,
+  "seo_title": "Ümbertöödeldud plastikust kotid - Leatex",
+  "seo_description": "Taaskasutatud materjalidest valmistatud hall kandekott (38×42 cm). 180g kangas puuvilla ja ümbertöödeldud plastikust. Vastupidav, keskkonnasõbralik ja sobilik trükiks.",
+  "seo_keywords": "hall ostukott, taaskasutatud puuvill, ümbertöödeldud polüester, 180g kott, trükiga reklaamkott, keskkonnasõbralik kandekott, Leatex, puuvillane kott hall",
+  "material": "180 grammiline puuvill + polüester",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "hall"
+  ],
+  "color_images": {
+    "hall": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/mbertdeldud-plastikust-kotid-180g-hall-1753539228765.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/puuvillased-kotid-180g-naturalne-1753538998657.webp"
+  },
+  "badges": [
+    "recycled",
+    "reusable"
+  ],
+  "base_price": 0.58,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "hall",
+  "priority": 4,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:33:14.571+00:00",
+  "created_at": "2025-07-26T14:14:53.92565+00:00",
+  "raw": {
+    "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+    "type": "cotton_bag",
+    "name": "Ümbertöödeldud plastikust kotid 180g",
+    "description": "Stiilne ja vastupidav hall ostukott, valmistatud 180g taaskasutatud puuvilla ja polüestri segust. Pikkade 70 cm sangadega mugav igapäevaseks kandmiseks. Keskkonnasõbralik ja trükisõbralik valik teadlikule ettevõttele või üritusele.",
+    "image_url": null,
+    "created_at": "2025-07-26T14:14:53.92565+00:00",
+    "updated_at": "2025-08-17T06:33:14.571+00:00",
+    "slug": "umbertoodeldud-plastikust-kotid",
+    "colors": [
+      "hall"
+    ],
+    "is_eco": false,
+    "badges": [
+      "recycled",
+      "reusable"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 0.58,
+    "material": "180 grammiline puuvill + polüester",
+    "color_images": {
+      "hall": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/mbertdeldud-plastikust-kotid-180g-hall-1753539228765.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/puuvillased-kotid-180g-naturalne-1753538998657.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/mbertdeldud-plastikust-kotid-180g-additional-1753539286494-o293eaaqq0l.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/mbertdeldud-plastikust-kotid-180g-additional-1753539289077-dubc7p5nnt.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/mbertdeldud-plastikust-kotid-180g-additional-1753539291345-bkgx352lr6d.webp"
+    ],
+    "main_color": "hall",
+    "seo_title": "Ümbertöödeldud plastikust kotid - Leatex",
+    "seo_description": "Taaskasutatud materjalidest valmistatud hall kandekott (38×42 cm). 180g kangas puuvilla ja ümbertöödeldud plastikust. Vastupidav, keskkonnasõbralik ja sobilik trükiks.",
+    "seo_keywords": "hall ostukott, taaskasutatud puuvill, ümbertöödeldud polüester, 180g kott, trükiga reklaamkott, keskkonnasõbralik kandekott, Leatex, puuvillane kott hall",
+    "model": "1008",
+    "priority": 4,
+    "size_multipliers": {}
+  }
+}

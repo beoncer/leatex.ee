@@ -1,0 +1,74 @@
+{
+  "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+  "slug": "taaskasutatud-riidest-kotid",
+  "name": "Ostukotid taaskasutatud polüestriga 140g",
+  "type": "cotton_bag",
+  "model": "1002",
+  "description": "Keskkonnasõbralik ostukott, mis ühendab puuvilla ja taaskasutatud polüestri vastupidavuse. Suurus 38×42 cm, 140g/m² materjal, pikad sangad (70 cm) tagavad mugava kandmise. Loodusvalge ja sobib hästi logoga trükkimiseks.",
+  "long_description": null,
+  "seo_title": "Puuvillane ostukott taaskasutatud polüestriga – Leatex",
+  "seo_description": "Puuvillane kandekott, mille koostises on taaskasutatud polüester. Vastupidav, keskkonnasõbralik ja trükivalmis lahendus igapäevaseks kasutuseks.",
+  "seo_keywords": "taaskasutatud polüestriga kott, puuvillane ostukott, loodusvalge kandekott, keskkonnasõbralik kott, trükiga kott, pika sangaga kott, 38x42 kott, Leatex",
+  "material": "140 grammiline puuvill + polüester",
+  "sizes": [
+    "38x42cm"
+  ],
+  "colors": [
+    "naturalne"
+  ],
+  "color_images": {
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/ostukott-taaskasutatud-polestriga-naturalne-1753378368204.webp"
+  },
+  "badges": [
+    "recycled",
+    "reusable"
+  ],
+  "base_price": 0.78,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 5,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:32:43.158+00:00",
+  "created_at": "2025-07-24T17:34:21.584126+00:00",
+  "raw": {
+    "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+    "type": "cotton_bag",
+    "name": "Ostukotid taaskasutatud polüestriga 140g",
+    "description": "Keskkonnasõbralik ostukott, mis ühendab puuvilla ja taaskasutatud polüestri vastupidavuse. Suurus 38×42 cm, 140g/m² materjal, pikad sangad (70 cm) tagavad mugava kandmise. Loodusvalge ja sobib hästi logoga trükkimiseks.",
+    "image_url": null,
+    "created_at": "2025-07-24T17:34:21.584126+00:00",
+    "updated_at": "2025-08-17T06:32:43.158+00:00",
+    "slug": "taaskasutatud-riidest-kotid",
+    "colors": [
+      "naturalne"
+    ],
+    "is_eco": false,
+    "badges": [
+      "recycled",
+      "reusable"
+    ],
+    "sizes": [
+      "38x42cm"
+    ],
+    "base_price": 0.78,
+    "material": "140 grammiline puuvill + polüester",
+    "color_images": {
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/ostukott-taaskasutatud-polestriga-naturalne-1753378368204.webp"
+    },
+    "size_images": {},
+    "additional_images": [
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1753378453932-uksjnp3mx9.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1753378457543-1yimz8ep9t4.webp",
+      "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/additional-images/1753378460037-aesgd5wq0o.webp"
+    ],
+    "main_color": "naturalne",
+    "seo_title": "Puuvillane ostukott taaskasutatud polüestriga – Leatex",
+    "seo_description": "Puuvillane kandekott, mille koostises on taaskasutatud polüester. Vastupidav, keskkonnasõbralik ja trükivalmis lahendus igapäevaseks kasutuseks.",
+    "seo_keywords": "taaskasutatud polüestriga kott, puuvillane ostukott, loodusvalge kandekott, keskkonnasõbralik kott, trükiga kott, pika sangaga kott, 38x42 kott, Leatex",
+    "model": "1002",
+    "priority": 5,
+    "size_multipliers": {}
+  }
+}

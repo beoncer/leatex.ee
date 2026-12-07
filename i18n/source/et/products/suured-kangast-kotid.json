@@ -1,0 +1,72 @@
+{
+  "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+  "slug": "suured-kangast-kotid",
+  "name": "Suured öko kotid 140g",
+  "type": "cotton_bag",
+  "model": "1005",
+  "description": "Praktiline puuvillane ostukott laiendatud küljepaneelidega, mis mahutab rohkem kui klassikaline mudel. Valmistatud 140 g/m² OEKO-TEX puuvillast ning saadaval kahes värvitoonis – naturaalne ja must. Pikkade 70 cm sangadega sobib ideaalselt igapäevaseks kasutuseks ja logoga trükkimiseks.",
+  "long_description": null,
+  "seo_title": "Suured öko kotid - Leatex",
+  "seo_description": "Puuvillane kandekott laiendatud põhjaga (38×42+10+10 cm), OEKO-TEX sertifitseeritud. Saadaval naturaalses ja mustas toonis. Mahukas ja trükivalmis.",
+  "seo_keywords": "laiendatud puuvillane kott, kandekott must või naturaalne, suur puuvillakott, oeko-tex ostukott, trükiga reklaamkott, 38x42+10+10 kott, Leatex kotid, mahukas ostukott",
+  "material": "140 grammiline puuvill",
+  "sizes": [
+    "38x42x10x10cm"
+  ],
+  "colors": [
+    "naturalne",
+    "must"
+  ],
+  "color_images": {
+    "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-ko-kotid-must-1753533068927.webp",
+    "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-ko-kotid-naturalne-1753533055263.webp"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.95,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "naturalne",
+  "priority": 6,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-08-17T06:32:14.912+00:00",
+  "created_at": "2025-07-26T12:31:47.743078+00:00",
+  "raw": {
+    "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+    "type": "cotton_bag",
+    "name": "Suured öko kotid 140g",
+    "description": "Praktiline puuvillane ostukott laiendatud küljepaneelidega, mis mahutab rohkem kui klassikaline mudel. Valmistatud 140 g/m² OEKO-TEX puuvillast ning saadaval kahes värvitoonis – naturaalne ja must. Pikkade 70 cm sangadega sobib ideaalselt igapäevaseks kasutuseks ja logoga trükkimiseks.",
+    "image_url": null,
+    "created_at": "2025-07-26T12:31:47.743078+00:00",
+    "updated_at": "2025-08-17T06:32:14.912+00:00",
+    "slug": "suured-kangast-kotid",
+    "colors": [
+      "naturalne",
+      "must"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "38x42x10x10cm"
+    ],
+    "base_price": 0.95,
+    "material": "140 grammiline puuvill",
+    "color_images": {
+      "must": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-ko-kotid-must-1753533068927.webp",
+      "naturalne": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/suured-ko-kotid-naturalne-1753533055263.webp"
+    },
+    "size_images": {},
+    "additional_images": [],
+    "main_color": "naturalne",
+    "seo_title": "Suured öko kotid - Leatex",
+    "seo_description": "Puuvillane kandekott laiendatud põhjaga (38×42+10+10 cm), OEKO-TEX sertifitseeritud. Saadaval naturaalses ja mustas toonis. Mahukas ja trükivalmis.",
+    "seo_keywords": "laiendatud puuvillane kott, kandekott must või naturaalne, suur puuvillakott, oeko-tex ostukott, trükiga reklaamkott, 38x42+10+10 kott, Leatex kotid, mahukas ostukott",
+    "model": "1005",
+    "priority": 6,
+    "size_multipliers": {}
+  }
+}

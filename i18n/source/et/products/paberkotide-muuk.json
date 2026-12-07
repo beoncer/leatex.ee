@@ -1,0 +1,83 @@
+{
+  "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+  "slug": "paberkotide-muuk",
+  "name": "Tugevad valged paberkotid 110g",
+  "type": "paper_bag",
+  "model": "2004",
+  "description": "Kvaliteetsed ja vastupidavad valged kraftpaberkotid, valmistatud 110g paberist. Sobivad suurepäraselt toodete, kingituste või reklaammaterjalide pakendamiseks. Valge pind sobib hästi logotrükiks ning neli erinevat suurust tagavad paindlikkuse igaks otstarbeks.",
+  "long_description": null,
+  "seo_title": "Valged paberkotid firma logoga - Leatex",
+  "seo_description": "Valged kraftpaberkotid, valmistatud 100–110g paberist. Saadaval neljas suuruses. Vastupidavad ja trükkiks valmis, pakendikingitusteks või toodetele.",
+  "seo_keywords": "valged paberkotid, tugevad kraftkotid, 100g paberkott, 110g valge kott, reklaamkotid trükiga, paberkotid 4 suuruses, Leatex, logoga paberkotid",
+  "material": "110 grammiline kraft paber",
+  "sizes": [
+    "18x8x22cm",
+    "24x10x34cm",
+    "30x12x40cm",
+    "35x15x40cm"
+  ],
+  "colors": [
+    "valge"
+  ],
+  "color_images": {
+    "valge": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-valged-paberkotid-110g-valge-1758303189578.jpg"
+  },
+  "badges": [
+    "eco"
+  ],
+  "base_price": 0.35,
+  "technical_details": null,
+  "print_options": null,
+  "main_color": "valge",
+  "priority": 50,
+  "visible": null,
+  "image": null,
+  "updated_at": "2025-09-19T17:33:57.562+00:00",
+  "created_at": "2025-08-06T05:13:39.092638+00:00",
+  "raw": {
+    "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+    "type": "paper_bag",
+    "name": "Tugevad valged paberkotid 110g",
+    "description": "Kvaliteetsed ja vastupidavad valged kraftpaberkotid, valmistatud 110g paberist. Sobivad suurepäraselt toodete, kingituste või reklaammaterjalide pakendamiseks. Valge pind sobib hästi logotrükiks ning neli erinevat suurust tagavad paindlikkuse igaks otstarbeks.",
+    "image_url": null,
+    "created_at": "2025-08-06T05:13:39.092638+00:00",
+    "updated_at": "2025-09-19T17:33:57.562+00:00",
+    "slug": "paberkotide-muuk",
+    "colors": [
+      "valge"
+    ],
+    "is_eco": false,
+    "badges": [
+      "eco"
+    ],
+    "sizes": [
+      "18x8x22cm",
+      "24x10x34cm",
+      "30x12x40cm",
+      "35x15x40cm"
+    ],
+    "base_price": 0.35,
+    "material": "110 grammiline kraft paber",
+    "color_images": {
+      "valge": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/color-images/tugevad-valged-paberkotid-110g-valge-1758303189578.jpg"
+    },
+    "size_images": {
+      "18x8x22cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/tugevad-valged-paberkotid-110g-18x8x22cm.jpg",
+      "24x10x34cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/tugevad-valged-paberkotid-110g-24x10x34cm.jpg",
+      "30x12x40cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/tugevad-valged-paberkotid-110g-30x12x40cm.jpg",
+      "35x15x40cm": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/products/size-images/tugevad-valged-paberkotid-110g-35x15x40cm.jpg"
+    },
+    "additional_images": [],
+    "main_color": "valge",
+    "seo_title": "Valged paberkotid firma logoga - Leatex",
+    "seo_description": "Valged kraftpaberkotid, valmistatud 100–110g paberist. Saadaval neljas suuruses. Vastupidavad ja trükkiks valmis, pakendikingitusteks või toodetele.",
+    "seo_keywords": "valged paberkotid, tugevad kraftkotid, 100g paberkott, 110g valge kott, reklaamkotid trükiga, paberkotid 4 suuruses, Leatex, logoga paberkotid",
+    "model": "2004",
+    "priority": 50,
+    "size_multipliers": {
+      "24x10x34cm": 1.2,
+      "30x12x40cm": 1.4,
+      "35x15x40cm": 1.9
+    }
+  }
+}

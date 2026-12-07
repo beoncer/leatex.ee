@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
+import { cmsValue, getFiUi, isFiMarket, localizeContentRows, localizeGuarantees } from '@/lib/market'
 
 interface Guarantee {
   id: number
@@ -61,7 +62,7 @@ const GuaranteesSection: React.FC = () => {
           .order("order", { ascending: true })
 
         if (error) throw error
-        setGuarantees(data || [])
+        setGuarantees(localizeGuarantees(data || []))
       } catch (error) {
         console.error('Error fetching guarantees:', error)
       } finally {
@@ -81,8 +82,11 @@ const GuaranteesSection: React.FC = () => {
         if (error) throw error
 
         if (data) {
-          setGuaranteesHeading(data.find((row: any) => row.key === "guarantees_heading")?.value || "Meie garantii")
-          setGuaranteesDescription(data.find((row: any) => row.key === "guarantees_description")?.value || "Pakume kõrge kvaliteeti ja usaldusväärset teenindust igale kliendile")
+          const rows = localizeContentRows(data.map((row: any) => ({ ...row, page: 'tooted' })))
+          const fi = isFiMarket()
+          const ui = fi ? getFiUi().catalog : null
+          setGuaranteesHeading(rows.find((row: any) => row.key === "guarantees_heading")?.value || ui?.guaranteesHeading || "Meie garantii")
+          setGuaranteesDescription(rows.find((row: any) => row.key === "guarantees_description")?.value || ui?.guaranteesDescription || "Pakume kõrge kvaliteeti ja usaldusväärset teenindust igale kliendile")
         }
       } catch (error) {
         console.error('Error fetching guarantees content:', error)
@@ -98,12 +102,17 @@ const GuaranteesSection: React.FC = () => {
   return (
     <section className="mt-12 mb-10 md:mt-14 md:mb-12">
       <div className="rounded-3xl border border-line bg-canvas px-5 py-8 md:px-8 md:py-10">
-        <p className="section-eyebrow">Usaldus</p>
+        <p className="section-eyebrow">
+          {isFiMarket() ? getFiUi().catalog.guaranteesEyebrow : 'Usaldus'}
+        </p>
         <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-          {guaranteesHeading}
+          {guaranteesHeading || (isFiMarket() ? getFiUi().catalog.guaranteesHeading : 'Meie garantii')}
         </h2>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft sm:text-base">
-          {guaranteesDescription}
+          {guaranteesDescription ||
+            (isFiMarket()
+              ? getFiUi().catalog.guaranteesDescription
+              : 'Pakume kõrge kvaliteeti ja usaldusväärset teenindust igale kliendile')}
         </p>
 
         {!loading && guarantees.length > 0 ? (
