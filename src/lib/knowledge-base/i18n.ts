@@ -17,7 +17,7 @@ export type MarketConfig = {
 export const MARKETS: MarketConfig[] = [
   { locale: 'et', knowledgeBasePath: 'teadmistebaas', htmlLang: 'et', domain: 'https://www.leatex.ee', label: 'Eesti' },
   { locale: 'en', knowledgeBasePath: 'knowledge-base', htmlLang: 'en', label: 'English' },
-  { locale: 'fi', knowledgeBasePath: 'tietopankki', htmlLang: 'fi', label: 'Suomi' },
+  { locale: 'fi', knowledgeBasePath: 'tietopankki', htmlLang: 'fi', domain: 'https://www.leatex.fi', label: 'Suomi' },
   { locale: 'lv', knowledgeBasePath: 'zinasanu-baze', htmlLang: 'lv', label: 'Latviešu' },
   { locale: 'lt', knowledgeBasePath: 'zinynas', htmlLang: 'lt', label: 'Lietuvių' },
   { locale: 'sv', knowledgeBasePath: 'kunskapsbank', htmlLang: 'sv', label: 'Svenska' },

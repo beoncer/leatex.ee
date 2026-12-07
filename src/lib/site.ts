@@ -1,3 +1,5 @@
+import { hrefPath, productHref } from '@/lib/market'
+
 function resolveSiteUrl(): string {
   const fromEnv = (process.env.NEXT_PUBLIC_SITE_URL || '').trim().replace(/\/$/, '')
   if (fromEnv) {
@@ -12,3 +14,33 @@ function resolveSiteUrl(): string {
 export const SITE_URL = resolveSiteUrl()
 export const DEFAULT_OG_PATH = '/opengraph-image'
 export const DEFAULT_OG_IMAGE = `${SITE_URL}${DEFAULT_OG_PATH}`
+
+/** Absolute URL for any path (already market-localized or relative). */
+export function absoluteUrl(path = ''): string {
+  if (!path) return SITE_URL
+  if (/^https?:\/\//i.test(path)) return path.replace(/\/$/, '') || path
+  return `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`
+}
+
+/** Absolute URL from an Estonian site path (`/tooted`, `/kontakt`, …). */
+export function absolutePageUrl(etPath: string): string {
+  return absoluteUrl(hrefPath(etPath.startsWith('/') ? etPath : `/${etPath}`))
+}
+
+/** Absolute product URL from DB (Estonian) slug — maps to FI slug on FI market. */
+export function absoluteProductUrl(etOrDisplaySlug: string): string {
+  return absoluteUrl(productHref(etOrDisplaySlug))
+}
+
+/** Strip known absolute origins so breadcrumb Links stay relative. */
+export function toRelativeHref(url: string): string {
+  if (!url) return '/'
+  let href = url
+  for (const origin of [SITE_URL, 'https://www.leatex.ee', 'https://leatex.ee', 'https://www.leatex.fi', 'https://leatex.fi']) {
+    if (href.startsWith(origin)) {
+      href = href.slice(origin.length) || '/'
+      break
+    }
+  }
+  return href.startsWith('/') ? href : `/${href}`
+}

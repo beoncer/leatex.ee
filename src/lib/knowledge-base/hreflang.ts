@@ -1,44 +1,36 @@
 import { SITE_URL } from '@/lib/site'
-import { MARKETS, marketForLocale } from './i18n'
+import { knowledgeBaseHref, marketForLocale } from './i18n'
 import type { KnowledgeArticle, KnowledgeLocale } from './types'
 import { getAllArticles } from './loadArticles'
+import { isFiMarket } from '@/lib/market'
 
 /**
- * Build reciprocal hreflang map for a translation key.
- * Only includes locales that have a published equivalent article.
+ * Self-referencing language tags only (separate .ee / .fi sites — no cross-domain hreflang).
  */
 export function hreflangForTranslationKey(translationKey: string): Record<string, string> {
-  const published = getAllArticles({ includeDrafts: false }).filter(
+  const locale: KnowledgeLocale = isFiMarket() ? 'fi' : 'et'
+  const article = getAllArticles({ includeDrafts: false, locale }).find(
     (a) => a.translationKey === translationKey
   )
+  if (!article) return {}
 
-  const languages: Record<string, string> = {}
-
-  for (const article of published) {
-    const market = marketForLocale(article.locale)
-    const origin = market.domain || SITE_URL
-    const url = `${origin}/${market.knowledgeBasePath}/${article.slug}`
-    languages[article.locale] = url
-    if (article.locale === 'et') {
-      languages['x-default'] = url
-    }
+  const market = marketForLocale(locale)
+  const url = `${SITE_URL}/${market.knowledgeBasePath}/${article.slug}`
+  return {
+    [locale]: url,
+    'x-default': url,
   }
-
-  return languages
 }
 
 export function hreflangForKnowledgeBaseOverview(
-  availableLocales: KnowledgeLocale[] = ['et']
+  _availableLocales: KnowledgeLocale[] = ['et']
 ): Record<string, string> {
-  const languages: Record<string, string> = {}
-  for (const locale of availableLocales) {
-    const market = MARKETS.find((m) => m.locale === locale)
-    if (!market) continue
-    const origin = market.domain || SITE_URL
-    languages[locale] = `${origin}/${market.knowledgeBasePath}`
-    if (locale === 'et') languages['x-default'] = languages[locale]
+  const locale: KnowledgeLocale = isFiMarket() ? 'fi' : 'et'
+  const url = `${SITE_URL}${knowledgeBaseHref(locale)}`
+  return {
+    [locale]: url,
+    'x-default': url,
   }
-  return languages
 }
 
 export function publishedLocalesForArticle(article: KnowledgeArticle): KnowledgeLocale[] {

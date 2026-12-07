@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useEffect, useState } from "react";
+import { SITE_URL, absolutePageUrl } from '@/lib/site'
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
@@ -166,8 +167,8 @@ const Meist: React.FC<{ initialData?: MeistInitialData }> = ({ initialData }) =>
     <PageShell>
       <WorkingBreadcrumb
         items={[
-          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : "Avaleht", url: "https://www.leatex.ee" },
-          { name: isFiMarket() ? getFiUi().aboutPage.breadcrumb : "Meist", url: "https://www.leatex.ee/meist" },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : "Avaleht", url: SITE_URL },
+          { name: isFiMarket() ? getFiUi().aboutPage.breadcrumb : "Meist", url: absolutePageUrl('/meist') },
         ]}
       />
 

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { SITE_URL, absolutePageUrl, absoluteProductUrl } from '@/lib/site'
 import Link from 'next/link';
 import SmartImage from '@/components/ui/SmartImage';
 import { supabase } from '@/lib/supabase';
@@ -283,10 +284,10 @@ const PaperBagsClient = ({
         <ItemListSchema
           name={`${header} ${isFiMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
           description="Valik kvaliteetseid paberkotte personaliseeritud trükiga"
-          url="https://www.leatex.ee/paberkotid"
+          url={absolutePageUrl('/paberkotid')}
           items={filteredProducts?.map(product => ({
             name: product.name,
-            url: `https://www.leatex.ee/tooted/${product.slug}`,
+            url: absoluteProductUrl(product.slug),
             image: product.image_url ? `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${product.image_url.replace('products/', '')}` : undefined,
             description: product.description,
             price: product.base_price,
@@ -311,9 +312,9 @@ const PaperBagsClient = ({
 
       <WorkingBreadcrumb
         items={[
-          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
-          { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: 'https://www.leatex.ee/tooted' },
-          { name: header, url: 'https://www.leatex.ee/paberkotid' }
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
+          { name: header, url: absolutePageUrl('/paberkotid') }
         ]}
       />
 

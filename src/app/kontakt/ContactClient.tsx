@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useEffect } from "react";
+import { SITE_URL, absolutePageUrl } from '@/lib/site'
 import { supabase } from "@/lib/supabase";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import PageShell, { PageHero } from "@/components/ui/PageShell";
@@ -240,8 +241,8 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
 
       <WorkingBreadcrumb
         items={[
-          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : "Avaleht", url: "https://www.leatex.ee" },
-          { name: isFiMarket() ? getFiUi().nav.contact : "Kontakt", url: "https://www.leatex.ee/kontakt" },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : "Avaleht", url: SITE_URL },
+          { name: isFiMarket() ? getFiUi().nav.contact : "Kontakt", url: absolutePageUrl('/kontakt') },
         ]}
       />
 

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { SITE_URL, absolutePageUrl } from '@/lib/site'
 import Link from 'next/link'
 import { supabase } from '@/lib/supabase'
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
@@ -196,8 +197,8 @@ export default function PortfolioClient({
     <PageShell>
       <WorkingBreadcrumb
         items={[
-          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
-          { name: isFiMarket() ? getFiUi().portfolioPage.breadcrumb : 'Portfoolio', url: 'https://www.leatex.ee/portfoolio' },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+          { name: isFiMarket() ? getFiUi().portfolioPage.breadcrumb : 'Portfoolio', url: absolutePageUrl('/portfoolio') },
         ]}
       />
 

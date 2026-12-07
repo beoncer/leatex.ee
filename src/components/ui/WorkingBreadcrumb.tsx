@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import BreadcrumbSchema from '@/components/seo/BreadcrumbSchema'
+import { toRelativeHref } from '@/lib/site'
 
 interface WorkingBreadcrumbItem {
   name: string
@@ -22,7 +23,7 @@ export default function WorkingBreadcrumb({ items, className = '' }: WorkingBrea
         aria-label="Breadcrumb"
       >
         {items.map((item, index) => {
-          const href = item.url.replace('https://www.leatex.ee', '') || '/'
+          const href = toRelativeHref(item.url)
           const isLast = index === items.length - 1
           return (
             <div key={`${item.url}-${index}`} className="flex items-center gap-1">

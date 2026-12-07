@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { SITE_URL, absolutePageUrl, absoluteProductUrl } from '@/lib/site'
 import { useParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { supabase } from '@/lib/supabase';
@@ -453,17 +454,17 @@ export default function ProductDetailClient({
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
         <WorkingBreadcrumb
           items={[
-            { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
-            { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: 'https://www.leatex.ee/tooted' },
+            { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+            { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
             ...(categoryFromType(product.type)
               ? [
                   {
                     name: categoryFromType(product.type)!.name,
-                    url: `https://www.leatex.ee${categoryFromType(product.type)!.href}`,
+                    url: absolutePageUrl(categoryFromType(product.type)!.href),
                   },
                 ]
               : []),
-            { name: product.name, url: `https://www.leatex.ee/tooted/${product.slug}` },
+            { name: product.name, url: absoluteProductUrl(product.slug) },
           ]}
           className="mb-6 md:mb-8"
         />

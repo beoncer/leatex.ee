@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useEffect } from "react";
+import { SITE_URL, absolutePageUrl, absoluteProductUrl } from '@/lib/site'
 import { supabase } from "@/lib/supabase";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import PageShell, { PageHero } from "@/components/ui/PageShell";
@@ -245,10 +246,10 @@ const CottonBagsClient = ({
         <ItemListSchema
           name={`${header || (isFiMarket() ? getFiUi().catalog.cottonFallback : "Riidest kotid")} ${isFiMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
           description="Valik kvaliteetseid riidest kotte personaliseeritud trükiga"
-          url="https://www.leatex.ee/riidest-kotid"
+          url={absolutePageUrl('/riidest-kotid')}
           items={filteredProducts?.map(product => ({
             name: product.name,
-            url: `https://www.leatex.ee/tooted/${product.slug}`,
+            url: absoluteProductUrl(product.slug),
             image: product.image_url ? `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${product.image_url.replace('products/', '')}` : undefined,
             description: product.description,
             price: product.base_price,
@@ -273,9 +274,9 @@ const CottonBagsClient = ({
 
       <WorkingBreadcrumb
         items={[
-          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
-          { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: 'https://www.leatex.ee/tooted' },
-          { name: header || (isFiMarket() ? getFiUi().catalog.cottonFallback : 'Riidest kotid'), url: 'https://www.leatex.ee/riidest-kotid' }
+          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+          { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
+          { name: header || (isFiMarket() ? getFiUi().catalog.cottonFallback : 'Riidest kotid'), url: absolutePageUrl('/riidest-kotid') }
         ]}
       />
 

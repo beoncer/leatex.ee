@@ -1,3 +1,6 @@
+import { SITE_URL } from '@/lib/site'
+import { isFiMarket } from '@/lib/market'
+
 interface CollectionSchemaProps {
   name: string
   description: string
@@ -10,55 +13,59 @@ interface CollectionSchemaProps {
   }[]
 }
 
-export default function CollectionSchema({ 
-  name, 
-  description, 
-  url, 
+export default function CollectionSchema({
+  name,
+  description,
+  url,
   image,
   numberOfItems,
-  mainEntity = []
+  mainEntity = [],
 }: CollectionSchemaProps) {
+  const fi = isFiMarket()
+
   const collectionSchema = {
-    "@context": "https://schema.org",
-    "@type": "Collection",
-    "name": name,
-    "description": description,
-    "url": url,
+    '@context': 'https://schema.org',
+    '@type': 'Collection',
+    name,
+    description,
+    url,
     ...(image && {
-      "image": {
-        "@type": "ImageObject",
-        "url": image
-      }
+      image: {
+        '@type': 'ImageObject',
+        url: image,
+      },
     }),
     ...(numberOfItems && {
-      "numberOfItems": numberOfItems
+      numberOfItems,
     }),
     ...(mainEntity.length > 0 && {
-      "mainEntity": {
-        "@type": "ItemList",
-        "numberOfItems": mainEntity.length,
-        "itemListElement": mainEntity.map((item, index) => ({
-          "@type": "ListItem",
-          "position": index + 1,
-          "item": {
-            "@type": "Product",
-            "name": item.name,
-            "url": item.url
-          }
-        }))
-      }
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: mainEntity.length,
+        itemListElement: mainEntity.map((item, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          item: {
+            '@type': 'Product',
+            name: item.name,
+            url: item.url,
+          },
+        })),
+      },
     }),
-    "publisher": {
-      "@type": "Organization",
-      "name": "Leatex OÜ",
-      "url": "https://www.leatex.ee",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/logo/1753687994168-File-EU.jpg"
-      }
+    publisher: {
+      '@type': 'Organization',
+      name: 'Leatex OÜ',
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/logo/1753687994168-File-EU.jpg',
+      },
     },
-    "inLanguage": "et",
-    "keywords": `${name.toLowerCase()}, kotid, pakendid, trükk, Estonia`
+    inLanguage: fi ? 'fi' : 'et',
+    keywords: fi
+      ? `${name.toLowerCase()}, kassit, pakkaukset, painatus, Suomi`
+      : `${name.toLowerCase()}, kotid, pakendid, trükk, Estonia`,
   }
 
   return (

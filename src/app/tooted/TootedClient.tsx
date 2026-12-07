@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { SITE_URL, absolutePageUrl } from '@/lib/site'
 import { supabase } from '@/lib/supabase'
 import Link from 'next/link'
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
@@ -246,8 +247,8 @@ export default function TootedClient({
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
         <WorkingBreadcrumb
           items={[
-            { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: 'https://www.leatex.ee' },
-            { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: 'https://www.leatex.ee/tooted' },
+            { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+            { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
           ]}
         />
 

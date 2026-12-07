@@ -22,7 +22,7 @@ export const metadata: Metadata = isFiMarket()
         'Käytännön vinkkejä ja oppaita kasseista, painotekniikoista sekä pakkausratkaisuista. Löydä yrityksellesi sopiva ratkaisu.',
       alternates: {
         canonical: `${SITE_URL}${knowledgeBaseHref('fi')}`,
-        languages: hreflangForKnowledgeBaseOverview(['fi', 'et']),
+        languages: hreflangForKnowledgeBaseOverview(['fi']),
       },
       openGraph: {
         title: 'Tietopankki | Leatex',

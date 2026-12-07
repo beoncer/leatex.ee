@@ -1,4 +1,5 @@
 import React from "react";
+import { SITE_URL, absolutePageUrl } from '@/lib/site'
 import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
@@ -56,8 +57,8 @@ const Ostutingimused: React.FC = () => {
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
         <WorkingBreadcrumb
           items={[
-            { name: "Avaleht", url: "https://www.leatex.ee" },
-            { name: "Ostutingimused", url: "https://www.leatex.ee/ostutingimused" },
+            { name: "Avaleht", url: SITE_URL },
+            { name: "Ostutingimused", url: absolutePageUrl('/ostutingimused') },
           ]}
         />
 
