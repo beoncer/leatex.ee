@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { BlogContent } from '@/types/blog'
+import { hrefPath } from '@/lib/market'
 
 interface BlogCTAProps {
   content: BlogContent
@@ -28,7 +29,7 @@ export default function BlogCTA({ content }: BlogCTAProps) {
           </div>
         )}
         {content.ctaButton && (
-          <Link href="/kontakt" className="btn-primary">
+          <Link href={hrefPath('/kontakt')} className="btn-primary">
             {content.ctaButton}
           </Link>
         )}

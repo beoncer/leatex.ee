@@ -6,7 +6,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import PageShell, { PageHero } from "@/components/ui/PageShell";
-import { getFiUi, isFiMarket } from "@/lib/market";
+import { getFiUi, hrefPath, isFiMarket } from "@/lib/market";
 
 const CheckCircle = () => (
   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -261,7 +261,7 @@ const Meist: React.FC<{ initialData?: MeistInitialData }> = ({ initialData }) =>
         <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft sm:text-base">
           {ctaText}
         </p>
-        <Link href="/kontakt" className="btn-primary mt-6 inline-flex">
+        <Link href={hrefPath("/kontakt")} className="btn-primary mt-6 inline-flex">
           {ctaButton}
         </Link>
       </section>

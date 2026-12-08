@@ -7,7 +7,7 @@ import { supabase } from '@/lib/supabase'
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
 import PageShell, { PageHero } from '@/components/ui/PageShell'
 import SmartImage from '@/components/ui/SmartImage'
-import { getFiUi, isFiMarket, localizePortfolioCategory } from '@/lib/market'
+import { getFiUi, hrefPath, isFiMarket, localizePortfolioCategory } from '@/lib/market'
 
 interface PortfolioItem {
   id: string
@@ -339,7 +339,7 @@ export default function PortfolioClient({
             </p>
           )}
           {pageContent.ctaButton && (
-            <Link href="/kontakt" className="btn-primary mt-6 inline-flex">
+            <Link href={hrefPath('/kontakt')} className="btn-primary mt-6 inline-flex">
               {pageContent.ctaButton}
             </Link>
           )}

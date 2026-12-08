@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
+import { hrefPath } from '@/lib/market'
 
 export default async function BannerSection() {
   const content = await getSiteContent()
@@ -23,10 +24,10 @@ export default async function BannerSection() {
             {bannerDescription}
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-            <Link href={bannerButtonLink} className="btn-primary w-full sm:w-auto">
+            <Link href={hrefPath(bannerButtonLink)} className="btn-primary w-full sm:w-auto">
               {bannerButtonText}
             </Link>
-            <Link href="/kontakt" className="btn-secondary w-full sm:w-auto">
+            <Link href={hrefPath('/kontakt')} className="btn-secondary w-full sm:w-auto">
               Küsi pakkumist
             </Link>
           </div>

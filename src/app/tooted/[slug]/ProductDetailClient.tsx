@@ -13,7 +13,7 @@ import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 import SmartImage from '@/components/ui/SmartImage';
 import FileUploadField from '@/components/ui/FileUploadField';
-import { getFiUi, isFiMarket, productHref } from '@/lib/market'
+import { getFiUi, hrefPath, isFiMarket, productHref } from '@/lib/market'
 
 
 interface Product {
@@ -441,7 +441,7 @@ export default function ProductDetailClient({
               ? getFiUi().common.notFoundProductBody
               : 'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi tooteid.'}
           </p>
-          <Link href="/tooted" className="btn-primary">
+          <Link href={hrefPath('/tooted')} className="btn-primary">
             {isFiMarket() ? getFiUi().common.backToProducts : 'Tagasi toodete juurde'}
           </Link>
         </div>
