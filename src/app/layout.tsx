@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 import CriticalCSS from '@/components/CriticalCSS'
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics'
 import { SITE_URL } from '@/lib/site'
-import { isFiMarket } from '@/lib/market'
+import { getContentLocale, getMarket, getOgLocale } from '@/lib/market'
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -15,22 +15,35 @@ const jakarta = Plus_Jakarta_Sans({
   variable: '--font-jakarta',
 })
 
-const fiMarket = isFiMarket()
+const market = getMarket()
+const fiMarket = market === 'fi'
+const seMarket = market === 'se'
+const htmlLang = getContentLocale()
+
+const defaultTitle = fiMarket
+  ? 'Leatex – Laadukkaat kassit ja pakkaukset'
+  : seMarket
+    ? 'Leatex – Kvalitetspåsar och förpackningar'
+    : 'Leatex - Kvaliteetsed kotid ja pakendid'
+const defaultDescription = fiMarket
+  ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella. Pyydä tarjous jo tänään!'
+  : seMarket
+    ? 'Kvalitetspåsar i bomull och papper med tryck. Begär offert idag!'
+    : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!'
+const defaultKeywords = fiMarket
+  ? 'kassit, pakkaukset, puuvillakassit, paperikassit, nyöripussit, jumppapussit, painatus, Suomi'
+  : seMarket
+    ? 'påsar, förpackningar, bomullspåsar, papperspåsar, gympapåsar, tryck, Sverige'
+    : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: fiMarket
-      ? 'Leatex – Laadukkaat kassit ja pakkaukset'
-      : 'Leatex - Kvaliteetsed kotid ja pakendid',
+    default: defaultTitle,
     template: '%s | Leatex',
   },
-  description: fiMarket
-    ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella. Pyydä tarjous jo tänään!'
-    : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!',
-  keywords: fiMarket
-    ? 'kassit, pakkaukset, puuvillakassit, paperikassit, nyöripussit, jumppapussit, painatus, Suomi'
-    : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia',
+  description: defaultDescription,
+  keywords: defaultKeywords,
   authors: [{ name: 'Leatex OÜ' }],
   creator: 'Leatex OÜ',
   publisher: 'Leatex OÜ',
@@ -69,32 +82,24 @@ export const metadata: Metadata = {
   manifest:
     'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/favicon/site.webmanifest',
   openGraph: {
-    title: fiMarket
-      ? 'Leatex – Laadukkaat kassit ja pakkaukset'
-      : 'Leatex - Kvaliteetsed kotid ja pakendid',
-    description: fiMarket
-      ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella.'
-      : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
+    title: defaultTitle,
+    description: defaultDescription,
     url: SITE_URL,
     siteName: 'Leatex',
-    locale: fiMarket ? 'fi_FI' : 'et_EE',
+    locale: getOgLocale(),
     type: 'website',
     images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Leatex' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: fiMarket
-      ? 'Leatex – Laadukkaat kassit ja pakkaukset'
-      : 'Leatex - Kvaliteetsed kotid ja pakendid',
-    description: fiMarket
-      ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella.'
-      : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
+    title: defaultTitle,
+    description: defaultDescription,
     images: ['/twitter-image'],
   },
   alternates: {
     canonical: SITE_URL,
     languages: {
-      [fiMarket ? 'fi' : 'et']: SITE_URL,
+      [htmlLang]: SITE_URL,
       'x-default': SITE_URL,
     },
   },
@@ -107,16 +112,19 @@ export const viewport = {
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const fi = isFiMarket()
+  const locale = getContentLocale()
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Leatex OÜ',
     url: SITE_URL,
     logo: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/logo/1753687994168-File-EU.jpg',
-    description: fi
-      ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset logopainatuksella'
-      : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
+    description:
+      locale === 'fi'
+        ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset logopainatuksella'
+        : locale === 'sv'
+          ? 'Kvalitetspåsar i bomull och papper med logotyptryck'
+          : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Lillemäe tee 1, box 8',
@@ -130,7 +138,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       telephone: '+37259197172',
       email: 'pavel@leatex.ee',
       contactType: 'customer service',
-      availableLanguage: fi ? ['Finnish', 'English', 'Estonian'] : ['Estonian', 'English'],
+      availableLanguage:
+        locale === 'fi'
+          ? ['Finnish', 'English', 'Estonian']
+          : locale === 'sv'
+            ? ['Swedish', 'English', 'Estonian']
+            : ['Estonian', 'English'],
     },
     sameAs: [
       'https://facebook.com/leatex',
@@ -140,7 +153,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   }
 
   return (
-    <html lang={fi ? 'fi' : 'et'} className={jakarta.variable}>
+    <html lang={locale} className={jakarta.variable}>
       <head>
         <CriticalCSS />
         <link rel="dns-prefetch" href="//ixotpxliaerkzjznyipi.supabase.co" />

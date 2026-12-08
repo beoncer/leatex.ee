@@ -1,0 +1,177 @@
+{
+  "note": "Translate title/description/keywords. Keep route keys stable.",
+  "db": {
+    "portfolio": {
+      "title": "Leatex referenser – exempel på våra arbeten",
+      "description": "Se vårt portfolio och upptäck vilka kvalitetspåsar och förpackningar vi har tillverkat åt våra kunder. Tryckta påsar med logo.",
+      "keywords": "referenser, portfolio, arbetsexempel, tygpåsar, papperspåsar, kunder",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "blog": {
+      "title": "Leatex blogg – påstrender, material och gröna val",
+      "description": "Läs råd och nyheter om papperspåsar, tygpåsar och andra miljövänliga lösningar. Kunskap för den medvetna företagaren.",
+      "keywords": "Leatex blogg, papperspåsar, tygpåsar, tryckteknik, miljövänliga påsar, påstrender, ekoprodukter, påsar med logo, hållbar förpackning, reklampåsar",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "contact": {
+      "title": "Kontakt – Leatex påsar och förpackningar",
+      "description": "Kontakta oss och begär offert på kvalitetspåsar och förpackningar. Snabb respons och professionell service.",
+      "keywords": "kontakt, offert, papperspåsar, tygpåsar, påsar med logo, professionell service",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "About us": {
+      "title": "Om oss – Leatex påsar och förpackningar",
+      "description": "Lär känna vårt företag och vårt uppdrag att erbjuda kvalitetspåsar och förpackningar. Många års erfarenhet.",
+      "keywords": "om oss, företag, mission, erfarenhet, kvalitet, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "paper-bags": {
+      "title": "Papperspåsar med logo och tryck | Leatex",
+      "description": "Papperspåsar med logo direkt från Leatex. Tryckta påsar till event, presenter och vardagsbruk. Miljövänligt och professionellt.",
+      "keywords": "papperspåsar, papperspåsar med logo, tryckta papperspåsar, tryckta påsar, reklampåsar, ekoförpackning, miljövänlig förpackning, Leatex påsar, presentpåsar, papperspåsar företag",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin-products": {
+      "title": "Produkthantering - Admin",
+      "description": "Sida för produkthantering i administratörspanelen",
+      "keywords": "admin, produkter, hantering, products, management",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin": {
+      "title": "Adminpanel - Bagprint",
+      "description": "Adminpanel för hantering av produkter, innehåll och inställningar",
+      "keywords": "admin, panel, hantering, produkter, innehåll",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "home": {
+      "title": "Papperspåsar och tygpåsar med logo | Leatex",
+      "description": "Leatex erbjuder kvalitetspapperspåsar och bomullspåsar med logo. Miljövänliga och brandingbara lösningar för företag och event.",
+      "keywords": "papperspåsar, tygpåsar, bomullspåsar, påsar med logo, tryckta påsar, gympapåsar, snörpåsar, reklampåsar, förpackningslösningar, påsar företag, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "cotton-bags": {
+      "title": "Tygpåsar med logo | Leatex",
+      "description": "Tygpåsar och bomullspåsar med logo redan från små volymer. Leatex erbjuder hållbara tryckta påsar för reklam och företagspresenter.",
+      "keywords": "tygpåsar, tygpåsar med logo, bomullspåsar, tryckta påsar, påsar med logo, reklampåsar, återanvändbara påsar, Leatex, ekopåsar, påsar företag",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "products": {
+      "title": "Miljövänliga påsar och förpackningar för företag | Leatex",
+      "description": "Leatex erbjuder ekologiska papperspåsar, bomullspåsar och förpackningslösningar för företag. Tryckbara, miljövänliga kvalitetsprodukter.",
+      "keywords": "ekoprodukter, papperspåsar, tygpåsar, bomullspåsar, miljövänlig förpackning, tryckta påsar, hållbar förpackning, Leatex, påsar med logo, reklampåsar",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "about": {
+      "title": "Leatex – papperspåsar, bomullspåsar och gröna lösningar",
+      "description": "Leatex är ett estniskt företag som erbjuder brandingbara och miljövänliga förpackningslösningar: papperspåsar, bomullspåsar och mer för företag.",
+      "keywords": "Leatex, om oss, ekologisk förpackning, hållbar förpackning, miljövänliga produkter, företag, tryckta påsar, papperspåsar, bomullspåsar, estnisk tillverkare",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "drawstring-bags": {
+      "title": "Snörpåsar med logo | Leatex",
+      "description": "Leatex erbjuder snörpåsar för småsaker, presenter och prover. Tryckta påsar som är kompakta, återanvändbara och brandingbara.",
+      "keywords": "snörpåsar, snörpåse, gympapåsar, dragskopåsar, snörpåsar med logo, tryckta påsar, presentpåsar, provpåsar, brandingbara påsar, Leatex, ekopåsar",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "shoebags": {
+      "title": "Gympapåsar för barn – bomullspåsar med logo | Leatex",
+      "description": "Beställningsgympapåsar för barn – bomullspåsar med snöre till skola, förskola eller event. Tryckbara och miljövänliga.",
+      "keywords": "gympapåsar, gympapåse, barnpåsar, bomullspåsar, snörpåse barn, skolpåse, gympapåse med logo, tryckt påse barn, Leatex, eventpåsar",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    }
+  },
+  "fallbacks": {
+    "home": {
+      "title": "Papperspåsar och tygpåsar med logo",
+      "description": "Leatex erbjuder kvalitetspapperspåsar och bomullspåsar med logo. Miljövänliga och brandingade förpackningslösningar i Sverige.",
+      "keywords": "papperspåsar, tygpåsar, påsar med logo, Leatex"
+    },
+    "about": {
+      "title": "Om oss",
+      "description": "Leatex är ett estniskt företag som erbjuder brandingbara och miljövänliga förpackningslösningar – papperspåsar, bomullspåsar och mer.",
+      "keywords": "Leatex, om oss, estniska förpackningar"
+    },
+    "contact": {
+      "title": "Kontakt – Leatex påsar och förpackningar",
+      "description": "Kontakta oss och begär offert på kvalitetspåsar och förpackningar. Snabb respons och personlig service.",
+      "keywords": "kontakt, offert, Leatex"
+    },
+    "portfolio": {
+      "title": "Referenser",
+      "description": "Se Leatex genomförda arbeten – brandingade påsar och förpackningar för olika företag.",
+      "keywords": "referenser, portfolio, brandingade påsar"
+    },
+    "products": {
+      "title": "Miljövänliga påsar och förpackningar för företag",
+      "description": "Leatex erbjuder ekologiska papperspåsar, bomullspåsar och förpackningslösningar för företag. Tryck med din logo och ditt budskap.",
+      "keywords": "produkter, papperspåsar, tygpåsar, företag"
+    },
+    "paper-bags": {
+      "title": "Papperspåsar med logo",
+      "description": "Kvalitetspapperspåsar med logo – kraft och färgade lösningar för brandingad förpackning.",
+      "keywords": "papperspåsar, kraft, papperspåse med logo"
+    },
+    "cotton-bags": {
+      "title": "Tygpåsar med logo",
+      "description": "Tygpåsar och bomullspåsar med logo redan från små volymer. Hållbara och miljövänliga.",
+      "keywords": "tygpåsar, bomullspåsar, tote"
+    },
+    "drawstring-bags": {
+      "title": "Snörpåsar",
+      "description": "Praktiska snörpåsar med logo – perfekta för event, sport och presentförpackning.",
+      "keywords": "snörpåsar, drawstring, dragskopåsar"
+    },
+    "shoebags": {
+      "title": "Gympapåsar",
+      "description": "Bomullsgympapåsar för barn och vuxna – med snöre och brandingbara.",
+      "keywords": "gympapåsar, gympapåse, barn"
+    },
+    "knowledge_base": {
+      "title": "Kunskapsbank – råd om påsar och tryck",
+      "description": "Praktiska råd och guider om påsar, trycktekniker och förpackningslösningar. Hitta rätt lösning för ditt företag."
+    },
+    "product_not_found": {
+      "title": "Produkten hittades inte",
+      "description": "Tyvärr hittade vi inte den sökta produkten. Se våra andra kvalitetspåsar och förpackningar."
+    }
+  }
+}

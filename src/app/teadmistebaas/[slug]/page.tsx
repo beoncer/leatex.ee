@@ -21,19 +21,19 @@ import {
   hreflangForTranslationKey,
 } from '@/lib/knowledge-base/server'
 import { SITE_URL } from '@/lib/site'
-import { getFiUi, getMarket, hrefPath, isFiMarket } from '@/lib/market'
+import { getContentLocale, getFiUi, hrefPath, isLocalizedMarket, marketPick } from '@/lib/market'
 import type { KnowledgeLocale } from '@/lib/knowledge-base'
 
 type Props = { params: Promise<{ slug: string }> }
 
 export function generateStaticParams() {
-  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
+  const locale: KnowledgeLocale = getContentLocale()
   return getAllArticles({ locale }).map((article) => ({ slug: article.slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
-  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
+  const locale: KnowledgeLocale = getContentLocale()
   const article = getArticleBySlug(slug, locale)
   if (!article) {
     return { title: 'Artiklit ei leitud', robots: { index: false, follow: true } }
@@ -63,7 +63,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: article.seoDescription,
       url: canonical,
       siteName: 'Leatex',
-      locale: locale === 'fi' ? 'fi_FI' : 'et_EE',
+      locale: locale === 'fi' ? 'fi_FI' : locale === 'sv' ? 'sv_SE' : 'et_EE',
       type: 'article',
       publishedTime: article.publishedAt || undefined,
       modifiedTime: article.updatedAt || article.publishedAt || undefined,
@@ -81,7 +81,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function KnowledgeArticlePage({ params }: Props) {
   const { slug } = await params
-  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
+  const locale: KnowledgeLocale = getContentLocale()
   const article = getArticleBySlug(slug, locale)
   if (!article) notFound()
 
@@ -91,7 +91,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
   const pageUrl = `${SITE_URL}${knowledgeArticleHref(article.slug, locale)}`
   const datePublished = article.publishedAt || undefined
   const dateModified = article.updatedAt || article.publishedAt || undefined
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -121,11 +121,16 @@ export default async function KnowledgeArticlePage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: fi ? 'Etusivu' : 'Avaleht', item: SITE_URL },
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: marketPick('Avaleht', 'Etusivu', 'Hem'),
+        item: SITE_URL,
+      },
       {
         '@type': 'ListItem',
         position: 2,
-        name: fi ? 'Tietopankki' : 'Teadmistebaas',
+        name: marketPick('Teadmistebaas', 'Tietopankki', 'Kunskapsbank'),
         item: `${SITE_URL}${knowledgeBaseHref(locale)}`,
       },
       { '@type': 'ListItem', position: 3, name: article.title, item: pageUrl },
@@ -180,8 +185,8 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
       <WorkingBreadcrumb
         items={[
-          { name: fi ? 'Etusivu' : 'Avaleht', url: SITE_URL },
-          { name: fi ? 'Tietopankki' : 'Teadmistebaas', url: `${SITE_URL}${knowledgeBaseHref(locale)}` },
+          { name: marketPick('Avaleht', 'Etusivu', 'Hem'), url: SITE_URL },
+          { name: marketPick('Teadmistebaas', 'Tietopankki', 'Kunskapsbank'), url: `${SITE_URL}${knowledgeBaseHref(locale)}` },
           { name: article.title, url: pageUrl },
         ]}
       />
@@ -209,12 +214,12 @@ export default async function KnowledgeArticlePage({ params }: Props) {
             {updated ? (
               <>
                 <span aria-hidden>·</span>
-                <span>{fi ? 'Päivitetty' : 'Uuendatud'} {updated}</span>
+                <span>{marketPick('Uuendatud', 'Päivitetty', 'Uppdaterad')} {updated}</span>
               </>
             ) : null}
             <span aria-hidden>·</span>
             <span>
-              {article.readingTimeMinutes} {fi ? 'min lukuaika' : 'min lugemist'}
+              {article.readingTimeMinutes} {marketPick('min lugemist', 'min lukuaika', 'min läsning')}
             </span>
           </div>
 
@@ -241,7 +246,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
           {article.faq && article.faq.length > 0 ? (
             <section className="mx-auto mt-12 max-w-[46rem]">
               <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-                {fi ? 'Usein kysytyt kysymykset' : 'Korduma kippuvad küsimused'}
+                {marketPick('Korduma kippuvad küsimused', 'Usein kysytyt kysymykset', 'Vanliga frågor')}
               </h2>
               <div className="mt-5 space-y-3">
                 {article.faq.map((item) => (
@@ -261,7 +266,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
           {article.sources && article.sources.length > 0 ? (
             <section className="mx-auto mt-10 max-w-[46rem]">
-              <h2 className="text-lg font-semibold text-ink">{fi ? 'Lähteet' : 'Allikad ja viited'}</h2>
+              <h2 className="text-lg font-semibold text-ink">{marketPick('Allikad ja viited', 'Lähteet', 'Källor')}</h2>
               <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
                 {article.sources.map((source) => (
                   <li key={source}>{source}</li>
@@ -286,7 +291,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
               href={knowledgeBaseHref(locale)}
               className="text-sm font-semibold text-accent hover:text-accent-hover"
             >
-              {fi ? '← Takaisin tietopankkiin' : '← Tagasi teadmistebaasi'}
+              {marketPick('← Tagasi teadmistebaasi', '← Takaisin tietopankkiin', '← Tillbaka till kunskapsbanken')}
             </Link>
           </div>
         </article>

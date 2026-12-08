@@ -26,11 +26,19 @@ This pack contains **all public Estonian website text** needed to localize Leate
 - `locales/{en,fi,lv,lt,sv,de}/` — empty stubs for target markets
 
 ## How to translate
-1. Copy `source/et/` → `locales/<lang>/` (or translate in place under locales).
-2. Translate values only. Keep keys / ids / translationKey stable.
-3. Knowledge Base: keep `translationKey` identical across locales; localize `slug`, title, body, SEO, FAQ, CTA, alt text.
-4. Do not publish thin machine translations. Localize commercial/legal details per market.
-5. Re-run `node scripts/build-translation-pack.mjs` after CMS/product changes, then re-diff.
+1. Prefer the flat handoff: **`i18n/for-translators/`** (19 files) — same pack used for FI and now SE/SV.
+2. Translator returns files into `i18n/translations/<lang>/` (see `translations/fi/` and `translations/sv/`).
+3. Translate values only. Keep keys / ids / translationKey stable.
+4. Knowledge Base: keep `translationKey` identical across locales; localize `slug`, title, body, SEO, FAQ, CTA, alt text.
+5. Do not publish thin machine translations. Localize commercial/legal details per market.
+6. Re-run `node scripts/build-translation-pack.mjs` after CMS/product changes, then re-diff.
+
+## Markets
+| Domain | Env | Translation return |
+|---|---|---|
+| leatex.ee | `MARKET=et` (default) | source |
+| leatex.fi | `NEXT_PUBLIC_MARKET=fi` | `translations/fi/` (done) |
+| leatex.se | `NEXT_PUBLIC_MARKET=se` | `translations/sv/` (in progress) |
 
 ## Completeness
 See `_manifest.json`. Status: **OK**

@@ -2,13 +2,13 @@ import { SITE_URL } from '@/lib/site'
 import { knowledgeBaseHref, marketForLocale } from './i18n'
 import type { KnowledgeArticle, KnowledgeLocale } from './types'
 import { getAllArticles } from './loadArticles'
-import { isFiMarket } from '@/lib/market'
+import { getContentLocale } from '@/lib/market'
 
 /**
- * Self-referencing language tags only (separate .ee / .fi sites — no cross-domain hreflang).
+ * Self-referencing language tags only (separate .ee / .fi / .se — no cross-domain hreflang).
  */
 export function hreflangForTranslationKey(translationKey: string): Record<string, string> {
-  const locale: KnowledgeLocale = isFiMarket() ? 'fi' : 'et'
+  const locale = getContentLocale() as KnowledgeLocale
   const article = getAllArticles({ includeDrafts: false, locale }).find(
     (a) => a.translationKey === translationKey
   )
@@ -25,7 +25,7 @@ export function hreflangForTranslationKey(translationKey: string): Record<string
 export function hreflangForKnowledgeBaseOverview(
   _availableLocales: KnowledgeLocale[] = ['et']
 ): Record<string, string> {
-  const locale: KnowledgeLocale = isFiMarket() ? 'fi' : 'et'
+  const locale = getContentLocale() as KnowledgeLocale
   const url = `${SITE_URL}${knowledgeBaseHref(locale)}`
   return {
     [locale]: url,

@@ -1,6 +1,5 @@
-import { absoluteUrl, SITE_URL } from '@/lib/site'
-import { isFiMarket } from '@/lib/market'
-import fiRoutes from '@/lib/market/data/fi-routes.json'
+import { absolutePageUrl, SITE_URL } from '@/lib/site'
+import { getContentLocale, marketPick } from '@/lib/market'
 
 interface ArticleSchemaProps {
   article: {
@@ -16,11 +15,8 @@ interface ArticleSchemaProps {
 }
 
 export default function ArticleSchema({ article }: ArticleSchemaProps) {
-  const fi = isFiMarket()
-  const slug = fi
-    ? (fiRoutes.blog as Record<string, string>)[article.slug] || article.slug
-    : article.slug
-  const articleUrl = absoluteUrl(`/blogi/${slug}`)
+  const locale = getContentLocale()
+  const articleUrl = absolutePageUrl(`/blogi/${article.slug}`)
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -52,11 +48,17 @@ export default function ArticleSchema({ article }: ArticleSchemaProps) {
       '@type': 'WebPage',
       '@id': articleUrl,
     },
-    articleSection: fi ? 'Painatus ja pakkaukset' : 'Trükkimine ja pakendid',
-    keywords: fi
-      ? 'blogi, painatus, pakkaukset, brändäys, Suomi'
-      : 'blog, trükkimine, pakendid, brändimine, Estonia',
-    inLanguage: fi ? 'fi' : 'et',
+    articleSection: marketPick(
+      'Trükkimine ja pakendid',
+      'Painatus ja pakkaukset',
+      'Tryck och förpackningar'
+    ),
+    keywords: marketPick(
+      'blog, trükkimine, pakendid, brändimine, Estonia',
+      'blogi, painatus, pakkaukset, brändäys, Suomi',
+      'blogg, tryck, förpackningar, varumärke, Sverige'
+    ),
+    inLanguage: locale,
   }
 
   return (

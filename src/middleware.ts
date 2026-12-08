@@ -1,37 +1,44 @@
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 
+type Market = 'et' | 'fi' | 'se'
+
 /**
- * Finnish storefront middleware (NEXT_PUBLIC_MARKET=fi only):
+ * Localized storefront middleware (NEXT_PUBLIC_MARKET=fi|se):
  * 1) Strip trailing slash (301)
- * 2) 301 Estonian public URLs → Finnish canonicals
- * 3) Rewrite Finnish URLs → existing ET App Router pages internally
+ * 2) 301 Estonian public URLs → market canonicals
+ * 3) Rewrite market URLs → existing ET App Router pages
  *
- * Same pattern as LEIPro GB: same-domain permanent redirects, not cross-domain.
+ * Same pattern as LEIPro: same-domain permanent redirects, not cross-domain.
  */
 export function middleware(request: NextRequest) {
-  const market = (process.env.NEXT_PUBLIC_MARKET || 'et').toLowerCase()
-  if (market !== 'fi') return NextResponse.next()
+  const market = resolveMarket()
+  if (market === 'et') return NextResponse.next()
 
   const { pathname } = request.nextUrl
 
-  // Canonical: no trailing slash (except `/`)
+  // Skip redirect/rewrite loops on internal rewrite passes.
+  if (request.headers.get('x-leatex-market-rewrite') === '1') {
+    return NextResponse.next()
+  }
+
   if (pathname.length > 1 && pathname.endsWith('/')) {
-    const url = request.nextUrl.clone()
+    const url = new URL(request.url)
     url.pathname = pathname.replace(/\/+$/, '') || '/'
     return NextResponse.redirect(url, 301)
   }
 
-  const canonicalFi = redirectEtPathToFi(pathname)
-  if (canonicalFi && canonicalFi !== pathname) {
-    const url = request.nextUrl.clone()
-    url.pathname = canonicalFi
-    return NextResponse.redirect(url, 301)
+  const maps = market === 'fi' ? FI_MAPS : SE_MAPS
+  const canonical = redirectEtPathToLocal(pathname, maps)
+  if (canonical && canonical !== pathname) {
+    const redirectUrl = request.nextUrl.clone()
+    redirectUrl.pathname = canonical
+    return NextResponse.redirect(redirectUrl, 301)
   }
 
-  const rewritten = rewriteFiPathToEt(pathname)
+  const rewritten = rewriteLocalPathToEt(pathname, maps)
   const requestHeaders = new Headers(request.headers)
-  requestHeaders.set('x-market-locale', 'fi')
+  requestHeaders.set('x-market-locale', market === 'fi' ? 'fi' : 'sv')
 
   if (!rewritten) {
     return NextResponse.next({
@@ -39,16 +46,91 @@ export function middleware(request: NextRequest) {
     })
   }
 
-  const url = request.nextUrl.clone()
-  url.pathname = rewritten
-  return NextResponse.rewrite(url, {
+  requestHeaders.set('x-leatex-market-rewrite', '1')
+  // Build rewrite from request.url so host stays 127.0.0.1 (not localhost).
+  const rewriteUrl = new URL(rewritten, request.url)
+  rewriteUrl.search = request.nextUrl.search
+  return NextResponse.rewrite(rewriteUrl, {
     request: { headers: requestHeaders },
   })
 }
 
-/** Estonian public path → Finnish canonical (for 301). */
-function redirectEtPathToFi(pathname: string): string | null {
-  const pagesEtToFi: Record<string, string> = {
+function resolveMarket(): Market {
+  const raw = (process.env.NEXT_PUBLIC_MARKET || 'et').toLowerCase()
+  if (raw === 'fi') return 'fi'
+  if (raw === 'se' || raw === 'sv') return 'se'
+  return 'et'
+}
+
+type PathMaps = {
+  pagesEtToLocal: Record<string, string>
+  productsEtToLocal: Record<string, string>
+  kbEtToLocal: Record<string, string>
+  blogEtToLocal: Record<string, string>
+  productsHub: string
+  kbHub: string
+  blogHub: string
+}
+
+function redirectEtPathToLocal(pathname: string, maps: PathMaps): string | null {
+  const productMatch = pathname.match(/^\/tooted\/([^/]+)$/)
+  if (productMatch) {
+    return `${maps.productsHub}/${maps.productsEtToLocal[productMatch[1]] || productMatch[1]}`
+  }
+
+  const kbMatch = pathname.match(/^\/teadmistebaas\/([^/]+)$/)
+  if (kbMatch) {
+    return `${maps.kbHub}/${maps.kbEtToLocal[kbMatch[1]] || kbMatch[1]}`
+  }
+
+  const blogMatch = pathname.match(/^\/blogi\/([^/]+)$/)
+  if (blogMatch && maps.blogEtToLocal[blogMatch[1]]) {
+    return `${maps.blogHub}/${maps.blogEtToLocal[blogMatch[1]]}`
+  }
+
+  return maps.pagesEtToLocal[pathname] || null
+}
+
+function rewriteLocalPathToEt(pathname: string, maps: PathMaps): string | null {
+  const pagesLocalToEt = invert(maps.pagesEtToLocal)
+  const productsLocalToEt = invert(maps.productsEtToLocal)
+  const blogLocalToEt = invert(maps.blogEtToLocal)
+
+  const productMatch = pathname.match(
+    new RegExp(`^${escapeRe(maps.productsHub)}/([^/]+)$`)
+  )
+  if (productMatch) {
+    return `/tooted/${productsLocalToEt[productMatch[1]] || productMatch[1]}`
+  }
+
+  const kbMatch = pathname.match(new RegExp(`^${escapeRe(maps.kbHub)}/([^/]+)$`))
+  if (kbMatch) {
+    return `/teadmistebaas/${kbMatch[1]}`
+  }
+
+  const blogMatch = pathname.match(new RegExp(`^${escapeRe(maps.blogHub)}/([^/]+)$`))
+  if (blogMatch) {
+    return `/blogi/${blogLocalToEt[blogMatch[1]] || blogMatch[1]}`
+  }
+
+  if (pagesLocalToEt[pathname]) return pagesLocalToEt[pathname]
+  return null
+}
+
+function invert(map: Record<string, string>) {
+  return Object.fromEntries(Object.entries(map).map(([k, v]) => [v, k]))
+}
+
+function escapeRe(s: string) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+/** Keep in sync with src/lib/market/data/fi-routes.json */
+const FI_MAPS: PathMaps = {
+  productsHub: '/tuotteet',
+  kbHub: '/tietopankki',
+  blogHub: '/blogi',
+  pagesEtToLocal: {
     '/tooted': '/tuotteet',
     '/riidest-kotid': '/kangaskassit',
     '/paberkotid': '/paperikassit',
@@ -60,9 +142,8 @@ function redirectEtPathToFi(pathname: string): string | null {
     '/kontakt': '/yhteystiedot',
     '/privaatsus': '/tietosuoja',
     '/ostutingimused': '/myyntiehdot',
-  }
-
-  const productsEtToFi: Record<string, string> = {
+  },
+  productsEtToLocal: {
     'eritellimusel-paberkotid': 'paperikassit-tilaustyona',
     'keskmised-jutekotid': 'keskikokoiset-nyoripussit',
     'velvet-kotid': 'samettipussit',
@@ -101,9 +182,8 @@ function redirectEtPathToFi(pathname: string): string | null {
     'varvilised-paberkotid-uritustele': 'variliset-paperikassit',
     'varviliste-sangadega-puuvillased-kotid': 'kangaskassit-varillisilla-kahvoilla',
     'umbertoodeldud-plastikust-kotid': 'kierratysmuovikassit',
-  }
-
-  const kbEtToFi: Record<string, string> = {
+  },
+  kbEtToLocal: {
     'puuvill-ja-canvas': 'puuvilla-ja-canvas',
     'puuvillakoti-grammkaal': 'puuvillakassin-neliopaino',
     'puuvillakoti-hooldus': 'puuvillakassin-hoito',
@@ -129,114 +209,105 @@ function redirectEtPathToFi(pathname: string): string | null {
     'sussikott-voi-puuvillakott': 'jumppapussi-vai-kangaskassi',
     'kottide-keskkonnamoju': 'kassien-ymparistovaikutus',
     'puuvillakoti-keskkonnamoju': 'puuvillakassin-ymparistovaikutus',
-  }
-
-  const blogEtToFi: Record<string, string> = {
+  },
+  blogEtToLocal: {
     'paberkotid-klassikaline-jatkusuutlik-pakendilahendus':
       'paperikassit-klassinen-ja-kestava-pakkausratkaisu',
     'riidest-kotid-keskkonnasõbralik-valik': 'kangaskassit-ymparistoystavallinen-valinta',
-  }
-
-  // Longest / nested prefixes first (products, KB, blog)
-  const productMatch = pathname.match(/^\/tooted\/([^/]+)$/)
-  if (productMatch) {
-    return `/tuotteet/${productsEtToFi[productMatch[1]] || productMatch[1]}`
-  }
-
-  const kbMatch = pathname.match(/^\/teadmistebaas\/([^/]+)$/)
-  if (kbMatch) {
-    return `/tietopankki/${kbEtToFi[kbMatch[1]] || kbMatch[1]}`
-  }
-
-  const blogMatch = pathname.match(/^\/blogi\/([^/]+)$/)
-  if (blogMatch && blogEtToFi[blogMatch[1]]) {
-    return `/blogi/${blogEtToFi[blogMatch[1]]}`
-  }
-
-  return pagesEtToFi[pathname] || null
+  },
 }
 
-function rewriteFiPathToEt(pathname: string): string | null {
-  // Keep in sync with src/lib/market/data/fi-routes.json (Edge-safe, no JSON imports).
-  const pages: Record<string, string> = {
-    '/tuotteet': '/tooted',
-    '/kangaskassit': '/riidest-kotid',
-    '/paperikassit': '/paberkotid',
-    '/nyoripussit': '/nooriga-kotid',
-    '/jumppapussit': '/sussikotid',
-    '/tietopankki': '/teadmistebaas',
-    '/referenssit': '/portfoolio',
-    '/meista': '/meist',
-    '/yhteystiedot': '/kontakt',
-    '/tietosuoja': '/privaatsus',
-    '/myyntiehdot': '/ostutingimused',
-  }
-
-  const products: Record<string, string> = {
-    'paperikassit-tilaustyona': 'eritellimusel-paberkotid',
-    'keskikokoiset-nyoripussit': 'keskmised-jutekotid',
-    samettipussit: 'velvet-kotid',
-    'leveat-kangaskassit': 'laiad-kandekotidd',
-    'luonnonvalkoiset-puuvillakassit': 'naturaalsed-puuvillased-kotid',
-    'lyhytkahvaiset-kangaskassit': 'luhikeste-sangadega-kotid',
-    'paperikassit-nyorikahvoilla': 'noorsangaga-paberkotid',
-    'kierratyspolyesteri-ostoskassit': 'taaskasutatud-riidest-kotid',
-    'paperikassit-tapahtumiin': 'paberkotid-urituseks',
-    'pastellivariset-paperikassit': 'reklaam-paberkotid',
-    'premium-paperikassit': 'premium-paberkotid-noorsangadega',
-    'mainoskassit-paperista': 'promokotid-paberist',
-    'ruskeat-paperikassit': 'pruunid-paberkotid',
-    'puuvillakassit-180g': 'puuvillased-kotidd',
-    'puuvillaiset-jumppapussit': 'puuvillased-seljakotid',
-    'edulliset-paperikassit': 'soodsad-paberkotid',
-    'jumppapussit-kouluun-ja-paivakotiin': 'sussikotid-kooli-lasteaeda',
-    'isot-puuvillakassit': 'suured-puuvillased-kotid',
-    'isot-nyoripussit': 'suured-nooriga-kotid',
-    'isot-kangaskassit': 'suured-riidest-kandekotid',
-    'isot-samettipussit': 'sametkotid-logoga-esemetele',
-    'isot-twill-kangaskassit': 'suured-riidekotid',
-    'isot-ekokassit': 'suured-kangast-kotid',
-    'isot-kierratysmateriaalikassit': 'umbertoodeldud-riidest-kotid',
-    'kraftpaperikassit-logolla': 'logoga-paberkotid',
-    'tukevat-kangaskassit-220g': 'riidest-kotid-220g',
-    'tukevat-jumppapussit': 'tugevad-puuvillased-sussikotid',
-    'valkoiset-paperikassit-110g': 'paberkotide-muuk',
-    'twill-kangaskassit': 'puuvillasest-riidest-kotid',
-    'valkoiset-paperikassit': 'valged-paberkotid',
-    'pienet-kraftpaperikassit': 'kraft-paberkotid-muuk',
-    'pienet-nyoripussit': 'vaiksed-kotid-nooriga',
-    'pienet-samettipussit': 'logoga-sametkotid-kingutestele',
-    'variliset-kraftpaperikassit': 'varvilised-kraft-paberkotid-logoga',
-    'variliset-ostoskassit': 'riidest-kotide-muuk',
-    'variliset-paperikassit': 'varvilised-paberkotid-uritustele',
-    'kangaskassit-varillisilla-kahvoilla': 'varviliste-sangadega-puuvillased-kotid',
-    kierratysmuovikassit: 'umbertoodeldud-plastikust-kotid',
-  }
-
-  const blog: Record<string, string> = {
-    'paperikassit-klassinen-ja-kestava-pakkausratkaisu':
-      'paberkotid-klassikaline-jatkusuutlik-pakendilahendus',
-    'kangaskassit-ymparistoystavallinen-valinta': 'riidest-kotid-keskkonnasõbralik-valik',
-  }
-
-  const productMatch = pathname.match(/^\/tuotteet\/([^/]+)$/)
-  if (productMatch) {
-    return `/tooted/${products[productMatch[1]] || productMatch[1]}`
-  }
-
-  const kbMatch = pathname.match(/^\/tietopankki\/([^/]+)$/)
-  if (kbMatch) {
-    // FI KB articles are keyed by Finnish slug when MARKET=fi
-    return `/teadmistebaas/${kbMatch[1]}`
-  }
-
-  const blogMatch = pathname.match(/^\/blogi\/([^/]+)$/)
-  if (blogMatch) {
-    return `/blogi/${blog[blogMatch[1]] || blogMatch[1]}`
-  }
-
-  if (pages[pathname]) return pages[pathname]
-  return null
+/** Keep in sync with src/lib/market/data/se-routes.json */
+const SE_MAPS: PathMaps = {
+  productsHub: '/produkter',
+  kbHub: '/kunskapsbank',
+  blogHub: '/blogg',
+  pagesEtToLocal: {
+  "/tooted": "/produkter",
+  "/riidest-kotid": "/tygpasar",
+  "/paberkotid": "/papperspasar",
+  "/nooriga-kotid": "/snorpasar",
+  "/sussikotid": "/gympapasar",
+  "/teadmistebaas": "/kunskapsbank",
+  "/portfoolio": "/referenser",
+  "/meist": "/om-oss",
+  "/kontakt": "/kontakt",
+  "/blogi": "/blogg",
+  "/privaatsus": "/integritet",
+  "/ostutingimused": "/kopvillkor",
+  "/inquiry": "/inquiry"
+},
+  productsEtToLocal: {
+  "eritellimusel-paberkotid": "papperspasar-pa-bestallning",
+  "keskmised-jutekotid": "medelstora-snorpasar",
+  "velvet-kotid": "sammetspasar",
+  "laiad-kandekotidd": "breda-tygpasar",
+  "naturaalsed-puuvillased-kotid": "naturvita-bomullspasar",
+  "luhikeste-sangadega-kotid": "tygpasar-korta-handtag",
+  "noorsangaga-paberkotid": "papperspasar-snorhandtag",
+  "taaskasutatud-riidest-kotid": "shoppingpasar-atervunnen-polyester",
+  "paberkotid-urituseks": "papperspasar-evenemang",
+  "reklaam-paberkotid": "papperspasar-pastellfarger",
+  "premium-paberkotid-noorsangadega": "premium-papperspasar",
+  "promokotid-paberist": "reklampasar-papper",
+  "pruunid-paberkotid": "bruna-papperspasar",
+  "puuvillased-kotidd": "bomullspasar-180g",
+  "puuvillased-seljakotid": "gympapasar-bomull",
+  "soodsad-paberkotid": "billiga-papperspasar",
+  "sussikotid-kooli-lasteaeda": "gympapasar-skola-forskola",
+  "suured-puuvillased-kotid": "stora-bomullspasar",
+  "suured-nooriga-kotid": "stora-snorpasar",
+  "suured-riidest-kandekotid": "stora-tygpasar",
+  "sametkotid-logoga-esemetele": "stora-sammetspasar",
+  "suured-riidekotid": "stora-tygpasar-twill",
+  "suured-kangast-kotid": "stora-miljopasar",
+  "umbertoodeldud-riidest-kotid": "stora-pasar-atervunnet-material",
+  "logoga-paberkotid": "kraftpapperspasar-med-logo",
+  "riidest-kotid-220g": "kraftiga-tygpasar-220g",
+  "tugevad-puuvillased-sussikotid": "kraftiga-gympapasar",
+  "paberkotide-muuk": "vita-papperspasar-110g",
+  "puuvillasest-riidest-kotid": "tygpasar-twill",
+  "valged-paberkotid": "vita-papperspasar",
+  "kraft-paberkotid-muuk": "sma-kraftpapperspasar",
+  "vaiksed-kotid-nooriga": "sma-snorpasar",
+  "logoga-sametkotid-kingutestele": "sma-sammetspasar",
+  "varvilised-kraft-paberkotid-logoga": "fargade-kraftpapperspasar",
+  "riidest-kotide-muuk": "fargade-shoppingpasar",
+  "varvilised-paberkotid-uritustele": "fargade-papperspasar",
+  "varviliste-sangadega-puuvillased-kotid": "tygpasar-fargade-handtag",
+  "umbertoodeldud-plastikust-kotid": "pasar-atervunnen-plast"
+},
+  kbEtToLocal: {
+  "puuvill-ja-canvas": "bomull-eller-canvas",
+  "puuvillakoti-grammkaal": "tygpas-gramvikt",
+  "puuvillakoti-hooldus": "tvatta-tygpas-med-tryck",
+  "puuvillakoti-valimine": "valja-tygpas-med-tryck",
+  "puuvillakotid-reklaamkingitusena": "tygpasar-som-profilprodukt",
+  "paberkoti-moodud": "papperspasar-storlekar",
+  "paberkoti-sangad": "papperspasar-handtag",
+  "paberkoti-valimine": "valja-papperspas-med-tryck",
+  "paberkotid-kaupluses": "papperspasar-i-butiken",
+  "pruun-voi-valge-paberkott": "brun-eller-vit-papperspas",
+  "logo-suurus-ja-asukoht": "logo-storlek-och-placering",
+  "logo-trykiks": "forbereda-logo-for-tryck",
+  "logoga-kottide-hind": "pris-pasar-med-tryck",
+  "logoga-kottide-tellimine": "bestalla-pasar-med-tryck",
+  "siiditrykk-voi-digitrykk": "screentryck-eller-digitaltryck",
+  "arikingituste-kotid": "pasar-foretagsgavor",
+  "kaupluse-pakendi-valimine": "butiksforpackning-med-logo",
+  "logoga-kotid-turunduses": "pasar-med-logo-i-marknadsforing",
+  "messikotid": "massapasar",
+  "nooriga-kottide-juhend": "snorpasar-guide",
+  "riidest-kingikotid": "presentpasar-i-tyg",
+  "logoga-sussikotid": "gympapasar-med-tryck",
+  "sussikott-voi-puuvillakott": "gympapas-eller-tygpas",
+  "kottide-keskkonnamoju": "papperspas-tygpas-plastpas-miljo",
+  "puuvillakoti-keskkonnamoju": "tygpasens-miljopaverkan"
+},
+  blogEtToLocal: {
+  "paberkotid-klassikaline-jatkusuutlik-pakendilahendus": "papperspasar-klassisk-hallbar-forpackning",
+  "riidest-kotid-keskkonnasõbralik-valik": "tygpasar-miljovanligt-val"
+},
 }
 
 export const config = {

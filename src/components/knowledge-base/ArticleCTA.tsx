@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import type { KnowledgeCta, ProductCategoryHref } from '@/lib/knowledge-base'
 import { trackEvent } from '@/lib/analytics'
-import { getFiUi, hrefPath, isFiMarket } from '@/lib/market'
+import { getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
 
 const ET_COPY: Record<string, { title: string; body: string }> = {
   '/riidest-kotid': {
@@ -45,7 +45,7 @@ export default function ArticleCTA({
   placement?: 'inline' | 'sidebar' | 'overview'
   cta?: KnowledgeCta
 }) {
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
   const fiCopy = fi ? (getFiUi().articleCta as Record<string, { title: string; body: string }>) : null
   // productHref may already be a FI path; map common FI paths back for copy lookup
   const etKey =

@@ -1,47 +1,98 @@
-import { isFiMarket, displayProductSlug } from './config'
-import ui from './data/fi-ui.json'
-import cms from './data/fi-cms.json'
-import productsPack from './data/fi-products.json'
-import kbUi from './data/fi-kb-ui.json'
-import guaranteesPack from './data/fi-guarantees.json'
+import { displayProductSlug, getMarket, isLocalizedMarket } from './config'
+import fiUi from './data/fi-ui.json'
+import seUi from './data/se-ui.json'
+import fiCms from './data/fi-cms.json'
+import seCms from './data/se-cms.json'
+import fiProducts from './data/fi-products.json'
+import seProducts from './data/se-products.json'
+import fiKbUi from './data/fi-kb-ui.json'
+import seKbUi from './data/se-kb-ui.json'
+import fiGuarantees from './data/fi-guarantees.json'
+import seGuarantees from './data/se-guarantees.json'
 
-const cmsStrings = (cms as { strings: Record<string, string> }).strings || {}
-const productBySlug = new Map(
-  ((productsPack as { products: Array<Record<string, unknown>> }).products || []).map((p) => [
-    String(p.slug),
-    p,
-  ])
-)
+type UiPack = typeof fiUi
+type CmsPack = { strings: Record<string, string> }
+type ProductsPack = { products: Array<Record<string, unknown>> }
+type GuaranteesPack = { items: Array<{ id: number; title: string; description: string }> }
 
+function activeUi(): UiPack | null {
+  const m = getMarket()
+  if (m === 'fi') return fiUi as UiPack
+  if (m === 'se') return seUi as unknown as UiPack
+  return null
+}
+
+function activeCms(): CmsPack | null {
+  const m = getMarket()
+  if (m === 'fi') return fiCms as CmsPack
+  if (m === 'se') return seCms as CmsPack
+  return null
+}
+
+function activeProducts(): ProductsPack | null {
+  const m = getMarket()
+  if (m === 'fi') return fiProducts as ProductsPack
+  if (m === 'se') return seProducts as ProductsPack
+  return null
+}
+
+function activeKbUi() {
+  const m = getMarket()
+  if (m === 'fi') return fiKbUi
+  if (m === 'se') return seKbUi
+  return null
+}
+
+function activeGuarantees(): GuaranteesPack | null {
+  const m = getMarket()
+  if (m === 'fi') return fiGuarantees as GuaranteesPack
+  if (m === 'se') return seGuarantees as GuaranteesPack
+  return null
+}
+
+function productBySlugMap() {
+  const pack = activeProducts()
+  if (!pack) return new Map<string, Record<string, unknown>>()
+  return new Map((pack.products || []).map((p) => [String(p.slug), p]))
+}
+
+/** Active market UI pack (FI or SE). Prefer getMarketUi(); getFiUi kept for call-site compat. */
+export function getMarketUi() {
+  return activeUi() as UiPack
+}
+
+/** @deprecated use getMarketUi — returns FI or SE pack when localized */
 export function getFiUi() {
-  return ui as typeof ui
+  return getMarketUi()
 }
 
 export function getFiKbUi() {
-  return kbUi as typeof kbUi
+  return (activeKbUi() || fiKbUi) as typeof fiKbUi
 }
 
-/** Overlay Finnish CMS values onto a flat key→value map from getSiteContent() */
+export function getMarketKbUi() {
+  return activeKbUi()
+}
+
+/** Overlay localized CMS values onto a flat key→value map from getSiteContent() */
 export function localizeContentMap(content: Record<string, string>) {
-  if (!isFiMarket()) return content
+  const cms = activeCms()
+  if (!cms) return content
   const out = { ...content }
-  for (const [composite, value] of Object.entries(cmsStrings)) {
+  for (const [composite, value] of Object.entries(cms.strings || {})) {
     const key = composite.includes('::') ? composite.split('::').slice(1).join('::') : composite
-    if (key in out || Object.prototype.hasOwnProperty.call(content, key)) {
-      out[key] = value
-    } else {
-      // Still set — many consumers look up by key even if missing from ET map
-      out[key] = value
-    }
+    out[key] = value
   }
   return out
 }
 
-/** Overlay Finnish values onto website_content row arrays */
+/** Overlay localized values onto website_content row arrays */
 export function localizeContentRows<T extends { key: string; value?: string | null; page?: string | null }>(
   rows: T[] | null | undefined
 ): T[] {
-  if (!isFiMarket() || !rows) return rows || []
+  const cms = activeCms()
+  if (!cms || !rows) return rows || []
+  const cmsStrings = cms.strings || {}
   return rows.map((row) => {
     const page = row.page || ''
     const candidates = [`${page}::${row.key}`, row.key]
@@ -50,7 +101,6 @@ export function localizeContentRows<T extends { key: string; value?: string | nu
         return { ...row, value: cmsStrings[c] }
       }
     }
-    // try suffix match for keys without page in pack
     for (const [composite, value] of Object.entries(cmsStrings)) {
       if (composite.endsWith(`::${row.key}`) || composite === row.key) {
         return { ...row, value }
@@ -62,28 +112,28 @@ export function localizeContentRows<T extends { key: string; value?: string | nu
 
 export function localizeProduct<T extends Record<string, unknown>>(product: T | null | undefined): T | null {
   if (!product) return null
-  if (!isFiMarket()) return product
+  if (!isLocalizedMarket()) return product
   const etSlug = String(product.slug || '')
-  const fi = productBySlug.get(etSlug)
-  if (!fi) {
+  const localized = productBySlugMap().get(etSlug)
+  if (!localized) {
     return {
       ...product,
       slug: displayProductSlug(etSlug),
       slug_et: etSlug,
     }
   }
-  const colorLabels = (fi.color_labels || {}) as Record<string, string>
+  const colorLabels = (localized.color_labels || {}) as Record<string, string>
   return {
     ...product,
     slug_et: etSlug,
     slug: displayProductSlug(etSlug),
-    name: fi.name ?? product.name,
-    description: fi.description ?? product.description,
-    long_description: fi.long_description ?? product.long_description,
-    seo_title: fi.seo_title ?? product.seo_title,
-    seo_description: fi.seo_description ?? product.seo_description,
-    seo_keywords: fi.seo_keywords ?? product.seo_keywords,
-    material: fi.material ?? product.material,
+    name: localized.name ?? product.name,
+    description: localized.description ?? product.description,
+    long_description: localized.long_description ?? product.long_description,
+    seo_title: localized.seo_title ?? product.seo_title,
+    seo_description: localized.seo_description ?? product.seo_description,
+    seo_keywords: localized.seo_keywords ?? product.seo_keywords,
+    material: localized.material ?? product.material,
     color_labels: colorLabels,
   }
 }
@@ -94,37 +144,46 @@ export function localizeProducts<T extends Record<string, unknown>>(products: T[
 }
 
 export function cmsValue(page: string, key: string, fallback = '') {
-  if (!isFiMarket()) return fallback
-  return cmsStrings[`${page}::${key}`] || cmsStrings[key] || fallback
+  const cms = activeCms()
+  if (!cms) return fallback
+  return cms.strings[`${page}::${key}`] || cms.strings[key] || fallback
 }
 
 export function localizeGuarantees<T extends { id?: number | string; title?: string; description?: string }>(
   items: T[] | null | undefined
 ): T[] {
-  if (!isFiMarket() || !items) return items || []
-  const byId = new Map(
-    ((guaranteesPack as { items: Array<{ id: number; title: string; description: string }> }).items || []).map(
-      (g) => [g.id, g]
-    )
-  )
+  const pack = activeGuarantees()
+  if (!pack || !items) return items || []
+  const byId = new Map((pack.items || []).map((g) => [g.id, g]))
   return items.map((item) => {
-    const fi = item.id != null ? byId.get(Number(item.id)) : undefined
-    if (!fi) return item
-    return { ...item, title: fi.title, description: fi.description }
+    const hit = item.id != null ? byId.get(Number(item.id)) : undefined
+    if (!hit) return item
+    return { ...item, title: hit.title, description: hit.description }
   })
 }
 
-const PORTFOLIO_CATEGORY_FI: Record<string, string> = {
-  'riidest kotid': 'Kangaskassit',
-  'paberkotid': 'Paperikassit',
-  'nööriga kotid': 'Nyöripussit',
-  'nooriga kotid': 'Nyöripussit',
-  'sussikotid': 'Jumppapussit',
-  'üldine': 'Yleinen',
+const PORTFOLIO_CATEGORY: Record<'fi' | 'se', Record<string, string>> = {
+  fi: {
+    'riidest kotid': 'Kangaskassit',
+    paberkotid: 'Paperikassit',
+    'nööriga kotid': 'Nyöripussit',
+    'nooriga kotid': 'Nyöripussit',
+    sussikotid: 'Jumppapussit',
+    üldine: 'Yleinen',
+  },
+  se: {
+    'riidest kotid': 'Tygpåsar',
+    paberkotid: 'Papperspåsar',
+    'nööriga kotid': 'Snörpåsar',
+    'nooriga kotid': 'Snörpåsar',
+    sussikotid: 'Gympapåsar',
+    üldine: 'Allmänt',
+  },
 }
 
 export function localizePortfolioCategory(category: string | null | undefined): string {
   if (!category) return ''
-  if (!isFiMarket()) return category
-  return PORTFOLIO_CATEGORY_FI[category.toLowerCase()] || category
+  const m = getMarket()
+  if (m !== 'fi' && m !== 'se') return category
+  return PORTFOLIO_CATEGORY[m][category.toLowerCase()] || category
 }

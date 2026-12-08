@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { getFiUi, isFiMarket } from '@/lib/market';
+import { getFiUi, isLocalizedMarket } from '@/lib/market';
 
 interface ColorPickerProps {
   selectedColor: string | null;
@@ -62,7 +62,7 @@ const ColorPicker: React.FC<ColorPickerProps> = ({
       oranz: 'Oranssi',
       granate: 'Granaatinpunainen',
     }
-    if (isFiMarket() && fiLabels[colorValueLower]) return fiLabels[colorValueLower]
+    if (isLocalizedMarket() && fiLabels[colorValueLower]) return fiLabels[colorValueLower]
 
     return colorValueLower === 'naturalne' ? 'Naturalne' :
       colorValueLower === 'punane' ? 'Punane' :
@@ -89,7 +89,7 @@ const ColorPicker: React.FC<ColorPickerProps> = ({
   return (
     <div>
       <label className="field-label" htmlFor="product-color">
-        {isFiMarket() ? getFiUi().product.color : 'Värv'}
+        {isLocalizedMarket() ? getFiUi().product.color : 'Värv'}
       </label>
       <select
         id="product-color"
@@ -97,7 +97,7 @@ const ColorPicker: React.FC<ColorPickerProps> = ({
         onChange={(e) => onColorSelect(e.target.value)}
         className="field-input"
       >
-        <option value="">{isFiMarket() ? getFiUi().product.chooseColor : 'Vali värv'}</option>
+        <option value="">{isLocalizedMarket() ? getFiUi().product.chooseColor : 'Vali värv'}</option>
         {colors.map((color) => (
           <option key={color} value={color}>
             {getColorLabel(color)}

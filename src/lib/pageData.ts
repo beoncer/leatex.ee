@@ -2,7 +2,7 @@ import { createClient } from '@supabase/supabase-js'
 import { getSiteContent } from '@/lib/supabase'
 import { getBlogContent, getBlogPosts, getBlogPost } from '@/lib/blog'
 import { CATEGORY_IMAGES } from '@/lib/categoryImages'
-import { hrefPath, isFiMarket, localizeContentRows, localizeGuarantees } from '@/lib/market'
+import { hrefPath, isLocalizedMarket, localizeContentRows, localizeGuarantees, marketPick } from '@/lib/market'
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -17,44 +17,44 @@ export const DEFAULT_NAP = {
 
 export async function getTootedPageData() {
   const content = await getSiteContent()
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   const categories = [
     {
       id: 'cotton_bag',
-      name: content.product_category_1_name || (fi ? 'Kangaskassit' : 'Riidest kotid'),
+      name: content.product_category_1_name || (marketPick('Riidest kotid', 'Kangaskassit', 'Tygpåsar')),
       image: CATEGORY_IMAGES.riidest,
       link: hrefPath('/riidest-kotid'),
       description:
         content.product_category_1_description ||
-        (fi ? 'Laadukkaat puuvillakassit brändillesi' : 'Kvaliteetsed puuvillakotid sinu brändile'),
+        (marketPick('Kvaliteetsed puuvillakotid sinu brändile', 'Laadukkaat puuvillakassit brändillesi', 'Kvalitetsbomullspåsar för ditt varumärke')),
     },
     {
       id: 'paper_bag',
-      name: content.product_category_2_name || (fi ? 'Paperikassit' : 'Paberkotid'),
+      name: content.product_category_2_name || (marketPick('Paberkotid', 'Paperikassit', 'Papperspåsar')),
       image: CATEGORY_IMAGES.paber,
       link: hrefPath('/paberkotid'),
       description:
         content.product_category_2_description ||
-        (fi ? 'Ympäristöystävälliset paperikassit' : 'Keskkonnasõbralikud paberkotid'),
+        (marketPick('Keskkonnasõbralikud paberkotid', 'Ympäristöystävälliset paperikassit', 'Miljövänliga papperspåsar')),
     },
     {
       id: 'drawstring_bag',
-      name: content.product_category_3_name || (fi ? 'Nyöripussit' : 'Nööriga kotid'),
+      name: content.product_category_3_name || (marketPick('Nööriga kotid', 'Nyöripussit', 'Snörpåsar')),
       image: CATEGORY_IMAGES.nooriga,
       link: hrefPath('/nooriga-kotid'),
       description:
         content.product_category_3_description ||
-        (fi ? 'Käytännölliset nyöripussit' : 'Mugavad nööriga kotid'),
+        (marketPick('Mugavad nööriga kotid', 'Käytännölliset nyöripussit', 'Praktiska snörpåsar')),
     },
     {
       id: 'shoebag',
-      name: content.product_category_4_name || (fi ? 'Jumppapussit' : 'Sussikotid'),
+      name: content.product_category_4_name || (marketPick('Sussikotid', 'Jumppapussit', 'Gympapåsar')),
       image: CATEGORY_IMAGES.sussi,
       link: hrefPath('/sussikotid'),
       description:
         content.product_category_4_description ||
-        (fi ? 'Kätevät jumppapussit' : 'Elegantsed sussikotid'),
+        (marketPick('Elegantsed sussikotid', 'Kätevät jumppapussit', 'Praktiska gympapåsar')),
     },
   ]
 
@@ -65,13 +65,13 @@ export async function getTootedPageData() {
 
   return {
     pageContent: {
-      heading: content.tooted_page_heading || (fi ? 'Tuotteemme' : 'Meie tooted'),
+      heading: content.tooted_page_heading || (marketPick('Meie tooted', 'Tuotteemme', 'Våra produkter')),
       description:
         content.tooted_page_description ||
         (fi
           ? 'Valitse ympäristöystävälliset paperikassit ja laadukkaat puuvillakassit — täydellisiä yrityslahjoiksi, ostoskasseiksi ja mainontaan.'
           : 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.'),
-      blog_section_title: content.tooted_blog_section_title || (fi ? 'Blogiartikkelit' : 'Blogi artiklid'),
+      blog_section_title: content.tooted_blog_section_title || (marketPick('Blogi artiklid', 'Blogiartikkelit', 'Bloggartiklar')),
     },
     categories,
     guarantees: localizeGuarantees(guarantees || []),
@@ -83,7 +83,7 @@ export async function getMeistPageData() {
   const { data } = await supabase.from('website_content').select('key, value').eq('page', 'meist')
   const rows = localizeContentRows((data || []).map((row) => ({ ...row, page: 'meist' })))
   const get = (key: string, fallback = '') => rows.find((row) => row.key === key)?.value || fallback
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   const stats = []
   for (let i = 1; i <= 6; i++) {
@@ -107,7 +107,7 @@ export async function getMeistPageData() {
   }
 
   return {
-    header: get('meist_header', fi ? 'Meistä' : 'Meist'),
+    header: get('meist_header', marketPick('Meist', 'Meistä', 'Om oss')),
     headerHighlight: get('meist_header_highlight'),
     description: get(
       'meist_description',
@@ -117,11 +117,11 @@ export async function getMeistPageData() {
     ),
     stats,
     promises,
-    promisesTitle: get('meist_promises_title', fi ? 'Lupauksemme' : 'Meie lubadused'),
+    promisesTitle: get('meist_promises_title', marketPick('Meie lubadused', 'Lupauksemme', 'Våra löften')),
     promisesSubtitle: get('meist_promises_subtitle'),
     ctaTitle: get('meist_cta_title'),
     ctaText: get('meist_cta_text'),
-    ctaButton: get('meist_cta_button', fi ? 'Ota yhteyttä' : 'Võta ühendust'),
+    ctaButton: get('meist_cta_button', marketPick('Võta ühendust', 'Ota yhteyttä', 'Kontakta oss')),
     missionTitle: get('meist_mission_title'),
     missionTexts,
   }
@@ -131,7 +131,7 @@ export async function getContactPageData() {
   const { data } = await supabase.from('website_content').select('key, value').eq('page', 'contact')
   const rows = localizeContentRows((data || []).map((row) => ({ ...row, page: 'contact' })))
   const get = (key: string, fallback = '') => rows.find((row) => row.key === key)?.value || fallback
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   return {
     header: get('contact_header', fi ? 'Ota meihin yhteyttä' : 'Kontakt'),

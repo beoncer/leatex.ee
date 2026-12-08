@@ -1,10 +1,10 @@
 import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
-import { getFiUi, hrefPath, isFiMarket } from '@/lib/market'
+import { getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
 
 export default async function CTASection() {
   const content = await getSiteContent()
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
   const ui = fi ? getFiUi() : null
 
   return (

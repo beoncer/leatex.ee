@@ -3,15 +3,12 @@ import { createClient } from '@supabase/supabase-js'
 import { SITE_URL } from '@/lib/seo'
 import { knowledgeBaseHref } from '@/lib/knowledge-base'
 import { getAllArticles } from '@/lib/knowledge-base/server'
-import { hrefPath, isFiMarket, productHref } from '@/lib/market'
-import fiRoutes from '@/lib/market/data/fi-routes.json'
+import { getContentLocale, hrefPath, productHref } from '@/lib/market'
 
 const STATIC_LASTMOD = new Date('2026-01-01T00:00:00.000Z')
 
 function blogHref(etSlug: string) {
-  if (!isFiMarket()) return `/blogi/${etSlug}`
-  const fi = (fiRoutes.blog as Record<string, string>)[etSlug]
-  return `/blogi/${fi || etSlug}`
+  return hrefPath(`/blogi/${etSlug}`)
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -20,9 +17,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
   )
 
-  const fi = isFiMarket()
-  const kbLocale = fi ? 'fi' : 'et'
-  const kbBase = knowledgeBaseHref(kbLocale)
+  const kbLocale = getContentLocale()
+  const kbBase = knowledgeBaseHref(kbLocale === 'sv' ? 'sv' : kbLocale)
   const kbArticles = getAllArticles({ locale: kbLocale })
 
   const staticPaths = [

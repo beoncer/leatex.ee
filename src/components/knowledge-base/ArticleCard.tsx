@@ -1,11 +1,11 @@
 import Link from 'next/link'
 import SmartImage from '@/components/ui/SmartImage'
 import { categoryLabel, knowledgeArticleHref, type KnowledgeArticle } from '@/lib/knowledge-base'
-import { getFiUi, isFiMarket } from '@/lib/market'
+import { getFiUi, isLocalizedMarket } from '@/lib/market'
 
 export default function ArticleCard({ article }: { article: KnowledgeArticle }) {
   const href = knowledgeArticleHref(article.slug, article.locale)
-  const fi = isFiMarket() || article.locale === 'fi'
+  const fi = isLocalizedMarket() || article.locale === 'fi'
   const reading = fi
     ? getFiUi().common.readingTime.replace('{minutes}', String(article.readingTimeMinutes))
     : `${article.readingTimeMinutes} min lugemist`

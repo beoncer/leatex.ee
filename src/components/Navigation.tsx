@@ -3,12 +3,12 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { hrefPath, isFiMarket, getFiUi } from '@/lib/market'
+import { getContentLocale, getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
 
 const showBlog = process.env.NEXT_PUBLIC_SHOW_BLOG === 'true'
 
 function navItems() {
-  if (isFiMarket()) {
+  if (isLocalizedMarket()) {
     const ui = getFiUi().nav
     return [
       { name: ui.home, href: hrefPath('/') },
@@ -36,10 +36,13 @@ export default function Navigation() {
   const isHome = pathname === '/'
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const items = navItems()
-  const quoteLabel = isFiMarket() ? getFiUi().nav.requestQuote : 'Küsi pakkumist'
+  const quoteLabel = isLocalizedMarket() ? getFiUi().nav.requestQuote : 'Küsi pakkumist'
   const contactHref = hrefPath('/kontakt')
-  const openLabel = isFiMarket() ? 'Avaa valikko' : 'Ava menüü'
-  const closeLabel = isFiMarket() ? 'Sulje valikko' : 'Sulge menüü'
+  const locale = getContentLocale()
+  const openLabel =
+    locale === 'fi' ? 'Avaa valikko' : locale === 'sv' ? 'Öppna meny' : 'Ava menüü'
+  const closeLabel =
+    locale === 'fi' ? 'Sulje valikko' : locale === 'sv' ? 'Stäng meny' : 'Sulge menüü'
 
   useEffect(() => {
     if (!isMenuOpen) return

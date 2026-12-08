@@ -1,0 +1,44 @@
+{
+  "note": "Knowledge Base UI labels and category names.",
+  "overview": {
+    "eyebrow": "Råd och guider",
+    "title": "Kunskapsbank",
+    "description": "Praktiska råd och fördjupande guider om påsar, tryckteknik och förpackningslösningar. Hitta rätt lösning för ditt företag.",
+    "featuredHeading": "Utvalda",
+    "articlesHeading": "Artiklar",
+    "searchPlaceholder": "Sök efter titel, ämne eller nyckelord…",
+    "resultsLabel": "resultat",
+    "empty": "Inga artiklar hittades. Prova en annan sökning eller kategori.",
+    "clearFilters": "Rensa filter",
+    "backLink": "← Tillbaka till kunskapsbanken",
+    "homepageSection": {
+      "eyebrow": "Råd och guider",
+      "title": "Nyttig läsning",
+      "description": "Praktiska råd som hjälper dig välja rätt påsar och trycklösningar för ditt företag.",
+      "cta": "Se kunskapsbanken →"
+    }
+  },
+  "categories": {
+    "note": "Package category IDs used in article frontmatter + UI labels",
+    "packageToUi": {
+      "cotton": "riidest-kotid",
+      "paper": "paberkotid",
+      "drawstring": "nooriga-kotid",
+      "backpack": "sussikotid",
+      "printing": "trykk",
+      "environment": "keskkond",
+      "sustainability": "keskkond",
+      "business": "ariklient"
+    },
+    "uiLabels": {
+      "riidest-kotid": "Tygpåsar",
+      "paberkotid": "Papperspåsar",
+      "nooriga-kotid": "Snörpåsar",
+      "sussikotid": "Gympapåsar",
+      "trykk": "Tryck och personalisering",
+      "keskkond": "Miljö och hållbarhet",
+      "ariklient": "Råd för företagskunder",
+      "all": "Alla artiklar"
+    }
+  }
+}

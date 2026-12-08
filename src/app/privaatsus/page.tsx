@@ -4,10 +4,10 @@ import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
 import { legalPageMetadata } from "@/lib/seo";
-import { cmsValue, getFiUi, hrefPath, isFiMarket } from "@/lib/market";
+import { cmsValue, getFiUi, hrefPath, isLocalizedMarket } from "@/lib/market";
 
 export async function generateMetadata(): Promise<Metadata> {
-  if (isFiMarket()) {
+  if (isLocalizedMarket()) {
     return legalPageMetadata(
       "privaatsus",
       "Tietosuojaseloste – henkilötietojen suoja",
@@ -22,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const Privaatsus: React.FC = () => {
-  const fi = isFiMarket();
+  const fi = isLocalizedMarket();
   const ui = fi ? getFiUi() : null;
   const fiTitle = cmsValue("privaatsus", "privaatsus_page_title", "Tietosuojaseloste");
   const fiContent = cmsValue("privaatsus", "privaatsus_page_content", "");

@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
-import { isFiMarket, localizeContentRows } from '@/lib/market'
+import { isLocalizedMarket, localizeContentRows } from '@/lib/market'
 
 interface FAQ {
   question: string
@@ -16,7 +16,7 @@ interface FAQSectionProps {
 const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
   const [faqs, setFaqs] = useState<FAQ[]>([])
   const [loading, setLoading] = useState(true)
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   useEffect(() => {
     const fetchFAQs = async () => {

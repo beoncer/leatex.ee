@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "dev:fi": "NEXT_PUBLIC_MARKET=fi next dev -p 3003 -H 127.0.0.1",
+    "dev:se": "NEXT_PUBLIC_MARKET=se NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3004 next dev -p 3004 -H 127.0.0.1",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

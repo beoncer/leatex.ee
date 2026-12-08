@@ -1,4 +1,4 @@
-import { getFiUi, isFiMarket } from '@/lib/market'
+import { getFiUi, isLocalizedMarket } from '@/lib/market'
 
 interface BenefitsPanelProps {
   leftText: string
@@ -15,7 +15,7 @@ export default function BenefitsPanel({
   email,
   phone,
 }: BenefitsPanelProps) {
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
   const ui = fi ? getFiUi() : null
   const items = [
     leftText,

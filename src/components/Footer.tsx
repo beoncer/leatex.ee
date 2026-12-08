@@ -1,9 +1,9 @@
 import Link from 'next/link'
-import { hrefPath, isFiMarket, getFiUi } from '@/lib/market'
+import { hrefPath, isLocalizedMarket, getFiUi } from '@/lib/market'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
   const ui = fi ? getFiUi() : null
 
   const quickLinks = fi

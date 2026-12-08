@@ -2,11 +2,11 @@ import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
 import SmartImage from '@/components/ui/SmartImage'
 import { CATEGORY_IMAGES, categoryImageForLink } from '@/lib/categoryImages'
-import { hrefPath, isFiMarket } from '@/lib/market'
+import { hrefPath, isLocalizedMarket } from '@/lib/market'
 
 export default async function ProductCategoriesSection() {
   const content = await getSiteContent()
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   const categories = [
     {

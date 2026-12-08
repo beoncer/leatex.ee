@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { supabase } from '@/lib/supabase'
 import SmartImage from '@/components/ui/SmartImage'
-import { getFiUi, hrefPath, isFiMarket, localizeProducts, productHref } from '@/lib/market'
+import { getFiUi, hrefPath, isLocalizedMarket, localizeProducts, productHref } from '@/lib/market'
 
 type Product = {
   id: string
@@ -80,7 +80,7 @@ export default async function FeaturedProductsSection() {
     return product.base_price * (mult ?? 0.8)
   }
 
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
   const ui = fi ? getFiUi() : null
 
   return (

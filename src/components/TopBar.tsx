@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
-import { cmsValue, isFiMarket } from '@/lib/market'
+import { cmsValue, isLocalizedMarket } from '@/lib/market'
 
 interface TopBarContent {
   leftText: string
@@ -55,13 +55,13 @@ export default function TopBar() {
         const middleFallback = 'Tasuta tarne al.150 €+km tellimusest'
         const hoursFallback = 'E-R: 9:00 - 17:00'
         setContent({
-          leftText: isFiMarket()
+          leftText: isLocalizedMarket()
             ? cmsValue('global', 'topbar_left_text', leftTextData?.value || leftFallback)
             : leftTextData?.value || leftFallback,
-          middleText: isFiMarket()
+          middleText: isLocalizedMarket()
             ? cmsValue('global', 'topbar_middle_text', middleTextData?.value || middleFallback)
             : middleTextData?.value || middleFallback,
-          openingHours: isFiMarket()
+          openingHours: isLocalizedMarket()
             ? cmsValue('global', 'topbar_opening_hours', openingHoursData?.value || hoursFallback)
             : openingHoursData?.value || hoursFallback,
           email: emailData?.value || 'pavel@leatex.ee',

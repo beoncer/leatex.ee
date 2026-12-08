@@ -9,13 +9,13 @@ import {
   hreflangForKnowledgeBaseOverview,
 } from '@/lib/knowledge-base/server'
 import { DEFAULT_OG_IMAGE, SITE_URL } from '@/lib/site'
-import { getMarket, getFiKbUi, isFiMarket } from '@/lib/market'
+import { getContentLocale, getMarket, getFiKbUi, isLocalizedMarket } from '@/lib/market'
 import type { KnowledgeLocale } from '@/lib/knowledge-base'
 
-const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
-const fiUi = isFiMarket() ? getFiKbUi().overview : null
+const locale: KnowledgeLocale = getContentLocale()
+const fiUi = isLocalizedMarket() ? getFiKbUi().overview : null
 
-export const metadata: Metadata = isFiMarket()
+export const metadata: Metadata = isLocalizedMarket()
   ? {
       title: { absolute: 'Tietopankki – vinkkejä kasseihin ja painatukseen | Leatex' },
       description:
@@ -29,7 +29,7 @@ export const metadata: Metadata = isFiMarket()
         description: 'Käytännön vinkkejä kasseista, painotekniikoista ja pakkausratkaisuista.',
         url: `${SITE_URL}${knowledgeBaseHref('fi')}`,
         siteName: 'Leatex',
-        locale: 'fi_FI',
+        locale: getMarket() === 'se' ? 'sv_SE' : getMarket() === 'fi' ? 'fi_FI' : 'et_EE',
         type: 'website',
         images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: 'Leatex tietopankki' }],
       },

@@ -6,9 +6,10 @@ function resolveSiteUrl(): string {
     return /^https?:\/\//i.test(fromEnv) ? fromEnv : `https://${fromEnv}`
   }
   // Fallback when SITE_URL is unset: market-aware default
-  return (process.env.NEXT_PUBLIC_MARKET || 'et').toLowerCase() === 'fi'
-    ? 'https://www.leatex.fi'
-    : 'https://www.leatex.ee'
+  const market = (process.env.NEXT_PUBLIC_MARKET || 'et').toLowerCase()
+  if (market === 'fi') return 'https://www.leatex.fi'
+  if (market === 'se' || market === 'sv') return 'https://www.leatex.se'
+  return 'https://www.leatex.ee'
 }
 
 export const SITE_URL = resolveSiteUrl()
@@ -36,7 +37,15 @@ export function absoluteProductUrl(etOrDisplaySlug: string): string {
 export function toRelativeHref(url: string): string {
   if (!url) return '/'
   let href = url
-  for (const origin of [SITE_URL, 'https://www.leatex.ee', 'https://leatex.ee', 'https://www.leatex.fi', 'https://leatex.fi']) {
+  for (const origin of [
+    SITE_URL,
+    'https://www.leatex.ee',
+    'https://leatex.ee',
+    'https://www.leatex.fi',
+    'https://leatex.fi',
+    'https://www.leatex.se',
+    'https://leatex.se',
+  ]) {
     if (href.startsWith(origin)) {
       href = href.slice(origin.length) || '/'
       break

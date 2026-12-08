@@ -13,7 +13,7 @@ import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 import SmartImage from '@/components/ui/SmartImage';
 import FileUploadField from '@/components/ui/FileUploadField';
-import { getFiUi, hrefPath, isFiMarket, productHref } from '@/lib/market'
+import { getFiUi, hrefPath, isLocalizedMarket, productHref } from '@/lib/market'
 
 
 interface Product {
@@ -58,7 +58,7 @@ interface ProductDetailClientProps {
 }
 
 function categoryFromType(type?: string) {
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
   const ui = fi ? getFiUi() : null
   switch (type) {
     case 'cotton_bag':
@@ -111,7 +111,7 @@ export default function ProductDetailClient({
 
   // Handle inquiry form submission
   const handleInquirySubmit = async () => {
-    const fi = isFiMarket()
+    const fi = isLocalizedMarket()
     const ui = fi ? getFiUi() : null
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -194,7 +194,7 @@ export default function ProductDetailClient({
 
       if (result.success) {
         setSubmitMessage(
-          isFiMarket()
+          isLocalizedMarket()
             ? getFiUi().contactForm.success
             : "Päring saadetud! Võtame teiega peagi ühendust."
         );
@@ -211,7 +211,7 @@ export default function ProductDetailClient({
     } catch (error) {
       console.error('Error sending inquiry:', error);
       setSubmitMessage(
-        isFiMarket()
+        isLocalizedMarket()
           ? getFiUi().contactForm.error
           : "Päringu saatmine ebaõnnestus. Palun proovige uuesti."
       );
@@ -434,15 +434,15 @@ export default function ProductDetailClient({
       <div className="min-h-screen bg-white">
         <div className="container-custom pb-14 pt-6 text-center md:pb-16 md:pt-8">
           <h2 className="mb-3 text-2xl font-semibold text-ink">
-            {isFiMarket() ? getFiUi().common.notFoundProductTitle : 'Toodet ei leitud'}
+            {isLocalizedMarket() ? getFiUi().common.notFoundProductTitle : 'Toodet ei leitud'}
           </h2>
           <p className="mb-8 text-ink-soft">
-            {isFiMarket()
+            {isLocalizedMarket()
               ? getFiUi().common.notFoundProductBody
               : 'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi tooteid.'}
           </p>
           <Link href={hrefPath('/tooted')} className="btn-primary">
-            {isFiMarket() ? getFiUi().common.backToProducts : 'Tagasi toodete juurde'}
+            {isLocalizedMarket() ? getFiUi().common.backToProducts : 'Tagasi toodete juurde'}
           </Link>
         </div>
       </div>
@@ -454,8 +454,8 @@ export default function ProductDetailClient({
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
         <WorkingBreadcrumb
           items={[
-            { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
-            { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
+            { name: isLocalizedMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+            { name: isLocalizedMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
             ...(categoryFromType(product.type)
               ? [
                   {
@@ -523,7 +523,7 @@ export default function ProductDetailClient({
 
               {product.model && (
                 <p className="mt-1.5 text-sm text-ink-soft sm:text-base">
-                  {isFiMarket() ? getFiUi().product.model : 'Mudel'}: {product.model}
+                  {isLocalizedMarket() ? getFiUi().product.model : 'Mudel'}: {product.model}
                 </p>
               )}
 
@@ -544,7 +544,7 @@ export default function ProductDetailClient({
               {product.sizes && product.sizes.length > 0 && (
                 <div>
                   <label className="field-label" htmlFor="product-size">
-                    {isFiMarket() ? getFiUi().product.size : 'Suurus'}
+                    {isLocalizedMarket() ? getFiUi().product.size : 'Suurus'}
                   </label>
                   <select
                     id="product-size"
@@ -552,7 +552,7 @@ export default function ProductDetailClient({
                     onChange={(e) => setSelectedSize(e.target.value)}
                     className="field-input"
                   >
-                    <option value="">{isFiMarket() ? getFiUi().product.chooseSize : 'Vali suurus'}</option>
+                    <option value="">{isLocalizedMarket() ? getFiUi().product.chooseSize : 'Vali suurus'}</option>
                     {product.sizes.map((size) => (
                       <option key={size} value={size}>
                         {size}
@@ -575,13 +575,13 @@ export default function ProductDetailClient({
             {/* Price calculator */}
             <div className="rounded-2xl border border-line bg-canvas p-4 sm:p-5">
               <h2 className="mb-4 text-base font-semibold text-ink sm:text-lg">
-                {isFiMarket() ? getFiUi().product.calculatePrice : 'Arvuta hind'}
+                {isLocalizedMarket() ? getFiUi().product.calculatePrice : 'Arvuta hind'}
               </h2>
 
               <div className="space-y-4">
                 <div>
                   <label className="field-label" htmlFor="product-quantity">
-                    {isFiMarket() ? getFiUi().product.quantity : 'Kogus'}
+                    {isLocalizedMarket() ? getFiUi().product.quantity : 'Kogus'}
                   </label>
                   <input
                     id="product-quantity"
@@ -589,14 +589,14 @@ export default function ProductDetailClient({
                     min="1"
                     value={quantity}
                     onChange={(e) => setQuantity(e.target.value)}
-                    placeholder={isFiMarket() ? getFiUi().product.qtyPlaceholder : 'Sisestage soovitud kogus'}
+                    placeholder={isLocalizedMarket() ? getFiUi().product.qtyPlaceholder : 'Sisestage soovitud kogus'}
                     className="field-input"
                   />
                 </div>
 
                 <div>
                   <label className="field-label" htmlFor="product-print-type">
-                    {isFiMarket() ? getFiUi().product.printType : 'Trüki tüüp'}
+                    {isLocalizedMarket() ? getFiUi().product.printType : 'Trüki tüüp'}
                   </label>
                   <select
                     id="product-print-type"
@@ -604,15 +604,15 @@ export default function ProductDetailClient({
                     onChange={(e) => setPrintType(e.target.value)}
                     className="field-input"
                   >
-                    <option value="without">{isFiMarket() ? getFiUi().product.noPrint : 'Ilma trükita'}</option>
-                    <option value="with">{isFiMarket() ? getFiUi().product.withPrint : 'Trükiga'}</option>
+                    <option value="without">{isLocalizedMarket() ? getFiUi().product.noPrint : 'Ilma trükita'}</option>
+                    <option value="with">{isLocalizedMarket() ? getFiUi().product.withPrint : 'Trükiga'}</option>
                   </select>
                 </div>
 
                 {printType === 'with' && (
                   <div>
                     <label className="field-label" htmlFor="product-color-count">
-                      {isFiMarket() ? getFiUi().product.colors : 'Värvide arv'}
+                      {isLocalizedMarket() ? getFiUi().product.colors : 'Värvide arv'}
                     </label>
                     <select
                       id="product-color-count"
@@ -622,7 +622,7 @@ export default function ProductDetailClient({
                     >
                       {[1, 2, 3, 4, 5, 6, 7, 8].map((count) => (
                         <option key={count} value={count.toString()}>
-                          {isFiMarket()
+                          {isLocalizedMarket()
                             ? (count === 1
                                 ? getFiUi().product.colorsCountOne
                                 : getFiUi().product.colorsCountMany
@@ -641,7 +641,7 @@ export default function ProductDetailClient({
                         {priceResult.breakdown.discount > 0 && (
                           <div className="flex justify-between text-accent">
                             <span>
-                              {isFiMarket() ? getFiUi().product.quantityDiscount : 'Koguse allahindlus'}:
+                              {isLocalizedMarket() ? getFiUi().product.quantityDiscount : 'Koguse allahindlus'}:
                             </span>
                             <span>-€{priceResult.breakdown.discount.toFixed(2)}</span>
                           </div>
@@ -649,26 +649,26 @@ export default function ProductDetailClient({
                         {priceResult.printCost > 0 && (
                           <div className="flex justify-between">
                             <span>
-                              {isFiMarket() ? getFiUi().product.printCost : 'Trükikulu'}:
+                              {isLocalizedMarket() ? getFiUi().product.printCost : 'Trükikulu'}:
                             </span>
                             <span>€{priceResult.printCost.toFixed(2)}</span>
                           </div>
                         )}
                       </div>
                       <div className="mt-2 flex items-center justify-between border-t border-line pt-2 text-xs text-ink-soft sm:text-sm">
-                        <span>{isFiMarket() ? getFiUi().product.pricePerItem : 'Hind/tk'}:</span>
+                        <span>{isLocalizedMarket() ? getFiUi().product.pricePerItem : 'Hind/tk'}:</span>
                         <span className="font-semibold text-ink">
                           €{priceResult.pricePerItem.toFixed(2)}
                         </span>
                       </div>
                       <div className="mt-1 flex items-center justify-between text-base font-semibold text-ink sm:text-lg">
-                        <span>{isFiMarket() ? getFiUi().product.total : 'Kokku'}:</span>
+                        <span>{isLocalizedMarket() ? getFiUi().product.total : 'Kokku'}:</span>
                         <span>€{priceResult.totalPrice.toFixed(2)}</span>
                       </div>
                     </>
                   )}
                   <p className="mt-2 text-xs text-muted">
-                    {isFiMarket()
+                    {isLocalizedMarket()
                       ? getFiUi().product.priceNote
                       : '* Hinnad on indikatiivsed ja ei sisalda käibemaksu'}
                   </p>
@@ -680,13 +680,13 @@ export default function ProductDetailClient({
             <div className="space-y-3 sm:space-y-4">
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <input
-                  placeholder={isFiMarket() ? getFiUi().contactForm.name : 'Nimi*'}
+                  placeholder={isLocalizedMarket() ? getFiUi().contactForm.name : 'Nimi*'}
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   className="field-input"
                 />
                 <input
-                  placeholder={isFiMarket() ? getFiUi().contactForm.email : 'E-mail*'}
+                  placeholder={isLocalizedMarket() ? getFiUi().contactForm.email : 'E-mail*'}
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -695,14 +695,14 @@ export default function ProductDetailClient({
               </div>
 
               <input
-                placeholder={isFiMarket() ? getFiUi().contactForm.phone : 'Telefoninumber*'}
+                placeholder={isLocalizedMarket() ? getFiUi().contactForm.phone : 'Telefoninumber*'}
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 className="field-input"
               />
 
               <textarea
-                placeholder={isFiMarket() ? getFiUi().contactForm.message : 'Lisainformatsioon*'}
+                placeholder={isLocalizedMarket() ? getFiUi().contactForm.message : 'Lisainformatsioon*'}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 className="field-input min-h-[100px] resize-none"
@@ -711,7 +711,7 @@ export default function ProductDetailClient({
               <FileUploadField
                 files={files}
                 onChange={setFiles}
-                label={isFiMarket() ? getFiUi().product.addFiles : 'Lisa failid (logo, makett, joonis)'}
+                label={isLocalizedMarket() ? getFiUi().product.addFiles : 'Lisa failid (logo, makett, joonis)'}
               />
 
               <button
@@ -721,8 +721,8 @@ export default function ProductDetailClient({
                 className="btn-primary w-full disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {isSubmitting
-                  ? (isFiMarket() ? getFiUi().productDetail.sending : 'Saadetakse...')
-                  : (isFiMarket() ? getFiUi().common.requestQuote : 'Küsi pakkumist')}
+                  ? (isLocalizedMarket() ? getFiUi().productDetail.sending : 'Saadetakse...')
+                  : (isLocalizedMarket() ? getFiUi().common.requestQuote : 'Küsi pakkumist')}
               </button>
 
               {submitMessage && (
@@ -743,7 +743,7 @@ export default function ProductDetailClient({
               )}
 
               <p className="text-center text-xs leading-relaxed text-muted">
-                {isFiMarket()
+                {isLocalizedMarket()
                   ? getFiUi().product.orderNote
                   : 'Tellimus läheb töösse ainult peale pakkumise ja digitaalse mustandi kinnitust.'}
               </p>
@@ -760,7 +760,7 @@ export default function ProductDetailClient({
         {relatedProducts.length > 0 ? (
           <section className="mt-12 md:mt-14">
             <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-              {isFiMarket()
+              {isLocalizedMarket()
                 ? getFiUi().productDetail.relatedProducts
                 : 'Seotud tooted'}
             </h2>

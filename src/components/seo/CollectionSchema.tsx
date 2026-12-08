@@ -1,5 +1,5 @@
 import { SITE_URL } from '@/lib/site'
-import { isFiMarket } from '@/lib/market'
+import { getContentLocale, isLocalizedMarket } from '@/lib/market'
 
 interface CollectionSchemaProps {
   name: string
@@ -21,7 +21,7 @@ export default function CollectionSchema({
   numberOfItems,
   mainEntity = [],
 }: CollectionSchemaProps) {
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   const collectionSchema = {
     '@context': 'https://schema.org',
@@ -62,7 +62,7 @@ export default function CollectionSchema({
         url: 'https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/site-assets/logo/1753687994168-File-EU.jpg',
       },
     },
-    inLanguage: fi ? 'fi' : 'et',
+    inLanguage: getContentLocale(),
     keywords: fi
       ? `${name.toLowerCase()}, kassit, pakkaukset, painatus, Suomi`
       : `${name.toLowerCase()}, kotid, pakendid, trükk, Estonia`,

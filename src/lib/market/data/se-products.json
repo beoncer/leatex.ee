@@ -1,0 +1,1299 @@
+{
+  "note": "All products in one file. Translate name, descriptions, SEO, material, color names. Keep id and prefer keeping slug. colors = internal Estonian keys (do not change, used for image lookup); color_labels = Swedish display names.",
+  "currency": "EUR",
+  "pricesExVat": true,
+  "products": [
+    {
+      "id": "e3ad338a-f274-4e58-8e6a-9d148295ee50",
+      "slug": "eritellimusel-paberkotid",
+      "slug_sv": "papperspasar-pa-bestallning",
+      "name": "Papperspåsar på beställning",
+      "type": "paper_bag",
+      "model": "2002",
+      "description": "Eleganta och robusta laminerade papperspåsar, utformade speciellt för företags behov. Tillverkade av 170 g/m² papper, tillgängliga i flera färger och med olika handtag. Perfekt premiumval för reklam, presentförpackning eller event. Tryckmöjlighet för logga eller budskap.",
+      "long_description": null,
+      "seo_title": "Papperspåsar på beställning med tryck – Leatex",
+      "seo_description": "Laminerade papperspåsar med logga efter dina behov. 170 g/m² papper, flera färger och handtag. Stilren lösning för tryck. Begär offert hos Leatex.",
+      "seo_keywords": "papperspåsar på beställning, laminerade papperspåsar, papperspåse med logga, reklamkassar företag, 170g papperspåsar, premium presentpåsar, papperspåsar med tryck, logopåsar, Leatex",
+      "material": "170 g/m² papper",
+      "sizes": [],
+      "colors": [
+        "valge",
+        "punane",
+        "kollane",
+        "oranz",
+        "pehme_kollane",
+        "roosa",
+        "royal_sinine",
+        "taevasinine",
+        "tume_roheline",
+        "tume_sinine",
+        "granate",
+        "must",
+        "hele_roheline",
+        "lilla",
+        "hall"
+      ],
+      "color_labels": {
+        "valge": "vit",
+        "punane": "röd",
+        "kollane": "gul",
+        "oranz": "orange",
+        "pehme_kollane": "ljusgul",
+        "roosa": "rosa",
+        "royal_sinine": "royalblå",
+        "taevasinine": "himmelsblå",
+        "tume_roheline": "mörkgrön",
+        "tume_sinine": "mörkblå",
+        "granate": "vinröd",
+        "must": "svart",
+        "hele_roheline": "ljusgrön",
+        "lilla": "lila",
+        "hall": "grå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.5,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "d4162c00-0117-40df-a024-0a43d4595921",
+      "slug": "keskmised-jutekotid",
+      "slug_sv": "medelstora-snorpasar",
+      "name": "Medelstora snörpåsar 150 g",
+      "type": "drawstring_bag",
+      "model": "3001",
+      "description": "Praktiska snörpåsar i 150 g/m² bomull för mindre föremål eller presentförpackning. Finns i fyra storlekar (9×12, 10×13, 11×15, 12×15 cm) och fem färger. Idealiska att personliggöra med logga – bra till event, kampanjer och profilgåvor.",
+      "long_description": null,
+      "seo_title": "Bomullssnörpåsar med logga – Leatex",
+      "seo_description": "Medelstora snörpåsar i 150 g/m² bomull, storlekar 9×12–12×15 cm. För små produkter och tryck med logga. 5 färger. Begär offert – snabb leverans.",
+      "seo_keywords": "medelstora snörpåsar, snörpåsar med logga, bomullspåse present, små snörpåsar, snörpåsar med tryck, 150g bomullspåsar, 9x12 påse, 10x13 påse, 12x15 påse, Leatex",
+      "material": "150 g/m² bomull",
+      "sizes": [
+        "9x12cm",
+        "10x13cm",
+        "11x15cm",
+        "12x15cm"
+      ],
+      "colors": [
+        "naturalne",
+        "taevasinine",
+        "valge",
+        "must",
+        "punane"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "taevasinine": "himmelsblå",
+        "valge": "vit",
+        "must": "svart",
+        "punane": "röd"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.43,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+      "slug": "velvet-kotid",
+      "slug_sv": "sammetspasar",
+      "name": "Medelstora sammetspåsar",
+      "type": "drawstring_bag",
+      "model": "4001",
+      "description": "Medelstora sammetspåsar passar perfekt för stilren förpackning av presenter, produkter eller reklamaterial. Mjukt premiummaterial ger lyxig känsla; snörstängning är praktisk. Finns i fyra eleganta färger och kan personliggöras med logga.",
+      "long_description": null,
+      "seo_title": "Sammetspåsar med logga – Leatex",
+      "seo_description": "Stilrena sammetspåsar för små och medelstora produkter. Fyra färger – idealiska som presentpåsar eller produktförpackning med tryck. Begär offert.",
+      "seo_keywords": "sammetspåsar, sammetspåsar med logga, lyxig presentförpackning, snörpåse presenter, profilpresentpåse, sammetspåsar med tryck, mjuka snörpåsar, Leatex",
+      "material": "180 g/m² sammet",
+      "sizes": [
+        "11x20cm",
+        "12x15cm",
+        "13x18cm",
+        "15x20cm"
+      ],
+      "colors": [
+        "must",
+        "roosa",
+        "valge",
+        "punane"
+      ],
+      "color_labels": {
+        "must": "svart",
+        "roosa": "rosa",
+        "valge": "vit",
+        "punane": "röd"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+      "slug": "laiad-kandekotidd",
+      "slug_sv": "breda-tygpasar",
+      "name": "Breda tygpåsar 220 g",
+      "type": "cotton_bag",
+      "model": "1012",
+      "description": "Stark och rymlig tygpåse i 220 g/m² bomull. Bred form och 4 cm breda handtag gör den idealisk för större föremål, dokument eller produkter. Naturell färg och slitstarkt material passar vardag, marknadsföring och presentpåse.",
+      "long_description": null,
+      "seo_title": "Breda tygpåsar med logga – Leatex",
+      "seo_description": "Rymlig bomullspåse 220 g/m², mått 42×38+10+10 cm. Bred modell och starka handtag. Naturell färg – perfekt för tryck med logga. Begär offert.",
+      "seo_keywords": "breda tygpåsar, 220g tygpåsar, stora shoppingpåsar, tygpåse med botten, bomullspåsar med tryck, naturell bomullspåse, reklamkassar, tygpåsar med logga, Leatex",
+      "material": "220 g/m² bomull",
+      "sizes": [
+        "42x38x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+      "slug": "naturaalsed-puuvillased-kotid",
+      "slug_sv": "naturvita-bomullspasar",
+      "name": "Naturvita bomullspåsar 140 g",
+      "type": "cotton_bag",
+      "model": "1000",
+      "description": "Klassisk naturvit bomullspåse – lätt, hållbar och miljövänlig till vardagsbruk. 140 g/m² OEKO-TEX-bomull och långa handtag ger bekvämt bärande och passar utmärkt för tryck med logga.",
+      "long_description": null,
+      "seo_title": "Naturvita bomullspåsar med logga – Leatex",
+      "seo_description": "Naturvit bomullspåse med långa handtag. 140 g/m² OEKO-TEX-bomull, storlek 38×42 cm. Vardag eller profilgåva med tryck. Begär offert hos Leatex.",
+      "seo_keywords": "bomullspåsar, naturvita tygpåsar, tygpåsar med logga, långa handtag, OEKO-TEX påse, miljövänlig tygpåse, reklamkasse, bomullspåsar med tryck, 38x42 påse, Leatex",
+      "material": "140 g/m² bomull",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+      "slug": "luhikeste-sangadega-kotid",
+      "slug_sv": "tygpasar-korta-handtag",
+      "name": "Tygpåsar med korta handtag 140 g",
+      "type": "cotton_bag",
+      "model": "1000 (S)",
+      "description": "Klassisk naturvit shoppingpåse i 140 g/m² bomull med korta (35 cm) handtag. Idealisk för utdelning av material, presenter eller produkter på event och mässor. Lätt, praktisk och tryckklar.",
+      "long_description": null,
+      "seo_title": "Tygpåsar med korta handtag – Leatex",
+      "seo_description": "Bomullspåse med korta handtag (38×42 cm), 140 g/m². Naturell färg, tryckklar – bra till event, mässor och reklam. Begär offert – snabb leverans.",
+      "seo_keywords": "tygpåsar korta handtag, bomullspåse 140g, naturell tygpåse, reklamkassar, tygpåsar med tryck, 38x42 påse, mässpåse, presentpåse, bomullspåsar med logga, Leatex",
+      "material": "140 g/m² bomull",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+      "slug": "noorsangaga-paberkotid",
+      "slug_sv": "papperspasar-snorhandtag",
+      "name": "Bruna och vita papperspåsar med snörhandtag",
+      "type": "paper_bag",
+      "model": "2005",
+      "description": "Högkvalitativa bruna/vita papperspåsar av 110 g/m² kraftpapper med slitstarka snörhandtag. Elegant och robust förpackning för produkter, presenter eller reklamaterial. Lämpliga för tryck med logga och som representativ företagsförpackning.",
+      "long_description": null,
+      "seo_title": "Bruna papperspåsar med snörhandtag – Leatex",
+      "seo_description": "Starka bruna papperspåsar med snörhandtag, 110 g/m² kraftpapper. Representativ och tryckklar förpackning för presenter och produkter. Begär offert.",
+      "seo_keywords": "papperspåsar snörhandtag, brun kraftpåse, 110g papperspåse, reklamkassar med tryck, presentpåse kraftpapper, kraftpapperspåsar, papperspåsar med logga, Leatex",
+      "material": "110 g/m² kraftpapper",
+      "sizes": [
+        "17x7x25cm",
+        "11x9x40cm",
+        "24x9x32cm",
+        "30x10x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "valge": "vit"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.55,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+      "slug": "taaskasutatud-riidest-kotid",
+      "slug_sv": "shoppingpasar-atervunnen-polyester",
+      "name": "Shoppingpåsar med återvunnen polyester 140 g",
+      "type": "cotton_bag",
+      "model": "1002",
+      "description": "Miljövänlig shoppingpåse som kombinerar bomull och återvunnen polyester. Storlek 38×42 cm, 140 g/m², långa handtag (70 cm) för bekvämt bärande. Naturvit och väl lämpad för tryck med logga.",
+      "long_description": null,
+      "seo_title": "Bomullspåse med återvunnen polyester – Leatex",
+      "seo_description": "Tygpåse med återvunnen polyester i materialet. Hållbar, miljövänlig och tryckklar lösning för vardagsbruk och reklam. Begär offert hos Leatex.",
+      "seo_keywords": "återvunnen polyester påse, bomullspåsar, naturvit tygpåse, miljövänlig shoppingpåse, tygpåsar med tryck, långa handtag, 38x42 påse, tygpåsar med logga, Leatex",
+      "material": "140 g/m² bomull + polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.78,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+      "slug": "paberkotid-urituseks",
+      "slug_sv": "papperspasar-evenemang",
+      "name": "Papperspåsar till evenemang",
+      "type": "paper_bag",
+      "model": "2012",
+      "description": "Praktiska medelstora kraftpapperspåsar i sex färger. Tillverkade av slitstarkt papper med tvinnade handtag för bekvämt bärande. Storlek 24×10×32 cm passar produkter, presenter eller reklamaterial. Tryckklar yta för logga eller design.",
+      "long_description": null,
+      "seo_title": "Papperspåsar till evenemang – Leatex",
+      "seo_description": "Medelstora kraftpapperspåsar med tvinnade handtag, 6 färger. Storlek 24×10×32 cm – tryckklar förpackning till event och presenter. Begär offert.",
+      "seo_keywords": "papperspåsar evenemang, färgade papperspåsar, kraftpapperspåsar, tvinnade handtag, reklamkassar med tryck, 24x10x32 papperspåse, papperspåsar med logga, Leatex",
+      "material": "100 g/m² kraftpapper",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "punane",
+        "tume_roheline",
+        "must",
+        "hele_roheline",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "punane": "röd",
+        "tume_roheline": "mörkgrön",
+        "must": "svart",
+        "hele_roheline": "ljusgrön",
+        "royal_sinine": "royalblå",
+        "kollane": "gul"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+      "slug": "reklaam-paberkotid",
+      "slug_sv": "papperspasar-pastellfarger",
+      "name": "Pastellfärgade papperspåsar",
+      "type": "paper_bag",
+      "model": "2003",
+      "description": "Stilrena papperspåsar i mjuka pastelltoner – perfekta som presentpåsar, till event eller branded förpackning. Tillverkade av starkt kraftpapper med tvinnade handtag, i tre eleganta färger. Lämpliga för tryck med logga.",
+      "long_description": null,
+      "seo_title": "Pastellfärgade papperspåsar med tryck – Leatex",
+      "seo_description": "Pastellfärgade papperspåsar med tvinnade handtag. Finns i 3 färger, tryckklara – idealiska till presenter, event och reklam. Begär offert hos Leatex.",
+      "seo_keywords": "pastellfärgade papperspåsar, färgade presentpåsar, tvinnade handtag, reklamkassar med tryck, papperspåsar med logga, presentpåse papper, Leatex",
+      "material": "90 g/m² kraftpapper",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x32cm"
+      ],
+      "colors": [
+        "roosa",
+        "taevasinine",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "roosa": "rosa",
+        "taevasinine": "himmelsblå",
+        "hele_roheline": "ljusgrön"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.33,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+      "slug": "premium-paberkotid-noorsangadega",
+      "slug_sv": "premium-papperspasar",
+      "name": "Premium papperspåsar med snörhandtag",
+      "type": "paper_bag",
+      "model": "2009",
+      "description": "Exklusiva premium-papperspåsar av starkt 110 g/m² papper. Slitstarka snörhandtag och fin finish ger lyxig look. Perfekta som presentförpackning, till event eller som branded reklamkasse. Möjlighet att trycka logga eller design.",
+      "long_description": null,
+      "seo_title": "Premium papperspåsar med snörhandtag – Leatex",
+      "seo_description": "Premium papperspåsar med snörhandtag, 110 g/m² papper. Flera färger, tryckklara – lyxig presentförpackning med logga. Begär offert hos Leatex.",
+      "seo_keywords": "premium papperspåsar, snörhandtag papperspåse, lyxig papperspåse, 110g papperspåse, presentpåsar, reklamkassar med tryck, papperspåsar med logga, Leatex",
+      "material": "110 g/m² kraftpapper",
+      "sizes": [
+        "30x10x40cm",
+        "17x7x25cm",
+        "24x9x32cm",
+        "11x9x40cm"
+      ],
+      "colors": [
+        "royal_sinine",
+        "tume_roheline",
+        "must",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "royal_sinine": "royalblå",
+        "tume_roheline": "mörkgrön",
+        "must": "svart",
+        "tume_sinine": "mörkblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.62,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+      "slug": "promokotid-paberist",
+      "slug_sv": "reklampasar-papper",
+      "name": "Reklampåsar i papper",
+      "type": "paper_bag",
+      "model": "2008",
+      "description": "Praktiska och iögonfallande reklampåsar av 100 g/m² kraftpapper. Finns i sex färger – idealiska till event, kampanjer eller presentförpackning. Rymligt mått (30×17×34 cm) och tryckmöjlighet gör att ditt varumärke syns.",
+      "long_description": null,
+      "seo_title": "Reklampåsar i papper med logga – Leatex",
+      "seo_description": "Reklampåsar i 100 g/m² kraftpapper, storlek 30×17×34 cm. 6 färger – till event, reklam och tryck med logga. Begär offert – snabb leverans till Sverige.",
+      "seo_keywords": "reklampåsar papper, färgade papperspåsar, 100g kraftpapper, papperspåsar med tryck, evenemangspåsar, papperspåsar med logga, presentpåsar, Leatex",
+      "material": "100 g/m² kraftpapper",
+      "sizes": [
+        "30x17x34cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "tume_sinine",
+        "kollane",
+        "must",
+        "punane",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "tume_roheline": "mörkgrön",
+        "tume_sinine": "mörkblå",
+        "kollane": "gul",
+        "must": "svart",
+        "punane": "röd",
+        "hele_roheline": "ljusgrön"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.49,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "f60da90f-2c8a-4157-96bf-76f416a51c69",
+      "slug": "pruunid-paberkotid",
+      "slug_sv": "bruna-papperspasar",
+      "name": "Bruna papperspåsar 90 g",
+      "type": "paper_bag",
+      "model": "2001",
+      "description": "Klassiska bruna kraftpapperspåsar med tvinnade handtag – slitstarkt och miljövänligt val för produktförpackning, reklam eller presenter. Tillverkade av 90 g/m² kraftpapper och lämpliga för personliggöring med tryck.",
+      "long_description": null,
+      "seo_title": "Bruna kraftpapperspåsar – Leatex",
+      "seo_description": "Bruna kraftpapperspåsar med tvinnade handtag. 90 g/m² papper, starka och tryckklara. Miljövänlig förpackning till produkter och reklam. Begär offert.",
+      "seo_keywords": "bruna papperspåsar, kraftpapperspåsar, tvinnade handtag, reklam papperspåse, 90g kraftpapper, brun presentpåse, papperspåsar med logga, Leatex",
+      "material": "90 g/m² kraftpapper",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.19,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+      "slug": "puuvillased-kotidd",
+      "slug_sv": "bomullspasar-180g",
+      "name": "Bomullspåsar 180 g",
+      "type": "cotton_bag",
+      "model": "1007",
+      "description": "Slitstark shoppingpåse i 180 g/m² bomull för vardagsbruk. OEKO-TEX-certifierat naturmaterial ger säkerhet och kvalitet. Långa 70 cm handtag – bekväm att bära i handen eller på axeln. Bra val för tryck och reklam.",
+      "long_description": null,
+      "seo_title": "Bomullspåsar med tryck – Leatex",
+      "seo_description": "Kvalitetssäker bomullspåse, 180 g/m² OEKO-TEX. Hållbar och miljövänlig för tryck med logga. Storlek 38×42 cm. Begär offert – snabb leverans.",
+      "seo_keywords": "bomullspåsar 180g, starka tygpåsar, OEKO-TEX påse, naturell bomullspåse, reklamkasse, tygpåsar med tryck, bomullspåsar med logga, 38x42 påse, Leatex",
+      "material": "180 g/m² bomull",
+      "sizes": [],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+      "slug": "puuvillased-seljakotid",
+      "slug_sv": "gympapasar-bomull",
+      "name": "Gympapåsar i bomull 140 g",
+      "type": "shoebag",
+      "model": "5000",
+      "description": "Lätt och slitstark snörpåse i 140 g/m² bomull som bärs som ryggsäck. Perfekt till event, som present eller profilprodukt. Naturell färg och tryckmöjlighet gör den till en idealisk branded lösning.",
+      "long_description": null,
+      "seo_title": "Gympapåsar i bomull med tryck – Leatex",
+      "seo_description": "Naturell bomullsgympapåse, 140 g/m². Storlek 38×46 cm. Lätt, återanvändbar och lämplig för tryck med logga. Begär offert – snabb leverans till Sverige.",
+      "seo_keywords": "gympapåsar, gympapåsar med tryck, bomullssnörpåse, snörpåse ryggsäck, naturell gympapåse, 38x46 påse, profilprodukt, bomullspåsar med logga, 140g påse, Leatex",
+      "material": "140 g/m² bomull",
+      "sizes": [
+        "38x46cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c5fec840-455f-4501-9802-4adde3186b64",
+      "slug": "soodsad-paberkotid",
+      "slug_sv": "billiga-papperspasar",
+      "name": "Billiga papperspåsar",
+      "type": "paper_bag",
+      "model": "2011",
+      "description": "Kvalitativa men prisvärda papperspåsar av 100 g/m² kraftpapper. Finns i sex färger och lämpar sig väl för personliggöring med tryck. Kompakt mått (24×10×32 cm) – bra lösning för mindre produkter, presenter eller reklamaterial.",
+      "long_description": null,
+      "seo_title": "Billiga papperspåsar med logga – Leatex",
+      "seo_description": "Prisvärda papperspåsar i 100 g/m² kraftpapper, 6 färger. Storlek 24×10×32 cm – idealiska för tryck med logga. Begär offert – snabb leverans.",
+      "seo_keywords": "billiga papperspåsar, färgade papperspåsar, 100g kraftpapper, papperspåsar med tryck, reklamkassar, papperspåsar med logga, 24x10x32 påse, presentpåsar, Leatex",
+      "material": "100 g/m² kraftpapper",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "kollane",
+        "royal_sinine",
+        "must",
+        "tume_roheline",
+        "punane"
+      ],
+      "color_labels": {
+        "hele_roheline": "ljusgrön",
+        "kollane": "gul",
+        "royal_sinine": "royalblå",
+        "must": "svart",
+        "tume_roheline": "mörkgrön",
+        "punane": "röd"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+      "slug": "sussikotid-kooli-lasteaeda",
+      "slug_sv": "gympapasar-skola-forskola",
+      "name": "Gympapåsar med botten 140 g",
+      "type": "shoebag",
+      "model": "5001",
+      "description": "Lätta och slitstarka gympapåsar i 140 g/m² bomull. Perfekta till skola, förskola, event eller som present. Modell med utökad botten (10 cm) rymmer inomhusskor eller mindre föremål. Tryckbar yta för logga eller budskap.",
+      "long_description": null,
+      "seo_title": "Gympapåsar i bomull med tryck – Leatex",
+      "seo_description": "Gympapåsar 140 g/m² bomull, mått 38×42×10 cm. Lätta, praktiska och tryckklara – till skola, förskola eller profilgåva. Begär offert hos Leatex.",
+      "seo_keywords": "gympapåsar, gympapåsar skola, gympapåsar förskola, gympapåsar med tryck, inomhusskepåse, 38x42x10, påse med logga, 140g bomull, Leatex",
+      "material": "140 g/m² bomull",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+      "slug": "suured-puuvillased-kotid",
+      "slug_sv": "stora-bomullspasar",
+      "name": "Stora bomullspåsar 220 g",
+      "type": "cotton_bag",
+      "model": "1011G",
+      "description": "Rymlig och stark tygpåse i 220 g/m² bomull. Utökade sidor och botten ger mer volym; långa handtag gör den bekväm att bära. Svart ton ger professionell look – även i naturell, mörkblå, grå och royalblå. Idealisk för reklam eller vardag.",
+      "long_description": null,
+      "seo_title": "Stora bomullspåsar med logga – Leatex",
+      "seo_description": "Stor bomullspåse 220 g/m² med botten (38×42+10+10 cm) och långa handtag. Stark, tryckklar i flera färger. Begär offert – snabb leverans till Sverige.",
+      "seo_keywords": "stora bomullspåsar, 220g shoppingpåse, stor tygpåse, tygpåse med botten, stark bomullspåse, reklamkasse, tygpåsar med tryck, bomullspåsar med logga, 38x42+10+10, Leatex",
+      "material": "220 g/m² bomull",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "hall",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "must": "svart",
+        "tume_sinine": "mörkblå",
+        "hall": "grå",
+        "royal_sinine": "royalblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.55,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "af502b57-237d-447a-bcd8-487269374956",
+      "slug": "suured-nooriga-kotid",
+      "slug_sv": "stora-snorpasar",
+      "name": "Stora snörpåsar i bomull 150 g",
+      "type": "drawstring_bag",
+      "model": "3003",
+      "description": "Slitstarka snörpåsar i 150 g/m² bomull för större föremål, researtiklar eller tvätt. Finns i flera storlekar (13×27–30×40 cm) och fem färger. Lätta, återanvändbara och kan tryckas med företags logga – bra för resor, hotell eller branded presentförpackning.",
+      "long_description": null,
+      "seo_title": "Stora snörpåsar / tvättpåsar – Leatex",
+      "seo_description": "Stora bomullssnörpåsar, storlekar 13×27–30×40 cm. 150 g/m² tyg till tvätt eller resa. 5 färger, tryckbara med logga. Begär offert hos Leatex.",
+      "seo_keywords": "stora snörpåsar, bomullstvättpåse, resväska bomull, 150g snörpåsar, snörpåsar med tryck, 30x40 påse, bomullspåsar med logga, miljövänliga påsar, Leatex",
+      "material": "150 g/m² bomull",
+      "sizes": [
+        "13x27cm",
+        "15x20cm",
+        "13x37cm",
+        "18x24cm",
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge",
+        "must",
+        "punane",
+        "taevasinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "valge": "vit",
+        "must": "svart",
+        "punane": "röd",
+        "taevasinine": "himmelsblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+      "slug": "suured-riidest-kandekotid",
+      "slug_sv": "stora-tygpasar",
+      "name": "Stora tygpåsar 180 g",
+      "type": "cotton_bag",
+      "model": "1009",
+      "description": "Rymlig shoppingpåse i stark 180 g/m² bomull med utökad botten och sidor. Naturvit färg och 70 cm långa handtag gör den idealisk för vardag, shopping eller som reklamprodukt. Lämplig för tryck med logga.",
+      "long_description": null,
+      "seo_title": "Rymliga tygpåsar med logga – Leatex",
+      "seo_description": "Stor bomullspåse 180 g/m² med utökad botten. Naturell, mått 38×42+10+10 cm. Hållbar och tryckvänlig för företag. Begär offert – snabb leverans.",
+      "seo_keywords": "stora tygpåsar, tygpåse med botten, 180g bomullspåse, naturell bomullspåse, reklamkasse med tryck, miljövänlig tygpåse, 38x42+10+10, tygpåsar med logga, Leatex",
+      "material": "180 g/m² bomull",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.93,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+      "slug": "sametkotid-logoga-esemetele",
+      "slug_sv": "stora-sammetspasar",
+      "name": "Stora sammetspåsar till presenter",
+      "type": "drawstring_bag",
+      "model": "4002",
+      "description": "Stilrena och rymliga sammetspåsar för större presenter, produkter eller kampanjmaterial. Mjuk lyxig sammet med praktisk snörstängning. Finns i flera färger; möjlighet att trycka företagets logga eller budskap.",
+      "long_description": null,
+      "seo_title": "Stora sammetspåsar med tryck – Leatex",
+      "seo_description": "Rymliga sammetspåsar med tryckmöjlighet. För större produkter och presenter. Flera färger – mjuka, representativa och med logga. Begär offert.",
+      "seo_keywords": "stora sammetspåsar, sammetspåsar present, snörpåsar med tryck, reklampåsar, sammetspåse med logga, lyxig förpackning, presentpåsar, Leatex",
+      "material": "180 g/m² sammet",
+      "sizes": [
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "svart",
+        "valge": "vit",
+        "punane": "röd",
+        "roosa": "rosa"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+      "slug": "suured-riidekotid",
+      "slug_sv": "stora-tygpasar-twill",
+      "name": "Stora twill-tygpåsar 240 g",
+      "type": "cotton_bag",
+      "model": "1011",
+      "description": "Slitstark shoppingpåse med botten i 240 g/m² bomull till vardag, event och presenter. Långa 70 cm handtag – bekväm på axeln eller i handen. Två färger: naturell och svart. Idealisk för tryck.",
+      "long_description": null,
+      "seo_title": "Stora tygpåsar i twill – Leatex",
+      "seo_description": "Slitstark 240 g/m² bomullspåse med botten: 38×42×10 cm. 70 cm handtag. Tryckklar tygpåse med logga. Snabb leverans – begär offert hos Leatex.",
+      "seo_keywords": "stora tygpåsar, twill-tygpåsar, 240g bomullspåse, tygpåse med botten, tygpåsar med logga, tygpåsar med tryck, Leatex",
+      "material": "240 g/m² twill",
+      "sizes": [
+        "38x42x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "must": "svart"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.45,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+      "slug": "suured-kangast-kotid",
+      "slug_sv": "stora-miljopasar",
+      "name": "Stora miljöpåsar 140 g",
+      "type": "cotton_bag",
+      "model": "1005",
+      "description": "Praktisk bomullspåse med utökade sidopaneler – rymligare än klassisk modell. Tillverkad av 140 g/m² OEKO-TEX-bomull i naturell och svart. Långa 70 cm handtag – idealisk för vardag och tryck med logga.",
+      "long_description": null,
+      "seo_title": "Stora miljöpåsar med logga – Leatex",
+      "seo_description": "Bomullspåse med botten (38×42+10+10 cm), OEKO-TEX. Naturell eller svart. Rymlig och tryckklar miljöpåse med logga. Begär offert – snabb leverans.",
+      "seo_keywords": "stora miljöpåsar, tygpåse med botten, stora bomullspåsar, OEKO-TEX shoppingpåse, reklamkasse med tryck, 38x42+10+10, tygpåsar med logga, Leatex",
+      "material": "140 g/m² bomull",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "must": "svart"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.95,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+      "slug": "umbertoodeldud-riidest-kotid",
+      "slug_sv": "stora-pasar-atervunnet-material",
+      "name": "Stora påsar i återvunnet material 140 g",
+      "type": "cotton_bag",
+      "model": "1006",
+      "description": "Rymlig och miljövänlig tygpåse av bomull och återvunnen polyester. Utökad botten och sidor ger mer plats – bra till mässor, shopping eller profilgåva. Naturell färg, 140 g/m² och långa handtag: bekväm och tryckvänlig.",
+      "long_description": null,
+      "seo_title": "Stor tygpåse i återvunnet material – Leatex",
+      "seo_description": "Rymlig bomullspåse med återvunnen polyester. Utökade sidor (38×42+10+10 cm), naturell och tryckklar. Hållbart val – begär offert hos Leatex.",
+      "seo_keywords": "stora återvunna påsar, återvunnen polyester, tygpåse med botten, miljövänlig shoppingpåse, reklamkasse, 38x42+10+10, tygpåsar med logga, Leatex",
+      "material": "140 g/m² bomull + polyester",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturell"
+      },
+      "badges": [],
+      "base_price_eur_ex_vat": 1.18,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c803cd70-dc5a-48e3-8afd-3574e3ff1450",
+      "slug": "logoga-paberkotid",
+      "slug_sv": "kraftpapperspasar-med-logo",
+      "name": "Starka kraftpapperspåsar 100 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Slitstarka papperspåsar av 100–110 g/m² kraftpapper – utmärkta för produktförpackning, reklam eller presenter. Klassisk brun/vit färg och stark konstruktion ger bra bärförmåga. Fyra storlekar efter behov. Lämpliga för tryck med logga.",
+      "long_description": null,
+      "seo_title": "Starka kraftpapperspåsar med logga – Leatex",
+      "seo_description": "Bruna 100–110 g/m² kraftpapperspåsar i fyra storlekar. Starka, naturliga och tryckklara till produkter och reklam med logga. Begär offert hos Leatex.",
+      "seo_keywords": "kraftpapperspåsar med logga, starka papperspåsar, bruna reklamkassar, papperspåsar med tryck, 100g papperspåse, 110g kraftpåse, papperspåsar, Leatex",
+      "material": "100 g/m² kraftpapper",
+      "sizes": [
+        "18x8x22cm",
+        "30x12x40cm",
+        "35x15x40cm",
+        "24x10x34cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "valge": "vit"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+      "slug": "riidest-kotid-220g",
+      "slug_sv": "kraftiga-tygpasar-220g",
+      "name": "Kraftiga tygpåsar 220 g",
+      "type": "cotton_bag",
+      "model": "1010G",
+      "description": "Slitstark shoppingpåse i 220 g/m² bomull – utmärkt till vardag, reklam eller present. Långa 70 cm handtag ger bekvämt bärande. Fyra färger: naturell, svart, mörkblå och royalblå. Idealisk för tryck.",
+      "long_description": null,
+      "seo_title": "Kraftiga tygpåsar med logga – Leatex",
+      "seo_description": "Kraftiga bomullspåsar 220 g/m² i naturell, svart, mörkblå och royalblå. Kvalitet, återanvändbara och tryckvänliga. Begär offert – snabb leverans.",
+      "seo_keywords": "kraftiga tygpåsar, 220g bomullspåsar, svart tygpåse, blå shoppingpåse, naturell bomullspåse, tygpåsar med tryck, tygpåsar med logga, Leatex",
+      "material": "220 g/m² bomull",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "must": "svart",
+        "tume_sinine": "mörkblå",
+        "royal_sinine": "royalblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.88,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+      "slug": "tugevad-puuvillased-sussikotid",
+      "slug_sv": "kraftiga-gympapasar",
+      "name": "Kraftiga gympapåsar 220 g",
+      "type": "shoebag",
+      "model": "5002",
+      "description": "Slitstarka gympapåsar i 220 g/m² bomull – utmärkta till skola, förskola eller som träningspåse. Två färger: naturell och svart. Kan tryckas – bra profilprodukt eller present.",
+      "long_description": null,
+      "seo_title": "Kraftiga gympapåsar i bomull – Leatex",
+      "seo_description": "Gympapåsar i 220 g/m² bomull, svart eller naturell. Slitstarka och tryckklara – till skola, träning eller reklam. Begär offert – snabb leverans.",
+      "seo_keywords": "kraftiga gympapåsar, 220g bomull, svart gympapåse, naturell gympapåse, gympapåsar med tryck, skolpåse, reklampåse, bomullspåse med logga, Leatex",
+      "material": "220 g/m² bomull",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "must": "svart"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.75,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+      "slug": "paberkotide-muuk",
+      "slug_sv": "vita-papperspasar-110g",
+      "name": "Starka vita papperspåsar 110 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Kvalitativa och slitstarka vita kraftpapperspåsar av 110 g/m² papper. Perfekta för produkter, presenter eller reklamaterial. Vit yta fungerar utmärkt för tryck med logga; fyra storlekar ger flexibilitet.",
+      "long_description": null,
+      "seo_title": "Vita papperspåsar med företags logga – Leatex",
+      "seo_description": "Vita kraftpapperspåsar 100–110 g/m² i fyra storlekar. Slitstarka och tryckklara till presentförpackning med logga. Begär offert – snabb leverans.",
+      "seo_keywords": "vita papperspåsar, starka kraftpåsar, 110g vit papperspåse, reklamkassar med tryck, papperspåsar med logga, papperspåsar 4 storlekar, Leatex",
+      "material": "110 g/m² kraftpapper",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x34cm",
+        "30x12x40cm",
+        "35x15x40cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "vit"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.35,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+      "slug": "puuvillasest-riidest-kotid",
+      "slug_sv": "tygpasar-twill",
+      "name": "Twill-tygpåsar 240 g",
+      "type": "cotton_bag",
+      "model": "1010",
+      "description": "Påse i tjock 240 g/m² bomull – byggd för att hålla. 70 cm handtag för axelbärning, starkt material och jämn yta gör den till en perfekt tryckpåse. Färger: naturell, svart, mörkblå, röd.",
+      "long_description": null,
+      "seo_title": "Tygpåsar i twill-bomull – Leatex",
+      "seo_description": "Slitstarka 240 g/m² bomullspåsar med tryck. 70 cm handtag, fyra färger (naturell, svart, mörkblå, röd). Snabb leverans – begär offert hos Leatex.",
+      "seo_keywords": "tygpåsar twill, kraftiga tygpåsar, bomullspåsar, twill-påsar, tygpåsar med logga, tygpåsar med tryck, Leatex",
+      "material": "240 g/m² twill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "punane",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "must": "svart",
+        "punane": "röd",
+        "tume_sinine": "mörkblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "df4b4a04-fe5b-4734-aaec-817ab9f15493",
+      "slug": "valged-paberkotid",
+      "slug_sv": "vita-papperspasar",
+      "name": "Vita papperspåsar 90 g",
+      "type": "paper_bag",
+      "model": "2000",
+      "description": "Enkla och stilrena vita papperspåsar av starkt 90 g/m² kraftpapper. Tvinnade handtag ger bättre hållbarhet – passar produktförpackning, reklam och presenter. Tryckklar yta för varumärkeslogga eller design.",
+      "long_description": null,
+      "seo_title": "Vita papperspåsar med tvinnade handtag – Leatex",
+      "seo_description": "Vita kraftpapperspåsar med tvinnade handtag, 90 g/m². Starka och tryckklara till förpackning eller reklam med logga. Begär offert hos Leatex.",
+      "seo_keywords": "vita papperspåsar, tvinnade handtag, vit kraftpåse, reklamkassar papper, 90g papperspåse, papperspåse med logga, presentpåse, Leatex",
+      "material": "90 g/m² kraftpapper",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "vit"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+      "slug": "kraft-paberkotid-muuk",
+      "slug_sv": "sma-kraftpapperspasar",
+      "name": "Små kraftpapperspåsar",
+      "type": "paper_bag",
+      "model": "2013",
+      "description": "Kompakta och slitstarka små kraftpapperspåsar av 100 g/m² papper. Tvinnade handtag för bekvämt bärande. Sex färger – idealiska för små produkter, presenter eller reklamaterial. Tryckklar yta och partihandel gör dem till ett utmärkt företagsval.",
+      "long_description": null,
+      "seo_title": "Små papperspåsar med tryck – Leatex",
+      "seo_description": "Små 100 g/m² kraftpapperspåsar med tvinnade handtag, 6 färger. Storlek 18×8×22 cm – tryckklara i partihandel. Begär offert – snabb leverans.",
+      "seo_keywords": "små kraftpapperspåsar, färgade papperspåsar, partihandel papperspåsar, 100g papperspåse, tvinnade handtag, papperspåsar med tryck, papperspåsar med logga, Leatex",
+      "material": "100 g/m² kraftpapper",
+      "sizes": [
+        "18x8x22cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "hele_roheline",
+        "must",
+        "punane",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "tume_roheline": "mörkgrön",
+        "hele_roheline": "ljusgrön",
+        "must": "svart",
+        "punane": "röd",
+        "royal_sinine": "royalblå",
+        "kollane": "gul"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.28,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ec807d22-07da-4527-b4ef-7cb899205db4",
+      "slug": "vaiksed-kotid-nooriga",
+      "slug_sv": "sma-snorpasar",
+      "name": "Små snörpåsar 150 g",
+      "type": "drawstring_bag",
+      "model": "3000",
+      "description": "Kompakt och lätt snörpåse i 150 g/m² bomull – perfekt för små föremål, smycken, prover eller presenter. Storlekar 6×8 och 8×10 cm, fem färger. Praktisk, återanvändbar och brandable till event eller produkttillägg.",
+      "long_description": null,
+      "seo_title": "Små snörpåsar med logga – Leatex",
+      "seo_description": "Bomullssnörpåsar 6×8 och 8×10 cm, 150 g/m². Till små produkter och presenter. 5 färger, tryckvänliga och återanvändbara. Begär offert hos Leatex.",
+      "seo_keywords": "små snörpåsar, bomullspresentpåse, 6x8 cm påsar, 150g bomullspåse, färgade snörpåsar, snörpåsar med tryck, provförpackning, bomullspåsar med logga, Leatex",
+      "material": "150 g/m² bomull",
+      "sizes": [
+        "6x8cm",
+        "8x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "punane",
+        "taevasinine",
+        "valge",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturell",
+        "punane": "röd",
+        "taevasinine": "himmelsblå",
+        "valge": "vit",
+        "must": "svart"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.38,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+      "slug": "logoga-sametkotid-kingutestele",
+      "slug_sv": "sma-sammetspasar",
+      "name": "Små sammetspåsar till presenter",
+      "type": "drawstring_bag",
+      "model": "4000",
+      "description": "Elegant och mjuk liten sammetspåse – idealisk för presenter, smycken eller små produkter. Finns i flera storlekar och färger. Snörstängning ger praktisk lyxkänsla. Kan personliggöras med logga.",
+      "long_description": null,
+      "seo_title": "Små sammetspåsar till presenter – Leatex",
+      "seo_description": "Mjuka, kompakta sammetspåsar till små produkter och presenter. Flera färger och storlekar. Lyxiga och tryckklara med logga. Begär offert hos Leatex.",
+      "seo_keywords": "små sammetspåsar, sammetspresentpåse, presentpåse, smyckespåse, mjuk snörpåse, profilgåvor, presentpåse med tryck, sammetspåse med logga, Leatex",
+      "material": "180 g/m² sammet",
+      "sizes": [
+        "6x8cm",
+        "8x10cm",
+        "9x12cm",
+        "10x13cm",
+        "11x14cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "svart",
+        "valge": "vit",
+        "punane": "röd",
+        "roosa": "rosa"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+      "slug": "varvilised-kraft-paberkotid-logoga",
+      "slug_sv": "fargade-kraftpapperspasar",
+      "name": "Färgade kraftpapperspåsar",
+      "type": "paper_bag",
+      "model": "2007",
+      "description": "Miljövänliga och slitstarka färgade kraftpapperspåsar av 100 g/m² ekopapper. Sex toner – idealiska för produktförpackning, event eller presentpåsar. Rymligt mått (30×17×42 cm) och tryckmöjlighet ger en praktisk, synlig lösning.",
+      "long_description": null,
+      "seo_title": "Färgade kraftpapperspåsar med logga – Leatex",
+      "seo_description": "Färgade papperspåsar i 100 g/m² eko-kraftpapper, 30×17×42 cm. 6 färger – till tryck med logga, presenter och event. Begär offert hos Leatex.",
+      "seo_keywords": "färgade kraftpapperspåsar, ekopapperspåsar, färgade reklamkassar, 100g papperspåse, papperspåsar med tryck, miljövänlig påse, 30x17x42, papperspåsar med logga, Leatex",
+      "material": "100 g/m² kraftpapper",
+      "sizes": [
+        "30x17x42cm"
+      ],
+      "colors": [
+        "kollane",
+        "punane",
+        "tume_sinine",
+        "hele_roheline",
+        "must",
+        "tume_roheline"
+      ],
+      "color_labels": {
+        "kollane": "gul",
+        "punane": "röd",
+        "tume_sinine": "mörkblå",
+        "hele_roheline": "ljusgrön",
+        "must": "svart",
+        "tume_roheline": "mörkgrön"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.53,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+      "slug": "riidest-kotide-muuk",
+      "slug_sv": "fargade-shoppingpasar",
+      "name": "Färgade shoppingpåsar 140 g",
+      "type": "cotton_bag",
+      "model": "1001",
+      "description": "Praktisk och iögonfallande bomullspåse till vardagsbruk. 140 g/m² bomull i nio färger. Långa handtag (70 cm) – bekväm på axeln och lämplig för tryck med logga.",
+      "long_description": null,
+      "seo_title": "Färgade bomullspåsar – 9 färger – Leatex",
+      "seo_description": "Bomullspåsar i 9 färger. 140 g/m², långa handtag och lämpliga för tryck med logga. Idealiska till vardag eller reklam. Begär offert hos Leatex.",
+      "seo_keywords": "färgade bomullspåsar, tygpåsar 9 färger, shoppingpåse med tryck, reklamkasse, bomullspåse, långa handtag, färgad tygpåse, tygpåsar med logga, Leatex",
+      "material": "140 g/m² bomull",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "punane",
+        "oranz",
+        "kollane",
+        "must",
+        "royal_sinine",
+        "hall",
+        "hele_roheline",
+        "granate",
+        "lilla"
+      ],
+      "color_labels": {
+        "punane": "röd",
+        "oranz": "orange",
+        "kollane": "gul",
+        "must": "svart",
+        "royal_sinine": "royalblå",
+        "hall": "grå",
+        "hele_roheline": "ljusgrön",
+        "granate": "vinröd",
+        "lilla": "lila"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.75,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+      "slug": "varvilised-paberkotid-uritustele",
+      "slug_sv": "fargade-papperspasar",
+      "name": "Färgade papperspåsar till evenemang",
+      "type": "paper_bag",
+      "model": "2006",
+      "description": "Miljövänliga och iögonfallande papperspåsar till event, kampanjer eller presentförpackning. 100 g/m² kraftpapper i sex färger. Rymligt format (35×15×40 cm) passar presentationsmaterial, produkter eller presentkit. Tryckklar och visuellt stark lösning.",
+      "long_description": null,
+      "seo_title": "Färgade papperspåsar till evenemang – Leatex",
+      "seo_description": "Färgade ekopapperspåsar till event och presenter. 100 g/m² kraftpapper, 35×15×40 cm, 6 färger. Tryckklara med logga. Begär offert hos Leatex.",
+      "seo_keywords": "färgade papperspåsar, ekopapperspåsar, evenemangspåsar, färgade reklamkassar, kraftpapperspåsar, papperspåsar med tryck, papperspåsar med logga, Leatex",
+      "material": "100 g/m² kraftpapper",
+      "sizes": [
+        "35x15x40cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "tume_roheline",
+        "oranz",
+        "lilla",
+        "punane",
+        "kollane"
+      ],
+      "color_labels": {
+        "hele_roheline": "ljusgrön",
+        "tume_roheline": "mörkgrön",
+        "oranz": "orange",
+        "lilla": "lila",
+        "punane": "röd",
+        "kollane": "gul"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.79,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "35c3fbbd-94ef-415f-84ab-6d1ec1119178",
+      "slug": "varviliste-sangadega-puuvillased-kotid",
+      "slug_sv": "tygpasar-fargade-handtag",
+      "name": "Tygpåsar med färgade handtag 140 g",
+      "type": "cotton_bag",
+      "model": "1004",
+      "description": "Stilren bomullspåse med naturvit kropp och kontrasterande handtag (svart, mörkblå, röd, royalblå). 140 g/m² OEKO-TEX-bomull, långa 70 cm handtag. Fyra färgkombinationer. Idealisk för tryck med logga.",
+      "long_description": null,
+      "seo_title": "Tygpåsar med färgade handtag – Leatex",
+      "seo_description": "OEKO-TEX-bomullspåse med naturvit kropp och färgade handtag. 38×42 cm, 140 g/m², 4 handtagsfärger. Tryckvänlig. Begär offert – snabb leverans.",
+      "seo_keywords": "tygpåsar färgade handtag, bomullspåse kontrast handtag, OEKO-TEX påse, naturvit bomullspåse, reklamkasse med tryck, 38x42, tygpåsar med logga, Leatex",
+      "material": "140 g/m² bomull",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "must",
+        "tume_sinine",
+        "punane",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "must": "svart",
+        "tume_sinine": "mörkblå",
+        "punane": "röd",
+        "royal_sinine": "royalblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.57,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+      "slug": "umbertoodeldud-plastikust-kotid",
+      "slug_sv": "pasar-atervunnen-plast",
+      "name": "Påsar av återvunnen plast 180 g",
+      "type": "cotton_bag",
+      "model": "1008",
+      "description": "Stilren och slitstark grå shoppingpåse av 180 g/m² blandning med återvunnen bomull och polyester. Långa 70 cm handtag – bekväm till vardags. Miljövänlig och tryckvänlig för medvetna företag eller event.",
+      "long_description": null,
+      "seo_title": "Påsar av återvunnen plast – Leatex",
+      "seo_description": "Grå tygpåse av återvunnet material (38×42 cm). 180 g/m² bomull och återvunnen plast. Hållbar och tryckklar med logga. Begär offert hos Leatex.",
+      "seo_keywords": "återvunnen plast påse, grå shoppingpåse, återvunnen polyester, 180g påse, reklamkasse med tryck, miljövänlig tygpåse, grå bomullspåse, Leatex",
+      "material": "180 g/m² bomull + polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "hall"
+      ],
+      "color_labels": {
+        "hall": "grå"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.58,
+      "note": "Keep EUR and ex-VAT price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels. Keep id/slug stable unless localizing URLs."
+    }
+  ]
+}

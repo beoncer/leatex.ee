@@ -139,42 +139,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     const market = (process.env.NEXT_PUBLIC_MARKET || 'et').toLowerCase()
 
-    // FI project: Estonian hub paths → Finnish (exact only).
-    // Nested product/KB/blog slug maps live in middleware — do not :path* here
-    // or ET slugs would stick under FI hubs.
-    const fiPageRedirects =
-      market === 'fi'
-        ? (
-            [
-              ['/tooted', '/tuotteet'],
-              ['/riidest-kotid', '/kangaskassit'],
-              ['/paberkotid', '/paperikassit'],
-              ['/nooriga-kotid', '/nyoripussit'],
-              ['/sussikotid', '/jumppapussit'],
-              ['/teadmistebaas', '/tietopankki'],
-              ['/portfoolio', '/referenssit'],
-              ['/meist', '/meista'],
-              ['/kontakt', '/yhteystiedot'],
-              ['/privaatsus', '/tietosuoja'],
-              ['/ostutingimused', '/myyntiehdot'],
-              ['/shoe-bags', '/jumppapussit'],
-            ] as [string, string][]
-          ).flatMap(([from, to]) => [
-            { source: from, destination: to, permanent: true },
-            { source: `${from}/`, destination: to, permanent: true },
-          ])
-        : [
-            {
-              source: '/shoe-bags',
-              destination: '/sussikotid',
-              permanent: true,
-            },
-            {
-              source: '/shoe-bags/',
-              destination: '/sussikotid',
-              permanent: true,
-            },
-          ]
+    // Market hub redirects (ET → FI/SE) live in middleware only.
+    // Putting them in next.config causes a local/dev loop: middleware rewrites
+    // /tygpasar → /riidest-kotid, then config redirects back to /tygpasar.
+    const shoeBagsDest =
+      market === 'fi' ? '/jumppapussit' : market === 'se' || market === 'sv' ? '/gympapasar' : '/sussikotid'
 
     return [
       {
@@ -183,7 +152,16 @@ const nextConfig: NextConfig = {
         destination: 'https://www.leatex.ee/:path*',
         permanent: true,
       },
-      ...fiPageRedirects,
+      {
+        source: '/shoe-bags',
+        destination: shoeBagsDest,
+        permanent: true,
+      },
+      {
+        source: '/shoe-bags/',
+        destination: shoeBagsDest,
+        permanent: true,
+      },
       // Knowledge Base slug canonicalization (package SEO_STRATEGY) — EE paths;
       // on FI, middleware then 301s the ET hub/slug to Finnish.
       { source: '/teadmistebaas/puuvillakotid-logoga', destination: '/teadmistebaas/puuvillakoti-valimine', permanent: true },

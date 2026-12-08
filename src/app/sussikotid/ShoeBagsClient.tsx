@@ -13,7 +13,7 @@ import PageShell, { PageHero } from '@/components/ui/PageShell';
 import SizeIndicator from '@/components/product/SizeIndicator';
 import ItemListSchema from '@/components/seo/ItemListSchema';
 import FAQSchema from '@/components/seo/FAQSchema';
-import { getFiUi, hrefPath, isFiMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import { getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
 
 interface Product {
   id: string;
@@ -240,7 +240,7 @@ const ShoeBagsClient = ({
   if (loading || contentLoading) {
     return (
       <PageShell>
-        <div className="py-24 text-center text-muted">{isFiMarket() ? getFiUi().common.loadingProducts : "Laen tooteid..."}</div>
+        <div className="py-24 text-center text-muted">{isLocalizedMarket() ? getFiUi().common.loadingProducts : "Laen tooteid..."}</div>
       </PageShell>
     );
   }
@@ -261,7 +261,7 @@ const ShoeBagsClient = ({
     );
   }
 
-  const header = pageContent.shoebag_title || (isFiMarket() ? getFiUi().catalog.shoeFallback : 'Sussikotid');
+  const header = pageContent.shoebag_title || (isLocalizedMarket() ? getFiUi().catalog.shoeFallback : 'Sussikotid');
   const headerHighlight = pageContent.shoebag_highlight || '';
   const description =
     pageContent.shoebag_description ||
@@ -282,7 +282,7 @@ const ShoeBagsClient = ({
     <PageShell>
       <>
         <ItemListSchema
-          name={`${header} ${isFiMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
+          name={`${header} ${isLocalizedMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
           description="Valik kvaliteetseid sussikotte personaliseeritud trükiga"
           url={absolutePageUrl('/sussikotid')}
           items={filteredProducts?.map(product => ({
@@ -295,7 +295,7 @@ const ShoeBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={isFiMarket() ? [
+        <FAQSchema faqs={isLocalizedMarket() ? [
           { question: "Mihin jumppapusseja käytetään?", answer: "Jumppapussit on tarkoitettu kenkien säilytykseen ja kuljetukseen." },
           { question: "Mitä kokoja on saatavilla?", answer: "Tarjoamme eri kokoja lasten kengistä aikuisten kenkiin." },
           { question: "Ovatko jumppapussit hengittäviä?", answer: "Kyllä, valmistamme ne hengittävistä materiaaleista ilmanvaihdon takaamiseksi." },
@@ -312,14 +312,14 @@ const ShoeBagsClient = ({
 
       <WorkingBreadcrumb
         items={[
-          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
-          { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
+          { name: isLocalizedMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+          { name: isLocalizedMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
           { name: header, url: absolutePageUrl('/sussikotid') }
         ]}
       />
 
       <PageHero
-        eyebrow={isFiMarket() ? getFiUi().catalog.eyebrow : 'Tooted'}
+        eyebrow={isLocalizedMarket() ? getFiUi().catalog.eyebrow : 'Tooted'}
         title={titleNode}
         description={description}
       />
@@ -327,7 +327,7 @@ const ShoeBagsClient = ({
       <div className="mb-4 rounded-2xl border border-line bg-white p-4">
         <input
           type="text"
-          placeholder={isFiMarket() ? getFiUi().common.searchProducts : "Otsi tooteid..."}
+          placeholder={isLocalizedMarket() ? getFiUi().common.searchProducts : "Otsi tooteid..."}
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className="field-input"
@@ -346,19 +346,19 @@ const ShoeBagsClient = ({
               }}
               className="text-sm font-medium text-accent hover:text-accent-hover"
             >
-              {isFiMarket() ? getFiUi().common.filtersClear : 'Tühjenda filtrid'}
+              {isLocalizedMarket() ? getFiUi().common.filtersClear : 'Tühjenda filtrid'}
             </button>
           </div>
         )}
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-2">
-            <label className="field-label">{isFiMarket() ? getFiUi().product.material : "Materjal"}</label>
+            <label className="field-label">{isLocalizedMarket() ? getFiUi().product.material : "Materjal"}</label>
             <select
               value={selectedMaterial}
               onChange={(e) => setSelectedMaterial(e.target.value)}
               className="field-input"
             >
-              <option value="all">{isFiMarket() ? "Kaikki materiaalit" : "Kõik materjalid"}</option>
+              <option value="all">{isLocalizedMarket() ? "Kaikki materiaalit" : "Kõik materjalid"}</option>
               {materials.map(material => (
                 <option key={material} value={material}>{material}</option>
               ))}
@@ -366,13 +366,13 @@ const ShoeBagsClient = ({
           </div>
 
           <div className="space-y-2">
-            <label className="field-label">{isFiMarket() ? getFiUi().product.color : "Värv"}</label>
+            <label className="field-label">{isLocalizedMarket() ? getFiUi().product.color : "Värv"}</label>
             <select
               value={selectedColor}
               onChange={(e) => setSelectedColor(e.target.value)}
               className="field-input"
             >
-              <option value="all">{isFiMarket() ? "Kaikki värit" : "Kõik värvid"}</option>
+              <option value="all">{isLocalizedMarket() ? "Kaikki värit" : "Kõik värvid"}</option>
               {colors.map(color => (
                 <option key={color} value={color}>{color}</option>
               ))}
@@ -380,13 +380,13 @@ const ShoeBagsClient = ({
           </div>
 
           <div className="space-y-2">
-            <label className="field-label">{isFiMarket() ? getFiUi().product.size : "Suurus"}</label>
+            <label className="field-label">{isLocalizedMarket() ? getFiUi().product.size : "Suurus"}</label>
             <select
               value={selectedSize}
               onChange={(e) => setSelectedSize(e.target.value)}
               className="field-input"
             >
-              <option value="all">{isFiMarket() ? "Kaikki koot" : "Kõik suurused"}</option>
+              <option value="all">{isLocalizedMarket() ? "Kaikki koot" : "Kõik suurused"}</option>
               {sizes.map(size => (
                 <option key={size} value={size}>{size}</option>
               ))}
@@ -394,16 +394,16 @@ const ShoeBagsClient = ({
           </div>
 
           <div className="space-y-2">
-            <label className="field-label">{isFiMarket() ? getFiUi().product.sort : "Sorteeri"}</label>
+            <label className="field-label">{isLocalizedMarket() ? getFiUi().product.sort : "Sorteeri"}</label>
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
               className="field-input"
             >
-              <option value="popular">{isFiMarket() ? getFiUi().product.sortPopular : "Populaarsed"}</option>
-              <option value="name">{isFiMarket() ? getFiUi().catalog.sortName : 'Nimi A-Z'}</option>
-              <option value="newest">{isFiMarket() ? getFiUi().product.sortNewest : "Uusimad"}</option>
-              <option value="oldest">{isFiMarket() ? getFiUi().product.sortOldest : "Vanimad"}</option>
+              <option value="popular">{isLocalizedMarket() ? getFiUi().product.sortPopular : "Populaarsed"}</option>
+              <option value="name">{isLocalizedMarket() ? getFiUi().catalog.sortName : 'Nimi A-Z'}</option>
+              <option value="newest">{isLocalizedMarket() ? getFiUi().product.sortNewest : "Uusimad"}</option>
+              <option value="oldest">{isLocalizedMarket() ? getFiUi().product.sortOldest : "Vanimad"}</option>
             </select>
           </div>
         </div>
@@ -412,7 +412,7 @@ const ShoeBagsClient = ({
       {filteredProducts.length > 0 ? (
         <div>
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-          {isFiMarket() ? getFiUi().catalog.productRangeShoe : "Sussikotid – tootevalik"}
+          {isLocalizedMarket() ? getFiUi().catalog.productRangeShoe : "Sussikotid – tootevalik"}
         </h2>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:gap-5">
           {filteredProducts.map((product, index) => {
@@ -483,11 +483,11 @@ const ShoeBagsClient = ({
                   <div className="mt-auto">
                     {minimumPrice ? (
                       <p className="text-sm font-semibold text-accent sm:text-base">
-                        {(isFiMarket() ? getFiUi().common.fromPrice : "Alates €{price}").replace("{price}", minimumPrice.toFixed(2))}
+                        {(isLocalizedMarket() ? getFiUi().common.fromPrice : "Alates €{price}").replace("{price}", minimumPrice.toFixed(2))}
                       </p>
                     ) : (
                       <p className="text-sm font-medium text-muted sm:text-base">
-                        {isFiMarket() ? getFiUi().common.requestQuote : "Küsi pakkumist"}
+                        {isLocalizedMarket() ? getFiUi().common.requestQuote : "Küsi pakkumist"}
                       </p>
                     )}
                   </div>
@@ -501,8 +501,8 @@ const ShoeBagsClient = ({
         <div className="rounded-2xl border border-line bg-canvas px-6 py-16 text-center">
           <p className="text-base text-ink-soft">
             {searchTerm || selectedMaterial !== "all" || selectedColor !== "all" || selectedSize !== "all"
-              ? (isFiMarket() ? getFiUi().product.noProductsFilters : "Tooteid ei leitud valitud filtritega")
-              : (isFiMarket() ? getFiUi().product.noProducts : "Hetkel pole tooteid saadaval")}
+              ? (isLocalizedMarket() ? getFiUi().product.noProductsFilters : "Tooteid ei leitud valitud filtritega")
+              : (isLocalizedMarket() ? getFiUi().product.noProducts : "Hetkel pole tooteid saadaval")}
           </p>
         </div>
       )}

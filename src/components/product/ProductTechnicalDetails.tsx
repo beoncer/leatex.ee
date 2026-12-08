@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { ProductBadge, BadgeType } from './ProductBadge';
-import { getFiUi, isFiMarket } from '@/lib/market';
+import { getFiUi, isLocalizedMarket } from '@/lib/market';
 
 interface Product {
   id: string;
@@ -71,7 +71,7 @@ const ProductTechnicalDetails: React.FC<ProductTechnicalDetailsProps> = ({ produ
         className="flex w-full items-center justify-between gap-4 text-left"
       >
         <h3 className="text-base font-semibold text-ink sm:text-lg">
-          {isFiMarket() ? getFiUi().product.technicalDetails : 'Tehnilised andmed'}
+          {isLocalizedMarket() ? getFiUi().product.technicalDetails : 'Tehnilised andmed'}
         </h3>
         <svg
           className={`h-5 w-5 shrink-0 text-muted transition-transform duration-200 ${
@@ -90,7 +90,7 @@ const ProductTechnicalDetails: React.FC<ProductTechnicalDetailsProps> = ({ produ
           {product.material && (
             <div className="flex items-start gap-3">
               <span className="min-w-[100px] text-sm font-medium text-ink">
-                {isFiMarket() ? getFiUi().product.material : 'Materjal'}:
+                {isLocalizedMarket() ? getFiUi().product.material : 'Materjal'}:
               </span>
               <span className="rounded-lg border border-line bg-white px-2.5 py-1 text-sm text-ink-soft">
                 {product.material}
@@ -101,7 +101,7 @@ const ProductTechnicalDetails: React.FC<ProductTechnicalDetailsProps> = ({ produ
           {product.sizes && product.sizes.length > 0 && (
             <div className="flex items-start gap-3">
               <span className="min-w-[100px] text-sm font-medium text-ink">
-                {isFiMarket() ? getFiUi().product.sizes : 'Suurused'}:
+                {isLocalizedMarket() ? getFiUi().product.sizes : 'Suurused'}:
               </span>
               <div className="flex flex-wrap gap-2">
                 {product.sizes.map((size, index) => (
@@ -119,7 +119,7 @@ const ProductTechnicalDetails: React.FC<ProductTechnicalDetailsProps> = ({ produ
           {product.colors && product.colors.length > 0 && (
             <div className="flex items-start gap-3">
               <span className="min-w-[100px] text-sm font-medium text-ink">
-                {isFiMarket() ? getFiUi().product.colors : 'Värvid'}:
+                {isLocalizedMarket() ? getFiUi().product.colors : 'Värvid'}:
               </span>
               <div className="flex flex-wrap gap-2">
                 {product.colors.map((color, index) => (
@@ -137,7 +137,7 @@ const ProductTechnicalDetails: React.FC<ProductTechnicalDetailsProps> = ({ produ
           {product.badges && product.badges.length > 0 && (
             <div className="flex items-start gap-3">
               <span className="min-w-[100px] text-sm font-medium text-ink">
-                {isFiMarket() ? getFiUi().product.badges : 'Märgised'}:
+                {isLocalizedMarket() ? getFiUi().product.badges : 'Märgised'}:
               </span>
               <div className="flex flex-wrap gap-2">
                 {product.badges.map((badge, index) => (

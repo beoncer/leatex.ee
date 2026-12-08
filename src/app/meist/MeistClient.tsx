@@ -6,7 +6,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import PageShell, { PageHero } from "@/components/ui/PageShell";
-import { getFiUi, hrefPath, isFiMarket } from "@/lib/market";
+import { getFiUi, hrefPath, isLocalizedMarket } from "@/lib/market";
 
 const CheckCircle = () => (
   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -99,7 +99,7 @@ const Meist: React.FC<{ initialData?: MeistInitialData }> = ({ initialData }) =>
       if (data) {
         setHeader(
           data.find((row: any) => row.key === "meist_header")?.value ||
-            (isFiMarket() ? getFiUi().aboutPage.headerFallback : "Meist")
+            (isLocalizedMarket() ? getFiUi().aboutPage.headerFallback : "Meist")
         );
         setDescription(data.find((row: any) => row.key === "meist_description")?.value || "");
         setPromisesTitle(data.find((row: any) => row.key === "meist_promises_title")?.value || "");
@@ -143,7 +143,7 @@ const Meist: React.FC<{ initialData?: MeistInitialData }> = ({ initialData }) =>
     return (
       <PageShell>
         <p className="py-20 text-center text-muted">
-          {isFiMarket() ? getFiUi().common.loading : "Laadimine..."}
+          {isLocalizedMarket() ? getFiUi().common.loading : "Laadimine..."}
         </p>
       </PageShell>
     );
@@ -167,13 +167,13 @@ const Meist: React.FC<{ initialData?: MeistInitialData }> = ({ initialData }) =>
     <PageShell>
       <WorkingBreadcrumb
         items={[
-          { name: isFiMarket() ? getFiUi().common.breadcrumbHome : "Avaleht", url: SITE_URL },
-          { name: isFiMarket() ? getFiUi().aboutPage.breadcrumb : "Meist", url: absolutePageUrl('/meist') },
+          { name: isLocalizedMarket() ? getFiUi().common.breadcrumbHome : "Avaleht", url: SITE_URL },
+          { name: isLocalizedMarket() ? getFiUi().aboutPage.breadcrumb : "Meist", url: absolutePageUrl('/meist') },
         ]}
       />
 
       <PageHero
-        eyebrow={isFiMarket() ? getFiUi().aboutPage.eyebrow : "Meist"}
+        eyebrow={isLocalizedMarket() ? getFiUi().aboutPage.eyebrow : "Meist"}
         title={headerNode}
         description={description}
       />
@@ -200,7 +200,7 @@ const Meist: React.FC<{ initialData?: MeistInitialData }> = ({ initialData }) =>
 
       <section className="mb-12 md:mb-14">
         <p className="section-eyebrow">
-          {isFiMarket() ? getFiUi().aboutPage.promisesEyebrow : "Lubadused"}
+          {isLocalizedMarket() ? getFiUi().aboutPage.promisesEyebrow : "Lubadused"}
         </p>
         <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
           {promisesTitle}

@@ -2,7 +2,7 @@ import Link from 'next/link'
 import ArticleCard from './ArticleCard'
 import { knowledgeBaseHref, type ProductCategoryHref } from '@/lib/knowledge-base'
 import { getArticlesForProductCategory, getFeaturedArticles } from '@/lib/knowledge-base/server'
-import { getFiKbUi, getFiUi, getMarket, isFiMarket } from '@/lib/market'
+import { getContentLocale, getFiKbUi, getFiUi, getMarket, isLocalizedMarket } from '@/lib/market'
 import type { KnowledgeLocale } from '@/lib/knowledge-base'
 
 export default function KnowledgeGuidesSection({
@@ -16,8 +16,8 @@ export default function KnowledgeGuidesSection({
   title?: string
   description?: string
 }) {
-  const locale: KnowledgeLocale = getMarket() === 'fi' ? 'fi' : 'et'
-  const fi = isFiMarket()
+  const locale: KnowledgeLocale = getContentLocale()
+  const fi = isLocalizedMarket()
   const kbUi = fi ? getFiKbUi().overview : null
   const homeUi = fi ? getFiUi().home : null
 

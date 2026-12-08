@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
 import BenefitsPanel from '@/components/BenefitsPanel'
-import { getFiUi, hrefPath, isFiMarket } from '@/lib/market'
+import { getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
 
 const PLACEHOLDER =
   'data:image/svg+xml;charset=utf-8,' +
@@ -12,7 +12,7 @@ const PLACEHOLDER =
 
 export default async function HeroSection() {
   const content = await getSiteContent()
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
   const ui = fi ? getFiUi() : null
 
   const title = (content.homepage_title || ui?.home.heroTitle || 'Paberkotid ja puuvillakotid sinu brändile!')

@@ -1,5 +1,5 @@
 import { absoluteProductUrl, SITE_URL } from '@/lib/site'
-import { isFiMarket } from '@/lib/market'
+import { getContentLocale, isLocalizedMarket, marketPick } from '@/lib/market'
 
 interface ProductSchemaProps {
   product: {
@@ -25,7 +25,7 @@ interface QuantityMultiplier {
 
 export default function ProductSchema({ product, quantityMultipliers }: ProductSchemaProps) {
   const productUrl = absoluteProductUrl(product.slug)
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   // Calculate lowest possible price based on quantity discounts
   const calculateLowestPrice = () => {
@@ -119,7 +119,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: fi ? 'Materiaali' : 'Materjal',
+              name: marketPick('Materjal', 'Materiaali', 'Material'),
               value: product.material,
             },
           ]
@@ -128,7 +128,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: fi ? 'Koot' : 'Suurused',
+              name: marketPick('Suurused', 'Koot', 'Storlekar'),
               value: product.sizes.join(', '),
             },
           ]
@@ -137,7 +137,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: fi ? 'Värit' : 'Värvid',
+              name: marketPick('Värvid', 'Värit', 'Färger'),
               value: product.colors.join(', '),
             },
           ]

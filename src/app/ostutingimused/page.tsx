@@ -4,10 +4,10 @@ import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
 import { legalPageMetadata } from "@/lib/seo";
-import { cmsValue, getFiUi, hrefPath, isFiMarket } from "@/lib/market";
+import { cmsValue, getFiUi, hrefPath, isLocalizedMarket } from "@/lib/market";
 
 export async function generateMetadata(): Promise<Metadata> {
-  if (isFiMarket()) {
+  if (isLocalizedMarket()) {
     return legalPageMetadata(
       "ostutingimused",
       "Tilaus- ja myyntiehdot",
@@ -22,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const Ostutingimused: React.FC = () => {
-  const fi = isFiMarket();
+  const fi = isLocalizedMarket();
   const ui = fi ? getFiUi() : null;
   const fiTitle = cmsValue("ostutingimused", "ostutingimused_page_title", "Tilaus- ja myyntiehdot");
   const fiContent = cmsValue("ostutingimused", "ostutingimused_page_content", "");

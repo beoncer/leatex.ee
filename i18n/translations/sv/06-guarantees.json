@@ -1,0 +1,89 @@
+{
+  "note": "Translate visible titles/texts.",
+  "items": [
+    {
+      "id": 14,
+      "title": "Bästa priset på marknaden",
+      "description": "Vårt mål är att erbjuda kunderna det mest konkurrenskraftiga priset på marknaden. Hittar du ett förmånligare erbjudande någon annanstans, kontakta oss – vi strävar efter att ge dig ett ännu bättre pris.",
+      "icon": null,
+      "raw": {
+        "id": 14,
+        "title": "Bästa priset på marknaden",
+        "description": "Vårt mål är att erbjuda kunderna det mest konkurrenskraftiga priset på marknaden. Hittar du ett förmånligare erbjudande någon annanstans, kontakta oss – vi strävar efter att ge dig ett ännu bättre pris.",
+        "order": 1,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Individuell service",
+      "description": "Varje kund är viktig för oss och vi erbjuder personlig rådgivning i alla frågor. Vårt team hjälper alltid gärna och hittar den bästa lösningen för dina behov.",
+      "icon": null,
+      "raw": {
+        "id": 15,
+        "title": "Individuell service",
+        "description": "Varje kund är viktig för oss och vi erbjuder personlig rådgivning i alla frågor. Vårt team hjälper alltid gärna och hittar den bästa lösningen för dina behov.",
+        "order": 2,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Högsta kvalitet",
+      "description": "Vi använder endast kvalitetsmaterial och följer strikta produktionsstandarder. Våra ekologiska bomullspåsar är hållbara, säkra och miljövänliga.",
+      "icon": null,
+      "raw": {
+        "id": 16,
+        "title": "Högsta kvalitet",
+        "description": "Vi använder endast kvalitetsmaterial och följer strikta produktionsstandarder. Våra ekologiska bomullspåsar är hållbara, säkra och miljövänliga.",
+        "order": 3,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 17,
+      "title": "Möjlighet att prova",
+      "description": "Innan du lägger en större beställning kan du beställa prover för att försäkra dig om att våra produkters kvalitet och egenskaper motsvarar dina behov.",
+      "icon": null,
+      "raw": {
+        "id": 17,
+        "title": "Möjlighet att prova",
+        "description": "Innan du lägger en större beställning kan du beställa prover för att försäkra dig om att våra produkters kvalitet och egenskaper motsvarar dina behov.",
+        "order": 4,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 18,
+      "title": "Garanterad nöjdhet",
+      "description": "Kundnöjdhet är vår högsta prioritet. Vi ser till att varje beställning motsvarar dina förväntningar och hittar vid behov tillsammans den bästa lösningen.",
+      "icon": null,
+      "raw": {
+        "id": 18,
+        "title": "Garanterad nöjdhet",
+        "description": "Kundnöjdhet är vår högsta prioritet. Vi ser till att varje beställning motsvarar dina förväntningar och hittar vid behov tillsammans den bästa lösningen.",
+        "order": 5,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Snabb leverans",
+      "description": "Vi levererar beställningar snabbt och tillförlitligt till överenskommen tid. Våra logistikpartners ser till att din order når dig i tid – även inom Sverige.",
+      "icon": null,
+      "raw": {
+        "id": 19,
+        "title": "Snabb leverans",
+        "description": "Vi levererar beställningar snabbt och tillförlitligt till överenskommen tid. Våra logistikpartners ser till att din order når dig i tid – även inom Sverige.",
+        "order": 6,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    }
+  ]
+}

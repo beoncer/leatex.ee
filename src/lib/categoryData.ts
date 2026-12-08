@@ -1,5 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
-import { localizeContentRows, localizeProducts, isFiMarket, cmsValue } from '@/lib/market'
+import { localizeContentRows, localizeProducts, isLocalizedMarket, cmsValue } from '@/lib/market'
 
 export type CategoryKey = 'cotton_bag' | 'paper_bag' | 'drawstring_bag' | 'shoebag'
 
@@ -49,7 +49,7 @@ const CONTENT_KEYS: Record<
 
 export async function getCategoryPageData(type: CategoryKey) {
   const keys = CONTENT_KEYS[type]
-  const fi = isFiMarket()
+  const fi = isLocalizedMarket()
 
   const [{ data: products, error: productsError }, { data: contentData }] = await Promise.all([
     supabase

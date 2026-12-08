@@ -6,7 +6,7 @@ import { supabase } from '@/lib/supabase'
 import Link from 'next/link'
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
 import SmartImage from '@/components/ui/SmartImage'
-import { getFiUi, isFiMarket } from '@/lib/market'
+import { getFiUi, isLocalizedMarket } from '@/lib/market'
 
 interface ProductCategory {
   id: string
@@ -247,13 +247,13 @@ export default function TootedClient({
       <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
         <WorkingBreadcrumb
           items={[
-            { name: isFiMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
-            { name: isFiMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
+            { name: isLocalizedMarket() ? getFiUi().common.breadcrumbHome : 'Avaleht', url: SITE_URL },
+            { name: isLocalizedMarket() ? getFiUi().common.breadcrumbProducts : 'Tooted', url: absolutePageUrl('/tooted') },
           ]}
         />
 
         <header className="mb-8 max-w-3xl md:mb-10">
-          <p className="section-eyebrow">{isFiMarket() ? getFiUi().catalog.catalogEyebrow : 'Kataloog'}</p>
+          <p className="section-eyebrow">{isLocalizedMarket() ? getFiUi().catalog.catalogEyebrow : 'Kataloog'}</p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-ink sm:text-4xl md:text-[2.5rem] md:leading-[1.1]">
             {categoryContent.highlight && categoryContent.title.includes(categoryContent.highlight) ? (
               <>
@@ -272,7 +272,7 @@ export default function TootedClient({
 
         <section className="mb-12 md:mb-14">
           <h2 className="mb-5 text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-            {isFiMarket() ? getFiUi().catalog.categoriesHeading : 'Tootekategooriad'}
+            {isLocalizedMarket() ? getFiUi().catalog.categoriesHeading : 'Tootekategooriad'}
           </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4 md:gap-5">
             {categories.map((category) => (
@@ -298,7 +298,7 @@ export default function TootedClient({
                     <p className="mt-1 line-clamp-2 text-sm text-ink-soft">{category.description}</p>
                   ) : null}
                   <span className="mt-2 inline-block text-sm font-semibold text-accent">
-                    {isFiMarket() ? getFiUi().common.viewProductsArrow : 'Vaata tooteid →'}
+                    {isLocalizedMarket() ? getFiUi().common.viewProductsArrow : 'Vaata tooteid →'}
                   </span>
                 </div>
               </Link>
@@ -307,12 +307,12 @@ export default function TootedClient({
         </section>
 
         <section className="mb-12 rounded-3xl border border-line bg-canvas px-5 py-8 md:mb-14 md:px-8 md:py-10">
-          <p className="section-eyebrow">{isFiMarket() ? getFiUi().catalog.guaranteesEyebrow : 'Usaldus'}</p>
+          <p className="section-eyebrow">{isLocalizedMarket() ? getFiUi().catalog.guaranteesEyebrow : 'Usaldus'}</p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-            {isFiMarket() ? getFiUi().catalog.guaranteesHeading : 'Meie garantii'}
+            {isLocalizedMarket() ? getFiUi().catalog.guaranteesHeading : 'Meie garantii'}
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft sm:text-base">
-            {isFiMarket()
+            {isLocalizedMarket()
               ? getFiUi().catalog.guaranteesDescription
               : 'Pakume kõrge kvaliteeti ja usaldusväärset teenindust igale kliendile.'}
           </p>
@@ -332,7 +332,7 @@ export default function TootedClient({
             </div>
           ) : (
             <p className="mt-6 text-sm text-muted">
-              {isFiMarket() ? getFiUi().catalog.guaranteesEmpty : 'Garantiiandmeid pole veel lisatud.'}
+              {isLocalizedMarket() ? getFiUi().catalog.guaranteesEmpty : 'Garantiiandmeid pole veel lisatud.'}
             </p>
           )}
         </section>

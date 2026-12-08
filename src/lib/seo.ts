@@ -1,8 +1,16 @@
 import { createClient } from '@supabase/supabase-js'
 import { Metadata } from 'next'
 import { DEFAULT_OG_IMAGE, SITE_URL } from '@/lib/site'
-import { hrefPath, isFiMarket, localizeProduct } from '@/lib/market'
+import {
+  getContentLocale,
+  getMarket,
+  getOgLocale,
+  hrefPath,
+  isLocalizedMarket,
+  localizeProduct,
+} from '@/lib/market'
 import fiSeo from '@/lib/market/data/fi-seo.json'
+import seSeo from '@/lib/market/data/se-seo.json'
 
 export { DEFAULT_OG_IMAGE, DEFAULT_OG_PATH, SITE_URL } from '@/lib/site'
 
@@ -103,11 +111,16 @@ const pageUrlMap: Record<string, string> = {
   'shoe-bags': 'sussikotid',
 }
 
-function fiSeoEntry(pageSlug: string): SEOMetadata | undefined {
-  const pack = fiSeo as {
-    db?: Record<string, SEOMetadata>
-    fallbacks?: Record<string, SEOMetadata>
-  }
+function marketSeoPack() {
+  const m = getMarket()
+  if (m === 'fi') return fiSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
+  if (m === 'se') return seSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
+  return null
+}
+
+function marketSeoEntry(pageSlug: string): SEOMetadata | undefined {
+  const pack = marketSeoPack()
+  if (!pack) return undefined
   const aliases = FI_DB_KEY_ALIASES[pageSlug] || [pageSlug]
   for (const key of aliases) {
     if (pack.db?.[key]?.title) return pack.db[key]
@@ -120,9 +133,17 @@ function fiSeoEntry(pageSlug: string): SEOMetadata | undefined {
 }
 
 function fallbackFor(pageSlug: string): SEOMetadata {
-  if (isFiMarket()) {
-    const fi = fiSeoEntry(pageSlug)
-    if (fi) return fi
+  if (isLocalizedMarket()) {
+    const localized = marketSeoEntry(pageSlug)
+    if (localized) return localized
+    if (getMarket() === 'se') {
+      return {
+        title: 'Kvalitetspåsar och förpackningar',
+        description:
+          'Kvalitetspåsar i bomull och papper med tryck. Begär offert idag!',
+        keywords: 'papperspåsar, tygpåsar, bomullspåsar, påsar med logo, tryckta påsar, Leatex',
+      }
+    }
     return {
       title: 'Laadukkaat kassit ja pakkaukset',
       description:
@@ -150,15 +171,17 @@ function sanitizeTitle(title: string | undefined, pageSlug: string): string {
     .replace(/\s*-\s*Leatex\s*$/i, '')
     .trim()
 
-  if (isFiMarket()) {
-    // Prefer Finnish pack titles when CMS still returns Estonian copy
-    const fi = fiSeoEntry(pageSlug)
-    if (fi?.title) {
+  if (isLocalizedMarket()) {
+    // Prefer market pack titles when CMS still returns Estonian copy
+    const localized = marketSeoEntry(pageSlug)
+    if (localized?.title) {
       const looksEstonian =
         /kontakt|küsi|pakkumist|riidest|paberkotid|sussikotid|nööriga|meist|portfoolio|tooted|müük|trükk/i.test(
           clean
         )
-      if (looksEstonian || clean.length < 20) return fi.title.replace(/\s*\|\s*Leatex\s*$/i, '').trim()
+      if (looksEstonian || clean.length < 20) {
+        return localized.title.replace(/\s*\|\s*Leatex\s*$/i, '').trim()
+      }
     }
     return clean || fallback
   }
@@ -242,8 +265,8 @@ function buildSocialImages(url: string, alt: string) {
 
 export async function getPageSEO(pageSlug: string): Promise<SEOMetadata> {
   const fallback = fallbackFor(pageSlug)
-  if (isFiMarket()) {
-    // Finnish storefront: prefer translated pack over Estonian CMS SEO rows
+  if (isLocalizedMarket()) {
+    // Localized storefront: prefer translated pack over Estonian CMS SEO rows
     return {
       title: sanitizeTitle(fallback.title, pageSlug),
       description: fallback.description,
@@ -296,7 +319,7 @@ export async function getProductSEO(slug: string): Promise<ProductSEOData | null
     }
 
     if (error) return null
-    return localizeProduct(data) as ProductSEOData | null
+    return localizeProduct(data as unknown as Record<string, unknown>) as unknown as ProductSEOData | null
   } catch {
     return null
   }
@@ -310,13 +333,13 @@ function pageCanonical(pageSlug: string): string {
 }
 
 function ogLocale() {
-  return isFiMarket() ? 'fi_FI' : 'et_EE'
+  return getOgLocale()
 }
 
 export async function generatePageMetadata(pageSlug: string): Promise<Metadata> {
   const canonicalUrl = pageCanonical(pageSlug)
   const fallback = fallbackFor(pageSlug)
-  const langKey = isFiMarket() ? 'fi' : 'et'
+  const langKey = getContentLocale()
 
   try {
     const seoData = await getPageSEO(pageSlug)
@@ -392,11 +415,21 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
 
 export async function generateProductMetadata(slug: string): Promise<Metadata> {
   const productUrl = `${SITE_URL}${hrefPath(`/tooted/${slug}`)}`
-  const fi = isFiMarket()
-  const notFoundTitle = fi ? 'Tuotetta ei löytynyt' : 'Toodet ei leitud'
-  const notFoundDesc = fi
-    ? 'Valitettavasti etsimääsi tuotetta ei löytynyt. Tutustu muihin laadukkaisiin kasseihin ja pakkauksiin.'
-    : 'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi kvaliteetseid kotte ja pakendeid.'
+  const locale = getContentLocale()
+  const notFoundTitle =
+    locale === 'fi' ? 'Tuotetta ei löytynyt' : locale === 'sv' ? 'Produkten hittades inte' : 'Toodet ei leitud'
+  const notFoundDesc =
+    locale === 'fi'
+      ? 'Valitettavasti etsimääsi tuotetta ei löytynyt. Tutustu muihin laadukkaisiin kasseihin ja pakkauksiin.'
+      : locale === 'sv'
+        ? 'Tyvärr hittade vi inte produkten du sökte. Se våra andra kvalitetspåsar och förpackningar.'
+        : 'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi kvaliteetseid kotte ja pakendeid.'
+  const notFoundShort =
+    locale === 'fi'
+      ? 'Valitettavasti etsimääsi tuotetta ei löytynyt.'
+      : locale === 'sv'
+        ? 'Tyvärr hittade vi inte produkten du sökte.'
+        : 'Kahjuks ei leidnud me otsitud toodet.'
 
   try {
     const productData = await getProductSEO(slug)
@@ -408,7 +441,7 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
         robots: { index: false, follow: true },
         openGraph: {
           title: `${notFoundTitle} | Leatex`,
-          description: fi ? 'Valitettavasti etsimääsi tuotetta ei löytynyt.' : 'Kahjuks ei leidnud me otsitud toodet.',
+          description: notFoundShort,
           type: 'website',
           url: productUrl,
           siteName: 'Leatex',
@@ -418,29 +451,44 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
         twitter: {
           card: 'summary_large_image',
           title: `${notFoundTitle} | Leatex`,
-          description: fi ? 'Valitettavasti etsimääsi tuotetta ei löytynyt.' : 'Kahjuks ei leidnud me otsitud toodet.',
+          description: notFoundShort,
           images: [DEFAULT_OG_IMAGE],
         },
       }
     }
 
-    let finalTitle = (productData.seo_title || productData.name || (fi ? 'Laadukas tuote' : 'Kvaliteetne toode'))
+    let finalTitle = (
+      productData.seo_title ||
+      productData.name ||
+      (locale === 'fi' ? 'Laadukas tuote' : locale === 'sv' ? 'Kvalitetsprodukt' : 'Kvaliteetne toode')
+    )
       .replace(/\s*\|\s*Leatex\s*$/i, '')
       .replace(/\s*-\s*Leatex\s*$/i, '')
       .trim()
     if (finalTitle.length < 30) {
-      finalTitle = fi ? `${finalTitle} – painetut kassit` : `${finalTitle} – trükiga kotid`
+      finalTitle =
+        locale === 'fi'
+          ? `${finalTitle} – painetut kassit`
+          : locale === 'sv'
+            ? `${finalTitle} – tryckta påsar`
+            : `${finalTitle} – trükiga kotid`
     }
     const finalDescription = clipDescription(
       productData.seo_description ||
         productData.description ||
-        (fi
+        (locale === 'fi'
           ? 'Laadukkaat kassit ja pakkaukset räätälöidyllä painatuksella.'
-          : 'Kvaliteetsed kotid ja pakendid kohandatud trükiga.')
+          : locale === 'sv'
+            ? 'Kvalitetspåsar och förpackningar med anpassat tryck.'
+            : 'Kvaliteetsed kotid ja pakendid kohandatud trükiga.')
     )
     const finalKeywords =
       productData.seo_keywords ||
-      (fi ? 'kassit, pakkaukset, painatus, Leatex' : 'kotid, pakendid, trükk, Leatex')
+      (locale === 'fi'
+        ? 'kassit, pakkaukset, painatus, Leatex'
+        : locale === 'sv'
+          ? 'påsar, förpackningar, tryck, Leatex'
+          : 'kotid, pakendid, trükk, Leatex')
     // Prefer route-level opengraph-image.tsx so social crawlers get the branded product card
     const ogImage = `${SITE_URL}/tooted/${slug}/opengraph-image`
 
@@ -468,16 +516,24 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       alternates: {
         canonical: productUrl,
         languages: {
-          [fi ? 'fi' : 'et']: productUrl,
+          [locale]: productUrl,
           'x-default': productUrl,
         },
       },
     }
   } catch {
-    const title = fi ? 'Laadukkaat kassit ja pakkaukset' : 'Kvaliteetsed kotid ja pakendid'
-    const description = fi
-      ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella.'
-      : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.'
+    const title =
+      locale === 'fi'
+        ? 'Laadukkaat kassit ja pakkaukset'
+        : locale === 'sv'
+          ? 'Kvalitetspåsar och förpackningar'
+          : 'Kvaliteetsed kotid ja pakendid'
+    const description =
+      locale === 'fi'
+        ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella.'
+        : locale === 'sv'
+          ? 'Kvalitetspåsar i bomull och papper med anpassat tryck.'
+          : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.'
     return {
       title: brandedTitle(title),
       description,
@@ -500,7 +556,7 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       alternates: {
         canonical: productUrl,
         languages: {
-          [fi ? 'fi' : 'et']: productUrl,
+          [locale]: productUrl,
           'x-default': productUrl,
         },
       },
@@ -511,7 +567,7 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
 export function legalPageMetadata(path: string, title: string, description: string): Metadata {
   const canonicalUrl = `${SITE_URL}${hrefPath(`/${path}`)}`
   const fullDescription = clipDescription(description, 160)
-  const langKey = isFiMarket() ? 'fi' : 'et'
+  const langKey = getContentLocale()
   return {
     title: brandedTitle(title),
     description: fullDescription,
