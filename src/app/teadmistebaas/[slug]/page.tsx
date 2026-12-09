@@ -63,7 +63,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: article.seoDescription,
       url: canonical,
       siteName: 'Leatex',
-      locale: locale === 'fi' ? 'fi_FI' : locale === 'sv' ? 'sv_SE' : 'et_EE',
+      locale:
+        locale === 'fi' ? 'fi_FI' : locale === 'sv' ? 'sv_SE' : locale === 'da' ? 'da_DK' : 'et_EE',
       type: 'article',
       publishedTime: article.publishedAt || undefined,
       modifiedTime: article.updatedAt || article.publishedAt || undefined,

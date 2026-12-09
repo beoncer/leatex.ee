@@ -8,6 +8,13 @@
 3. Do not invent missing pages. Translate what is here.
 4. Return the same 19 filenames (or the same structure) for the target language.
 
+## Active markets
+| Target | Return folder | Brief + routes |
+|---|---|---|
+| Finnish | `i18n/translations/fi/` | done |
+| Swedish | `i18n/translations/sv/` | `_BRIEF.md` + `se-routes.json` |
+| Danish | `i18n/translations/da/` | `_BRIEF.md` + `dk-routes.json` |
+
 ## File map
 | File | What it is |
 |---|---|

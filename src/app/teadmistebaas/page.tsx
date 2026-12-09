@@ -9,7 +9,7 @@ import {
   hreflangForKnowledgeBaseOverview,
 } from '@/lib/knowledge-base/server'
 import { DEFAULT_OG_IMAGE, SITE_URL } from '@/lib/site'
-import { getContentLocale, getMarket, getFiKbUi, isLocalizedMarket } from '@/lib/market'
+import { getContentLocale, getFiKbUi, getOgLocale, isLocalizedMarket } from '@/lib/market'
 import type { KnowledgeLocale } from '@/lib/knowledge-base'
 
 const locale: KnowledgeLocale = getContentLocale()
@@ -29,7 +29,7 @@ export const metadata: Metadata = isLocalizedMarket()
         description: 'Käytännön vinkkejä kasseista, painotekniikoista ja pakkausratkaisuista.',
         url: `${SITE_URL}${knowledgeBaseHref('fi')}`,
         siteName: 'Leatex',
-        locale: getMarket() === 'se' ? 'sv_SE' : getMarket() === 'fi' ? 'fi_FI' : 'et_EE',
+        locale: getOgLocale(),
         type: 'website',
         images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: 'Leatex tietopankki' }],
       },

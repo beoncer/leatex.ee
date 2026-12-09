@@ -57,6 +57,7 @@ export function normalizeLocale(raw: unknown): KnowledgeLocale {
   if (value.startsWith('lv')) return 'lv'
   if (value.startsWith('lt')) return 'lt'
   if (value.startsWith('sv')) return 'sv'
+  if (value.startsWith('da')) return 'da'
   if (value.startsWith('de')) return 'de'
   return 'et'
 }

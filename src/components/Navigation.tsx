@@ -40,9 +40,21 @@ export default function Navigation() {
   const contactHref = hrefPath('/kontakt')
   const locale = getContentLocale()
   const openLabel =
-    locale === 'fi' ? 'Avaa valikko' : locale === 'sv' ? 'Öppna meny' : 'Ava menüü'
+    locale === 'fi'
+      ? 'Avaa valikko'
+      : locale === 'sv'
+        ? 'Öppna meny'
+        : locale === 'da'
+          ? 'Åbn menu'
+          : 'Ava menüü'
   const closeLabel =
-    locale === 'fi' ? 'Sulje valikko' : locale === 'sv' ? 'Stäng meny' : 'Sulge menüü'
+    locale === 'fi'
+      ? 'Sulje valikko'
+      : locale === 'sv'
+        ? 'Stäng meny'
+        : locale === 'da'
+          ? 'Luk menu'
+          : 'Sulge menüü'
 
   useEffect(() => {
     if (!isMenuOpen) return

@@ -51,12 +51,14 @@ export default function ArticleSchema({ article }: ArticleSchemaProps) {
     articleSection: marketPick(
       'Trükkimine ja pakendid',
       'Painatus ja pakkaukset',
-      'Tryck och förpackningar'
+      'Tryck och förpackningar',
+      'Tryk og emballage'
     ),
     keywords: marketPick(
       'blog, trükkimine, pakendid, brändimine, Estonia',
       'blogi, painatus, pakkaukset, brändäys, Suomi',
-      'blogg, tryck, förpackningar, varumärke, Sverige'
+      'blogg, tryck, förpackningar, varumärke, Sverige',
+      'blog, tryk, emballage, branding, Danmark'
     ),
     inLanguage: locale,
   }

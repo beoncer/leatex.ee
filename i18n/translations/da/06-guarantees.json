@@ -1,0 +1,89 @@
+{
+  "note": "Translate visible titles/texts.",
+  "items": [
+    {
+      "id": 14,
+      "title": "Bedste pris på markedet",
+      "description": "Vores mål er at tilbyde kunderne den mest konkurrencedygtige pris på markedet. Finder du et billigere tilbud et andet sted, så kontakt os – vi bestræber os på at give dig et endnu bedre tilbud.",
+      "icon": null,
+      "raw": {
+        "id": 14,
+        "title": "Bedste pris på markedet",
+        "description": "Vores mål er at tilbyde kunderne den mest konkurrencedygtige pris på markedet. Finder du et billigere tilbud et andet sted, så kontakt os – vi bestræber os på at give dig et endnu bedre tilbud.",
+        "order": 1,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Personlig service",
+      "description": "Hver kunde er vigtig for os, og vi tilbyder personlig rådgivning i alle spørgsmål. Vores team hjælper gerne og finder den bedste løsning til dit behov.",
+      "icon": null,
+      "raw": {
+        "id": 15,
+        "title": "Personlig service",
+        "description": "Hver kunde er vigtig for os, og vi tilbyder personlig rådgivning i alle spørgsmål. Vores team hjælper gerne og finder den bedste løsning til dit behov.",
+        "order": 2,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Højeste kvalitet",
+      "description": "Vi bruger kun kvalitetsmaterialer og følger strenge produktionsstandarder. Vores økologiske bomuldsposer er holdbare, sikre og miljøvenlige.",
+      "icon": null,
+      "raw": {
+        "id": 16,
+        "title": "Højeste kvalitet",
+        "description": "Vi bruger kun kvalitetsmaterialer og følger strenge produktionsstandarder. Vores økologiske bomuldsposer er holdbare, sikre og miljøvenlige.",
+        "order": 3,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 17,
+      "title": "Mulighed for prøver",
+      "description": "Før du afgiver en større ordre, kan du bestille prøver og sikre dig, at vores produkters kvalitet og egenskaber matcher dine behov.",
+      "icon": null,
+      "raw": {
+        "id": 17,
+        "title": "Mulighed for prøver",
+        "description": "Før du afgiver en større ordre, kan du bestille prøver og sikre dig, at vores produkters kvalitet og egenskaber matcher dine behov.",
+        "order": 4,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 18,
+      "title": "Garanteret tilfredshed",
+      "description": "Kundetilfredshed er vores højeste prioritet. Vi sørger for, at hver ordre lever op til dine forventninger, og finder om nødvendigt den bedste løsning sammen med dig.",
+      "icon": null,
+      "raw": {
+        "id": 18,
+        "title": "Garanteret tilfredshed",
+        "description": "Kundetilfredshed er vores højeste prioritet. Vi sørger for, at hver ordre lever op til dine forventninger, og finder om nødvendigt den bedste løsning sammen med dig.",
+        "order": 5,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Hurtig levering",
+      "description": "Vi leverer ordrer hurtigt og pålideligt til den aftalte tid. Vores logistikpartnere sørger for, at din ordre når frem til tiden – også i Danmark.",
+      "icon": null,
+      "raw": {
+        "id": 19,
+        "title": "Hurtig levering",
+        "description": "Vi leverer ordrer hurtigt og pålideligt til den aftalte tid. Vores logistikpartnere sørger for, at din ordre når frem til tiden – også i Danmark.",
+        "order": 6,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    }
+  ]
+}

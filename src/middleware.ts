@@ -1,25 +1,55 @@
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
+import { aiDiscoveryLinkHeaderValues } from '@/lib/ai-crawlers'
 
-type Market = 'et' | 'fi' | 'se'
+type Market = 'et' | 'fi' | 'se' | 'dk'
+
+/** Point AI agents at llms.txt + markdown mirrors (no UI impact). */
+function stampAiDiscoveryLinks(
+  response: NextResponse,
+  publicPathname: string
+): NextResponse {
+  for (const value of aiDiscoveryLinkHeaderValues(publicPathname)) {
+    response.headers.append('Link', value)
+  }
+  return response
+}
+
+function isAiDiscoveryPassthrough(pathname: string): boolean {
+  if (pathname === '/llms.txt' || pathname === '/llms-full.txt') return true
+  if (pathname === '/index.md' || pathname.endsWith('.md')) return true
+  if (pathname === '/ai-markdown' || pathname.startsWith('/ai-markdown/')) return true
+  return false
+}
 
 /**
- * Localized storefront middleware (NEXT_PUBLIC_MARKET=fi|se):
- * 1) Strip trailing slash (301)
- * 2) 301 Estonian public URLs → market canonicals
- * 3) Rewrite market URLs → existing ET App Router pages
+ * Storefront middleware:
+ * - All markets: stamp AI discovery Link headers (LEIPro-style)
+ * - Localized markets (fi|se|dk): trailing-slash 301, ET→local 301, local→ET rewrite
  *
  * Same pattern as LEIPro: same-domain permanent redirects, not cross-domain.
  */
 export function middleware(request: NextRequest) {
   const market = resolveMarket()
-  if (market === 'et') return NextResponse.next()
-
   const { pathname } = request.nextUrl
 
   // Skip redirect/rewrite loops on internal rewrite passes.
   if (request.headers.get('x-leatex-market-rewrite') === '1') {
     return NextResponse.next()
+  }
+
+  // AI crawl surfaces: do not market-rewrite; still stamp describedby where useful.
+  if (isAiDiscoveryPassthrough(pathname)) {
+    const res = NextResponse.next()
+    if (pathname === '/llms.txt' || pathname === '/llms-full.txt') {
+      return res
+    }
+    // For HTML we stamp; for .md the route sets Link itself.
+    return res
+  }
+
+  if (market === 'et') {
+    return stampAiDiscoveryLinks(NextResponse.next(), pathname)
   }
 
   if (pathname.length > 1 && pathname.endsWith('/')) {
@@ -28,7 +58,7 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301)
   }
 
-  const maps = market === 'fi' ? FI_MAPS : SE_MAPS
+  const maps = market === 'fi' ? FI_MAPS : market === 'se' ? SE_MAPS : DK_MAPS
   const canonical = redirectEtPathToLocal(pathname, maps)
   if (canonical && canonical !== pathname) {
     const redirectUrl = request.nextUrl.clone()
@@ -38,27 +68,37 @@ export function middleware(request: NextRequest) {
 
   const rewritten = rewriteLocalPathToEt(pathname, maps)
   const requestHeaders = new Headers(request.headers)
-  requestHeaders.set('x-market-locale', market === 'fi' ? 'fi' : 'sv')
+  requestHeaders.set(
+    'x-market-locale',
+    market === 'fi' ? 'fi' : market === 'se' ? 'sv' : 'da'
+  )
 
   if (!rewritten) {
-    return NextResponse.next({
-      request: { headers: requestHeaders },
-    })
+    return stampAiDiscoveryLinks(
+      NextResponse.next({
+        request: { headers: requestHeaders },
+      }),
+      pathname
+    )
   }
 
   requestHeaders.set('x-leatex-market-rewrite', '1')
   // Build rewrite from request.url so host stays 127.0.0.1 (not localhost).
   const rewriteUrl = new URL(rewritten, request.url)
   rewriteUrl.search = request.nextUrl.search
-  return NextResponse.rewrite(rewriteUrl, {
-    request: { headers: requestHeaders },
-  })
+  return stampAiDiscoveryLinks(
+    NextResponse.rewrite(rewriteUrl, {
+      request: { headers: requestHeaders },
+    }),
+    pathname
+  )
 }
 
 function resolveMarket(): Market {
   const raw = (process.env.NEXT_PUBLIC_MARKET || 'et').toLowerCase()
   if (raw === 'fi') return 'fi'
   if (raw === 'se' || raw === 'sv') return 'se'
+  if (raw === 'dk' || raw === 'da') return 'dk'
   return 'et'
 }
 
@@ -308,6 +348,99 @@ const SE_MAPS: PathMaps = {
   "paberkotid-klassikaline-jatkusuutlik-pakendilahendus": "papperspasar-klassisk-hallbar-forpackning",
   "riidest-kotid-keskkonnasõbralik-valik": "tygpasar-miljovanligt-val"
 },
+}
+
+/** Keep in sync with src/lib/market/data/dk-routes.json */
+const DK_MAPS: PathMaps = {
+  productsHub: '/produkter',
+  kbHub: '/vidensbank',
+  blogHub: '/blog',
+  pagesEtToLocal: {
+    "/tooted": "/produkter",
+    "/riidest-kotid": "/stofposer",
+    "/paberkotid": "/papirsposer",
+    "/nooriga-kotid": "/snoreposer",
+    "/sussikotid": "/gymnastikposer",
+    "/teadmistebaas": "/vidensbank",
+    "/portfoolio": "/referencer",
+    "/meist": "/om-os",
+    "/kontakt": "/kontakt",
+    "/blogi": "/blog",
+    "/privaatsus": "/privatliv",
+    "/ostutingimused": "/salgsbetingelser",
+    "/inquiry": "/inquiry"
+  },
+  productsEtToLocal: {
+    "eritellimusel-paberkotid": "papirsposer-paa-bestilling",
+    "keskmised-jutekotid": "mellemstore-snoreposer",
+    "velvet-kotid": "floejlposer",
+    "laiad-kandekotidd": "brede-stofposer",
+    "naturaalsed-puuvillased-kotid": "naturhvide-bomuldsposer",
+    "luhikeste-sangadega-kotid": "stofposer-korte-hanke",
+    "noorsangaga-paberkotid": "papirsposer-snorehank",
+    "taaskasutatud-riidest-kotid": "shoppingposer-genbrugt-polyester",
+    "paberkotid-urituseks": "papirsposer-events",
+    "reklaam-paberkotid": "papirsposer-pastelfarver",
+    "premium-paberkotid-noorsangadega": "premium-papirsposer",
+    "promokotid-paberist": "reklamposer-papir",
+    "pruunid-paberkotid": "brune-papirsposer",
+    "puuvillased-kotidd": "bomuldsposer-180g",
+    "puuvillased-seljakotid": "gymnastikposer-bomuld",
+    "soodsad-paberkotid": "billige-papirsposer",
+    "sussikotid-kooli-lasteaeda": "gymnastikposer-skole-boernehave",
+    "suured-puuvillased-kotid": "store-bomuldsposer",
+    "suured-nooriga-kotid": "store-snoreposer",
+    "suured-riidest-kandekotid": "store-stofposer",
+    "sametkotid-logoga-esemetele": "store-floejlposer",
+    "suured-riidekotid": "store-stofposer-twill",
+    "suured-kangast-kotid": "store-miljoeposer",
+    "umbertoodeldud-riidest-kotid": "store-poser-genbrugt-materiale",
+    "logoga-paberkotid": "kraftpapirsposer-med-logo",
+    "riidest-kotid-220g": "kraftige-stofposer-220g",
+    "tugevad-puuvillased-sussikotid": "kraftige-gymnastikposer",
+    "paberkotide-muuk": "hvide-papirsposer-110g",
+    "puuvillasest-riidest-kotid": "stofposer-twill",
+    "valged-paberkotid": "hvide-papirsposer",
+    "kraft-paberkotid-muuk": "smaa-kraftpapirsposer",
+    "vaiksed-kotid-nooriga": "smaa-snoreposer",
+    "logoga-sametkotid-kingutestele": "smaa-floejlposer",
+    "varvilised-kraft-paberkotid-logoga": "farvede-kraftpapirsposer",
+    "riidest-kotide-muuk": "farvede-shoppingposer",
+    "varvilised-paberkotid-uritustele": "farvede-papirsposer",
+    "varviliste-sangadega-puuvillased-kotid": "stofposer-farvede-hanke",
+    "umbertoodeldud-plastikust-kotid": "poser-genbrugt-plast"
+  },
+  kbEtToLocal: {
+    "puuvill-ja-canvas": "bomuld-eller-canvas",
+    "puuvillakoti-grammkaal": "stofpose-gramvaegt",
+    "puuvillakoti-hooldus": "vaske-stofpose-med-tryk",
+    "puuvillakoti-valimine": "vaelge-stofpose-med-tryk",
+    "puuvillakotid-reklaamkingitusena": "stofposer-som-profilprodukt",
+    "paberkoti-moodud": "papirsposer-stoerrelser",
+    "paberkoti-sangad": "papirsposer-hanke",
+    "paberkoti-valimine": "vaelge-papirspose-med-tryk",
+    "paberkotid-kaupluses": "papirsposer-i-butikken",
+    "pruun-voi-valge-paberkott": "brun-eller-hvid-papirspose",
+    "logo-suurus-ja-asukoht": "logo-stoerrelse-og-placering",
+    "logo-trykiks": "forberede-logo-til-tryk",
+    "logoga-kottide-hind": "pris-poser-med-tryk",
+    "logoga-kottide-tellimine": "bestille-poser-med-tryk",
+    "siiditrykk-voi-digitrykk": "silketryk-eller-digitaltryk",
+    "arikingituste-kotid": "poser-firmagaver",
+    "kaupluse-pakendi-valimine": "butikemballage-med-logo",
+    "logoga-kotid-turunduses": "poser-med-logo-i-markedsfoering",
+    "messikotid": "messeposer",
+    "nooriga-kottide-juhend": "snoreposer-guide",
+    "riidest-kingikotid": "gaveposer-i-stof",
+    "logoga-sussikotid": "gymnastikposer-med-tryk",
+    "sussikott-voi-puuvillakott": "gymnastikpose-eller-stofpose",
+    "kottide-keskkonnamoju": "papirspose-stofpose-plastpose-miljoe",
+    "puuvillakoti-keskkonnamoju": "stofposens-miljoepaavirkning"
+  },
+  blogEtToLocal: {
+    "paberkotid-klassikaline-jatkusuutlik-pakendilahendus": "papirsposer-klassisk-baeredygtig-emballage",
+    "riidest-kotid-keskkonnasõbralik-valik": "stofposer-miljoevenligt-valg"
+  },
 }
 
 export const config = {

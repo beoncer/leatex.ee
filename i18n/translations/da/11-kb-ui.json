@@ -1,0 +1,44 @@
+{
+  "note": "Knowledge Base UI labels and category names.",
+  "overview": {
+    "eyebrow": "Råd og guides",
+    "title": "Vidensbank",
+    "description": "Praktiske råd og dybdegående guides om poser, trykteknik og emballageløsninger. Find den rette løsning til din virksomhed.",
+    "featuredHeading": "Udvalgte",
+    "articlesHeading": "Artikler",
+    "searchPlaceholder": "Søg efter titel, emne eller nøgleord…",
+    "resultsLabel": "resultater",
+    "empty": "Ingen artikler fundet. Prøv en anden søgning eller kategori.",
+    "clearFilters": "Ryd filtre",
+    "backLink": "← Tilbage til vidensbanken",
+    "homepageSection": {
+      "eyebrow": "Råd og guides",
+      "title": "Nyttig læsning",
+      "description": "Praktiske råd, der hjælper dig med at vælge de rette poser og trykløsninger til din virksomhed.",
+      "cta": "Se vidensbanken →"
+    }
+  },
+  "categories": {
+    "note": "Package category IDs used in article frontmatter + UI labels",
+    "packageToUi": {
+      "cotton": "riidest-kotid",
+      "paper": "paberkotid",
+      "drawstring": "nooriga-kotid",
+      "backpack": "sussikotid",
+      "printing": "trykk",
+      "environment": "keskkond",
+      "sustainability": "keskkond",
+      "business": "ariklient"
+    },
+    "uiLabels": {
+      "riidest-kotid": "Stofposer",
+      "paberkotid": "Papirsposer",
+      "nooriga-kotid": "Snoreposer",
+      "sussikotid": "Gymnastikposer",
+      "trykk": "Tryk og personalisering",
+      "keskkond": "Miljø og bæredygtighed",
+      "ariklient": "Råd til erhvervskunder",
+      "all": "Alle artikler"
+    }
+  }
+}

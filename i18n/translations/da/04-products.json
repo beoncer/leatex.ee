@@ -1,0 +1,1299 @@
+{
+  "note": "All products in one file. Translate name, descriptions, SEO, material, color names. Keep id and prefer keeping slug. colors = internal Estonian keys (do not change, used for image lookup); color_labels = Danish (da-DK) display names. Prices EUR ekskl. moms.",
+  "currency": "EUR",
+  "pricesExVat": true,
+  "products": [
+    {
+      "id": "e3ad338a-f274-4e58-8e6a-9d148295ee50",
+      "slug": "eritellimusel-paberkotid",
+      "slug_da": "papirsposer-paa-bestilling",
+      "name": "Papirsposer på bestilling",
+      "type": "paper_bag",
+      "model": "2002",
+      "description": "Elegante og robuste laminerede papirsposer, designet specielt til virksomheders behov. Fremstillet af 170 g/m² papir, fås i flere farver og med forskellige hanke. Perfekt premiumvalg til reklame, gaveindpakning eller events. Mulighed for tryk af logo eller budskab.",
+      "long_description": null,
+      "seo_title": "Papirsposer på bestilling med tryk – Leatex",
+      "seo_description": "Laminerede papirsposer med logo efter dine behov. 170 g/m² papir, flere farver og hanke. Stilren løsning til tryk. Bed om tilbud hos Leatex.",
+      "seo_keywords": "papirsposer på bestilling, laminerede papirsposer, papirspose med logo, reklamposer virksomhed, 170g papirsposer, premium gaveposer, papirsposer med tryk, logoposer, Leatex",
+      "material": "170 g/m² papir",
+      "sizes": [],
+      "colors": [
+        "valge",
+        "punane",
+        "kollane",
+        "oranz",
+        "pehme_kollane",
+        "roosa",
+        "royal_sinine",
+        "taevasinine",
+        "tume_roheline",
+        "tume_sinine",
+        "granate",
+        "must",
+        "hele_roheline",
+        "lilla",
+        "hall"
+      ],
+      "color_labels": {
+        "valge": "hvid",
+        "punane": "rød",
+        "kollane": "gul",
+        "oranz": "orange",
+        "pehme_kollane": "lysgul",
+        "roosa": "rosa",
+        "royal_sinine": "royalblå",
+        "taevasinine": "himmelblå",
+        "tume_roheline": "mørkegrøn",
+        "tume_sinine": "mørkeblå",
+        "granate": "vinrød",
+        "must": "sort",
+        "hele_roheline": "lysegrøn",
+        "lilla": "lilla",
+        "hall": "grå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.5,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "d4162c00-0117-40df-a024-0a43d4595921",
+      "slug": "keskmised-jutekotid",
+      "slug_da": "mellemstore-snoreposer",
+      "name": "Mellemstore snoreposer 150 g",
+      "type": "drawstring_bag",
+      "model": "3001",
+      "description": "Praktiske snoreposer i 150 g/m² bomuld til mindre genstande eller gaveindpakning. Fås i fire størrelser (9×12, 10×13, 11×15, 12×15 cm) og fem farver. Ideelle at personliggøre med logo – gode til events, kampagner og profilgaver.",
+      "long_description": null,
+      "seo_title": "Bomulds-snoreposer med logo – Leatex",
+      "seo_description": "Mellemstore snoreposer i 150 g/m² bomuld, størrelser 9×12–12×15 cm. Til små produkter og tryk med logo. 5 farver. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "mellemstore snoreposer, snoreposer med logo, bomuldspose gave, små snoreposer, snoreposer med tryk, 150g bomuldsposer, 9x12 pose, 10x13 pose, 12x15 pose, Leatex",
+      "material": "150 g/m² bomuld",
+      "sizes": [
+        "9x12cm",
+        "10x13cm",
+        "11x15cm",
+        "12x15cm"
+      ],
+      "colors": [
+        "naturalne",
+        "taevasinine",
+        "valge",
+        "must",
+        "punane"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "taevasinine": "himmelblå",
+        "valge": "hvid",
+        "must": "sort",
+        "punane": "rød"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.43,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+      "slug": "velvet-kotid",
+      "slug_da": "floejlposer",
+      "name": "Mellemstore fløjlposer",
+      "type": "drawstring_bag",
+      "model": "4001",
+      "description": "Mellemstore fløjlposer passer perfekt til stilren indpakning af gaver, produkter eller reklamemateriale. Blødt premiummateriale giver luksusfølelse; snorelukning er praktisk. Fås i fire elegante farver og kan personliggøres med logo.",
+      "long_description": null,
+      "seo_title": "Fløjlposer med logo – Leatex",
+      "seo_description": "Stilrene fløjlposer til små og mellemstore produkter. Fire farver – ideelle som gaveposer eller produktemballage med tryk. Bed om tilbud hos Leatex.",
+      "seo_keywords": "fløjlposer, fløjlposer med logo, luksus gaveindpakning, snorepose gaver, profilgavepose, fløjlposer med tryk, bløde snoreposer, Leatex",
+      "material": "180 g/m² fløjl",
+      "sizes": [
+        "11x20cm",
+        "12x15cm",
+        "13x18cm",
+        "15x20cm"
+      ],
+      "colors": [
+        "must",
+        "roosa",
+        "valge",
+        "punane"
+      ],
+      "color_labels": {
+        "must": "sort",
+        "roosa": "rosa",
+        "valge": "hvid",
+        "punane": "rød"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+      "slug": "laiad-kandekotidd",
+      "slug_da": "brede-stofposer",
+      "name": "Brede stofposer 220 g",
+      "type": "cotton_bag",
+      "model": "1012",
+      "description": "Stærk og rummelig stofpose i 220 g/m² bomuld. Bred form og 4 cm brede hanke gør den ideel til større genstande, dokumenter eller produkter. Naturfarvet og slidstærkt materiale passer til hverdag, markedsføring og gavepose.",
+      "long_description": null,
+      "seo_title": "Brede stofposer med logo – Leatex",
+      "seo_description": "Rummelig bomuldspose 220 g/m², mål 42×38+10+10 cm. Bred model og stærke hanke. Naturfarvet – perfekt til tryk med logo. Bed om tilbud hos Leatex.",
+      "seo_keywords": "brede stofposer, 220g stofposer, store shoppingposer, stofpose med bund, bomuldsposer med tryk, naturfarvet bomuldspose, reklamposer, stofposer med logo, Leatex",
+      "material": "220 g/m² bomuld",
+      "sizes": [
+        "42x38x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+      "slug": "naturaalsed-puuvillased-kotid",
+      "slug_da": "naturhvide-bomuldsposer",
+      "name": "Naturhvide bomuldsposer 140 g",
+      "type": "cotton_bag",
+      "model": "1000",
+      "description": "Klassisk naturhvid bomuldspose – let, holdbar og miljøvenlig til hverdagsbrug. 140 g/m² OEKO-TEX-bomuld og lange hanke giver behagelig bæring og egner sig godt til tryk med logo.",
+      "long_description": null,
+      "seo_title": "Naturhvide bomuldsposer med logo – Leatex",
+      "seo_description": "Naturhvid bomuldspose med lange hanke. 140 g/m² OEKO-TEX-bomuld, størrelse 38×42 cm. Hverdag eller profilgave med tryk. Bed om tilbud hos Leatex.",
+      "seo_keywords": "bomuldsposer, naturhvide stofposer, stofposer med logo, lange hanke, OEKO-TEX pose, miljøvenlig stofpose, reklampose, bomuldsposer med tryk, 38x42 pose, Leatex",
+      "material": "140 g/m² bomuld",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+      "slug": "luhikeste-sangadega-kotid",
+      "slug_da": "stofposer-korte-hanke",
+      "name": "Stofposer med korte hanke 140 g",
+      "type": "cotton_bag",
+      "model": "1000 (S)",
+      "description": "Klassisk naturhvid shoppingpose i 140 g/m² bomuld med korte (35 cm) hanke. Ideel til uddeling af materialer, gaver eller produkter på events og messer. Let, praktisk og klar til tryk.",
+      "long_description": null,
+      "seo_title": "Stofposer med korte hanke – Leatex",
+      "seo_description": "Bomuldspose med korte hanke (38×42 cm), 140 g/m². Naturfarvet, klar til tryk – god til events, messer og reklame. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "stofposer korte hanke, bomuldspose 140g, naturfarvet stofpose, reklamposer, stofposer med tryk, 38x42 pose, messepose, gavepose, bomuldsposer med logo, Leatex",
+      "material": "140 g/m² bomuld",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+      "slug": "noorsangaga-paberkotid",
+      "slug_da": "papirsposer-snorehank",
+      "name": "Brune og hvide papirsposer med snorehank",
+      "type": "paper_bag",
+      "model": "2005",
+      "description": "Højkvalitets brune/hvide papirsposer af 110 g/m² kraftpapir med slidstærke snorehanke. Elegant og robust emballage til produkter, gaver eller reklamemateriale. Egnede til tryk med logo og som repræsentativ virksomhedsemballage.",
+      "long_description": null,
+      "seo_title": "Brune papirsposer med snorehank – Leatex",
+      "seo_description": "Stærke brune papirsposer med snorehank, 110 g/m² kraftpapir. Repræsentativ og klar til tryk – til gaver og produkter. Bed om tilbud hos Leatex.",
+      "seo_keywords": "papirsposer snorehank, brun kraftpose, 110g papirspose, reklamposer med tryk, gavepose kraftpapir, kraftpapirsposer, papirsposer med logo, Leatex",
+      "material": "110 g/m² kraftpapir",
+      "sizes": [
+        "17x7x25cm",
+        "11x9x40cm",
+        "24x9x32cm",
+        "30x10x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "valge": "hvid"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.55,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+      "slug": "taaskasutatud-riidest-kotid",
+      "slug_da": "shoppingposer-genbrugt-polyester",
+      "name": "Shoppingposer med genbrugt polyester 140 g",
+      "type": "cotton_bag",
+      "model": "1002",
+      "description": "Miljøvenlig shoppingpose, der kombinerer bomuld og genbrugt polyester. Størrelse 38×42 cm, 140 g/m², lange hanke (70 cm) til behagelig bæring. Naturhvid og velegnet til tryk med logo.",
+      "long_description": null,
+      "seo_title": "Bomuldspose med genbrugt polyester – Leatex",
+      "seo_description": "Stofpose med genbrugt polyester i materialet. Holdbar, miljøvenlig og klar til tryk til hverdag og reklame. Bed om tilbud hos Leatex – hurtig levering.",
+      "seo_keywords": "genbrugt polyester pose, bomuldsposer, naturhvid stofpose, miljøvenlig shoppingpose, stofposer med tryk, lange hanke, 38x42 pose, stofposer med logo, Leatex",
+      "material": "140 g/m² bomuld + polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.78,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+      "slug": "paberkotid-urituseks",
+      "slug_da": "papirsposer-events",
+      "name": "Papirsposer til events",
+      "type": "paper_bag",
+      "model": "2012",
+      "description": "Praktiske mellemstore kraftpapirsposer i seks farver. Fremstillet af slidstærkt papir med snoede hanke til behagelig bæring. Størrelse 24×10×32 cm passer til produkter, gaver eller reklamemateriale. Flade klar til tryk af logo eller design.",
+      "long_description": null,
+      "seo_title": "Papirsposer til events – Leatex",
+      "seo_description": "Mellemstore kraftpapirsposer med snoede hanke, 6 farver. Størrelse 24×10×32 cm – klar til tryk til events og gaver. Bed om tilbud hos Leatex.",
+      "seo_keywords": "papirsposer events, farvede papirsposer, kraftpapirsposer, snoede hanke, reklamposer med tryk, 24x10x32 papirspose, papirsposer med logo, Leatex",
+      "material": "100 g/m² kraftpapir",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "punane",
+        "tume_roheline",
+        "must",
+        "hele_roheline",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "punane": "rød",
+        "tume_roheline": "mørkegrøn",
+        "must": "sort",
+        "hele_roheline": "lysegrøn",
+        "royal_sinine": "royalblå",
+        "kollane": "gul"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+      "slug": "reklaam-paberkotid",
+      "slug_da": "papirsposer-pastelfarver",
+      "name": "Pastelfarvede papirsposer",
+      "type": "paper_bag",
+      "model": "2003",
+      "description": "Stilrene papirsposer i bløde pastelfarver – perfekte som gaveposer, til events eller branded emballage. Fremstillet af stærkt kraftpapir med snoede hanke, i tre elegante farver. Egnede til tryk med logo.",
+      "long_description": null,
+      "seo_title": "Pastelfarvede papirsposer med tryk – Leatex",
+      "seo_description": "Pastelfarvede papirsposer med snoede hanke. Fås i 3 farver, klar til tryk – ideelle til gaver, events og reklame. Bed om tilbud hos Leatex i dag.",
+      "seo_keywords": "pastelfarvede papirsposer, farvede gaveposer, snoede hanke, reklamposer med tryk, papirsposer med logo, gavepose papir, Leatex",
+      "material": "90 g/m² kraftpapir",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x32cm"
+      ],
+      "colors": [
+        "roosa",
+        "taevasinine",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "roosa": "rosa",
+        "taevasinine": "himmelblå",
+        "hele_roheline": "lysegrøn"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.33,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+      "slug": "premium-paberkotid-noorsangadega",
+      "slug_da": "premium-papirsposer",
+      "name": "Premium papirsposer med snorehank",
+      "type": "paper_bag",
+      "model": "2009",
+      "description": "Eksklusive premium-papirsposer af stærkt 110 g/m² papir. Slidstærke snorehanke og fin finish giver luksuslook. Perfekte som gaveemballage, til events eller som branded reklampose. Mulighed for at trykke logo eller design.",
+      "long_description": null,
+      "seo_title": "Premium papirsposer med snorehank – Leatex",
+      "seo_description": "Premium papirsposer med snorehank, 110 g/m² papir. Flere farver, klar til tryk – luksuriøs gaveemballage med logo. Bed om tilbud hos Leatex.",
+      "seo_keywords": "premium papirsposer, snorehank papirspose, luksus papirspose, 110g papirspose, gaveposer, reklamposer med tryk, papirsposer med logo, Leatex",
+      "material": "110 g/m² kraftpapir",
+      "sizes": [
+        "30x10x40cm",
+        "17x7x25cm",
+        "24x9x32cm",
+        "11x9x40cm"
+      ],
+      "colors": [
+        "royal_sinine",
+        "tume_roheline",
+        "must",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "royal_sinine": "royalblå",
+        "tume_roheline": "mørkegrøn",
+        "must": "sort",
+        "tume_sinine": "mørkeblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.62,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+      "slug": "promokotid-paberist",
+      "slug_da": "reklamposer-papir",
+      "name": "Reklamposer i papir",
+      "type": "paper_bag",
+      "model": "2008",
+      "description": "Praktiske og iøjnefaldende reklamposer af 100 g/m² kraftpapir. Fås i seks farver – ideelle til events, kampagner eller gaveindpakning. Rummeligt mål (30×17×34 cm) og trykmulighed får dit brand til at synes.",
+      "long_description": null,
+      "seo_title": "Reklamposer i papir med logo – Leatex",
+      "seo_description": "Reklamposer i 100 g/m² kraftpapir, størrelse 30×17×34 cm. 6 farver – til events, reklame og tryk med logo. Bed om tilbud – hurtig levering til Danmark.",
+      "seo_keywords": "reklamposer papir, farvede papirsposer, 100g kraftpapir, papirsposer med tryk, eventposer, papirsposer med logo, gaveposer, Leatex",
+      "material": "100 g/m² kraftpapir",
+      "sizes": [
+        "30x17x34cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "tume_sinine",
+        "kollane",
+        "must",
+        "punane",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "tume_roheline": "mørkegrøn",
+        "tume_sinine": "mørkeblå",
+        "kollane": "gul",
+        "must": "sort",
+        "punane": "rød",
+        "hele_roheline": "lysegrøn"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.49,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "f60da90f-2c8a-4157-96bf-76f416a51c69",
+      "slug": "pruunid-paberkotid",
+      "slug_da": "brune-papirsposer",
+      "name": "Brune papirsposer 90 g",
+      "type": "paper_bag",
+      "model": "2001",
+      "description": "Klassiske brune kraftpapirsposer med snoede hanke – slidstærkt og miljøvenligt valg til produktemballage, reklame eller gaver. Fremstillet af 90 g/m² kraftpapir og egnede til personliggørelse med tryk.",
+      "long_description": null,
+      "seo_title": "Brune kraftpapirsposer – Leatex",
+      "seo_description": "Brune kraftpapirsposer med snoede hanke. 90 g/m² papir, stærke og klar til tryk. Miljøvenlig emballage til produkter og reklame. Bed om tilbud.",
+      "seo_keywords": "brune papirsposer, kraftpapirsposer, snoede hanke, reklame papirspose, 90g kraftpapir, brun gavepose, papirsposer med logo, Leatex",
+      "material": "90 g/m² kraftpapir",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.19,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+      "slug": "puuvillased-kotidd",
+      "slug_da": "bomuldsposer-180g",
+      "name": "Bomuldsposer 180 g",
+      "type": "cotton_bag",
+      "model": "1007",
+      "description": "Slidstærk shoppingpose i 180 g/m² bomuld til hverdagsbrug. OEKO-TEX-certificeret naturmateriale giver sikkerhed og kvalitet. Lange 70 cm hanke – behagelig at bære i hånden eller på skulderen. Godt valg til tryk og reklame.",
+      "long_description": null,
+      "seo_title": "Bomuldsposer med tryk – Leatex",
+      "seo_description": "Kvalitetssikret bomuldspose, 180 g/m² OEKO-TEX. Holdbar og miljøvenlig til tryk med logo. Størrelse 38×42 cm. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "bomuldsposer 180g, stærke stofposer, OEKO-TEX pose, naturfarvet bomuldspose, reklampose, stofposer med tryk, bomuldsposer med logo, 38x42 pose, Leatex",
+      "material": "180 g/m² bomuld",
+      "sizes": [],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+      "slug": "puuvillased-seljakotid",
+      "slug_da": "gymnastikposer-bomuld",
+      "name": "Gymnastikposer i bomuld 140 g",
+      "type": "shoebag",
+      "model": "5000",
+      "description": "Let og slidstærk snorepose i 140 g/m² bomuld, der bæres som rygsæk. Perfekt til events, som gave eller profilprodukt. Naturfarvet og trykmulighed gør den til en ideel branded løsning.",
+      "long_description": null,
+      "seo_title": "Gymnastikposer i bomuld med tryk – Leatex",
+      "seo_description": "Naturfarvet bomulds-gymnastikpose, 140 g/m². Størrelse 38×46 cm. Let, genbrugelig og egnet til tryk med logo. Bed om tilbud – hurtig levering til Danmark.",
+      "seo_keywords": "gymnastikposer, gymnastikposer med tryk, bomulds-snorepose, snorepose rygsæk, naturfarvet gymnastikpose, 38x46 pose, profilprodukt, bomuldsposer med logo, 140g pose, Leatex",
+      "material": "140 g/m² bomuld",
+      "sizes": [
+        "38x46cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c5fec840-455f-4501-9802-4adde3186b64",
+      "slug": "soodsad-paberkotid",
+      "slug_da": "billige-papirsposer",
+      "name": "Billige papirsposer",
+      "type": "paper_bag",
+      "model": "2011",
+      "description": "Kvalitetsmæssige men prisvenlige papirsposer af 100 g/m² kraftpapir. Fås i seks farver og egner sig godt til personliggørelse med tryk. Kompakt mål (24×10×32 cm) – god løsning til mindre produkter, gaver eller reklamemateriale.",
+      "long_description": null,
+      "seo_title": "Billige papirsposer med logo – Leatex",
+      "seo_description": "Prisvenlige papirsposer i 100 g/m² kraftpapir, 6 farver. Størrelse 24×10×32 cm – ideelle til tryk med logo. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "billige papirsposer, farvede papirsposer, 100g kraftpapir, papirsposer med tryk, reklamposer, papirsposer med logo, 24x10x32 pose, gaveposer, Leatex",
+      "material": "100 g/m² kraftpapir",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "kollane",
+        "royal_sinine",
+        "must",
+        "tume_roheline",
+        "punane"
+      ],
+      "color_labels": {
+        "hele_roheline": "lysegrøn",
+        "kollane": "gul",
+        "royal_sinine": "royalblå",
+        "must": "sort",
+        "tume_roheline": "mørkegrøn",
+        "punane": "rød"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+      "slug": "sussikotid-kooli-lasteaeda",
+      "slug_da": "gymnastikposer-skole-boernehave",
+      "name": "Gymnastikposer med bund 140 g",
+      "type": "shoebag",
+      "model": "5001",
+      "description": "Lette og slidstærke gymnastikposer i 140 g/m² bomuld. Perfekte til skole, børnehave, events eller som gave. Model med udvidet bund (10 cm) rummer indendørssko eller mindre genstande. Trykbar flade til logo eller budskab.",
+      "long_description": null,
+      "seo_title": "Gymnastikposer i bomuld med tryk – Leatex",
+      "seo_description": "Gymnastikposer 140 g/m² bomuld, mål 38×42×10 cm. Lette, praktiske og klar til tryk – til skole, børnehave eller profilgave. Bed om tilbud hos Leatex.",
+      "seo_keywords": "gymnastikposer, gymnastikposer skole, gymnastikposer børnehave, gymnastikposer med tryk, indendørsskopose, 38x42x10, pose med logo, 140g bomuld, Leatex",
+      "material": "140 g/m² bomuld",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.24,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+      "slug": "suured-puuvillased-kotid",
+      "slug_da": "store-bomuldsposer",
+      "name": "Store bomuldsposer 220 g",
+      "type": "cotton_bag",
+      "model": "1011G",
+      "description": "Rummelig og stærk stofpose i 220 g/m² bomuld. Udvidede sider og bund giver mere volumen; lange hanke gør den behagelig at bære. Sort tone giver professionelt look – også i naturfarvet, mørkeblå, grå og royalblå. Ideel til reklame eller hverdag.",
+      "long_description": null,
+      "seo_title": "Store bomuldsposer med logo – Leatex",
+      "seo_description": "Stor bomuldspose 220 g/m² med bund (38×42+10+10 cm) og lange hanke. Stærk, klar til tryk i flere farver. Bed om tilbud – hurtig levering til Danmark.",
+      "seo_keywords": "store bomuldsposer, 220g shoppingpose, stor stofpose, stofpose med bund, stærk bomuldspose, reklampose, stofposer med tryk, bomuldsposer med logo, 38x42+10+10, Leatex",
+      "material": "220 g/m² bomuld",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "hall",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "must": "sort",
+        "tume_sinine": "mørkeblå",
+        "hall": "grå",
+        "royal_sinine": "royalblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.55,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "af502b57-237d-447a-bcd8-487269374956",
+      "slug": "suured-nooriga-kotid",
+      "slug_da": "store-snoreposer",
+      "name": "Store snoreposer i bomuld 150 g",
+      "type": "drawstring_bag",
+      "model": "3003",
+      "description": "Slidstærke snoreposer i 150 g/m² bomuld til større genstande, rejseartikler eller vasketøj. Fås i flere størrelser (13×27–30×40 cm) og fem farver. Lette, genbrugelige og kan trykkes med virksomhedens logo – gode til rejser, hoteller eller branded gaveemballage.",
+      "long_description": null,
+      "seo_title": "Store snoreposer / vaskeposer – Leatex",
+      "seo_description": "Store bomulds-snoreposer, størrelser 13×27–30×40 cm. 150 g/m² stof til vask eller rejse. 5 farver, trykbare med logo. Bed om tilbud hos Leatex.",
+      "seo_keywords": "store snoreposer, bomulds-vaskepose, rejsepose bomuld, 150g snoreposer, snoreposer med tryk, 30x40 pose, bomuldsposer med logo, miljøvenlige poser, Leatex",
+      "material": "150 g/m² bomuld",
+      "sizes": [
+        "13x27cm",
+        "15x20cm",
+        "13x37cm",
+        "18x24cm",
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge",
+        "must",
+        "punane",
+        "taevasinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "valge": "hvid",
+        "must": "sort",
+        "punane": "rød",
+        "taevasinine": "himmelblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+      "slug": "suured-riidest-kandekotid",
+      "slug_da": "store-stofposer",
+      "name": "Store stofposer 180 g",
+      "type": "cotton_bag",
+      "model": "1009",
+      "description": "Rummelig shoppingpose i stærk 180 g/m² bomuld med udvidet bund og sider. Naturhvid farve og 70 cm lange hanke gør den ideel til hverdag, shopping eller som reklamprodukt. Egnet til tryk med logo.",
+      "long_description": null,
+      "seo_title": "Rummelige stofposer med logo – Leatex",
+      "seo_description": "Stor bomuldspose 180 g/m² med udvidet bund. Naturfarvet, mål 38×42+10+10 cm. Holdbar og trykvenlig til virksomheder. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "store stofposer, stofpose med bund, 180g bomuldspose, naturfarvet bomuldspose, reklampose med tryk, miljøvenlig stofpose, 38x42+10+10, stofposer med logo, Leatex",
+      "material": "180 g/m² bomuld",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.93,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+      "slug": "sametkotid-logoga-esemetele",
+      "slug_da": "store-floejlposer",
+      "name": "Store fløjlposer til gaver",
+      "type": "drawstring_bag",
+      "model": "4002",
+      "description": "Stilrene og rummelige fløjlposer til større gaver, produkter eller kampagnemateriale. Blødt luksusfløjl med praktisk snorelukning. Fås i flere farver; mulighed for at trykke virksomhedens logo eller budskab.",
+      "long_description": null,
+      "seo_title": "Store fløjlposer med tryk – Leatex",
+      "seo_description": "Rummelige fløjlposer med trykmulighed. Til større produkter og gaver. Flere farver – bløde, repræsentative og med logo. Bed om tilbud hos Leatex.",
+      "seo_keywords": "store fløjlposer, fløjlposer gave, snoreposer med tryk, reklamposer, fløjlpose med logo, luksus emballage, gaveposer, Leatex",
+      "material": "180 g/m² fløjl",
+      "sizes": [
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "sort",
+        "valge": "hvid",
+        "punane": "rød",
+        "roosa": "rosa"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+      "slug": "suured-riidekotid",
+      "slug_da": "store-stofposer-twill",
+      "name": "Store twill-stofposer 240 g",
+      "type": "cotton_bag",
+      "model": "1011",
+      "description": "Slidstærk shoppingpose med bund i 240 g/m² bomuld til hverdag, events og gaver. Lange 70 cm hanke – behagelig på skulderen eller i hånden. To farver: naturfarvet og sort. Ideel til tryk.",
+      "long_description": null,
+      "seo_title": "Store stofposer i twill – Leatex",
+      "seo_description": "Slidstærk 240 g/m² bomuldspose med bund: 38×42×10 cm. 70 cm hanke. Klar til tryk med logo. Hurtig levering til Danmark – bed om tilbud hos Leatex.",
+      "seo_keywords": "store stofposer, twill-stofposer, 240g bomuldspose, stofpose med bund, stofposer med logo, stofposer med tryk, Leatex",
+      "material": "240 g/m² twill",
+      "sizes": [
+        "38x42x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "must": "sort"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.45,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+      "slug": "suured-kangast-kotid",
+      "slug_da": "store-miljoeposer",
+      "name": "Store miljøposer 140 g",
+      "type": "cotton_bag",
+      "model": "1005",
+      "description": "Praktisk bomuldspose med udvidede sidepaneler – mere rummelig end klassisk model. Fremstillet af 140 g/m² OEKO-TEX-bomuld i naturfarvet og sort. Lange 70 cm hanke – ideel til hverdag og tryk med logo.",
+      "long_description": null,
+      "seo_title": "Store miljøposer med logo – Leatex",
+      "seo_description": "Bomuldspose med bund (38×42+10+10 cm), OEKO-TEX. Naturfarvet eller sort. Rummelig og klar til tryk med logo. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "store miljøposer, stofpose med bund, store bomuldsposer, OEKO-TEX shoppingpose, reklampose med tryk, 38x42+10+10, stofposer med logo, Leatex",
+      "material": "140 g/m² bomuld",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "must": "sort"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.95,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+      "slug": "umbertoodeldud-riidest-kotid",
+      "slug_da": "store-poser-genbrugt-materiale",
+      "name": "Store poser i genbrugt materiale 140 g",
+      "type": "cotton_bag",
+      "model": "1006",
+      "description": "Rummelig og miljøvenlig stofpose af bomuld og genbrugt polyester. Udvidet bund og sider giver mere plads – god til messer, shopping eller profilgave. Naturfarvet, 140 g/m² og lange hanke: behagelig og trykvenlig.",
+      "long_description": null,
+      "seo_title": "Stor stofpose i genbrugt materiale – Leatex",
+      "seo_description": "Rummelig bomuldspose med genbrugt polyester. Udvidede sider (38×42+10+10 cm), naturfarvet og klar til tryk. Holdbart valg – bed om tilbud hos Leatex.",
+      "seo_keywords": "store genbrugte poser, genbrugt polyester, stofpose med bund, miljøvenlig shoppingpose, reklampose, 38x42+10+10, stofposer med logo, Leatex",
+      "material": "140 g/m² bomuld + polyester",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet"
+      },
+      "badges": [],
+      "base_price_eur_ex_vat": 1.18,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c803cd70-dc5a-48e3-8afd-3574e3ff1450",
+      "slug": "logoga-paberkotid",
+      "slug_da": "kraftpapirsposer-med-logo",
+      "name": "Stærke kraftpapirsposer 100 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Slidstærke papirsposer af 100–110 g/m² kraftpapir – fremragende til produktemballage, reklame eller gaver. Klassisk brun/hvid farve og stærk konstruktion giver god bæreevne. Fire størrelser efter behov. Egnede til tryk med logo.",
+      "long_description": null,
+      "seo_title": "Stærke kraftpapirsposer med logo – Leatex",
+      "seo_description": "Brune 100–110 g/m² kraftpapirsposer i fire størrelser. Stærke, naturlige og klar til tryk til produkter og reklame med logo. Bed om tilbud hos Leatex.",
+      "seo_keywords": "kraftpapirsposer med logo, stærke papirsposer, brune reklamposer, papirsposer med tryk, 100g papirspose, 110g kraftpose, papirsposer, Leatex",
+      "material": "100 g/m² kraftpapir",
+      "sizes": [
+        "18x8x22cm",
+        "30x12x40cm",
+        "35x15x40cm",
+        "24x10x34cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "valge": "hvid"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+      "slug": "riidest-kotid-220g",
+      "slug_da": "kraftige-stofposer-220g",
+      "name": "Kraftige stofposer 220 g",
+      "type": "cotton_bag",
+      "model": "1010G",
+      "description": "Slidstærk shoppingpose i 220 g/m² bomuld – fremragende til hverdag, reklame eller gave. Lange 70 cm hanke giver behagelig bæring. Fire farver: naturfarvet, sort, mørkeblå og royalblå. Ideel til tryk.",
+      "long_description": null,
+      "seo_title": "Kraftige stofposer med logo – Leatex",
+      "seo_description": "Kraftige bomuldsposer 220 g/m² i naturfarvet, sort, mørkeblå og royalblå. Kvalitet, genbrugelige og trykvenlige. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "kraftige stofposer, 220g bomuldsposer, sort stofpose, blå shoppingpose, naturfarvet bomuldspose, stofposer med tryk, stofposer med logo, Leatex",
+      "material": "220 g/m² bomuld",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "must": "sort",
+        "tume_sinine": "mørkeblå",
+        "royal_sinine": "royalblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.88,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+      "slug": "tugevad-puuvillased-sussikotid",
+      "slug_da": "kraftige-gymnastikposer",
+      "name": "Kraftige gymnastikposer 220 g",
+      "type": "shoebag",
+      "model": "5002",
+      "description": "Slidstærke gymnastikposer i 220 g/m² bomuld – fremragende til skole, børnehave eller som træningspose. To farver: naturfarvet og sort. Kan trykkes – godt profilprodukt eller gave.",
+      "long_description": null,
+      "seo_title": "Kraftige gymnastikposer i bomuld – Leatex",
+      "seo_description": "Gymnastikposer i 220 g/m² bomuld, sort eller naturfarvet. Slidstærke og klar til tryk – til skole, træning eller reklame. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "kraftige gymnastikposer, 220g bomuld, sort gymnastikpose, naturfarvet gymnastikpose, gymnastikposer med tryk, skolepose, reklampose, bomuldspose med logo, Leatex",
+      "material": "220 g/m² bomuld",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "must": "sort"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.75,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+      "slug": "paberkotide-muuk",
+      "slug_da": "hvide-papirsposer-110g",
+      "name": "Stærke hvide papirsposer 110 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Kvalitetsmæssige og slidstærke hvide kraftpapirsposer af 110 g/m² papir. Perfekte til produkter, gaver eller reklamemateriale. Hvid flade fungerer fremragende til tryk med logo; fire størrelser giver fleksibilitet.",
+      "long_description": null,
+      "seo_title": "Hvide papirsposer med firmalogo – Leatex",
+      "seo_description": "Hvide kraftpapirsposer 100–110 g/m² i fire størrelser. Slidstærke og klar til tryk til gaveemballage med logo. Bed om tilbud – hurtig levering.",
+      "seo_keywords": "hvide papirsposer, stærke kraftposer, 110g hvid papirspose, reklamposer med tryk, papirsposer med logo, papirsposer 4 størrelser, Leatex",
+      "material": "110 g/m² kraftpapir",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x34cm",
+        "30x12x40cm",
+        "35x15x40cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "hvid"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.35,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+      "slug": "puuvillasest-riidest-kotid",
+      "slug_da": "stofposer-twill",
+      "name": "Twill-stofposer 240 g",
+      "type": "cotton_bag",
+      "model": "1010",
+      "description": "Pose i tyk 240 g/m² bomuld – bygget til at holde. 70 cm hanke til skulderbæring, stærkt materiale og jævn flade gør den til en perfekt trykpose. Farver: naturfarvet, sort, mørkeblå, rød.",
+      "long_description": null,
+      "seo_title": "Stofposer i twill-bomuld – Leatex",
+      "seo_description": "Slidstærke 240 g/m² bomuldsposer med tryk. 70 cm hanke, fire farver (naturfarvet, sort, mørkeblå, rød). Hurtig levering – bed om tilbud hos Leatex.",
+      "seo_keywords": "stofposer twill, kraftige stofposer, bomuldsposer, twill-poser, stofposer med logo, stofposer med tryk, Leatex",
+      "material": "240 g/m² twill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "punane",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "must": "sort",
+        "punane": "rød",
+        "tume_sinine": "mørkeblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "df4b4a04-fe5b-4734-aaec-817ab9f15493",
+      "slug": "valged-paberkotid",
+      "slug_da": "hvide-papirsposer",
+      "name": "Hvide papirsposer 90 g",
+      "type": "paper_bag",
+      "model": "2000",
+      "description": "Enkle og stilrene hvide papirsposer af stærkt 90 g/m² kraftpapir. Snoede hanke giver bedre holdbarhed – passer til produktemballage, reklame og gaver. Flade klar til tryk af brandlogo eller design.",
+      "long_description": null,
+      "seo_title": "Hvide papirsposer med snoede hanke – Leatex",
+      "seo_description": "Hvide kraftpapirsposer med snoede hanke, 90 g/m². Stærke og klar til tryk til emballage eller reklame med logo. Bed om tilbud hos Leatex i dag.",
+      "seo_keywords": "hvide papirsposer, snoede hanke, hvid kraftpose, reklamposer papir, 90g papirspose, papirspose med logo, gavepose, Leatex",
+      "material": "90 g/m² kraftpapir",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "hvid"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+      "slug": "kraft-paberkotid-muuk",
+      "slug_da": "smaa-kraftpapirsposer",
+      "name": "Små kraftpapirsposer",
+      "type": "paper_bag",
+      "model": "2013",
+      "description": "Kompakte og slidstærke små kraftpapirsposer af 100 g/m² papir. Snoede hanke til behagelig bæring. Seks farver – ideelle til små produkter, gaver eller reklamemateriale. Flade klar til tryk og engrosmulighed gør dem til et fremragende virksomhedsvalg.",
+      "long_description": null,
+      "seo_title": "Små papirsposer med tryk – Leatex",
+      "seo_description": "Små 100 g/m² kraftpapirsposer med snoede hanke, 6 farver. Størrelse 18×8×22 cm – klar til tryk i engros. Bed om tilbud – hurtig levering til Danmark.",
+      "seo_keywords": "små kraftpapirsposer, farvede papirsposer, engros papirsposer, 100g papirspose, snoede hanke, papirsposer med tryk, papirsposer med logo, Leatex",
+      "material": "100 g/m² kraftpapir",
+      "sizes": [
+        "18x8x22cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "hele_roheline",
+        "must",
+        "punane",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "tume_roheline": "mørkegrøn",
+        "hele_roheline": "lysegrøn",
+        "must": "sort",
+        "punane": "rød",
+        "royal_sinine": "royalblå",
+        "kollane": "gul"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.28,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "ec807d22-07da-4527-b4ef-7cb899205db4",
+      "slug": "vaiksed-kotid-nooriga",
+      "slug_da": "smaa-snoreposer",
+      "name": "Små snoreposer 150 g",
+      "type": "drawstring_bag",
+      "model": "3000",
+      "description": "Kompakt og let snorepose i 150 g/m² bomuld – perfekt til små genstande, smykker, prøver eller gaver. Størrelser 6×8 og 8×10 cm, fem farver. Praktisk, genbrugelig og brandable til events eller produkttilbehør.",
+      "long_description": null,
+      "seo_title": "Små snoreposer med logo – Leatex",
+      "seo_description": "Bomulds-snoreposer 6×8 og 8×10 cm, 150 g/m². Til små produkter og gaver. 5 farver, trykvenlige og genbrugelige. Bed om tilbud hos Leatex i dag.",
+      "seo_keywords": "små snoreposer, bomuldsgavepose, 6x8 cm poser, 150g bomuldspose, farvede snoreposer, snoreposer med tryk, prøveemballage, bomuldsposer med logo, Leatex",
+      "material": "150 g/m² bomuld",
+      "sizes": [
+        "6x8cm",
+        "8x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "punane",
+        "taevasinine",
+        "valge",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarvet",
+        "punane": "rød",
+        "taevasinine": "himmelblå",
+        "valge": "hvid",
+        "must": "sort"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.38,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+      "slug": "logoga-sametkotid-kingutestele",
+      "slug_da": "smaa-floejlposer",
+      "name": "Små fløjlposer til gaver",
+      "type": "drawstring_bag",
+      "model": "4000",
+      "description": "Elegant og blød lille fløjlpose – ideel til gaver, smykker eller små produkter. Fås i flere størrelser og farver. Snorelukning giver praktisk luksusfølelse. Kan personliggøres med logo.",
+      "long_description": null,
+      "seo_title": "Små fløjlposer til gaver – Leatex",
+      "seo_description": "Bløde, kompakte fløjlposer til små produkter og gaver. Flere farver og størrelser. Luksuriøse og klar til tryk med logo. Bed om tilbud hos Leatex.",
+      "seo_keywords": "små fløjlposer, fløjlgavepose, gavepose, smykkepose, blød snorepose, profilgaver, gavepose med tryk, fløjlpose med logo, Leatex",
+      "material": "180 g/m² fløjl",
+      "sizes": [
+        "6x8cm",
+        "8x10cm",
+        "9x12cm",
+        "10x13cm",
+        "11x14cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "sort",
+        "valge": "hvid",
+        "punane": "rød",
+        "roosa": "rosa"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+      "slug": "varvilised-kraft-paberkotid-logoga",
+      "slug_da": "farvede-kraftpapirsposer",
+      "name": "Farvede kraftpapirsposer",
+      "type": "paper_bag",
+      "model": "2007",
+      "description": "Miljøvenlige og slidstærke farvede kraftpapirsposer af 100 g/m² økopapir. Seks toner – ideelle til produktemballage, events eller gaveposer. Rummeligt mål (30×17×42 cm) og trykmulighed giver en praktisk, synlig løsning.",
+      "long_description": null,
+      "seo_title": "Farvede kraftpapirsposer med logo – Leatex",
+      "seo_description": "Farvede kraftpapirsposer i 100 g/m² øko-papir, størrelse 30×17×42 cm. Fås i 6 farver – til tryk med logo, gaver og events. Bed om tilbud hos Leatex.",
+      "seo_keywords": "farvede kraftpapirsposer, økopapirsposer, farvede reklamposer, 100g papirspose, papirsposer med tryk, miljøvenlig pose, 30x17x42, papirsposer med logo, Leatex",
+      "material": "100 g/m² kraftpapir",
+      "sizes": [
+        "30x17x42cm"
+      ],
+      "colors": [
+        "kollane",
+        "punane",
+        "tume_sinine",
+        "hele_roheline",
+        "must",
+        "tume_roheline"
+      ],
+      "color_labels": {
+        "kollane": "gul",
+        "punane": "rød",
+        "tume_sinine": "mørkeblå",
+        "hele_roheline": "lysegrøn",
+        "must": "sort",
+        "tume_roheline": "mørkegrøn"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.53,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+      "slug": "riidest-kotide-muuk",
+      "slug_da": "farvede-shoppingposer",
+      "name": "Farvede shoppingposer 140 g",
+      "type": "cotton_bag",
+      "model": "1001",
+      "description": "Praktisk og iøjnefaldende bomuldspose til hverdagsbrug. 140 g/m² bomuld i ni farver. Lange hanke (70 cm) – behagelig på skulderen og egnet til tryk med logo.",
+      "long_description": null,
+      "seo_title": "Farvede bomuldsposer – 9 farver – Leatex",
+      "seo_description": "Bomuldsposer i 9 farver. 140 g/m², lange hanke og egnede til tryk med logo. Ideelle til hverdag eller reklame. Bed om tilbud hos Leatex i dag.",
+      "seo_keywords": "farvede bomuldsposer, stofposer 9 farver, shoppingpose med tryk, reklampose, bomuldspose, lange hanke, farvet stofpose, stofposer med logo, Leatex",
+      "material": "140 g/m² bomuld",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "punane",
+        "oranz",
+        "kollane",
+        "must",
+        "royal_sinine",
+        "hall",
+        "hele_roheline",
+        "granate",
+        "lilla"
+      ],
+      "color_labels": {
+        "punane": "rød",
+        "oranz": "orange",
+        "kollane": "gul",
+        "must": "sort",
+        "royal_sinine": "royalblå",
+        "hall": "grå",
+        "hele_roheline": "lysegrøn",
+        "granate": "vinrød",
+        "lilla": "lilla"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.75,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+      "slug": "varvilised-paberkotid-uritustele",
+      "slug_da": "farvede-papirsposer",
+      "name": "Farvede papirsposer til events",
+      "type": "paper_bag",
+      "model": "2006",
+      "description": "Miljøvenlige og iøjnefaldende papirsposer til events, kampagner eller gaveindpakning. 100 g/m² kraftpapir i seks farver. Rummeligt format (35×15×40 cm) passer til præsentationsmateriale, produkter eller gavekits. Klar til tryk og visuelt stærk løsning.",
+      "long_description": null,
+      "seo_title": "Farvede papirsposer til events – Leatex",
+      "seo_description": "Farvede økopapirsposer til events og gaver. 100 g/m² kraftpapir, 35×15×40 cm, 6 farver. Klar til tryk med logo. Bed om tilbud hos Leatex i dag.",
+      "seo_keywords": "farvede papirsposer, økopapirsposer, eventposer, farvede reklamposer, kraftpapirsposer, papirsposer med tryk, papirsposer med logo, Leatex",
+      "material": "100 g/m² kraftpapir",
+      "sizes": [
+        "35x15x40cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "tume_roheline",
+        "oranz",
+        "lilla",
+        "punane",
+        "kollane"
+      ],
+      "color_labels": {
+        "hele_roheline": "lysegrøn",
+        "tume_roheline": "mørkegrøn",
+        "oranz": "orange",
+        "lilla": "lilla",
+        "punane": "rød",
+        "kollane": "gul"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.79,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "35c3fbbd-94ef-415f-84ab-6d1ec1119178",
+      "slug": "varviliste-sangadega-puuvillased-kotid",
+      "slug_da": "stofposer-farvede-hanke",
+      "name": "Stofposer med farvede hanke 140 g",
+      "type": "cotton_bag",
+      "model": "1004",
+      "description": "Stilren bomuldspose med naturhvid krop og kontrasterende hanke (sort, mørkeblå, rød, royalblå). 140 g/m² OEKO-TEX-bomuld, lange 70 cm hanke. Fire farvekombinationer. Ideel til tryk med logo.",
+      "long_description": null,
+      "seo_title": "Stofposer med farvede hanke – Leatex",
+      "seo_description": "OEKO-TEX-bomuldspose med naturhvid krop og farvede hanke. 38×42 cm, 140 g/m², 4 hankefarver. Trykvenlig. Bed om tilbud – hurtig levering til Danmark.",
+      "seo_keywords": "stofposer farvede hanke, bomuldspose kontrast hanke, OEKO-TEX pose, naturhvid bomuldspose, reklampose med tryk, 38x42, stofposer med logo, Leatex",
+      "material": "140 g/m² bomuld",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "must",
+        "tume_sinine",
+        "punane",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "must": "sort",
+        "tume_sinine": "mørkeblå",
+        "punane": "rød",
+        "royal_sinine": "royalblå"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.57,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    },
+    {
+      "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+      "slug": "umbertoodeldud-plastikust-kotid",
+      "slug_da": "poser-genbrugt-plast",
+      "name": "Poser af genbrugt plastik 180 g",
+      "type": "cotton_bag",
+      "model": "1008",
+      "description": "Stilren og slidstærk grå shoppingpose af 180 g/m² blanding med genbrugt bomuld og polyester. Lange 70 cm hanke – behagelig til hverdagsbrug. Miljøvenlig og trykvenlig til bevidste virksomheder eller events.",
+      "long_description": null,
+      "seo_title": "Poser af genbrugt plastik – Leatex",
+      "seo_description": "Grå stofpose af genbrugt materiale (38×42 cm). 180 g/m² bomuld og genbrugt plastik. Holdbar og klar til tryk med logo. Bed om tilbud hos Leatex.",
+      "seo_keywords": "genbrugt plastik pose, grå shoppingpose, genbrugt polyester, 180g pose, reklampose med tryk, miljøvenlig stofpose, grå bomuldspose, Leatex",
+      "material": "180 g/m² bomuld + polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "hall"
+      ],
+      "color_labels": {
+        "hall": "grå"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.58,
+      "note": "Keep EUR and ekskl. moms (ex-VAT) price numerals unless commercial pricing differs by market. Translate name/descriptions/SEO/material/color labels to Danish (da-DK). Keep id/slug stable unless localizing URLs."
+    }
+  ]
+}

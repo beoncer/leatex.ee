@@ -18,7 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   )
 
   const kbLocale = getContentLocale()
-  const kbBase = knowledgeBaseHref(kbLocale === 'sv' ? 'sv' : kbLocale)
+  const kbBase = knowledgeBaseHref(kbLocale)
   const kbArticles = getAllArticles({ locale: kbLocale })
 
   const staticPaths = [

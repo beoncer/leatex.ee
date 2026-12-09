@@ -143,7 +143,13 @@ const nextConfig: NextConfig = {
     // Putting them in next.config causes a local/dev loop: middleware rewrites
     // /tygpasar → /riidest-kotid, then config redirects back to /tygpasar.
     const shoeBagsDest =
-      market === 'fi' ? '/jumppapussit' : market === 'se' || market === 'sv' ? '/gympapasar' : '/sussikotid'
+      market === 'fi'
+        ? '/jumppapussit'
+        : market === 'se' || market === 'sv'
+          ? '/gympapasar'
+          : market === 'dk' || market === 'da'
+            ? '/gymnastikposer'
+            : '/sussikotid'
 
     return [
       {
@@ -187,6 +193,14 @@ const nextConfig: NextConfig = {
       { source: '/teadmistebaas/paberkotid-kliendikogemus', destination: '/teadmistebaas/paberkotid-kaupluses', permanent: true },
       { source: '/teadmistebaas/nooriga-kotid-pakendamiseks', destination: '/teadmistebaas/riidest-kingikotid', permanent: true },
     ];
+  },
+
+  // AI markdown mirrors (LEIPro-style): /index.md and /path.md → /ai-markdown
+  async rewrites() {
+    return [
+      { source: '/index.md', destination: '/ai-markdown' },
+      { source: '/:path+.md', destination: '/ai-markdown/:path+' },
+    ]
   },
 
   // Headers for better caching and security

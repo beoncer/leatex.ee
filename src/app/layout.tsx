@@ -16,25 +16,32 @@ const jakarta = Plus_Jakarta_Sans({
 })
 
 const market = getMarket()
-const fiMarket = market === 'fi'
-const seMarket = market === 'se'
 const htmlLang = getContentLocale()
 
-const defaultTitle = fiMarket
-  ? 'Leatex – Laadukkaat kassit ja pakkaukset'
-  : seMarket
-    ? 'Leatex – Kvalitetspåsar och förpackningar'
-    : 'Leatex - Kvaliteetsed kotid ja pakendid'
-const defaultDescription = fiMarket
-  ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella. Pyydä tarjous jo tänään!'
-  : seMarket
-    ? 'Kvalitetspåsar i bomull och papper med tryck. Begär offert idag!'
-    : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!'
-const defaultKeywords = fiMarket
-  ? 'kassit, pakkaukset, puuvillakassit, paperikassit, nyöripussit, jumppapussit, painatus, Suomi'
-  : seMarket
-    ? 'påsar, förpackningar, bomullspåsar, papperspåsar, gympapåsar, tryck, Sverige'
-    : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia'
+const defaultTitle =
+  market === 'fi'
+    ? 'Leatex – Laadukkaat kassit ja pakkaukset'
+    : market === 'se'
+      ? 'Leatex – Kvalitetspåsar och förpackningar'
+      : market === 'dk'
+        ? 'Leatex – Kvalitetsposer og emballage'
+        : 'Leatex - Kvaliteetsed kotid ja pakendid'
+const defaultDescription =
+  market === 'fi'
+    ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella. Pyydä tarjous jo tänään!'
+    : market === 'se'
+      ? 'Kvalitetspåsar i bomull och papper med tryck. Begär offert idag!'
+      : market === 'dk'
+        ? 'Kvalitetsposer i bomuld og papir med tryk. Bed om tilbud i dag!'
+        : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!'
+const defaultKeywords =
+  market === 'fi'
+    ? 'kassit, pakkaukset, puuvillakassit, paperikassit, nyöripussit, jumppapussit, painatus, Suomi'
+    : market === 'se'
+      ? 'påsar, förpackningar, bomullspåsar, papperspåsar, gympapåsar, tryck, Sverige'
+      : market === 'dk'
+        ? 'papirsposer, stofposer, bomuldsposer, poser med logo, trykte poser, Danmark, Leatex'
+        : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -124,7 +131,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset logopainatuksella'
         : locale === 'sv'
           ? 'Kvalitetspåsar i bomull och papper med logotyptryck'
-          : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
+          : locale === 'da'
+            ? 'Kvalitetsposer i bomuld og papir med logotytryk'
+            : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Lillemäe tee 1, box 8',
@@ -143,7 +152,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           ? ['Finnish', 'English', 'Estonian']
           : locale === 'sv'
             ? ['Swedish', 'English', 'Estonian']
-            : ['Estonian', 'English'],
+            : locale === 'da'
+              ? ['Danish', 'English', 'Estonian']
+              : ['Estonian', 'English'],
     },
     sameAs: [
       'https://facebook.com/leatex',

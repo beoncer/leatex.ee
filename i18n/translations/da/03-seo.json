@@ -1,0 +1,177 @@
+{
+  "note": "Translate title/description/keywords. Keep route keys stable.",
+  "db": {
+    "portfolio": {
+      "title": "Leatex referencer – eksempler på vores arbejde",
+      "description": "Se vores portfolio og opdag kvalitetsposer og emballage, vi har fremstillet til kunder. Poser med logo og tryk. Bed om tilbud hos Leatex i dag.",
+      "keywords": "referencer, portfolio, arbejdseksempler, stofposer, papirsposer, kunder",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "blog": {
+      "title": "Leatex blog – posetrends, materialer og grønne valg",
+      "description": "Læs råd og nyheder om papirsposer, stofposer og miljøvenlige løsninger. Viden til den bevidste virksomhed i Danmark. Bed om tilbud hos Leatex.",
+      "keywords": "Leatex blog, papirsposer, stofposer, trykteknik, miljøvenlige poser, posetrends, økoprodukter, poser med logo, bæredygtig emballage, reklamposer",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "contact": {
+      "title": "Kontakt – Leatex poser og emballage",
+      "description": "Kontakt os og bed om tilbud på kvalitetsposer og emballage. Hurtigt svar og professionel service til virksomheder i Danmark. Bed om tilbud hos Leatex.",
+      "keywords": "kontakt, tilbud, papirsposer, stofposer, poser med logo, professionel service",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "About us": {
+      "title": "Om os – Leatex poser og emballage",
+      "description": "Lær vores virksomhed og mission at kende: kvalitetsposer og emballage til virksomheder. Mange års erfaring. Bed om tilbud – vi svarer hurtigt.",
+      "keywords": "om os, virksomhed, mission, erfaring, kvalitet, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "paper-bags": {
+      "title": "Papirsposer med logo og tryk | Leatex",
+      "description": "Papirsposer med logo direkte fra Leatex. Trykte poser til events, gaver og daglig brug. Miljøvenligt og professionelt valg. Bed om tilbud hos Leatex.",
+      "keywords": "papirsposer, papirsposer med logo, trykte papirsposer, trykte poser, reklamposer, økoemballage, miljøvenlig emballage, Leatex poser, gaveposer, papirsposer virksomheder",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin-products": {
+      "title": "Produkthåndtering - Admin",
+      "description": "Side til produkthåndtering i administrationspanelet",
+      "keywords": "admin, produkter, håndtering, products, management",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin": {
+      "title": "Adminpanel - Bagprint",
+      "description": "Adminpanel til håndtering af produkter, indhold og indstillinger",
+      "keywords": "admin, panel, håndtering, produkter, indhold",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "home": {
+      "title": "Papirsposer og stofposer med logo | Leatex",
+      "description": "Leatex tilbyder kvalitets papirsposer og bomuldsposer med logo. Miljøvenlige, brandbare løsninger til virksomheder i Danmark. Bed om tilbud.",
+      "keywords": "papirsposer, stofposer, bomuldsposer, poser med logo, trykte poser, gymnastikposer, snoreposer, reklamposer, emballageløsninger, poser virksomheder, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "cotton-bags": {
+      "title": "Stofposer med logo | Leatex",
+      "description": "Stofposer og bomuldsposer med logo allerede fra små mængder. Holdbare trykte poser til reklame, events og firmagaver. Bed om tilbud hos Leatex.",
+      "keywords": "stofposer, stofposer med logo, bomuldsposer, trykte poser, poser med logo, reklamposer, genbrugelige poser, Leatex, økoposer, poser virksomheder",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "products": {
+      "title": "Miljøvenlige poser til virksomheder | Leatex",
+      "description": "Leatex tilbyder økologiske papirsposer, bomuldsposer og emballage til virksomheder. Trykbare kvalitetsprodukter til dit brand. Bed om tilbud.",
+      "keywords": "økoprodukter, papirsposer, stofposer, bomuldsposer, miljøvenlig emballage, trykte poser, bæredygtig emballage, Leatex, poser med logo, reklamposer",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "about": {
+      "title": "Leatex – papirsposer, bomuldsposer, grønne valg",
+      "description": "Leatex er en estisk virksomhed med brandbare, miljøvenlige emballageløsninger: papirsposer, bomuldsposer og mere til dig. Bed om tilbud hos Leatex.",
+      "keywords": "Leatex, om os, økologisk emballage, bæredygtig emballage, miljøvenlige produkter, virksomheder, trykte poser, papirsposer, bomuldsposer, estisk producent",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "drawstring-bags": {
+      "title": "Snoreposer med logo | Leatex",
+      "description": "Leatex tilbyder snoreposer til småting, gaver og prøver. Trykte poser, der er kompakte, genbrugelige og brandbare. Bed om tilbud hos Leatex.",
+      "keywords": "snoreposer, snorepose, gymnastikposer, snoreposer med logo, trykte poser, gaveposer, prøveposer, brandbare poser, Leatex, økoposer",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "shoebags": {
+      "title": "Gymnastikposer til børn med logo | Leatex",
+      "description": "Bestil gymnastikposer til børn – bomuldsposer med snøre til skole, børnehave eller events. Trykbare og miljøvenlige. Bed om tilbud hos Leatex.",
+      "keywords": "gymnastikposer, gymnastikpose, børneposer, bomuldsposer, snorepose børn, skolepose, gymnastikpose med logo, trykt pose børn, Leatex, eventposer",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    }
+  },
+  "fallbacks": {
+    "home": {
+      "title": "Papirsposer og stofposer med logo",
+      "description": "Leatex tilbyder kvalitets papirsposer og bomuldsposer med logo. Miljøvenlige og brandede emballageløsninger i Danmark. Bed om tilbud hos Leatex.",
+      "keywords": "papirsposer, stofposer, poser med logo, Leatex"
+    },
+    "about": {
+      "title": "Om os",
+      "description": "Leatex er en estisk virksomhed med brandbare, miljøvenlige emballageløsninger – papirsposer, bomuldsposer og mere. Bed om tilbud hos Leatex.",
+      "keywords": "Leatex, om os, estisk emballage"
+    },
+    "contact": {
+      "title": "Kontakt – Leatex poser og emballage",
+      "description": "Kontakt os og bed om tilbud på kvalitetsposer og emballage. Hurtigt svar og personlig service til dig i Danmark. Bed om tilbud hos Leatex i dag.",
+      "keywords": "kontakt, tilbud, Leatex"
+    },
+    "portfolio": {
+      "title": "Referencer",
+      "description": "Se Leatex gennemførte arbejder – brandede poser og emballage til forskellige virksomheder. Inspiration og kvalitet. Bed om tilbud hos Leatex.",
+      "keywords": "referencer, portfolio, brandede poser"
+    },
+    "products": {
+      "title": "Miljøvenlige poser og emballage til virksomheder",
+      "description": "Leatex tilbyder økologiske papirsposer, bomuldsposer og emballage til virksomheder. Tryk med dit logo. Få et uforpligtende tilbud hos Leatex.",
+      "keywords": "produkter, papirsposer, stofposer, virksomheder"
+    },
+    "paper-bags": {
+      "title": "Papirsposer med logo",
+      "description": "Kvalitets papirsposer med logo – kraftpapir og farvede løsninger til brandet emballage. Professionelt tryk. Bed om tilbud – vi svarer hurtigt.",
+      "keywords": "papirsposer, kraftpapir, papirspose med logo"
+    },
+    "cotton-bags": {
+      "title": "Stofposer med logo",
+      "description": "Stofposer og bomuldsposer med logo allerede fra små mængder. Holdbare og miljøvenlige til dit brand. Hurtig levering til Danmark. Bed om tilbud.",
+      "keywords": "stofposer, bomuldsposer, tote"
+    },
+    "drawstring-bags": {
+      "title": "Snoreposer",
+      "description": "Praktiske snoreposer med logo – perfekte til events, sport og gaveemballage. Holdbare og brandbare. Hurtig levering til Danmark. Bed om tilbud.",
+      "keywords": "snoreposer, drawstring, snorepose"
+    },
+    "shoebags": {
+      "title": "Gymnastikposer",
+      "description": "Bomulds gymnastikposer til børn og voksne – med snøre og klar til branding. Ideelle til skole og events. Få et uforpligtende tilbud hos Leatex.",
+      "keywords": "gymnastikposer, gymnastikpose, børn"
+    },
+    "knowledge_base": {
+      "title": "Vidensbank – råd om poser og tryk",
+      "description": "Praktiske råd og guides om poser, trykteknikker og emballageløsninger. Find den rette løsning til din virksomhed. Bed om tilbud hos Leatex i dag."
+    },
+    "product_not_found": {
+      "title": "Produktet blev ikke fundet",
+      "description": "Vi fandt desværre ikke det søgte produkt. Se vores andre kvalitetsposer og emballage, eller kontakt os. Få et uforpligtende tilbud hos Leatex."
+    }
+  }
+}

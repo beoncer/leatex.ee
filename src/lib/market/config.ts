@@ -1,7 +1,8 @@
 import fiRoutes from './data/fi-routes.json'
 import seRoutes from './data/se-routes.json'
+import dkRoutes from './data/dk-routes.json'
 
-export type MarketId = 'et' | 'fi' | 'se'
+export type MarketId = 'et' | 'fi' | 'se' | 'dk'
 
 type RoutePack = {
   domain: string
@@ -26,12 +27,20 @@ const PACKS: Record<Exclude<MarketId, 'et'>, RoutePack> = {
     blog: (seRoutes.blog || {}) as Record<string, string>,
     knowledgeBase: (seRoutes.knowledgeBase || {}) as Record<string, string>,
   },
+  dk: {
+    domain: dkRoutes.domain as string,
+    pages: dkRoutes.pages as Record<string, string>,
+    products: (dkRoutes.products || {}) as Record<string, string>,
+    blog: (dkRoutes.blog || {}) as Record<string, string>,
+    knowledgeBase: (dkRoutes.knowledgeBase || {}) as Record<string, string>,
+  },
 }
 
 export function getMarket(): MarketId {
   const raw = (process.env.NEXT_PUBLIC_MARKET || 'et').toLowerCase()
   if (raw === 'fi') return 'fi'
   if (raw === 'se' || raw === 'sv') return 'se'
+  if (raw === 'dk' || raw === 'da') return 'dk'
   return 'et'
 }
 
@@ -43,16 +52,25 @@ export function isSeMarket() {
   return getMarket() === 'se'
 }
 
-/** Non-Estonian storefront (localized URLs / overlays). */
+export function isDkMarket() {
+  return getMarket() === 'dk'
+}
+
+/**
+ * Markets with content overlay packs wired.
+ * DK joins after `dk-*.json` packs exist (URLs already work via route pack).
+ */
 export function isLocalizedMarket() {
-  return getMarket() !== 'et'
+  const m = getMarket()
+  return m === 'fi' || m === 'se'
 }
 
 /** HTML / content locale for the active storefront. */
-export function getContentLocale(): 'et' | 'fi' | 'sv' {
+export function getContentLocale(): 'et' | 'fi' | 'sv' | 'da' {
   const m = getMarket()
   if (m === 'fi') return 'fi'
   if (m === 'se') return 'sv'
+  if (m === 'dk') return 'da'
   return 'et'
 }
 
@@ -60,6 +78,7 @@ export function getOgLocale(): string {
   const m = getMarket()
   if (m === 'fi') return 'fi_FI'
   if (m === 'se') return 'sv_SE'
+  if (m === 'dk') return 'da_DK'
   return 'et_EE'
 }
 
@@ -137,7 +156,6 @@ export function rewriteLocalizedPathToEt(pathname: string): string | null {
 
   const kbMatch = pathname.match(new RegExp(`^${escapeRe(kbHub)}/([^/]+)/?$`))
   if (kbMatch) {
-    // FI/SE KB articles are keyed by localized slug when MARKET matches
     return `/teadmistebaas/${kbMatch[1]}`
   }
   if (pathname === kbHub || pathname === `${kbHub}/`) {
@@ -167,13 +185,14 @@ function escapeRe(s: string) {
 
 export const FI_DOMAIN = PACKS.fi.domain
 export const SE_DOMAIN = PACKS.se.domain
+export const DK_DOMAIN = PACKS.dk.domain
 export const MARKET_DOMAIN = activePack()?.domain || 'https://www.leatex.ee'
 
-
-/** Pick ET / FI / SV string (or value) for the active market. */
-export function marketPick<T>(et: T, fi: T, sv: T): T {
+/** Pick ET / FI / SV / DA string for the active market. */
+export function marketPick<T>(et: T, fi: T, sv: T, da?: T): T {
   const m = getMarket()
   if (m === 'fi') return fi
   if (m === 'se') return sv
+  if (m === 'dk') return da !== undefined ? da : et
   return et
 }

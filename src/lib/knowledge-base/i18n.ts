@@ -21,6 +21,7 @@ export const MARKETS: MarketConfig[] = [
   { locale: 'lv', knowledgeBasePath: 'zinasanu-baze', htmlLang: 'lv', label: 'Latviešu' },
   { locale: 'lt', knowledgeBasePath: 'zinynas', htmlLang: 'lt', label: 'Lietuvių' },
   { locale: 'sv', knowledgeBasePath: 'kunskapsbank', htmlLang: 'sv', domain: 'https://www.leatex.se', label: 'Svenska' },
+  { locale: 'da', knowledgeBasePath: 'vidensbank', htmlLang: 'da', domain: 'https://www.leatex.dk', label: 'Dansk' },
   { locale: 'de', knowledgeBasePath: 'wissensdatenbank', htmlLang: 'de', label: 'Deutsch' },
 ]
 
