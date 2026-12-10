@@ -4,30 +4,39 @@ import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
 import { legalPageMetadata } from "@/lib/seo";
-import { cmsValue, getFiUi, hrefPath, isLocalizedMarket } from "@/lib/market";
+import { cmsValue, getFiUi, hrefPath, isLocalizedMarket, marketPick } from "@/lib/market";
 
 export async function generateMetadata(): Promise<Metadata> {
-  if (isLocalizedMarket()) {
-    return legalPageMetadata(
-      "ostutingimused",
-      "Tilaus- ja myyntiehdot",
-      "Leatex OÜ:n tilaus- ja myyntiehdot: tilaaminen, hinnat, toimitus, maksaminen ja asiakkaan oikeudet."
-    );
-  }
   return legalPageMetadata(
     "ostutingimused",
-    "Ostutingimused – tellimine ja müük",
-    "Leatex OÜ ostu- ja müügitingimused: tellimine, hinnapakkumine, tarne, maksmine, vastutus ning kliendi õigused enne tellimuse kinnitamist."
+    marketPick(
+      "Ostutingimused – tellimine ja müük",
+      "Tilaus- ja myyntiehdot",
+      "Köpvillkor – beställning och försäljning",
+      "Salgsbetingelser – bestilling og salg",
+      "Verkaufsbedingungen – Bestellung und Verkauf"
+    ),
+    marketPick(
+      "Leatex OÜ ostu- ja müügitingimused: tellimine, hinnapakkumine, tarne, maksmine, vastutus ning kliendi õigused enne tellimuse kinnitamist.",
+      "Leatex OÜ:n tilaus- ja myyntiehdot: tilaaminen, hinnat, toimitus, maksaminen ja asiakkaan oikeudet.",
+      "Leatex OÜ:s köpvillkor: beställning, priser, leverans, betalning och kundens rättigheter.",
+      "Leatex OÜs salgsbetingelser: bestilling, priser, levering, betaling og kundens rettigheder.",
+      "Verkaufsbedingungen von Leatex OÜ: Bestellung, Preise, Lieferung, Zahlung und Rechte des Kunden."
+    )
   );
 }
 
 const Ostutingimused: React.FC = () => {
-  const fi = isLocalizedMarket();
-  const ui = fi ? getFiUi() : null;
-  const fiTitle = cmsValue("ostutingimused", "ostutingimused_page_title", "Tilaus- ja myyntiehdot");
+  const localized = isLocalizedMarket();
+  const ui = localized ? getFiUi() : null;
+  const fiTitle = cmsValue(
+    "ostutingimused",
+    "ostutingimused_page_title",
+    marketPick("Ostutingimused", "Tilaus- ja myyntiehdot", "Köpvillkor", "Salgsbetingelser", "Verkaufsbedingungen")
+  );
   const fiContent = cmsValue("ostutingimused", "ostutingimused_page_content", "");
 
-  if (fi && fiContent) {
+  if (localized && fiContent) {
     const contentWithoutH1 = fiContent.replace(/^#\s+.+\n+/, "");
     return (
       <div className="min-h-screen bg-white">

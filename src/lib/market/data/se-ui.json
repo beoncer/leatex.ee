@@ -119,7 +119,16 @@
     "colorsCountOne": "{n} färg",
     "colorsCountMany": "{n} färger",
     "quantityDiscount": "Mängdrabatt",
-    "printCost": "Tryckkostnad"
+    "printCost": "Tryckkostnad",
+    "badgeLabels": {
+      "eco": "Ekoprodukt",
+      "organic": "Ekologisk produkt",
+      "reusable": "Återanvändbar produkt",
+      "recycled": "Återvunnen produkt"
+    },
+    "faqEyebrow": "FAQ",
+    "faqHeading": "Vanliga frågor",
+    "orderingFaqEmpty": "Vanliga frågor om beställning har ännu inte lagts till."
   },
   "contactForm": {
     "name": "Namn*",
@@ -169,7 +178,10 @@
     "guaranteesEyebrow": "Förtroende",
     "guaranteesEmpty": "Garantiuppgifter har ännu inte lagts till.",
     "categoriesHeading": "Produktkategorier",
-    "schemaProductsSuffix": "– produkter"
+    "schemaProductsSuffix": "– produkter",
+    "allMaterials": "Alla material",
+    "allColors": "Alla färger",
+    "allSizes": "Alla storlekar"
   },
   "aboutPage": {
     "headerFallback": "Om oss",

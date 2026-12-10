@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
 import BenefitsPanel from '@/components/BenefitsPanel'
-import { getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
+import { getFiUi, hrefPath, isLocalizedMarket, marketPick } from '@/lib/market'
 
 const PLACEHOLDER =
   'data:image/svg+xml;charset=utf-8,' +
@@ -30,11 +30,25 @@ export default async function HeroSection() {
   const benefits = {
     leftText:
       content.topbar_left_text ||
-      (fi ? 'Ilmainen painovalmistelu' : 'Tasuta ettevalmistus trükiks'),
+      marketPick(
+        'Tasuta ettevalmistus trükiks',
+        'Ilmainen painovalmistelu',
+        'Fri tryckförberedelse',
+        'Gratis trykforberedelse',
+        'Kostenlose Druckvorbereitung'
+      ),
     middleText:
       content.topbar_middle_text ||
-      (fi ? 'Ilmainen toimitus yli 150 € (alv 0 %) tilauksille' : 'Tasuta tarne al. 150 € + km tellimusest'),
-    openingHours: content.topbar_opening_hours || (fi ? 'Ma–Pe: 9:00 – 17:00' : 'E–R: 9:00 – 17:00'),
+      marketPick(
+        'Tasuta tarne al. 150 € + km tellimusest',
+        'Ilmainen toimitus yli 150 € (alv 0 %) tilauksille',
+        'Fri frakt från 150 € exkl. moms',
+        'Gratis levering fra 150 € ekskl. moms',
+        'Kostenlose Lieferung ab 150 € zzgl. MwSt.'
+      ),
+    openingHours:
+      content.topbar_opening_hours ||
+      marketPick('E–R: 9:00 – 17:00', 'Ma–Pe: 9:00 – 17:00', 'Mån–Fre: 9:00 – 17:00', 'Man–fre: 9:00 – 17:00', 'Mo–Fr: 9:00 – 17:00'),
     email: content.topbar_email || 'pavel@leatex.ee',
     phone: content.topbar_phone || '+37259197172',
   }
@@ -45,7 +59,13 @@ export default async function HeroSection() {
         <div className="absolute inset-0">
           <Image
             src={bannerUrl}
-            alt={fi ? 'Leatex-brändätyt kassit ja pakkaukset' : 'Leatex bränditud kotid ja pakendid'}
+            alt={marketPick(
+              'Leatex bränditud kotid ja pakendid',
+              'Leatex-brändätyt kassit ja pakkaukset',
+              'Leatex-påsar och förpackningar med logga',
+              'Leatex-poser og emballage med logo',
+              'Leatex-Taschen und Verpackungen mit Logo'
+            )}
             fill
             priority
             sizes="100vw"

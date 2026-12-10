@@ -1,41 +1,35 @@
-'use client';
+'use client'
 
-import React from 'react';
+import React from 'react'
+import { getFiUi, isLocalizedMarket } from '@/lib/market'
 
-export type BadgeType = 'eco' | 'organic' | 'reusable' | 'recycled';
+export type BadgeType = 'eco' | 'organic' | 'reusable' | 'recycled'
 
 interface ProductBadgeProps {
-  type: BadgeType;
-  className?: string;
+  type: BadgeType
+  className?: string
 }
 
-const BADGE_CONFIGS: Record<BadgeType, { label: string }> = {
-  organic: {
-    label: 'Orgaaniline toode',
-  },
-  reusable: {
-    label: 'Korduvkasutatav toode',
-  },
-  recycled: {
-    label: 'Ümbertöödeldud toode',
-  },
-  eco: {
-    label: 'Öko toode',
-  },
-};
+const ET_BADGE_LABELS: Record<BadgeType, string> = {
+  organic: 'Orgaaniline toode',
+  reusable: 'Korduvkasutatav toode',
+  recycled: 'Ümbertöödeldud toode',
+  eco: 'Öko toode',
+}
 
 export const ProductBadge = ({ type, className = '' }: ProductBadgeProps) => {
-  const config = BADGE_CONFIGS[type];
+  if (!ET_BADGE_LABELS[type]) return null
 
-  if (!config) {
-    return null;
-  }
+  const localized = isLocalizedMarket()
+    ? (getFiUi().product.badgeLabels as Record<string, string> | undefined)?.[type]
+    : undefined
+  const label = localized || ET_BADGE_LABELS[type]
 
   return (
     <span
       className={`inline-flex items-center rounded-full bg-accent-soft px-3 py-1 text-xs font-medium text-accent ${className}`}
     >
-      {config.label}
+      {label}
     </span>
-  );
-};
+  )
+}

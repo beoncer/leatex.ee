@@ -119,7 +119,16 @@
     "colorsCountOne": "{n} farve",
     "colorsCountMany": "{n} farver",
     "quantityDiscount": "Mængderabat",
-    "printCost": "Trykomkostning"
+    "printCost": "Trykomkostning",
+    "badgeLabels": {
+      "eco": "Økoprodukt",
+      "organic": "Økologisk produkt",
+      "reusable": "Genanvendelig produkt",
+      "recycled": "Genbrugt produkt"
+    },
+    "faqEyebrow": "FAQ",
+    "faqHeading": "Ofte stillede spørgsmål",
+    "orderingFaqEmpty": "Ofte stillede spørgsmål om bestilling er endnu ikke tilføjet."
   },
   "contactForm": {
     "name": "Navn*",
@@ -169,7 +178,10 @@
     "guaranteesEyebrow": "Tillid",
     "guaranteesEmpty": "Garantioplysninger er endnu ikke tilføjet.",
     "categoriesHeading": "Produktkategorier",
-    "schemaProductsSuffix": "– produkter"
+    "schemaProductsSuffix": "– produkter",
+    "allMaterials": "Alle materialer",
+    "allColors": "Alle farver",
+    "allSizes": "Alle størrelser"
   },
   "aboutPage": {
     "headerFallback": "Om os",

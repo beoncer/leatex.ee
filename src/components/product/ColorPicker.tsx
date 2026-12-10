@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { getFiUi, isLocalizedMarket } from '@/lib/market';
+import { defaultColorLabel, getFiUi, isLocalizedMarket } from '@/lib/market';
 
 interface ColorPickerProps {
   selectedColor: string | null;
@@ -38,49 +38,11 @@ const ColorPicker: React.FC<ColorPickerProps> = ({
       colorValueLower === 'granate' ? '#800000' : '#CCCCCC';
   };
 
-  // Get color label for display
   const getColorLabel = (colorValue: string) => {
-    if (colorLabels?.[colorValue]) return colorLabels[colorValue];
-    if (colorLabels?.[colorValue.toLowerCase()]) return colorLabels[colorValue.toLowerCase()];
-
-    const colorValueLower = colorValue.toLowerCase();
-    const fiLabels: Record<string, string> = {
-      naturalne: 'Luonnonväri',
-      punane: 'Punainen',
-      must: 'Musta',
-      valge: 'Valkoinen',
-      hall: 'Harmaa',
-      roosa: 'Vaaleanpunainen',
-      lilla: 'Violetti',
-      royal_sinine: 'Royal-sininen',
-      taevasinine: 'Taivaansininen',
-      tume_sinine: 'Tummansininen',
-      hele_roheline: 'Vaaleanvihreä',
-      tume_roheline: 'Tummanvihreä',
-      kollane: 'Keltainen',
-      pehme_kollane: 'Pehmeä keltainen',
-      oranz: 'Oranssi',
-      granate: 'Granaatinpunainen',
-    }
-    if (isLocalizedMarket() && fiLabels[colorValueLower]) return fiLabels[colorValueLower]
-
-    return colorValueLower === 'naturalne' ? 'Naturalne' :
-      colorValueLower === 'punane' ? 'Punane' :
-      colorValueLower === 'must' ? 'Must' :
-      colorValueLower === 'valge' ? 'Valge' :
-      colorValueLower === 'hall' ? 'Hall' :
-      colorValueLower === 'roosa' ? 'Roosa' :
-      colorValueLower === 'lilla' ? 'Lilla' :
-      colorValueLower === 'royal_sinine' ? 'Royal sinine' :
-      colorValueLower === 'taevasinine' ? 'Taevasinine' :
-      colorValueLower === 'tume_sinine' ? 'Tume sinine' :
-      colorValueLower === 'hele_roheline' ? 'Hele roheline' :
-      colorValueLower === 'tume_roheline' ? 'Tume roheline' :
-      colorValueLower === 'kollane' ? 'Kollane' :
-      colorValueLower === 'pehme_kollane' ? 'Pehme kollane' :
-      colorValueLower === 'oranz' ? 'Oranž' :
-      colorValueLower === 'granate' ? 'Granate' : colorValue;
-  };
+    if (colorLabels?.[colorValue]) return colorLabels[colorValue]
+    if (colorLabels?.[colorValue.toLowerCase()]) return colorLabels[colorValue.toLowerCase()]
+    return defaultColorLabel(colorValue)
+  }
 
   if (!colors.length) {
     return null; // Don't render if no colors available

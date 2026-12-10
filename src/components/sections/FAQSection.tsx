@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
-import { isLocalizedMarket, localizeContentRows } from '@/lib/market'
+import { getFiUi, isLocalizedMarket, localizeContentRows } from '@/lib/market'
 
 interface FAQ {
   question: string
@@ -16,8 +16,6 @@ interface FAQSectionProps {
 const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
   const [faqs, setFaqs] = useState<FAQ[]>([])
   const [loading, setLoading] = useState(true)
-  const fi = isLocalizedMarket()
-
   useEffect(() => {
     const fetchFAQs = async () => {
       setLoading(true)
@@ -70,9 +68,13 @@ const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
   return (
     <section className="mt-12 mb-10 md:mt-14 md:mb-12">
       <div className="rounded-3xl border border-line bg-canvas px-5 py-8 md:px-8 md:py-10">
-        <p className="section-eyebrow">{fi ? 'UKK' : 'KKK'}</p>
+        <p className="section-eyebrow">
+          {isLocalizedMarket() ? getFiUi().product.faqEyebrow : 'KKK'}
+        </p>
         <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-          {fi ? 'Usein kysytyt kysymykset' : 'Korduma kippuvad küsimused'}
+          {isLocalizedMarket()
+            ? getFiUi().product.faqHeading
+            : 'Korduma kippuvad küsimused'}
         </h2>
         <div className="mt-6 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-white">
           {faqs.map((faq, index) => (

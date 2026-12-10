@@ -4,30 +4,39 @@ import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
 import { legalPageMetadata } from "@/lib/seo";
-import { cmsValue, getFiUi, hrefPath, isLocalizedMarket } from "@/lib/market";
+import { cmsValue, getFiUi, hrefPath, isLocalizedMarket, marketPick } from "@/lib/market";
 
 export async function generateMetadata(): Promise<Metadata> {
-  if (isLocalizedMarket()) {
-    return legalPageMetadata(
-      "privaatsus",
-      "Tietosuojaseloste – henkilötietojen suoja",
-      "Lue Leatex OÜ:n tietosuojaseloste: mitä henkilötietoja keräämme, miten käytämme ja suojaamme niitä sekä mitkä oikeudet rekisteröidyllä on GDPR:n nojalla."
-    );
-  }
   return legalPageMetadata(
     "privaatsus",
-    "Privaatsuspoliitika – isikuandmete kaitse",
-    "Loe Leatex OÜ privaatsuspoliitikat: milliseid isikuandmeid kogume, kuidas neid kasutame ja kaitseame ning millised on sinu õigused GDPR alusel."
+    marketPick(
+      "Privaatsuspoliitika – isikuandmete kaitse",
+      "Tietosuojaseloste – henkilötietojen suoja",
+      "Integritetspolicy – skydd av personuppgifter",
+      "Privatlivspolitik – beskyttelse af personoplysninger",
+      "Datenschutzerklärung – Schutz personenbezogener Daten"
+    ),
+    marketPick(
+      "Loe Leatex OÜ privaatsuspoliitikat: milliseid isikuandmeid kogume, kuidas neid kasutame ja kaitseame ning millised on sinu õigused GDPR alusel.",
+      "Lue Leatex OÜ:n tietosuojaseloste: mitä henkilötietoja keräämme, miten käytämme ja suojaamme niitä sekä mitkä oikeudet rekisteröidyllä on GDPR:n nojalla.",
+      "Läs Leatex OÜ:s integritetspolicy: vilka personuppgifter vi samlar in, hur vi använder och skyddar dem samt vilka rättigheter du har enligt GDPR.",
+      "Læs Leatex OÜs privatlivspolitik: hvilke personoplysninger vi indsamler, hvordan vi bruger og beskytter dem, og hvilke rettigheder du har efter GDPR.",
+      "Lesen Sie die Datenschutzerklärung von Leatex OÜ: welche personenbezogenen Daten wir erheben, wie wir sie nutzen und schützen und welche Rechte Sie nach der DSGVO haben."
+    )
   );
 }
 
 const Privaatsus: React.FC = () => {
-  const fi = isLocalizedMarket();
-  const ui = fi ? getFiUi() : null;
-  const fiTitle = cmsValue("privaatsus", "privaatsus_page_title", "Tietosuojaseloste");
+  const localized = isLocalizedMarket();
+  const ui = localized ? getFiUi() : null;
+  const fiTitle = cmsValue(
+    "privaatsus",
+    "privaatsus_page_title",
+    marketPick("Privaatsuspoliitika", "Tietosuojaseloste", "Integritetspolicy", "Privatlivspolitik", "Datenschutzerklärung")
+  );
   const fiContent = cmsValue("privaatsus", "privaatsus_page_content", "");
 
-  if (fi && fiContent) {
+  if (localized && fiContent) {
     const contentWithoutH1 = fiContent.replace(/^#\s+.+\n+/, "");
     return (
       <div className="min-h-screen bg-white">

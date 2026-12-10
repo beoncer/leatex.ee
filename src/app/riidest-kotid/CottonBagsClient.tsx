@@ -322,7 +322,7 @@ const CottonBagsClient = ({
               onChange={(e) => setSelectedMaterial(e.target.value)}
               className="field-input"
             >
-              <option value="all">{isLocalizedMarket() ? "Kaikki materiaalit" : "Kõik materjalid"}</option>
+              <option value="all">{isLocalizedMarket() ? getFiUi().catalog.allMaterials : "Kõik materjalid"}</option>
               {materials.map(material => (
                 <option key={material} value={material}>{material}</option>
               ))}
@@ -336,7 +336,7 @@ const CottonBagsClient = ({
               onChange={(e) => setSelectedColor(e.target.value)}
               className="field-input"
             >
-              <option value="all">{isLocalizedMarket() ? "Kaikki värit" : "Kõik värvid"}</option>
+              <option value="all">{isLocalizedMarket() ? getFiUi().catalog.allColors : "Kõik värvid"}</option>
               {colors.map(color => (
                 <option key={color} value={color}>{color}</option>
               ))}
@@ -350,7 +350,7 @@ const CottonBagsClient = ({
               onChange={(e) => setSelectedSize(e.target.value)}
               className="field-input"
             >
-              <option value="all">{isLocalizedMarket() ? "Kaikki koot" : "Kõik suurused"}</option>
+              <option value="all">{isLocalizedMarket() ? getFiUi().catalog.allSizes : "Kõik suurused"}</option>
               {sizes.map(size => (
                 <option key={size} value={size}>{size}</option>
               ))}

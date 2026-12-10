@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { ProductBadge, BadgeType } from './ProductBadge';
-import { getFiUi, isLocalizedMarket } from '@/lib/market';
+import { defaultColorLabel, getFiUi, isLocalizedMarket } from '@/lib/market';
 
 interface Product {
   id: string;
@@ -29,30 +29,12 @@ const ProductTechnicalDetails: React.FC<ProductTechnicalDetailsProps> = ({ produ
   const [isExpanded, setIsExpanded] = useState(true);
 
   const getColorLabel = (colorValue: string) => {
-    if (product.color_labels?.[colorValue]) return product.color_labels[colorValue];
+    if (product.color_labels?.[colorValue]) return product.color_labels[colorValue]
     if (product.color_labels?.[colorValue.toLowerCase()]) {
-      return product.color_labels[colorValue.toLowerCase()];
+      return product.color_labels[colorValue.toLowerCase()]
     }
-
-    const colorValueLower = colorValue.toLowerCase();
-    
-    return colorValueLower === 'naturalne' ? 'Naturalne' :
-      colorValueLower === 'punane' ? 'Punane' :
-      colorValueLower === 'must' ? 'Must' :
-      colorValueLower === 'valge' ? 'Valge' :
-      colorValueLower === 'hall' ? 'Hall' :
-      colorValueLower === 'roosa' ? 'Roosa' :
-      colorValueLower === 'lilla' ? 'Lilla' :
-      colorValueLower === 'royal_sinine' ? 'Royal sinine' :
-      colorValueLower === 'taevasinine' ? 'Taevasinine' :
-      colorValueLower === 'tume_sinine' ? 'Tume sinine' :
-      colorValueLower === 'hele_roheline' ? 'Hele roheline' :
-      colorValueLower === 'tume_roheline' ? 'Tume roheline' :
-      colorValueLower === 'kollane' ? 'Kollane' :
-      colorValueLower === 'pehme_kollane' ? 'Pehme kollane' :
-      colorValueLower === 'oranz' ? 'Oranž' :
-      colorValueLower === 'granate' ? 'Granate' : colorValue;
-  };
+    return defaultColorLabel(colorValue)
+  }
 
   const hasDetails = product.material || 
                     (product.sizes && product.sizes.length > 0) || 

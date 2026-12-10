@@ -13,7 +13,8 @@ import OrderingFAQSection from '@/components/seo/OrderingFAQSection';
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb';
 import SmartImage from '@/components/ui/SmartImage';
 import FileUploadField from '@/components/ui/FileUploadField';
-import { getFiUi, hrefPath, isLocalizedMarket, productHref } from '@/lib/market'
+import { defaultColorLabel, getFiUi, hrefPath, isLocalizedMarket, productHref } from '@/lib/market'
+import type { OrderingFaq } from '@/lib/orderingFaq'
 
 
 interface Product {
@@ -55,6 +56,7 @@ type RelatedProduct = {
 interface ProductDetailClientProps {
   initialProduct?: Product | null
   relatedProducts?: RelatedProduct[]
+  orderingFaqs?: OrderingFaq[]
 }
 
 function categoryFromType(type?: string) {
@@ -81,6 +83,7 @@ function categoryFromType(type?: string) {
 export default function ProductDetailClient({
   initialProduct,
   relatedProducts = [],
+  orderingFaqs = [],
 }: ProductDetailClientProps) {
   const params = useParams();
   const router = useRouter();
@@ -331,32 +334,13 @@ export default function ProductDetailClient({
   const lowestMultiplier = quantityMultipliers.length > 0 ? Math.min(...quantityMultipliers.map((m: any) => m.multiplier)) : 1;
   const lowestPossiblePrice = product ? product.base_price * lowestMultiplier : undefined;
 
-  // Get color label for display
   const getColorLabel = (colorValue: string) => {
-    if (product?.color_labels?.[colorValue]) return product.color_labels[colorValue];
+    if (product?.color_labels?.[colorValue]) return product.color_labels[colorValue]
     if (product?.color_labels?.[colorValue.toLowerCase()]) {
-      return product.color_labels[colorValue.toLowerCase()];
+      return product.color_labels[colorValue.toLowerCase()]
     }
-
-    const colorValueLower = colorValue.toLowerCase();
-    
-    return colorValueLower === 'naturalne' ? 'Naturalne' :
-      colorValueLower === 'punane' ? 'Punane' :
-      colorValueLower === 'must' ? 'Must' :
-      colorValueLower === 'valge' ? 'Valge' :
-      colorValueLower === 'hall' ? 'Hall' :
-      colorValueLower === 'roosa' ? 'Roosa' :
-      colorValueLower === 'lilla' ? 'Lilla' :
-      colorValueLower === 'royal_sinine' ? 'Royal sinine' :
-      colorValueLower === 'taevasinine' ? 'Taevasinine' :
-      colorValueLower === 'tume_sinine' ? 'Tume sinine' :
-      colorValueLower === 'hele_roheline' ? 'Hele roheline' :
-      colorValueLower === 'tume_roheline' ? 'Tume roheline' :
-      colorValueLower === 'kollane' ? 'Kollane' :
-      colorValueLower === 'pehme_kollane' ? 'Pehme kollane' :
-      colorValueLower === 'oranz' ? 'Oranž' :
-      colorValueLower === 'granate' ? 'Granate' : colorValue;
-  };
+    return defaultColorLabel(colorValue)
+  }
 
   // Build unified thumbnail list: color images, size images, then additional images (no duplicates)
   const unifiedThumbnails: { url: string; type: string; key: string; label?: string }[] = [];
@@ -755,7 +739,7 @@ export default function ProductDetailClient({
           <ProductTechnicalDetails product={product} />
         </div>
 
-        <OrderingFAQSection />
+        <OrderingFAQSection faqs={orderingFaqs} />
 
         {relatedProducts.length > 0 ? (
           <section className="mt-12 md:mt-14">

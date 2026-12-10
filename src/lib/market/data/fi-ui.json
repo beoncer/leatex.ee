@@ -119,7 +119,16 @@
     "colorsCountOne": "{n} väri",
     "colorsCountMany": "{n} väriä",
     "quantityDiscount": "Määräalennus",
-    "printCost": "Painatuskustannus"
+    "printCost": "Painatuskustannus",
+    "badgeLabels": {
+      "eco": "Ekotuote",
+      "organic": "Luomutuote",
+      "reusable": "Uudelleenkäytettävä tuote",
+      "recycled": "Kierrätetty tuote"
+    },
+    "faqEyebrow": "UKK",
+    "faqHeading": "Usein kysytyt kysymykset",
+    "orderingFaqEmpty": "Tilausprosessin UKK:ta ei ole vielä lisätty."
   },
   "contactForm": {
     "name": "Nimi*",
@@ -169,7 +178,10 @@
     "guaranteesEmpty": "Takuutietoja ei ole vielä lisätty.",
     "categoriesHeading": "Tuotekategoriat",
     "catalogEyebrow": "Luettelo",
-    "schemaProductsSuffix": "– tuotteet"
+    "schemaProductsSuffix": "– tuotteet",
+    "allMaterials": "Kaikki materiaalit",
+    "allColors": "Kaikki värit",
+    "allSizes": "Kaikki koot"
   },
   "aboutPage": {
     "eyebrow": "Meistä",

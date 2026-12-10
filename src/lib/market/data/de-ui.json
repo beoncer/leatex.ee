@@ -119,7 +119,16 @@
     "colorsCountOne": "{n} Farbe",
     "colorsCountMany": "{n} Farben",
     "quantityDiscount": "Mengenrabatt",
-    "printCost": "Druckkosten"
+    "printCost": "Druckkosten",
+    "badgeLabels": {
+      "eco": "Öko-Produkt",
+      "organic": "Bio-Produkt",
+      "reusable": "Wiederverwendbares Produkt",
+      "recycled": "Recyceltes Produkt"
+    },
+    "faqEyebrow": "FAQ",
+    "faqHeading": "Häufig gestellte Fragen",
+    "orderingFaqEmpty": "Häufige Fragen zur Bestellung wurden noch nicht hinzugefügt."
   },
   "contactForm": {
     "name": "Name*",
@@ -169,7 +178,10 @@
     "guaranteesEyebrow": "Vertrauen",
     "guaranteesEmpty": "Garantiedaten wurden noch nicht hinzugefügt.",
     "categoriesHeading": "Produktkategorien",
-    "schemaProductsSuffix": "– Produkte"
+    "schemaProductsSuffix": "– Produkte",
+    "allMaterials": "Alle Materialien",
+    "allColors": "Alle Farben",
+    "allSizes": "Alle Größen"
   },
   "aboutPage": {
     "headerFallback": "Über uns",

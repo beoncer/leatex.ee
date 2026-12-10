@@ -6,6 +6,7 @@ import ProductDetailClient from './ProductDetailClient'
 import ProductSchema from '@/components/seo/ProductSchema'
 import OrderingFAQStructuredData from '@/components/seo/OrderingFAQStructuredData'
 import { localizeProduct, localizeProducts, resolveProductSlug } from '@/lib/market'
+import { getOrderingFaqs } from '@/lib/orderingFaq'
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
 const supabaseServiceKey =
@@ -50,6 +51,7 @@ export default async function ProductDetailPage({
 
     const localized = localizeProduct(product)
     const localizedRelated = localizeProducts(related || [])
+    const orderingFaqs = await getOrderingFaqs()
 
     return (
       <>
@@ -58,6 +60,7 @@ export default async function ProductDetailPage({
         <ProductDetailClient
           initialProduct={localized || product}
           relatedProducts={localizedRelated}
+          orderingFaqs={orderingFaqs}
         />
       </>
     )
