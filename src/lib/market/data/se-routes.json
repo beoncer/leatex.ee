@@ -1,5 +1,5 @@
 {
-  "note": "Estonian path → Swedish path for the leatex.se storefront. Product/KB/blog keys are the Estonian slugs (database keys). Slugs use Swedish SEO terms (papperspasar, tygpasar, bomullspasar, snorpasar, gympapasar); a/a/o for å/ä/ö.",
+  "note": "Estonian path → Swedish path for the leatex.se storefront. Product/KB keys are the Estonian slugs (database keys). Slugs use Swedish SEO terms (papperspasar, tygpasar, bomullspasar, snorpasar, gympapasar); a/a/o for å/ä/ö.",
   "domain": "https://www.leatex.se",
   "pages": {
     "/": "/",
@@ -12,7 +12,6 @@
     "/portfoolio": "/referenser",
     "/meist": "/om-oss",
     "/kontakt": "/kontakt",
-    "/blogi": "/blogg",
     "/privaatsus": "/integritet",
     "/ostutingimused": "/kopvillkor",
     "/inquiry": "/inquiry"
@@ -56,10 +55,6 @@
     "varvilised-paberkotid-uritustele": "fargade-papperspasar",
     "varviliste-sangadega-puuvillased-kotid": "tygpasar-fargade-handtag",
     "umbertoodeldud-plastikust-kotid": "pasar-atervunnen-plast"
-  },
-  "blog": {
-    "paberkotid-klassikaline-jatkusuutlik-pakendilahendus": "papperspasar-klassisk-hallbar-forpackning",
-    "riidest-kotid-keskkonnasõbralik-valik": "tygpasar-miljovanligt-val"
   },
   "knowledgeBase": {
     "puuvill-ja-canvas": "bomull-eller-canvas",

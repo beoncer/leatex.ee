@@ -1,0 +1,1299 @@
+{
+  "note": "All products in one file. German (de-DE) for leatex.de. Translate name, descriptions, SEO, material, color names. Keep id and ET slug. colors = internal Estonian keys (do not change); color_labels = German display names. Prices EUR zzgl. MwSt.",
+  "currency": "EUR",
+  "pricesExVat": true,
+  "products": [
+    {
+      "id": "e3ad338a-f274-4e58-8e6a-9d148295ee50",
+      "slug": "eritellimusel-paberkotid",
+      "slug_de": "papiertaschen-auf-bestellung",
+      "name": "Papiertaschen auf Bestellung",
+      "type": "paper_bag",
+      "model": "2002",
+      "description": "Elegante und stabile laminierte Papiertaschen, speziell für Unternehmensbedarf. Aus 170 g/m² Papier, in vielen Farben und mit verschiedenen Henkeln. Ideal als Premium-Werbetasche, Geschenkverpackung oder für Events. Mit Logo oder Markenbotschaft bedruckbar.",
+      "long_description": null,
+      "seo_title": "Papiertaschen auf Bestellung – Leatex",
+      "seo_description": "Laminierte Papiertaschen mit Logo nach Ihren Vorgaben. 170 g/m² Papier, viele Farben und Henkel. Stilvolle Lösung für Druck. Angebot anfordern.",
+      "seo_keywords": "Papiertaschen auf Bestellung, laminierte Papiertaschen, Papiertasche mit Logo, Werbetaschen Unternehmen, 170g Papiertaschen, Premium Geschenktaschen, Papiertaschen mit Druck, Logotaschen, Leatex",
+      "material": "170 g/m² Papier",
+      "sizes": [],
+      "colors": [
+        "valge",
+        "punane",
+        "kollane",
+        "oranz",
+        "pehme_kollane",
+        "roosa",
+        "royal_sinine",
+        "taevasinine",
+        "tume_roheline",
+        "tume_sinine",
+        "granate",
+        "must",
+        "hele_roheline",
+        "lilla",
+        "hall"
+      ],
+      "color_labels": {
+        "valge": "weiß",
+        "punane": "rot",
+        "kollane": "gelb",
+        "oranz": "orange",
+        "pehme_kollane": "hellgelb",
+        "roosa": "rosa",
+        "royal_sinine": "royalblau",
+        "taevasinine": "himmelblau",
+        "tume_roheline": "dunkelgrün",
+        "tume_sinine": "dunkelblau",
+        "granate": "weinrot",
+        "must": "schwarz",
+        "hele_roheline": "hellgrün",
+        "lilla": "lila",
+        "hall": "grau"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.5,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "d4162c00-0117-40df-a024-0a43d4595921",
+      "slug": "keskmised-jutekotid",
+      "slug_de": "mittelgrosse-kordelzugbeutel",
+      "name": "Mittelgroße Kordelzugbeutel 150 g",
+      "type": "drawstring_bag",
+      "model": "3001",
+      "description": "Praktische Kordelzugbeutel aus 150 g/m² Baumwolle für kleinere Artikel oder Geschenkverpackung. In vier Größen (9×12, 10×13, 11×15, 12×15 cm) und fünf Farben. Ideal zum Personalisieren mit Logo – stark für Events, Kampagnen und Werbegeschenke.",
+      "long_description": null,
+      "seo_title": "Kordelzugbeutel mit Logo – Leatex",
+      "seo_description": "Mittelgroße Kordelzugbeutel aus 150 g/m² Baumwolle, Größen 9×12–12×15 cm. Für kleine Produkte und Logo-Druck. 5 Farben. Angebot bei Leatex anfordern.",
+      "seo_keywords": "mittelgroße Kordelzugbeutel, Kordelzugbeutel mit Logo, Baumwollbeutel Geschenk, kleine Kordelzugbeutel, Kordelzugbeutel mit Druck, 150g Baumwollbeutel, 9x12 Beutel, 10x13 Beutel, 12x15 Beutel, Leatex",
+      "material": "150 g/m² Baumwolle",
+      "sizes": [
+        "9x12cm",
+        "10x13cm",
+        "11x15cm",
+        "12x15cm"
+      ],
+      "colors": [
+        "naturalne",
+        "taevasinine",
+        "valge",
+        "must",
+        "punane"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "taevasinine": "himmelblau",
+        "valge": "weiß",
+        "must": "schwarz",
+        "punane": "rot"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.43,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+      "slug": "velvet-kotid",
+      "slug_de": "samtbeutel",
+      "name": "Mittelgroße Samtbeutel",
+      "type": "drawstring_bag",
+      "model": "4001",
+      "description": "Mittelgroße Samtbeutel eignen sich perfekt für stilvolle Verpackung von Geschenken, Produkten oder Werbemitteln. Weiches Premiummaterial wirkt luxuriös; der Kordelzug ist praktisch. In vier eleganten Farben und mit Logo personalisierbar.",
+      "long_description": null,
+      "seo_title": "Samtbeutel mit Logo – Leatex",
+      "seo_description": "Stilvolle Samtbeutel für kleine und mittelgroße Produkte. Vier Farben – ideal als Geschenkbeutel oder Produktverpackung mit Druck. Angebot anfordern.",
+      "seo_keywords": "Samtbeutel, Samtbeutel mit Logo, luxuriöse Geschenkverpackung, Kordelbeutel Geschenke, Werbegeschenkbeutel, Samtbeutel mit Druck, weiche Kordelzugbeutel, Leatex",
+      "material": "180 g/m² Samt",
+      "sizes": [
+        "11x20cm",
+        "12x15cm",
+        "13x18cm",
+        "15x20cm"
+      ],
+      "colors": [
+        "must",
+        "roosa",
+        "valge",
+        "punane"
+      ],
+      "color_labels": {
+        "must": "schwarz",
+        "roosa": "rosa",
+        "valge": "weiß",
+        "punane": "rot"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+      "slug": "laiad-kandekotidd",
+      "slug_de": "breite-stofftaschen",
+      "name": "Breite Stofftaschen 220 g",
+      "type": "cotton_bag",
+      "model": "1012",
+      "description": "Stabile und geräumige Stofftasche aus 220 g/m² Baumwolle. Die breite Form und 4 cm breite Henkel machen sie ideal für größere Gegenstände, Dokumente oder Produkte. Naturfarbe und robustes Material passen für Alltag, Marketing und als Geschenktasche.",
+      "long_description": null,
+      "seo_title": "Breite Stofftaschen mit Logo – Leatex",
+      "seo_description": "Geräumige Baumwolltasche 220 g/m², Format 42×38+10+10 cm. Breites Modell und starke Henkel. Naturfarben – ideal für Logo-Druck. Angebot anfordern.",
+      "seo_keywords": "breite Stofftaschen, 220g Stofftaschen, große Shoppingtaschen, Stofftasche mit Boden, Baumwolltaschen mit Druck, naturfarbene Baumwolltasche, Werbetaschen, Stofftaschen mit Logo, Leatex",
+      "material": "220 g/m² Baumwolle",
+      "sizes": [
+        "42x38x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+      "slug": "naturaalsed-puuvillased-kotid",
+      "slug_de": "naturweisse-baumwolltaschen",
+      "name": "Naturweiße Baumwolltaschen 140 g",
+      "type": "cotton_bag",
+      "model": "1000",
+      "description": "Die klassische naturweiße Baumwoll-Einkaufstasche ist leicht, robust und umweltfreundlich für den Alltag. 140 g/m² OEKO-TEX-Baumwolle und lange Henkel machen sie bequem und ideal für Logo-Druck.",
+      "long_description": null,
+      "seo_title": "Naturweiße Baumwolltaschen – Leatex",
+      "seo_description": "Naturweiße Baumwoll-Einkaufstasche mit langen Henkeln. 140 g/m² OEKO-TEX-Baumwolle, für Alltag oder als Werbegeschenk. Größe 38×42 cm. Angebot anfordern.",
+      "seo_keywords": "Baumwolltaschen, Stofftaschen mit Logo, naturweiße Stofftasche, Schultertasche Baumwolle, OEKO-TEX Tasche, umweltfreundliche Tasche, Werbetasche, 38x42 Tasche, Leatex",
+      "material": "140 g/m² Baumwolle",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+      "slug": "luhikeste-sangadega-kotid",
+      "slug_de": "stofftaschen-kurze-henkel",
+      "name": "Stofftaschen mit kurzen Henkeln 140 g",
+      "type": "cotton_bag",
+      "model": "1000 (S)",
+      "description": "Klassische naturweiße Einkaufstasche aus 140 g/m² Baumwolle mit kurzen Henkeln (35 cm). Ideal zur Übergabe von Materialien, Geschenken oder Produkten auf Events und Messen. Leicht, praktisch und druckfertig.",
+      "long_description": null,
+      "seo_title": "Stofftaschen kurze Henkel – Leatex",
+      "seo_description": "Stofftasche mit kurzen Henkeln (38×42 cm), 140 g/m². Naturfarben, druckfertig – ideal für Events und Marketing. Angebot bei Leatex anfordern.",
+      "seo_keywords": "Stofftaschen kurze Henkel, Baumwoll-Einkaufstasche 140 g, naturfarbene Stofftasche, Werbetasche, Stofftasche mit Druck, 38x42 Tasche, Messetasche, Geschenktasche, Leatex",
+      "material": "140 g/m² Baumwolle",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+      "slug": "noorsangaga-paberkotid",
+      "slug_de": "papiertaschen-kordelhenkel",
+      "name": "Papiertaschen mit Kordelhenkel",
+      "type": "paper_bag",
+      "model": "2005",
+      "description": "Hochwertige braune und weiße Papiertaschen aus 110 g/m² Kraftpapier mit robusten Kordelhenkeln. Elegante und stabile Verpackungslösung für Produkte, Geschenke oder Werbemittel. Geeignet für Logo-Druck und als repräsentative Unternehmensverpackung.",
+      "long_description": null,
+      "seo_title": "Papiertaschen mit Kordelhenkel – Leatex",
+      "seo_description": "Stabile Kraftpapiertaschen mit Kordelhenkeln, 110 g/m² Papier. Repräsentativ und druckfertig für Geschenke und Produkte. Angebot bei Leatex anfordern.",
+      "seo_keywords": "Papiertaschen Kordelhenkel, braune Kraftpapiertasche, Kraftpapiertaschen, 110g Papiertasche, bedruckte Werbetaschen, repräsentative Geschenktasche, Papiertaschen mit Logo, Logotaschen, Leatex",
+      "material": "110 g/m² Kraftpapier",
+      "sizes": [
+        "17x7x25cm",
+        "11x9x40cm",
+        "24x9x32cm",
+        "30x10x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "valge": "weiß"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.55,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+      "slug": "taaskasutatud-riidest-kotid",
+      "slug_de": "shoppingtaschen-recyceltes-polyester",
+      "name": "Shoppingtaschen mit recyceltem Polyester 140 g",
+      "type": "cotton_bag",
+      "model": "1002",
+      "description": "Umweltfreundliche Einkaufstasche, die Baumwolle mit der Strapazierfähigkeit von recyceltem Polyester kombiniert. Größe 38×42 cm, 140 g/m² Material, lange Henkel (70 cm) für bequemes Tragen. Naturweiß und gut für Logo-Druck geeignet.",
+      "long_description": null,
+      "seo_title": "Taschen mit recyceltem Polyester – Leatex",
+      "seo_description": "Stofftasche aus Baumwolle mit recyceltem Polyester. Robust, umweltfreundlich und druckfertig für den Alltag. Angebot jetzt bei Leatex anfordern.",
+      "seo_keywords": "recyceltes Polyester Tasche, Baumwoll-Einkaufstasche, naturweiße Stofftasche, umweltfreundliche Tasche, Stofftasche mit Druck, lange Henkel Tasche, 38x42 Tasche, Leatex",
+      "material": "140 g/m² Baumwolle + Polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.78,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+      "slug": "paberkotid-urituseks",
+      "slug_de": "papiertaschen-events",
+      "name": "Papiertaschen für Events",
+      "type": "paper_bag",
+      "model": "2012",
+      "description": "Praktische mittelgroße Kraftpapiertaschen in sechs Farben. Aus stabilem Papier mit gedrehten Henkeln für bequemes Tragen. Format 24×10×32 cm – ideal zum Verpacken von Produkten, Geschenken oder Werbemitteln. Druckfertige Oberfläche für Logo oder Design.",
+      "long_description": null,
+      "seo_title": "Papiertaschen für Events – Leatex",
+      "seo_description": "Mittelgroße Kraftpapiertaschen mit gedrehten Henkeln, 6 Farben. Format 24×10×32 cm, druckfertig – ideal für Geschenke und Produkte. Angebot anfordern.",
+      "seo_keywords": "Kraftpapiertaschen, farbige Papiertaschen, gedrehte Henkel, bedruckte Werbetaschen, 24x10x32 Papiertasche, Event-Papiertaschen, umweltfreundliche Papiertasche, Papiertaschen mit Logo, Leatex",
+      "material": "100 g/m² Kraftpapier",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "punane",
+        "tume_roheline",
+        "must",
+        "hele_roheline",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "punane": "rot",
+        "tume_roheline": "dunkelgrün",
+        "must": "schwarz",
+        "hele_roheline": "hellgrün",
+        "royal_sinine": "royalblau",
+        "kollane": "gelb"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+      "slug": "reklaam-paberkotid",
+      "slug_de": "papiertaschen-pastellfarben",
+      "name": "Pastellfarbene Papiertaschen",
+      "type": "paper_bag",
+      "model": "2003",
+      "description": "Stilvolle Papiertaschen in weichen Pastelltönen – ideal als Geschenktasche, für Events oder gebrandetes Verpacken. Aus stabilem Kraftpapier mit gedrehten Henkeln, in drei eleganten Farben. Gut für Logo-Druck geeignet.",
+      "long_description": null,
+      "seo_title": "Pastell-Papiertaschen mit Druck – Leatex",
+      "seo_description": "Pastellfarbene Papiertaschen mit gedrehten Henkeln. In 3 Farben, druckfertig. Ideal für Geschenke und Marketing. Angebot bei Leatex anfordern.",
+      "seo_keywords": "Pastell-Papiertaschen, farbige Geschenktaschen, gedrehte Henkel, bedruckte Werbetaschen, Papiertaschen mit Logo, Logotaschen, Geschenktasche, Leatex",
+      "material": "90 g/m² Kraftpapier",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x32cm"
+      ],
+      "colors": [
+        "roosa",
+        "taevasinine",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "roosa": "rosa",
+        "taevasinine": "himmelblau",
+        "hele_roheline": "hellgrün"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.33,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+      "slug": "premium-paberkotid-noorsangadega",
+      "slug_de": "premium-papiertaschen",
+      "name": "Premium-Papiertaschen mit Kordelhenkeln",
+      "type": "paper_bag",
+      "model": "2009",
+      "description": "Exklusiv wirkende Premium-Papiertaschen aus stabilem 110 g/m² Papier. Robuste Kordelhenkel und edle Farbgebung geben luxuriösen Look. Ideal als Geschenkverpackung, für Events oder als gebrandete Werbetasche. Logo oder Design bedruckbar.",
+      "long_description": null,
+      "seo_title": "Premium-Papiertaschen – Leatex",
+      "seo_description": "Hochwertige Premium-Papiertaschen mit Kordelhenkeln, 110 g/m² Papier. In 4 Farben, ideal für Druck und Geschenkverpackung. Angebot anfordern.",
+      "seo_keywords": "Premium-Papiertaschen, Papiertaschen Kordelhenkel, luxuriöse Papiertasche, 110g Papiertasche, Geschenktaschen, bedruckte Werbetaschen, Papiertaschen mit Logo, Leatex",
+      "material": "110 g/m² Kraftpapier",
+      "sizes": [
+        "30x10x40cm",
+        "17x7x25cm",
+        "24x9x32cm",
+        "11x9x40cm"
+      ],
+      "colors": [
+        "royal_sinine",
+        "tume_roheline",
+        "must",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "royal_sinine": "royalblau",
+        "tume_roheline": "dunkelgrün",
+        "must": "schwarz",
+        "tume_sinine": "dunkelblau"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.62,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+      "slug": "promokotid-paberist",
+      "slug_de": "werbetaschen-papier",
+      "name": "Werbetaschen aus Papier",
+      "type": "paper_bag",
+      "model": "2008",
+      "description": "Praktische und auffällige Werbetaschen aus 100 g/m² Kraftpapier. In sechs Farben – ideal für Events, Kampagnen oder Geschenkverpackung. Großzügiges Format (30×17×34 cm) und Druckoption sorgen dafür, dass Ihre Marke sichtbar bleibt.",
+      "long_description": null,
+      "seo_title": "Werbetaschen aus Papier – Leatex",
+      "seo_description": "Werbetaschen aus 100 g/m² Kraftpapier, Format 30×17×34 cm. In 6 Farben verfügbar. Für Events, Marketing und Logo-Druck. Angebot jetzt anfordern.",
+      "seo_keywords": "Werbetaschen, Werbetaschen Papier, farbige Papiertaschen, 100g Kraftpapier, bedruckte Papiertasche, Event-Taschen, Logotaschen, Geschenktaschen, Leatex",
+      "material": "100 g/m² Kraftpapier",
+      "sizes": [
+        "30x17x34cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "tume_sinine",
+        "kollane",
+        "must",
+        "punane",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "tume_roheline": "dunkelgrün",
+        "tume_sinine": "dunkelblau",
+        "kollane": "gelb",
+        "must": "schwarz",
+        "punane": "rot",
+        "hele_roheline": "hellgrün"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.49,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "f60da90f-2c8a-4157-96bf-76f416a51c69",
+      "slug": "pruunid-paberkotid",
+      "slug_de": "braune-papiertaschen",
+      "name": "Braune Papiertaschen 90 g",
+      "type": "paper_bag",
+      "model": "2001",
+      "description": "Klassische braune Kraftpapiertaschen mit gedrehten Henkeln – robust und umweltfreundlich zum Verpacken von Produkten, für Werbung oder Geschenke. Aus 90 g/m² Kraftpapier und ideal auch zum Personalisieren mit Druck.",
+      "long_description": null,
+      "seo_title": "Braune Kraftpapiertaschen – Leatex",
+      "seo_description": "Braune Kraftpapiertaschen mit gedrehten Henkeln. Stabiles 90 g/m² Papier, druckfertig. Umweltfreundliche Verpackung für Produkte und Werbegeschenke.",
+      "seo_keywords": "braune Papiertaschen, Kraftpapiertaschen, gedrehte Henkel, Werbe-Papiertasche, 90g Kraftpapier, braune Geschenktasche, Papiertaschen mit Logo, Leatex",
+      "material": "90 g/m² Kraftpapier",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.19,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+      "slug": "puuvillased-kotidd",
+      "slug_de": "baumwolltaschen-180g",
+      "name": "Baumwolltaschen 180 g",
+      "type": "cotton_bag",
+      "model": "1007",
+      "description": "Robuste Einkaufstasche aus 180 g/m² Baumwolle für den Alltag. OEKO-TEX-zertifiziertes Naturmaterial steht für Sicherheit und Qualität. Lange 70-cm-Henkel – bequem in der Hand oder über der Schulter. Starke Wahl für Druck und Werbung.",
+      "long_description": null,
+      "seo_title": "Baumwolltaschen mit Druck – Leatex",
+      "seo_description": "Hochwertige Baumwolltasche, 180 g/m² Stoff, OEKO-TEX-zertifiziert. Robust und umweltfreundlich für Druck. Größe 38×42 cm. Angebot anfordern.",
+      "seo_keywords": "Baumwolltaschen, Baumwoll-Einkaufstasche 180 g, stabile Stofftasche, OEKO-TEX Tasche, naturfarbene Baumwolltasche, Werbetasche, Stofftasche mit Druck, Stofftaschen mit Logo, 38x42 Tasche, Leatex",
+      "material": "180 g/m² Baumwolle",
+      "sizes": [],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+      "slug": "puuvillased-seljakotid",
+      "slug_de": "turnbeutel-baumwolle",
+      "name": "Turnbeutel aus Baumwolle 140 g",
+      "type": "shoebag",
+      "model": "5000",
+      "description": "Leichter und robuster Kordelbeutel aus 140 g/m² Baumwolle – als Rucksack tragbar. Ideal für Events, als Geschenk oder Werbeträger. Naturfarbe und Druckoption machen ihn zur idealen gebrandeten Lösung.",
+      "long_description": null,
+      "seo_title": "Turnbeutel Baumwolle mit Druck – Leatex",
+      "seo_description": "Naturfarbener Baumwoll-Turnbeutel, 140 g/m² Stoff. Größe 38×46 cm. Leicht, wiederverwendbar und für Logo-Druck geeignet. Angebot jetzt anfordern.",
+      "seo_keywords": "Turnbeutel, Turnbeutel mit Logo, Baumwoll-Kordelrucksack, Kordelbeutel Rucksack, bedruckter Turnbeutel, naturfarbener Turnbeutel, 38x46 Beutel, Werbeartikel, 140g Baumwolle, Leatex",
+      "material": "140 g/m² Baumwolle",
+      "sizes": [
+        "38x46cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "c5fec840-455f-4501-9802-4adde3186b64",
+      "slug": "soodsad-paberkotid",
+      "slug_de": "guenstige-papiertaschen",
+      "name": "Günstige Papiertaschen",
+      "type": "paper_bag",
+      "model": "2011",
+      "description": "Qualitativ hochwertige, aber preiswerte Papiertaschen aus 100 g/m² Kraftpapier. In sechs Farben und ideal zum Personalisieren mit Druck. Kompaktes Format (24×10×32 cm) – gut für kleinere Produkte, Geschenke oder Werbemittel.",
+      "long_description": null,
+      "seo_title": "Günstige Papiertaschen mit Logo – Leatex",
+      "seo_description": "Günstige Papiertaschen aus 100 g/m² Kraftpapier, in 6 Farben. Format 24×10×32 cm – ideal für Druck und Geschenkverpackung. Angebot anfordern.",
+      "seo_keywords": "günstige Papiertaschen, farbige Papiertaschen, 100g Kraftpapier, bedruckte Papiertaschen, Werbetaschen, Papiertaschen mit Logo, 24x10x32 Papiertasche, Geschenktaschen, Leatex",
+      "material": "100 g/m² Kraftpapier",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "kollane",
+        "royal_sinine",
+        "must",
+        "tume_roheline",
+        "punane"
+      ],
+      "color_labels": {
+        "hele_roheline": "hellgrün",
+        "kollane": "gelb",
+        "royal_sinine": "royalblau",
+        "must": "schwarz",
+        "tume_roheline": "dunkelgrün",
+        "punane": "rot"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+      "slug": "sussikotid-kooli-lasteaeda",
+      "slug_de": "turnbeutel-schule-kindergarten",
+      "name": "Turnbeutel mit Boden 140 g",
+      "type": "shoebag",
+      "model": "5001",
+      "description": "Leichte und robuste Turnbeutel aus 140 g/m² Baumwolle. Ideal für Schule, Kindergarten, Events oder als Geschenk. Modell mit erweitertem Boden (10 cm) fasst bequem Hausschuhe oder kleinere Gegenstände. Bedruckbare Fläche für Logo oder Botschaft.",
+      "long_description": null,
+      "seo_title": "Turnbeutel Schule Kindergarten – Leatex",
+      "seo_description": "Turnbeutel aus 140 g/m² Baumwolle, Format 38×42×10 cm. Leicht, praktisch und druckfertig – ideal für Schule, Kindergarten oder als Werbegeschenk.",
+      "seo_keywords": "Turnbeutel, Baumwoll-Turnbeutel, bedruckter Turnbeutel, Schultasche Beutel, Kindergartenbeutel, Hausschuhbeutel, 38x42x10, Beutel mit Logo, 140g Baumwolle, Leatex",
+      "material": "140 g/m² Baumwolle",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.24,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+      "slug": "suured-puuvillased-kotid",
+      "slug_de": "grosse-baumwolltaschen",
+      "name": "Große Baumwolltaschen 220 g",
+      "type": "cotton_bag",
+      "model": "1011G",
+      "description": "Geräumige und stabile Tragetasche aus 220 g/m² Baumwolle. Erweiterte Seiten und Boden erhöhen das Volumen; lange Henkel machen das Tragen bequem. Schwarz wirkt professionell. Auch in weiteren Farben. Ideal für Werbung oder den Alltag.",
+      "long_description": null,
+      "seo_title": "Große Baumwolltaschen mit Logo – Leatex",
+      "seo_description": "Große Baumwolltasche, 220 g/m². Modell mit Boden (38×42+10+10 cm) und langen Henkeln. Stabil, druckfertig, in fünf Farben. Angebot anfordern.",
+      "seo_keywords": "schwarze Baumwolltasche, 220g Einkaufstasche, große Stofftasche, Stofftasche mit Boden, stabile Baumwolltasche, Werbetasche, Stofftasche mit Druck, Stofftaschen mit Logo, 38x42+10+10, Leatex",
+      "material": "220 g/m² Baumwolle",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "hall",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "must": "schwarz",
+        "tume_sinine": "dunkelblau",
+        "hall": "grau",
+        "royal_sinine": "royalblau"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.55,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "af502b57-237d-447a-bcd8-487269374956",
+      "slug": "suured-nooriga-kotid",
+      "slug_de": "grosse-kordelzugbeutel",
+      "name": "Große Baumwoll-Kordelzugbeutel 150 g",
+      "type": "drawstring_bag",
+      "model": "3003",
+      "description": "Robuste Kordelzugbeutel aus 150 g/m² Baumwolle für größere Gegenstände, Reiseutensilien oder Wäsche. In mehreren Größen (13×27–30×40 cm) und fünf Farben. Leicht, wiederverwendbar und mit Firmenlogo bedruckbar – ideal für Reisen, Hotels oder gebrandete Geschenkverpackung.",
+      "long_description": null,
+      "seo_title": "Große Kordelzugbeutel mit Logo – Leatex",
+      "seo_description": "Große Baumwoll-Kordelzugbeutel, Größen 13×27–30×40 cm. 150 g/m² Stoff, für Wäsche oder Reisen. 5 Farben, bedruckbar. Angebot jetzt anfordern.",
+      "seo_keywords": "große Kordelzugbeutel, Baumwoll-Wäschebeutel, Reisebeutel Baumwolle, 150g Stoffbeutel, gebrandete Wäschebeutel, 30x40 Beutel, bedruckte Beutel, Ökobeutel, Reiseutensilienbeutel, Leatex",
+      "material": "150 g/m² Baumwolle",
+      "sizes": [
+        "13x27cm",
+        "15x20cm",
+        "13x37cm",
+        "18x24cm",
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge",
+        "must",
+        "punane",
+        "taevasinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "valge": "weiß",
+        "must": "schwarz",
+        "punane": "rot",
+        "taevasinine": "himmelblau"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+      "slug": "suured-riidest-kandekotid",
+      "slug_de": "grosse-stofftaschen",
+      "name": "Große Stofftaschen 180 g",
+      "type": "cotton_bag",
+      "model": "1009",
+      "description": "Geräumige Einkaufstasche aus stabiler 180 g/m² Baumwolle mit erweitertem Boden und Seiten. Naturweiß und 70 cm lange Henkel – ideal für Alltag, Einkäufe oder als Werbeträger. Gut für Logo-Druck geeignet.",
+      "long_description": null,
+      "seo_title": "Große Stofftaschen 180 g – Leatex",
+      "seo_description": "Große Baumwolltasche 180 g/m² mit erweitertem Boden. Naturfarben, Format 38×42+10+10 cm. Robust und druckfertig für Unternehmen. Angebot anfordern.",
+      "seo_keywords": "große Baumwoll-Einkaufstasche, Stofftasche mit Boden, 180g Stofftasche, naturfarbene Baumwolltasche, bedruckte Werbetasche, umweltfreundliche Tasche, 38x42+10+10, Stofftaschen mit Logo, Leatex",
+      "material": "180 g/m² Baumwolle",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.93,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+      "slug": "sametkotid-logoga-esemetele",
+      "slug_de": "grosse-samtbeutel",
+      "name": "Große Samtbeutel für Geschenke",
+      "type": "drawstring_bag",
+      "model": "4002",
+      "description": "Stilvolle und geräumige Samtbeutel für größere Geschenke, Produkte oder Kampagnenmaterial. Weicher, luxuriöser Samt mit praktischem Kordelzug. In mehreren Farben und mit Ihrem Firmenlogo oder Ihrer Botschaft bedruckbar.",
+      "long_description": null,
+      "seo_title": "Große Samtbeutel mit Druck – Leatex",
+      "seo_description": "Geräumige Samt-Geschenkbeutel mit Druckoption. Ideal für größere Produkte und Geschenke. In 4 Farben – weich und repräsentativ. Angebot anfordern.",
+      "seo_keywords": "große Samtbeutel, Samt-Geschenkbeutel, bedruckte Beutel, Werbebeutel, Samtbeutel mit Kordel, luxuriöse Verpackung, Geschenkbeutel mit Logo, Geschenkbeutel, Leatex",
+      "material": "180 g/m² Samt",
+      "sizes": [
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "schwarz",
+        "valge": "weiß",
+        "punane": "rot",
+        "roosa": "rosa"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+      "slug": "suured-riidekotid",
+      "slug_de": "grosse-stofftaschen-twill",
+      "name": "Große Twill-Stofftaschen 240 g",
+      "type": "cotton_bag",
+      "model": "1011",
+      "description": "Einkaufstasche mit Boden aus robuster 240 g/m² Baumwolle für Alltag, Events und Geschenke. Lange 70-cm-Henkel – bequem über der Schulter oder in der Hand. In zwei Farben: naturfarben und schwarz. Ideal für Druck.",
+      "long_description": null,
+      "seo_title": "Große Twill-Stofftaschen – Leatex",
+      "seo_description": "Robuste Baumwolltasche 240 g/m² mit Extra-Raum: 38×42 cm und 10 cm Boden. 70-cm-Henkel. Druckfertig und robust. Angebot bei Leatex anfordern.",
+      "seo_keywords": "große Stofftaschen, Twill-Stofftasche, 240g Baumwolltasche, Stofftasche mit Boden, Stofftaschen mit Logo, Stofftasche mit Druck, Leatex",
+      "material": "240 g/m² Twill",
+      "sizes": [
+        "38x42x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "must": "schwarz"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.45,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+      "slug": "suured-kangast-kotid",
+      "slug_de": "grosse-oekotaschen",
+      "name": "Große Ökotaschen 140 g",
+      "type": "cotton_bag",
+      "model": "1005",
+      "description": "Praktische Baumwoll-Einkaufstasche mit erweiterten Seitenpaneelen – fasst mehr als das klassische Modell. Aus 140 g/m² OEKO-TEX-Baumwolle, in zwei Farben: naturfarben und schwarz. Mit langen 70-cm-Henkeln ideal für Alltag und Logo-Druck.",
+      "long_description": null,
+      "seo_title": "Große Ökotaschen mit Logo – Leatex",
+      "seo_description": "Baumwolltasche mit Boden (38×42+10+10 cm), OEKO-TEX-zertifiziert. Naturfarben oder schwarz. Geräumig und druckfertig. Angebot jetzt anfordern.",
+      "seo_keywords": "Baumwolltasche mit Boden, schwarze oder naturfarbene Stofftasche, große Baumwolltasche, OEKO-TEX Einkaufstasche, bedruckte Werbetasche, 38x42+10+10 Tasche, Ökotaschen, geräumige Einkaufstasche, Leatex",
+      "material": "140 g/m² Baumwolle",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "must": "schwarz"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.95,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+      "slug": "umbertoodeldud-riidest-kotid",
+      "slug_de": "grosse-taschen-recyceltes-material",
+      "name": "Große Taschen aus recyceltem Material 140 g",
+      "type": "cotton_bag",
+      "model": "1006",
+      "description": "Geräumige und umweltfreundliche Tragetasche aus Baumwolle und recyceltem Polyester. Modell mit erweitertem Boden und Seiten fasst mehr – ideal für Messen, Einkäufe oder als Werbegeschenk. Naturfarbe, 140 g/m² Stoff und lange Henkel: bequem und druckfreundlich.",
+      "long_description": null,
+      "seo_title": "Taschen aus recyceltem Material – Leatex",
+      "seo_description": "Geräumige Baumwoll-Einkaufstasche mit recyceltem Polyester. Erweiterte Seiten (38×42+10+10 cm), naturfarben und druckfertig. Angebot anfordern.",
+      "seo_keywords": "große Baumwoll-Einkaufstasche, Recyceltasche, Stofftasche mit Boden, recyceltes Polyester, Werbetasche, umweltfreundliche Tasche, 38x42+10+10, geräumige Stofftasche, Leatex",
+      "material": "140 g/m² Baumwolle + Polyester",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben"
+      },
+      "badges": [],
+      "base_price_eur_ex_vat": 1.18,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "c803cd70-dc5a-48e3-8afd-3574e3ff1450",
+      "slug": "logoga-paberkotid",
+      "slug_de": "kraftpapiertaschen-mit-logo",
+      "name": "Starke Kraftpapiertaschen 100 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Robuste Papiertaschen aus 100–110 g/m² Kraftpapier – ideal zum Verpacken von Produkten, für Werbung oder Geschenke. Klassisches Braun/Weiß und stabile Konstruktion für gute Tragkraft. In vier Größen. Auch mit Logo bedruckbar.",
+      "long_description": null,
+      "seo_title": "Kraftpapiertaschen mit Logo – Leatex",
+      "seo_description": "Braune Kraftpapiertaschen 100–110 g/m² in vier Größen. Stabil, natürlich und druckfertig – ideal für Produkte und Marketing. Angebot anfordern.",
+      "seo_keywords": "starke Papiertaschen, Kraftpapiertaschen, braune Werbetaschen, bedruckte Papiertaschen, 100g Papiertasche, 110g Kraftpapiertasche, Papiertaschen mit Logo, Logotaschen, Leatex",
+      "material": "100 g/m² Kraftpapier",
+      "sizes": [
+        "18x8x22cm",
+        "30x12x40cm",
+        "35x15x40cm",
+        "24x10x34cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "valge": "weiß"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+      "slug": "riidest-kotid-220g",
+      "slug_de": "starke-stofftaschen-220g",
+      "name": "Starke Stofftaschen 220 g",
+      "type": "cotton_bag",
+      "model": "1010G",
+      "description": "Einkaufstasche aus robuster 220 g/m² Baumwolle – ideal für Alltag, Werbung oder als Geschenk. Lange 70-cm-Henkel für bequemes Tragen. In vier Farben: naturfarben, schwarz, dunkelblau und royalblau. Ideal für Druck.",
+      "long_description": null,
+      "seo_title": "Starke Stofftaschen 220 g – Leatex",
+      "seo_description": "Stabile Baumwolltaschen 220 g/m²: naturfarben, schwarz, dunkelblau und royalblau. Hochwertig, wiederverwendbar und druckfertig. Angebot anfordern.",
+      "seo_keywords": "starke Baumwolltaschen, 220g Stofftasche, Baumwoll-Einkaufstasche 220 g, schwarze Stofftasche, blaue Einkaufstasche, naturfarbene Baumwolltasche, Stofftasche mit Druck, Leatex",
+      "material": "220 g/m² Baumwolle",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "must": "schwarz",
+        "tume_sinine": "dunkelblau",
+        "royal_sinine": "royalblau"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.88,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+      "slug": "tugevad-puuvillased-sussikotid",
+      "slug_de": "starke-turnbeutel",
+      "name": "Starke Turnbeutel 220 g",
+      "type": "shoebag",
+      "model": "5002",
+      "description": "Robuste Turnbeutel aus 220 g/m² Baumwolle – ideal für den täglichen Einsatz in Schule, Kindergarten oder als Sportbeutel. In zwei Farben: naturfarben und schwarz. Mit Druck als Werbeartikel oder Geschenk einsetzbar.",
+      "long_description": null,
+      "seo_title": "Starke Turnbeutel 220 g – Leatex",
+      "seo_description": "Baumwoll-Turnbeutel aus 220 g/m² Stoff, schwarz oder naturfarben. Robust und druckfertig – stark für Schule oder Marketing. Angebot anfordern.",
+      "seo_keywords": "starke Turnbeutel, 220g Baumwolle, schwarzer Turnbeutel, naturfarbener Turnbeutel, Turnbeutel, bedruckte Beutel, Schulbeutel, Werbebeutel, Baumwollbeutel mit Logo, Leatex",
+      "material": "220 g/m² Baumwolle",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "must": "schwarz"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.75,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+      "slug": "paberkotide-muuk",
+      "slug_de": "weisse-papiertaschen-110g",
+      "name": "Starke weiße Papiertaschen 110 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Hochwertige und robuste weiße Kraftpapiertaschen aus 110 g/m² Papier. Ideal zum Verpacken von Produkten, Geschenken oder Werbemitteln. Weiße Fläche eignet sich gut für Logo-Druck; vier Größen bieten Flexibilität für jeden Zweck.",
+      "long_description": null,
+      "seo_title": "Weiße Papiertaschen mit Logo – Leatex",
+      "seo_description": "Weiße Kraftpapiertaschen aus 100–110 g/m² Papier, in vier Größen. Robust und druckfertig – für Geschenkverpackung und Produkte. Angebot anfordern.",
+      "seo_keywords": "weiße Papiertaschen, starke Kraftpapiertaschen, 100g Papiertasche, 110g weiße Tasche, bedruckte Werbetaschen, Papiertaschen 4 Größen, Papiertaschen mit Logo, Leatex",
+      "material": "110 g/m² Kraftpapier",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x34cm",
+        "30x12x40cm",
+        "35x15x40cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "weiß"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.35,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+      "slug": "puuvillasest-riidest-kotid",
+      "slug_de": "stofftaschen-twill",
+      "name": "Twill-Stofftaschen 240 g",
+      "type": "cotton_bag",
+      "model": "1010",
+      "description": "Tasche aus dichter 240 g/m² Baumwolle – für lange Nutzung gebaut. 70-cm-Henkel für Schultertrage, starkes Material und glatte Oberfläche machen sie zur idealen Drucktasche. Farben: naturfarben, schwarz, dunkelblau, rot.",
+      "long_description": null,
+      "seo_title": "Twill-Stofftaschen mit Druck – Leatex",
+      "seo_description": "Robuste Baumwolltaschen 240 g/m² mit Druck. 70-cm-Henkel, vier Farben (naturfarben, schwarz, dunkelblau, rot). Angebot bei Leatex anfordern.",
+      "seo_keywords": "Stofftaschen, starke Stofftaschen, Baumwolltaschen, Twill-Taschen, Stofftaschen mit Logo, Twill-Stofftasche, Leatex",
+      "material": "240 g/m² Twill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "punane",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "must": "schwarz",
+        "punane": "rot",
+        "tume_sinine": "dunkelblau"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "df4b4a04-fe5b-4734-aaec-817ab9f15493",
+      "slug": "valged-paberkotid",
+      "slug_de": "weisse-papiertaschen",
+      "name": "Weiße Papiertaschen 90 g",
+      "type": "paper_bag",
+      "model": "2000",
+      "description": "Schlichte und stilvolle weiße Papiertaschen aus stabilem 90 g/m² Kraftpapier. Gedrehte Henkel erhöhen die Haltbarkeit – geeignet zum Verpacken von Produkten, für Werbung und Geschenke. Druckfertige Fläche für Logo oder Design.",
+      "long_description": null,
+      "seo_title": "Weiße Papiertaschen mit Henkeln – Leatex",
+      "seo_description": "Weiße Kraftpapiertaschen mit gedrehten Henkeln, 90 g/m² Papier. Stabil und druckfertig zum Verpacken von Produkten oder für Marketing. Angebot anfordern.",
+      "seo_keywords": "weiße Papiertaschen, Papiertaschen gedrehte Henkel, weiße Kraftpapiertasche, Papier-Werbetaschen, 90g Papiertasche, Papiertasche mit Logo, Geschenktasche, Leatex",
+      "material": "90 g/m² Kraftpapier",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "weiß"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+      "slug": "kraft-paberkotid-muuk",
+      "slug_de": "kleine-kraftpapiertaschen",
+      "name": "Kleine Kraftpapiertaschen",
+      "type": "paper_bag",
+      "model": "2013",
+      "description": "Kompakte und robuste kleine Kraftpapiertaschen aus 100 g/m² Papier. Gedrehte Henkel für bequemes Tragen. In sechs Farben – ideal für kleine Produkte, Geschenke oder Werbemittel. Druckfertige Oberfläche und Mengenpreise machen sie zur starken Wahl für Unternehmen.",
+      "long_description": null,
+      "seo_title": "Kleine Kraftpapiertaschen Druck – Leatex",
+      "seo_description": "Kleine Kraftpapiertaschen 100 g/m² mit gedrehten Henkeln, 6 Farben. Format 18×8×22 cm, druckfertig und im Großhandel. Angebot jetzt anfordern.",
+      "seo_keywords": "kleine Kraftpapiertaschen, farbige Papiertaschen, Papiertaschen Großhandel, 100g Papiertasche, gedrehte Henkel, bedruckte Papiertasche, Papiertaschen mit Logo, Leatex",
+      "material": "100 g/m² Kraftpapier",
+      "sizes": [
+        "18x8x22cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "hele_roheline",
+        "must",
+        "punane",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "tume_roheline": "dunkelgrün",
+        "hele_roheline": "hellgrün",
+        "must": "schwarz",
+        "punane": "rot",
+        "royal_sinine": "royalblau",
+        "kollane": "gelb"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.28,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "ec807d22-07da-4527-b4ef-7cb899205db4",
+      "slug": "vaiksed-kotid-nooriga",
+      "slug_de": "kleine-kordelzugbeutel",
+      "name": "Kleine Kordelzugbeutel 150 g",
+      "type": "drawstring_bag",
+      "model": "3000",
+      "description": "Kompakter und leichter Kordelzugbeutel aus 150 g/m² Baumwolle – ideal für kleine Artikel, Schmuck, Proben oder Geschenke. Größen 6×8 und 8×10 cm, in fünf Farben. Praktisch, wiederverwendbar und brandbar für Events oder Produktbeigaben.",
+      "long_description": null,
+      "seo_title": "Kleine Kordelzugbeutel mit Logo – Leatex",
+      "seo_description": "Baumwoll-Kordelzugbeutel 6×8 und 8×10 cm, 150 g/m² Stoff. Für kleine Produkte. 5 Farben, druckfertig und wiederverwendbar. Angebot anfordern.",
+      "seo_keywords": "kleiner Kordelzugbeutel, Baumwoll-Geschenkbeutel, 6x8 cm Beutel, 150g Baumwollbeutel, farbige Kordelzugbeutel, bedruckte Minibeutel, Probenbeutel, Stoffbeutel mit Logo, Leatex",
+      "material": "150 g/m² Baumwolle",
+      "sizes": [
+        "6x8cm",
+        "8x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "punane",
+        "taevasinine",
+        "valge",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturfarben",
+        "punane": "rot",
+        "taevasinine": "himmelblau",
+        "valge": "weiß",
+        "must": "schwarz"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.38,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+      "slug": "logoga-sametkotid-kingutestele",
+      "slug_de": "kleine-samtbeutel",
+      "name": "Kleine Samtbeutel für Geschenke",
+      "type": "drawstring_bag",
+      "model": "4000",
+      "description": "Eleganter und weicher kleiner Samtbeutel – ideal für Geschenke, Schmuck oder kleine Produkte. Aus Samtstoff, in mehreren Größen und vier Farben. Der Kordelzug wirkt praktisch und luxuriös. Auch mit Logo personalisierbar.",
+      "long_description": null,
+      "seo_title": "Kleine Samtbeutel für Geschenke – Leatex",
+      "seo_description": "Weiche, kompakte Samt-Geschenkbeutel für kleine Produkte und Geschenke. In 4 Farben und 5 Größen. Luxuriös und druckfertig. Angebot anfordern.",
+      "seo_keywords": "Samt-Geschenkbeutel, kleiner Samtbeutel, Geschenkbeutel, Schmuckbeutel, weicher Kordelbeutel, Werbegeschenke, bedruckter Geschenkbeutel, Samtbeutel mit Logo, Leatex",
+      "material": "180 g/m² Samt",
+      "sizes": [
+        "6x8cm",
+        "8x10cm",
+        "9x12cm",
+        "10x13cm",
+        "11x14cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "schwarz",
+        "valge": "weiß",
+        "punane": "rot",
+        "roosa": "rosa"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+      "slug": "varvilised-kraft-paberkotid-logoga",
+      "slug_de": "farbige-kraftpapiertaschen",
+      "name": "Farbige Kraftpapiertaschen",
+      "type": "paper_bag",
+      "model": "2007",
+      "description": "Umweltfreundliche und robuste farbige Kraftpapiertaschen aus 100 g/m² Ökopapier. In sechs Tönen – ideal zum Verpacken von Produkten, für Events oder als Geschenktaschen. Großzügiges Format (30×17×42 cm) und Druckoption für eine praktische, auffällige Lösung.",
+      "long_description": null,
+      "seo_title": "Farbige Kraftpapiertaschen – Leatex",
+      "seo_description": "Farbige Papiertaschen aus 100 g/m² Öko-Kraftpapier, Format 30×17×42 cm. In 6 Tönen – ideal für Druck, Geschenke und Events. Angebot anfordern.",
+      "seo_keywords": "farbige Kraftpapiertaschen, Öko-Papiertaschen, farbige Werbetaschen, 100g Papiertasche, bedruckte Papiertasche, umweltfreundliche Tasche, 30x17x42 Papiertasche, Papiertaschen mit Logo, Leatex",
+      "material": "100 g/m² Kraftpapier",
+      "sizes": [
+        "30x17x42cm"
+      ],
+      "colors": [
+        "kollane",
+        "punane",
+        "tume_sinine",
+        "hele_roheline",
+        "must",
+        "tume_roheline"
+      ],
+      "color_labels": {
+        "kollane": "gelb",
+        "punane": "rot",
+        "tume_sinine": "dunkelblau",
+        "hele_roheline": "hellgrün",
+        "must": "schwarz",
+        "tume_roheline": "dunkelgrün"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.53,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+      "slug": "riidest-kotide-muuk",
+      "slug_de": "farbige-shoppingtaschen",
+      "name": "Farbige Shoppingtaschen 140 g",
+      "type": "cotton_bag",
+      "model": "1001",
+      "description": "Praktische und auffällige Baumwoll-Einkaufstasche für den Alltag. Aus 140 g/m² Baumwolle, in neun Farben. Mit langen Henkeln (70 cm) bequem über der Schulter und gut für Logo-Druck geeignet.",
+      "long_description": null,
+      "seo_title": "Farbige Shoppingtaschen – 9 Farben – Leatex",
+      "seo_description": "Baumwoll-Einkaufstaschen in 9 Farben. 140 g/m² Stoff, lange Henkel und für Logo-Druck geeignet. Ideal für Alltag oder Marketing. Angebot anfordern.",
+      "seo_keywords": "farbige Baumwolltaschen, Stofftaschen 9 Farben, bedruckte Einkaufstasche, Werbetasche, Baumwolltasche, lange Henkel Tasche, farbige Stofftasche, Stofftaschen mit Logo, Leatex",
+      "material": "140 g/m² Baumwolle",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "punane",
+        "oranz",
+        "kollane",
+        "must",
+        "royal_sinine",
+        "hall",
+        "hele_roheline",
+        "granate",
+        "lilla"
+      ],
+      "color_labels": {
+        "punane": "rot",
+        "oranz": "orange",
+        "kollane": "gelb",
+        "must": "schwarz",
+        "royal_sinine": "royalblau",
+        "hall": "grau",
+        "hele_roheline": "hellgrün",
+        "granate": "weinrot",
+        "lilla": "lila"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.75,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+      "slug": "varvilised-paberkotid-uritustele",
+      "slug_de": "farbige-papiertaschen",
+      "name": "Farbige Papiertaschen für Events",
+      "type": "paper_bag",
+      "model": "2006",
+      "description": "Umweltfreundliche und auffällige Papiertaschen für Events, Kampagnen oder Geschenkverpackung. Aus 100 g/m² Kraftpapier, in sechs Farben. Großzügiges Format (35×15×40 cm) für Infomaterial, Produkte oder Geschenksets. Stark, wenn Sie eine druckfertige, visuelle Lösung suchen.",
+      "long_description": null,
+      "seo_title": "Farbige Papiertaschen für Events – Leatex",
+      "seo_description": "Farbige Öko-Papiertaschen für Events und Geschenke. 100 g/m² Kraftpapier, Format 35×15×40 cm, 6 Farben. Druckfertig. Angebot jetzt anfordern.",
+      "seo_keywords": "farbige Papiertaschen, Öko-Papiertaschen, Event-Taschen, farbige Werbetaschen, Kraftpapiertaschen, bedruckte Papiertasche, Papiertaschen mit Logo, Geschenktaschen Events, Leatex",
+      "material": "100 g/m² Kraftpapier",
+      "sizes": [
+        "35x15x40cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "tume_roheline",
+        "oranz",
+        "lilla",
+        "punane",
+        "kollane"
+      ],
+      "color_labels": {
+        "hele_roheline": "hellgrün",
+        "tume_roheline": "dunkelgrün",
+        "oranz": "orange",
+        "lilla": "lila",
+        "punane": "rot",
+        "kollane": "gelb"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.79,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "35c3fbbd-94ef-415f-84ab-6d1ec1119178",
+      "slug": "varviliste-sangadega-puuvillased-kotid",
+      "slug_de": "stofftaschen-farbige-henkel",
+      "name": "Stofftaschen mit farbigen Henkeln 140 g",
+      "type": "cotton_bag",
+      "model": "1004",
+      "description": "Stilvolle Baumwoll-Einkaufstasche mit naturweißem Korpus und farbigen Henkeln (schwarz, dunkelblau, rot, royalblau). Aus 140 g/m² OEKO-TEX-zertifizierter Baumwolle, mit langen 70-cm-Henkeln zum bequemen Tragen. In vier Farbkombinationen. Ideal für Logo-Druck.",
+      "long_description": null,
+      "seo_title": "Stofftaschen farbige Henkel – Leatex",
+      "seo_description": "OEKO-TEX-Baumwolltasche mit naturweißem Korpus und farbigen Henkeln. 38×42 cm, 140 g/m², 4 Henkelfarben. Druckfertig und umweltfreundlich – Leatex.",
+      "seo_keywords": "Baumwoll-Einkaufstasche, schwarze Henkel Tasche, Kontrast-Henkel, OEKO-TEX Tasche, naturweiße Baumwolltasche, bedruckte Werbetasche, 38x42 Tasche, Stofftaschen mit Logo, Leatex",
+      "material": "140 g/m² Baumwolle",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "must",
+        "tume_sinine",
+        "punane",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "must": "schwarz",
+        "tume_sinine": "dunkelblau",
+        "punane": "rot",
+        "royal_sinine": "royalblau"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.57,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    },
+    {
+      "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+      "slug": "umbertoodeldud-plastikust-kotid",
+      "slug_de": "taschen-recycelter-kunststoff",
+      "name": "Taschen aus recyceltem Kunststoff 180 g",
+      "type": "cotton_bag",
+      "model": "1008",
+      "description": "Stilvolle und robuste graue Einkaufstasche aus 180 g/m² Mix aus recycelter Baumwolle und Polyester. Mit langen 70-cm-Henkeln bequem für den Alltag. Umweltfreundliche und druckfreundliche Wahl für bewusste Unternehmen oder Events.",
+      "long_description": null,
+      "seo_title": "Taschen recycelter Kunststoff – Leatex",
+      "seo_description": "Graue Stofftasche aus Recyclat (38×42 cm). 180 g/m² Stoff aus Baumwolle und recyceltem Kunststoff. Robust, umweltfreundlich und gut bedruckbar.",
+      "seo_keywords": "graue Einkaufstasche, recycelte Baumwolle, recyceltes Polyester, Recycelkunststoff-Tasche, 180g Tasche, bedruckte Werbetasche, umweltfreundliche Stofftasche, graue Baumwolltasche, Leatex",
+      "material": "180 g/m² Baumwolle + Polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "hall"
+      ],
+      "color_labels": {
+        "hall": "grau"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.58,
+      "note": "German (de-DE) for leatex.de. Keep EUR and prices zzgl. MwSt. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_de from de-routes."
+    }
+  ]
+}

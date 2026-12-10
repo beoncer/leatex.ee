@@ -64,7 +64,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: canonical,
       siteName: 'Leatex',
       locale:
-        locale === 'fi' ? 'fi_FI' : locale === 'sv' ? 'sv_SE' : locale === 'da' ? 'da_DK' : 'et_EE',
+        locale === 'fi'
+          ? 'fi_FI'
+          : locale === 'sv'
+            ? 'sv_SE'
+            : locale === 'da'
+              ? 'da_DK'
+              : locale === 'de'
+                ? 'de_DE'
+                : 'et_EE',
       type: 'article',
       publishedTime: article.publishedAt || undefined,
       modifiedTime: article.updatedAt || article.publishedAt || undefined,
@@ -125,13 +133,13 @@ export default async function KnowledgeArticlePage({ params }: Props) {
       {
         '@type': 'ListItem',
         position: 1,
-        name: marketPick('Avaleht', 'Etusivu', 'Hem'),
+        name: marketPick('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite'),
         item: SITE_URL,
       },
       {
         '@type': 'ListItem',
         position: 2,
-        name: marketPick('Teadmistebaas', 'Tietopankki', 'Kunskapsbank'),
+        name: marketPick('Teadmistebaas', 'Tietopankki', 'Kunskapsbank', 'Vidensbank', 'Wissensdatenbank'),
         item: `${SITE_URL}${knowledgeBaseHref(locale)}`,
       },
       { '@type': 'ListItem', position: 3, name: article.title, item: pageUrl },
@@ -151,15 +159,25 @@ export default async function KnowledgeArticlePage({ params }: Props) {
         }
       : null
 
+  const dateLocale =
+    locale === 'fi'
+      ? 'fi-FI'
+      : locale === 'sv'
+        ? 'sv-SE'
+        : locale === 'da'
+          ? 'da-DK'
+          : locale === 'de'
+            ? 'de-DE'
+            : 'et-EE'
   const published = article.publishedAt
-    ? new Date(article.publishedAt).toLocaleDateString('et-EE', {
+    ? new Date(article.publishedAt).toLocaleDateString(dateLocale, {
         year: 'numeric',
         month: 'long',
         day: 'numeric',
       })
     : null
   const updated = article.updatedAt
-    ? new Date(article.updatedAt).toLocaleDateString('et-EE', {
+    ? new Date(article.updatedAt).toLocaleDateString(dateLocale, {
         year: 'numeric',
         month: 'long',
         day: 'numeric',
@@ -186,8 +204,11 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
       <WorkingBreadcrumb
         items={[
-          { name: marketPick('Avaleht', 'Etusivu', 'Hem'), url: SITE_URL },
-          { name: marketPick('Teadmistebaas', 'Tietopankki', 'Kunskapsbank'), url: `${SITE_URL}${knowledgeBaseHref(locale)}` },
+          { name: marketPick('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite'), url: SITE_URL },
+          {
+            name: marketPick('Teadmistebaas', 'Tietopankki', 'Kunskapsbank', 'Vidensbank', 'Wissensdatenbank'),
+            url: `${SITE_URL}${knowledgeBaseHref(locale)}`,
+          },
           { name: article.title, url: pageUrl },
         ]}
       />
@@ -215,12 +236,15 @@ export default async function KnowledgeArticlePage({ params }: Props) {
             {updated ? (
               <>
                 <span aria-hidden>·</span>
-                <span>{marketPick('Uuendatud', 'Päivitetty', 'Uppdaterad')} {updated}</span>
+                <span>
+                  {marketPick('Uuendatud', 'Päivitetty', 'Uppdaterad', 'Opdateret', 'Aktualisiert')} {updated}
+                </span>
               </>
             ) : null}
             <span aria-hidden>·</span>
             <span>
-              {article.readingTimeMinutes} {marketPick('min lugemist', 'min lukuaika', 'min läsning')}
+              {article.readingTimeMinutes}{' '}
+              {marketPick('min lugemist', 'min lukuaika', 'min läsning', 'min. læsning', 'Min. Lesezeit')}
             </span>
           </div>
 
@@ -247,7 +271,13 @@ export default async function KnowledgeArticlePage({ params }: Props) {
           {article.faq && article.faq.length > 0 ? (
             <section className="mx-auto mt-12 max-w-[46rem]">
               <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-                {marketPick('Korduma kippuvad küsimused', 'Usein kysytyt kysymykset', 'Vanliga frågor')}
+                {marketPick(
+                  'Korduma kippuvad küsimused',
+                  'Usein kysytyt kysymykset',
+                  'Vanliga frågor',
+                  'Ofte stillede spørgsmål',
+                  'Häufig gestellte Fragen'
+                )}
               </h2>
               <div className="mt-5 space-y-3">
                 {article.faq.map((item) => (
@@ -267,7 +297,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
           {article.sources && article.sources.length > 0 ? (
             <section className="mx-auto mt-10 max-w-[46rem]">
-              <h2 className="text-lg font-semibold text-ink">{marketPick('Allikad ja viited', 'Lähteet', 'Källor')}</h2>
+              <h2 className="text-lg font-semibold text-ink">
+                {marketPick('Allikad ja viited', 'Lähteet', 'Källor', 'Kilder og referencer', 'Quellen und Hinweise')}
+              </h2>
               <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
                 {article.sources.map((source) => (
                   <li key={source}>{source}</li>
@@ -292,7 +324,13 @@ export default async function KnowledgeArticlePage({ params }: Props) {
               href={knowledgeBaseHref(locale)}
               className="text-sm font-semibold text-accent hover:text-accent-hover"
             >
-              {marketPick('← Tagasi teadmistebaasi', '← Takaisin tietopankkiin', '← Tillbaka till kunskapsbanken')}
+              {marketPick(
+                '← Tagasi teadmistebaasi',
+                '← Takaisin tietopankkiin',
+                '← Tillbaka till kunskapsbanken',
+                '← Tilbage til vidensbanken',
+                '← Zurück zur Wissensdatenbank'
+              )}
             </Link>
           </div>
         </article>

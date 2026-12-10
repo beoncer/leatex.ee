@@ -7,10 +7,6 @@ import { getContentLocale, hrefPath, productHref } from '@/lib/market'
 
 const STATIC_LASTMOD = new Date('2026-01-01T00:00:00.000Z')
 
-function blogHref(etSlug: string) {
-  return hrefPath(`/blogi/${etSlug}`)
-}
-
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const supabase = createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -24,7 +20,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPaths = [
     { path: '/', changeFrequency: 'weekly' as const, priority: 1 },
     { path: '/tooted', changeFrequency: 'daily' as const, priority: 0.9 },
-    { path: '/blogi', changeFrequency: 'daily' as const, priority: 0.8 },
     { path: kbBase, changeFrequency: 'weekly' as const, priority: 0.85 },
     { path: '/meist', changeFrequency: 'monthly' as const, priority: 0.7 },
     { path: '/kontakt', changeFrequency: 'monthly' as const, priority: 0.7 },
@@ -52,35 +47,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }))
 
   try {
-    const [productsResult, blogPostsResult] = await Promise.all([
-      supabase
-        .from('products')
-        .select('slug, updated_at, created_at')
-        .order('priority', { ascending: false }),
-      supabase
-        .from('blog_posts')
-        .select('slug, updated_at, created_at')
-        .order('created_at', { ascending: false }),
-    ])
+    const { data: products } = await supabase
+      .from('products')
+      .select('slug, updated_at, created_at')
+      .order('priority', { ascending: false })
 
-    const products = productsResult.data || []
-    const posts = blogPostsResult.data || []
-
-    const productEntries: MetadataRoute.Sitemap = products.map((product) => ({
+    const productEntries: MetadataRoute.Sitemap = (products || []).map((product) => ({
       url: `${SITE_URL}${productHref(product.slug)}`,
       lastModified: new Date(product.updated_at || product.created_at || STATIC_LASTMOD),
       changeFrequency: 'weekly',
       priority: 0.8,
     }))
 
-    const postEntries: MetadataRoute.Sitemap = posts.map((post) => ({
-      url: `${SITE_URL}${blogHref(post.slug)}`,
-      lastModified: new Date(post.updated_at || post.created_at || STATIC_LASTMOD),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    }))
-
-    return [...staticEntries, ...kbEntries, ...productEntries, ...postEntries]
+    return [...staticEntries, ...kbEntries, ...productEntries]
   } catch {
     return [...staticEntries, ...kbEntries]
   }

@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 import { aiDiscoveryLinkHeaderValues } from '@/lib/ai-crawlers'
 
-type Market = 'et' | 'fi' | 'se' | 'dk'
+type Market = 'et' | 'fi' | 'se' | 'dk' | 'de'
 
 /** Point AI agents at llms.txt + markdown mirrors (no UI impact). */
 function stampAiDiscoveryLinks(
@@ -25,10 +25,18 @@ function isAiDiscoveryPassthrough(pathname: string): boolean {
 /**
  * Storefront middleware:
  * - All markets: stamp AI discovery Link headers (LEIPro-style)
- * - Localized markets (fi|se|dk): trailing-slash 301, ET→local 301, local→ET rewrite
+ * - Localized markets (fi|se|dk|de): trailing-slash 301, ET→local 301, local→ET rewrite
  *
  * Same pattern as LEIPro: same-domain permanent redirects, not cross-domain.
  */
+function isRetiredBlogPath(pathname: string, blogHub?: string): boolean {
+  if (pathname === '/blogi' || pathname.startsWith('/blogi/')) return true
+  if (blogHub && blogHub !== '/blogi' && (pathname === blogHub || pathname.startsWith(`${blogHub}/`))) {
+    return true
+  }
+  return false
+}
+
 export function middleware(request: NextRequest) {
   const market = resolveMarket()
   const { pathname } = request.nextUrl
@@ -49,6 +57,11 @@ export function middleware(request: NextRequest) {
   }
 
   if (market === 'et') {
+    if (isRetiredBlogPath(pathname)) {
+      const url = request.nextUrl.clone()
+      url.pathname = '/teadmistebaas'
+      return NextResponse.redirect(url, 301)
+    }
     return stampAiDiscoveryLinks(NextResponse.next(), pathname)
   }
 
@@ -58,7 +71,16 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301)
   }
 
-  const maps = market === 'fi' ? FI_MAPS : market === 'se' ? SE_MAPS : DK_MAPS
+  const maps =
+    market === 'fi' ? FI_MAPS : market === 'se' ? SE_MAPS : market === 'dk' ? DK_MAPS : DE_MAPS
+
+  // Blog retired — send old blog URLs to the knowledge base.
+  if (isRetiredBlogPath(pathname, maps.blogHub)) {
+    const url = request.nextUrl.clone()
+    url.pathname = maps.kbHub
+    return NextResponse.redirect(url, 301)
+  }
+
   const canonical = redirectEtPathToLocal(pathname, maps)
   if (canonical && canonical !== pathname) {
     const redirectUrl = request.nextUrl.clone()
@@ -70,7 +92,7 @@ export function middleware(request: NextRequest) {
   const requestHeaders = new Headers(request.headers)
   requestHeaders.set(
     'x-market-locale',
-    market === 'fi' ? 'fi' : market === 'se' ? 'sv' : 'da'
+    market === 'fi' ? 'fi' : market === 'se' ? 'sv' : market === 'dk' ? 'da' : 'de'
   )
 
   if (!rewritten) {
@@ -99,6 +121,7 @@ function resolveMarket(): Market {
   if (raw === 'fi') return 'fi'
   if (raw === 'se' || raw === 'sv') return 'se'
   if (raw === 'dk' || raw === 'da') return 'dk'
+  if (raw === 'de') return 'de'
   return 'et'
 }
 
@@ -106,9 +129,9 @@ type PathMaps = {
   pagesEtToLocal: Record<string, string>
   productsEtToLocal: Record<string, string>
   kbEtToLocal: Record<string, string>
-  blogEtToLocal: Record<string, string>
   productsHub: string
   kbHub: string
+  /** Retired blog hub — kept only so old URLs 301 to kbHub. */
   blogHub: string
 }
 
@@ -123,18 +146,12 @@ function redirectEtPathToLocal(pathname: string, maps: PathMaps): string | null 
     return `${maps.kbHub}/${maps.kbEtToLocal[kbMatch[1]] || kbMatch[1]}`
   }
 
-  const blogMatch = pathname.match(/^\/blogi\/([^/]+)$/)
-  if (blogMatch && maps.blogEtToLocal[blogMatch[1]]) {
-    return `${maps.blogHub}/${maps.blogEtToLocal[blogMatch[1]]}`
-  }
-
   return maps.pagesEtToLocal[pathname] || null
 }
 
 function rewriteLocalPathToEt(pathname: string, maps: PathMaps): string | null {
   const pagesLocalToEt = invert(maps.pagesEtToLocal)
   const productsLocalToEt = invert(maps.productsEtToLocal)
-  const blogLocalToEt = invert(maps.blogEtToLocal)
 
   const productMatch = pathname.match(
     new RegExp(`^${escapeRe(maps.productsHub)}/([^/]+)$`)
@@ -146,11 +163,6 @@ function rewriteLocalPathToEt(pathname: string, maps: PathMaps): string | null {
   const kbMatch = pathname.match(new RegExp(`^${escapeRe(maps.kbHub)}/([^/]+)$`))
   if (kbMatch) {
     return `/teadmistebaas/${kbMatch[1]}`
-  }
-
-  const blogMatch = pathname.match(new RegExp(`^${escapeRe(maps.blogHub)}/([^/]+)$`))
-  if (blogMatch) {
-    return `/blogi/${blogLocalToEt[blogMatch[1]] || blogMatch[1]}`
   }
 
   if (pagesLocalToEt[pathname]) return pagesLocalToEt[pathname]
@@ -249,12 +261,7 @@ const FI_MAPS: PathMaps = {
     'sussikott-voi-puuvillakott': 'jumppapussi-vai-kangaskassi',
     'kottide-keskkonnamoju': 'kassien-ymparistovaikutus',
     'puuvillakoti-keskkonnamoju': 'puuvillakassin-ymparistovaikutus',
-  },
-  blogEtToLocal: {
-    'paberkotid-klassikaline-jatkusuutlik-pakendilahendus':
-      'paperikassit-klassinen-ja-kestava-pakkausratkaisu',
-    'riidest-kotid-keskkonnasõbralik-valik': 'kangaskassit-ymparistoystavallinen-valinta',
-  },
+  }
 }
 
 /** Keep in sync with src/lib/market/data/se-routes.json */
@@ -272,7 +279,6 @@ const SE_MAPS: PathMaps = {
   "/portfoolio": "/referenser",
   "/meist": "/om-oss",
   "/kontakt": "/kontakt",
-  "/blogi": "/blogg",
   "/privaatsus": "/integritet",
   "/ostutingimused": "/kopvillkor",
   "/inquiry": "/inquiry"
@@ -343,11 +349,7 @@ const SE_MAPS: PathMaps = {
   "sussikott-voi-puuvillakott": "gympapas-eller-tygpas",
   "kottide-keskkonnamoju": "papperspas-tygpas-plastpas-miljo",
   "puuvillakoti-keskkonnamoju": "tygpasens-miljopaverkan"
-},
-  blogEtToLocal: {
-  "paberkotid-klassikaline-jatkusuutlik-pakendilahendus": "papperspasar-klassisk-hallbar-forpackning",
-  "riidest-kotid-keskkonnasõbralik-valik": "tygpasar-miljovanligt-val"
-},
+  }
 }
 
 /** Keep in sync with src/lib/market/data/dk-routes.json */
@@ -365,7 +367,6 @@ const DK_MAPS: PathMaps = {
     "/portfoolio": "/referencer",
     "/meist": "/om-os",
     "/kontakt": "/kontakt",
-    "/blogi": "/blog",
     "/privaatsus": "/privatliv",
     "/ostutingimused": "/salgsbetingelser",
     "/inquiry": "/inquiry"
@@ -437,10 +438,94 @@ const DK_MAPS: PathMaps = {
     "kottide-keskkonnamoju": "papirspose-stofpose-plastpose-miljoe",
     "puuvillakoti-keskkonnamoju": "stofposens-miljoepaavirkning"
   },
-  blogEtToLocal: {
-    "paberkotid-klassikaline-jatkusuutlik-pakendilahendus": "papirsposer-klassisk-baeredygtig-emballage",
-    "riidest-kotid-keskkonnasõbralik-valik": "stofposer-miljoevenligt-valg"
+}
+
+/** Keep in sync with src/lib/market/data/de-routes.json */
+const DE_MAPS: PathMaps = {
+  productsHub: '/produkte',
+  kbHub: '/wissensdatenbank',
+  blogHub: '/blog',
+  pagesEtToLocal: {
+    "/tooted": "/produkte",
+    "/riidest-kotid": "/stofftaschen",
+    "/paberkotid": "/papiertaschen",
+    "/nooriga-kotid": "/kordelzugbeutel",
+    "/sussikotid": "/turnbeutel",
+    "/teadmistebaas": "/wissensdatenbank",
+    "/portfoolio": "/referenzen",
+    "/meist": "/ueber-uns",
+    "/kontakt": "/kontakt",
+    "/privaatsus": "/datenschutz",
+    "/ostutingimused": "/agb",
+    "/inquiry": "/inquiry"
   },
+  productsEtToLocal: {
+    "eritellimusel-paberkotid": "papiertaschen-auf-bestellung",
+    "keskmised-jutekotid": "mittelgrosse-kordelzugbeutel",
+    "velvet-kotid": "samtbeutel",
+    "laiad-kandekotidd": "breite-stofftaschen",
+    "naturaalsed-puuvillased-kotid": "naturweisse-baumwolltaschen",
+    "luhikeste-sangadega-kotid": "stofftaschen-kurze-henkel",
+    "noorsangaga-paberkotid": "papiertaschen-kordelhenkel",
+    "taaskasutatud-riidest-kotid": "shoppingtaschen-recyceltes-polyester",
+    "paberkotid-urituseks": "papiertaschen-events",
+    "reklaam-paberkotid": "papiertaschen-pastellfarben",
+    "premium-paberkotid-noorsangadega": "premium-papiertaschen",
+    "promokotid-paberist": "werbetaschen-papier",
+    "pruunid-paberkotid": "braune-papiertaschen",
+    "puuvillased-kotidd": "baumwolltaschen-180g",
+    "puuvillased-seljakotid": "turnbeutel-baumwolle",
+    "soodsad-paberkotid": "guenstige-papiertaschen",
+    "sussikotid-kooli-lasteaeda": "turnbeutel-schule-kindergarten",
+    "suured-puuvillased-kotid": "grosse-baumwolltaschen",
+    "suured-nooriga-kotid": "grosse-kordelzugbeutel",
+    "suured-riidest-kandekotid": "grosse-stofftaschen",
+    "sametkotid-logoga-esemetele": "grosse-samtbeutel",
+    "suured-riidekotid": "grosse-stofftaschen-twill",
+    "suured-kangast-kotid": "grosse-oekotaschen",
+    "umbertoodeldud-riidest-kotid": "grosse-taschen-recyceltes-material",
+    "logoga-paberkotid": "kraftpapiertaschen-mit-logo",
+    "riidest-kotid-220g": "starke-stofftaschen-220g",
+    "tugevad-puuvillased-sussikotid": "starke-turnbeutel",
+    "paberkotide-muuk": "weisse-papiertaschen-110g",
+    "puuvillasest-riidest-kotid": "stofftaschen-twill",
+    "valged-paberkotid": "weisse-papiertaschen",
+    "kraft-paberkotid-muuk": "kleine-kraftpapiertaschen",
+    "vaiksed-kotid-nooriga": "kleine-kordelzugbeutel",
+    "logoga-sametkotid-kingutestele": "kleine-samtbeutel",
+    "varvilised-kraft-paberkotid-logoga": "farbige-kraftpapiertaschen",
+    "riidest-kotide-muuk": "farbige-shoppingtaschen",
+    "varvilised-paberkotid-uritustele": "farbige-papiertaschen",
+    "varviliste-sangadega-puuvillased-kotid": "stofftaschen-farbige-henkel",
+    "umbertoodeldud-plastikust-kotid": "taschen-recycelter-kunststoff"
+  },
+  kbEtToLocal: {
+    "puuvill-ja-canvas": "baumwolle-oder-canvas",
+    "puuvillakoti-grammkaal": "stofftasche-grammatur",
+    "puuvillakoti-hooldus": "stofftasche-mit-druck-waschen",
+    "puuvillakoti-valimine": "stofftasche-mit-druck-waehlen",
+    "puuvillakotid-reklaamkingitusena": "stofftaschen-als-werbeartikel",
+    "paberkoti-moodud": "papiertaschen-groessen",
+    "paberkoti-sangad": "papiertaschen-henkel",
+    "paberkoti-valimine": "papiertasche-mit-druck-waehlen",
+    "paberkotid-kaupluses": "papiertaschen-im-geschaeft",
+    "pruun-voi-valge-paberkott": "braune-oder-weisse-papiertasche",
+    "logo-suurus-ja-asukoht": "logo-groesse-und-platzierung",
+    "logo-trykiks": "logo-fuer-druck-vorbereiten",
+    "logoga-kottide-hind": "preis-taschen-mit-druck",
+    "logoga-kottide-tellimine": "taschen-mit-druck-bestellen",
+    "siiditrykk-voi-digitrykk": "siebdruck-oder-digitaldruck",
+    "arikingituste-kotid": "taschen-fuer-firmenpraesente",
+    "kaupluse-pakendi-valimine": "ladenverpackung-mit-logo",
+    "logoga-kotid-turunduses": "taschen-mit-logo-im-marketing",
+    "messikotid": "messetaschen",
+    "nooriga-kottide-juhend": "kordelzugbeutel-guide",
+    "riidest-kingikotid": "geschenkbeutel-aus-stoff",
+    "logoga-sussikotid": "turnbeutel-mit-druck",
+    "sussikott-voi-puuvillakott": "turnbeutel-oder-stofftasche",
+    "kottide-keskkonnamoju": "papiertasche-stofftasche-plastiktuete-umwelt",
+    "puuvillakoti-keskkonnamoju": "stofftasche-umweltwirkung"
+  }
 }
 
 export const config = {

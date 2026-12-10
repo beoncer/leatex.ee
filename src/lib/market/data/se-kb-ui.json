@@ -16,7 +16,13 @@
       "title": "Nyttig läsning",
       "description": "Praktiska råd som hjälper dig välja rätt påsar och trycklösningar för ditt företag.",
       "cta": "Se kunskapsbanken →"
-    }
+    },
+    "categoriesAria": "Artikelkategorier",
+    "paginationLabel": "Sidor",
+    "prev": "Föregående",
+    "next": "Nästa",
+    "allArticlesAria": "Alla artiklar i kunskapsbanken",
+    "searchAria": "Sök artiklar"
   },
   "categories": {
     "note": "Package category IDs used in article frontmatter + UI labels",

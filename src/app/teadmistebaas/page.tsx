@@ -9,76 +9,79 @@ import {
   hreflangForKnowledgeBaseOverview,
 } from '@/lib/knowledge-base/server'
 import { DEFAULT_OG_IMAGE, SITE_URL } from '@/lib/site'
-import { getContentLocale, getFiKbUi, getOgLocale, isLocalizedMarket } from '@/lib/market'
+import {
+  getContentLocale,
+  getFiKbUi,
+  getOgLocale,
+  isLocalizedMarket,
+  marketPick,
+} from '@/lib/market'
 import type { KnowledgeLocale } from '@/lib/knowledge-base'
 
 const locale: KnowledgeLocale = getContentLocale()
-const fiUi = isLocalizedMarket() ? getFiKbUi().overview : null
+const kbUi = isLocalizedMarket() ? getFiKbUi().overview : null
+const kbPath = knowledgeBaseHref(locale)
 
-export const metadata: Metadata = isLocalizedMarket()
-  ? {
-      title: { absolute: 'Tietopankki – vinkkejä kasseihin ja painatukseen | Leatex' },
-      description:
-        'Käytännön vinkkejä ja oppaita kasseista, painotekniikoista sekä pakkausratkaisuista. Löydä yrityksellesi sopiva ratkaisu.',
-      alternates: {
-        canonical: `${SITE_URL}${knowledgeBaseHref('fi')}`,
-        languages: hreflangForKnowledgeBaseOverview(['fi']),
+const etTitle = 'Teadmistebaas – nõuanded kottidele ja trükile | Leatex'
+const etDescription =
+  'Praktilised nõuanded ja juhendid kottide, trükitehnoloogiate ning pakendilahenduste kohta. Leia oma ettevõttele sobiv lahendus.'
+
+const localizedTitle = kbUi
+  ? `${kbUi.title} – ${marketPick(
+      'nõuanded kottidele ja trükile',
+      'vinkkejä kasseihin ja painatukseen',
+      'råd om påsar och tryck',
+      'råd om poser og tryk',
+      'Tipps zu Taschen und Druck'
+    )} | Leatex`
+  : etTitle
+
+const localizedDescription = kbUi?.description || etDescription
+
+export const metadata: Metadata = {
+  title: { absolute: isLocalizedMarket() ? localizedTitle : etTitle },
+  description: isLocalizedMarket() ? localizedDescription : etDescription,
+  alternates: {
+    canonical: `${SITE_URL}${kbPath}`,
+    languages: hreflangForKnowledgeBaseOverview([locale]),
+  },
+  openGraph: {
+    title: `${kbUi?.title || 'Teadmistebaas'} | Leatex`,
+    description: localizedDescription,
+    url: `${SITE_URL}${kbPath}`,
+    siteName: 'Leatex',
+    locale: getOgLocale(),
+    type: 'website',
+    images: [
+      {
+        url: DEFAULT_OG_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: `Leatex ${kbUi?.title || 'teadmistebaas'}`,
       },
-      openGraph: {
-        title: 'Tietopankki | Leatex',
-        description: 'Käytännön vinkkejä kasseista, painotekniikoista ja pakkausratkaisuista.',
-        url: `${SITE_URL}${knowledgeBaseHref('fi')}`,
-        siteName: 'Leatex',
-        locale: getOgLocale(),
-        type: 'website',
-        images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: 'Leatex tietopankki' }],
-      },
-      twitter: {
-        card: 'summary_large_image',
-        title: 'Tietopankki | Leatex',
-        description: 'Käytännön vinkkejä kasseista ja painatusratkaisuista.',
-        images: [DEFAULT_OG_IMAGE],
-      },
-      robots: { index: true, follow: true },
-    }
-  : {
-      title: { absolute: 'Teadmistebaas – nõuanded kottidele ja trükile | Leatex' },
-      description:
-        'Praktilised nõuanded ja juhendid kottide, trükitehnoloogiate ning pakendilahenduste kohta. Leia oma ettevõttele sobiv lahendus.',
-      alternates: {
-        canonical: `${SITE_URL}${knowledgeBaseHref('et')}`,
-        languages: hreflangForKnowledgeBaseOverview(['et']),
-      },
-      openGraph: {
-        title: 'Teadmistebaas | Leatex',
-        description:
-          'Praktilised nõuanded kottide, trükitehnoloogiate ja pakendilahenduste kohta.',
-        url: `${SITE_URL}${knowledgeBaseHref('et')}`,
-        siteName: 'Leatex',
-        locale: 'et_EE',
-        type: 'website',
-        images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: 'Leatex teadmistebaas' }],
-      },
-      twitter: {
-        card: 'summary_large_image',
-        title: 'Teadmistebaas | Leatex',
-        description: 'Praktilised nõuanded kottide ja trükilahenduste kohta.',
-        images: [DEFAULT_OG_IMAGE],
-      },
-      robots: { index: true, follow: true },
-    }
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${kbUi?.title || 'Teadmistebaas'} | Leatex`,
+    description: localizedDescription,
+    images: [DEFAULT_OG_IMAGE],
+  },
+  robots: { index: true, follow: true },
+}
 
 export default function KnowledgeBasePage() {
   const articles = getAllArticles({ locale })
   const featured = getFeaturedArticles(locale, 3)
   const collectionUrl = `${SITE_URL}${knowledgeBaseHref(locale)}`
+  const homeCrumb = marketPick('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite')
 
   const collectionSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: fiUi?.title || 'Teadmistebaas',
+    name: kbUi?.title || 'Teadmistebaas',
     description:
-      fiUi?.description ||
+      kbUi?.description ||
       'Praktilised nõuanded ja juhendid kottide, trükitehnoloogiate ning pakendilahenduste kohta.',
     url: collectionUrl,
     isPartOf: { '@type': 'WebSite', name: 'Leatex', url: SITE_URL },
@@ -101,15 +104,15 @@ export default function KnowledgeBasePage() {
       />
       <WorkingBreadcrumb
         items={[
-          { name: fiUi ? 'Etusivu' : 'Avaleht', url: SITE_URL },
-          { name: fiUi?.title || 'Teadmistebaas', url: collectionUrl },
+          { name: homeCrumb, url: SITE_URL },
+          { name: kbUi?.title || 'Teadmistebaas', url: collectionUrl },
         ]}
       />
       <PageHero
-        eyebrow={fiUi?.eyebrow || 'Nõuanded ja juhendid'}
-        title={fiUi?.title || 'Teadmistebaas'}
+        eyebrow={kbUi?.eyebrow || 'Nõuanded ja juhendid'}
+        title={kbUi?.title || 'Teadmistebaas'}
         description={
-          fiUi?.description ||
+          kbUi?.description ||
           'Praktilised nõuanded ja põhjalikud juhendid kottide, trükitehnoloogiate ning pakendilahenduste kohta. Leia oma ettevõttele sobiv lahendus.'
         }
       />

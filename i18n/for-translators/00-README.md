@@ -14,6 +14,7 @@
 | Finnish | `i18n/translations/fi/` | done |
 | Swedish | `i18n/translations/sv/` | `_BRIEF.md` + `se-routes.json` |
 | Danish | `i18n/translations/da/` | `_BRIEF.md` + `dk-routes.json` |
+| German | `i18n/translations/de/` | `_BRIEF.md` + `de-routes.json` |
 
 ## File map
 | File | What it is |

@@ -7,12 +7,16 @@
     "dev:fi": "NEXT_PUBLIC_MARKET=fi next dev -p 3003 -H 127.0.0.1",
     "dev:se": "NEXT_PUBLIC_MARKET=se NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3004 next dev -p 3004 -H 127.0.0.1",
     "dev:dk": "NEXT_PUBLIC_MARKET=dk NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3005 next dev -p 3005 -H 127.0.0.1",
+    "dev:de": "NEXT_PUBLIC_MARKET=de NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3006 next dev -p 3006 -H 127.0.0.1",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "analyze": "ANALYZE=true npm run build",
     "build:analyze": "ANALYZE=true next build",
-    "materialize:fi-kb": "node scripts/materialize-fi-kb.mjs"
+    "materialize:fi-kb": "node scripts/materialize-fi-kb.mjs",
+    "wire:dk": "node scripts/wire-market-overlays.mjs da",
+    "wire:de": "node scripts/wire-market-overlays.mjs de",
+    "wire:dk-de": "node scripts/wire-market-overlays.mjs all"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.56.0",

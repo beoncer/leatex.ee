@@ -10,6 +10,7 @@ function resolveSiteUrl(): string {
   if (market === 'fi') return 'https://www.leatex.fi'
   if (market === 'se' || market === 'sv') return 'https://www.leatex.se'
   if (market === 'dk' || market === 'da') return 'https://www.leatex.dk'
+  if (market === 'de') return 'https://www.leatex.de'
   return 'https://www.leatex.ee'
 }
 
@@ -48,6 +49,8 @@ export function toRelativeHref(url: string): string {
     'https://leatex.se',
     'https://www.leatex.dk',
     'https://leatex.dk',
+    'https://www.leatex.de',
+    'https://leatex.de',
   ]) {
     if (href.startsWith(origin)) {
       href = href.slice(origin.length) || '/'

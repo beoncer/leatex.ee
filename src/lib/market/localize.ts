@@ -1,14 +1,24 @@
 import { displayProductSlug, getMarket, isLocalizedMarket } from './config'
 import fiUi from './data/fi-ui.json'
 import seUi from './data/se-ui.json'
+import dkUi from './data/dk-ui.json'
+import deUi from './data/de-ui.json'
 import fiCms from './data/fi-cms.json'
 import seCms from './data/se-cms.json'
+import dkCms from './data/dk-cms.json'
+import deCms from './data/de-cms.json'
 import fiProducts from './data/fi-products.json'
 import seProducts from './data/se-products.json'
+import dkProducts from './data/dk-products.json'
+import deProducts from './data/de-products.json'
 import fiKbUi from './data/fi-kb-ui.json'
 import seKbUi from './data/se-kb-ui.json'
+import dkKbUi from './data/dk-kb-ui.json'
+import deKbUi from './data/de-kb-ui.json'
 import fiGuarantees from './data/fi-guarantees.json'
 import seGuarantees from './data/se-guarantees.json'
+import dkGuarantees from './data/dk-guarantees.json'
+import deGuarantees from './data/de-guarantees.json'
 
 type UiPack = typeof fiUi
 type CmsPack = { strings: Record<string, string> }
@@ -19,6 +29,8 @@ function activeUi(): UiPack | null {
   const m = getMarket()
   if (m === 'fi') return fiUi as UiPack
   if (m === 'se') return seUi as unknown as UiPack
+  if (m === 'dk') return dkUi as unknown as UiPack
+  if (m === 'de') return deUi as unknown as UiPack
   return null
 }
 
@@ -26,6 +38,8 @@ function activeCms(): CmsPack | null {
   const m = getMarket()
   if (m === 'fi') return fiCms as CmsPack
   if (m === 'se') return seCms as CmsPack
+  if (m === 'dk') return dkCms as CmsPack
+  if (m === 'de') return deCms as CmsPack
   return null
 }
 
@@ -33,6 +47,8 @@ function activeProducts(): ProductsPack | null {
   const m = getMarket()
   if (m === 'fi') return fiProducts as ProductsPack
   if (m === 'se') return seProducts as ProductsPack
+  if (m === 'dk') return dkProducts as ProductsPack
+  if (m === 'de') return deProducts as ProductsPack
   return null
 }
 
@@ -40,6 +56,8 @@ function activeKbUi() {
   const m = getMarket()
   if (m === 'fi') return fiKbUi
   if (m === 'se') return seKbUi
+  if (m === 'dk') return dkKbUi
+  if (m === 'de') return deKbUi
   return null
 }
 
@@ -47,6 +65,8 @@ function activeGuarantees(): GuaranteesPack | null {
   const m = getMarket()
   if (m === 'fi') return fiGuarantees as GuaranteesPack
   if (m === 'se') return seGuarantees as GuaranteesPack
+  if (m === 'dk') return dkGuarantees as GuaranteesPack
+  if (m === 'de') return deGuarantees as GuaranteesPack
   return null
 }
 
@@ -56,12 +76,12 @@ function productBySlugMap() {
   return new Map((pack.products || []).map((p) => [String(p.slug), p]))
 }
 
-/** Active market UI pack (FI or SE). Prefer getMarketUi(); getFiUi kept for call-site compat. */
+/** Active market UI pack. Prefer getMarketUi(); getFiUi kept for call-site compat. */
 export function getMarketUi() {
   return activeUi() as UiPack
 }
 
-/** @deprecated use getMarketUi — returns FI or SE pack when localized */
+/** @deprecated use getMarketUi — returns active localized pack */
 export function getFiUi() {
   return getMarketUi()
 }
@@ -162,7 +182,7 @@ export function localizeGuarantees<T extends { id?: number | string; title?: str
   })
 }
 
-const PORTFOLIO_CATEGORY: Record<'fi' | 'se', Record<string, string>> = {
+const PORTFOLIO_CATEGORY: Record<'fi' | 'se' | 'dk' | 'de', Record<string, string>> = {
   fi: {
     'riidest kotid': 'Kangaskassit',
     paberkotid: 'Paperikassit',
@@ -179,11 +199,27 @@ const PORTFOLIO_CATEGORY: Record<'fi' | 'se', Record<string, string>> = {
     sussikotid: 'Gympapåsar',
     üldine: 'Allmänt',
   },
+  dk: {
+    'riidest kotid': 'Stofposer',
+    paberkotid: 'Papirsposer',
+    'nööriga kotid': 'Snoreposer',
+    'nooriga kotid': 'Snoreposer',
+    sussikotid: 'Gymnastikposer',
+    üldine: 'Generelt',
+  },
+  de: {
+    'riidest kotid': 'Stofftaschen',
+    paberkotid: 'Papiertaschen',
+    'nööriga kotid': 'Kordelzugbeutel',
+    'nooriga kotid': 'Kordelzugbeutel',
+    sussikotid: 'Turnbeutel',
+    üldine: 'Allgemein',
+  },
 }
 
 export function localizePortfolioCategory(category: string | null | undefined): string {
   if (!category) return ''
   const m = getMarket()
-  if (m !== 'fi' && m !== 'se') return category
+  if (m !== 'fi' && m !== 'se' && m !== 'dk' && m !== 'de') return category
   return PORTFOLIO_CATEGORY[m][category.toLowerCase()] || category
 }

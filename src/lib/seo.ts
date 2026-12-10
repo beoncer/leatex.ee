@@ -8,9 +8,12 @@ import {
   hrefPath,
   isLocalizedMarket,
   localizeProduct,
+  marketPick,
 } from '@/lib/market'
 import fiSeo from '@/lib/market/data/fi-seo.json'
 import seSeo from '@/lib/market/data/se-seo.json'
+import dkSeo from '@/lib/market/data/dk-seo.json'
+import deSeo from '@/lib/market/data/de-seo.json'
 
 export { DEFAULT_OG_IMAGE, DEFAULT_OG_PATH, SITE_URL } from '@/lib/site'
 
@@ -115,6 +118,8 @@ function marketSeoPack() {
   const m = getMarket()
   if (m === 'fi') return fiSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   if (m === 'se') return seSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
+  if (m === 'dk') return dkSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
+  if (m === 'de') return deSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   return null
 }
 
@@ -136,12 +141,27 @@ function fallbackFor(pageSlug: string): SEOMetadata {
   if (isLocalizedMarket()) {
     const localized = marketSeoEntry(pageSlug)
     if (localized) return localized
-    if (getMarket() === 'se') {
+    const m = getMarket()
+    if (m === 'se') {
       return {
         title: 'Kvalitetspåsar och förpackningar',
         description:
           'Kvalitetspåsar i bomull och papper med tryck. Begär offert idag!',
         keywords: 'papperspåsar, tygpåsar, bomullspåsar, påsar med logo, tryckta påsar, Leatex',
+      }
+    }
+    if (m === 'dk') {
+      return {
+        title: 'Kvalitetsposer og emballage',
+        description: 'Kvalitetsposer i bomuld og papir med tryk. Bed om tilbud i dag!',
+        keywords: 'papirsposer, stofposer, bomuldsposer, poser med logo, trykte poser, Leatex',
+      }
+    }
+    if (m === 'de') {
+      return {
+        title: 'Qualitätstaschen und Verpackungen',
+        description: 'Qualitätstaschen aus Baumwolle und Papier mit Druck. Angebot jetzt anfordern!',
+        keywords: 'papiertaschen, stofftaschen, baumwolltaschen, taschen mit logo, bedruckte taschen, Leatex',
       }
     }
     return {
@@ -416,20 +436,27 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
 export async function generateProductMetadata(slug: string): Promise<Metadata> {
   const productUrl = `${SITE_URL}${hrefPath(`/tooted/${slug}`)}`
   const locale = getContentLocale()
-  const notFoundTitle =
-    locale === 'fi' ? 'Tuotetta ei löytynyt' : locale === 'sv' ? 'Produkten hittades inte' : 'Toodet ei leitud'
-  const notFoundDesc =
-    locale === 'fi'
-      ? 'Valitettavasti etsimääsi tuotetta ei löytynyt. Tutustu muihin laadukkaisiin kasseihin ja pakkauksiin.'
-      : locale === 'sv'
-        ? 'Tyvärr hittade vi inte produkten du sökte. Se våra andra kvalitetspåsar och förpackningar.'
-        : 'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi kvaliteetseid kotte ja pakendeid.'
-  const notFoundShort =
-    locale === 'fi'
-      ? 'Valitettavasti etsimääsi tuotetta ei löytynyt.'
-      : locale === 'sv'
-        ? 'Tyvärr hittade vi inte produkten du sökte.'
-        : 'Kahjuks ei leidnud me otsitud toodet.'
+  const notFoundTitle = marketPick(
+    'Toodet ei leitud',
+    'Tuotetta ei löytynyt',
+    'Produkten hittades inte',
+    'Produktet blev ikke fundet',
+    'Produkt nicht gefunden'
+  )
+  const notFoundDesc = marketPick(
+    'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi kvaliteetseid kotte ja pakendeid.',
+    'Valitettavasti etsimääsi tuotetta ei löytynyt. Tutustu muihin laadukkaisiin kasseihin ja pakkauksiin.',
+    'Tyvärr hittade vi inte produkten du sökte. Se våra andra kvalitetspåsar och förpackningar.',
+    'Vi fandt desværre ikke det søgte produkt. Se vores andre kvalitetsposer og emballage.',
+    'Leider konnten wir das gesuchte Produkt nicht finden. Entdecken Sie unsere anderen Qualitätstaschen und Verpackungen.'
+  )
+  const notFoundShort = marketPick(
+    'Kahjuks ei leidnud me otsitud toodet.',
+    'Valitettavasti etsimääsi tuotetta ei löytynyt.',
+    'Tyvärr hittade vi inte produkten du sökte.',
+    'Vi fandt desværre ikke det søgte produkt.',
+    'Leider konnten wir das gesuchte Produkt nicht finden.'
+  )
 
   try {
     const productData = await getProductSEO(slug)
@@ -460,35 +487,40 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
     let finalTitle = (
       productData.seo_title ||
       productData.name ||
-      (locale === 'fi' ? 'Laadukas tuote' : locale === 'sv' ? 'Kvalitetsprodukt' : 'Kvaliteetne toode')
+      marketPick('Kvaliteetne toode', 'Laadukas tuote', 'Kvalitetsprodukt', 'Kvalitetsprodukt', 'Qualitätsprodukt')
     )
       .replace(/\s*\|\s*Leatex\s*$/i, '')
       .replace(/\s*-\s*Leatex\s*$/i, '')
       .trim()
     if (finalTitle.length < 30) {
-      finalTitle =
-        locale === 'fi'
-          ? `${finalTitle} – painetut kassit`
-          : locale === 'sv'
-            ? `${finalTitle} – tryckta påsar`
-            : `${finalTitle} – trükiga kotid`
+      finalTitle = `${finalTitle}${marketPick(
+        ' – trükiga kotid',
+        ' – painetut kassit',
+        ' – tryckta påsar',
+        ' – poser med tryk',
+        ' – bedruckte Taschen'
+      )}`
     }
     const finalDescription = clipDescription(
       productData.seo_description ||
         productData.description ||
-        (locale === 'fi'
-          ? 'Laadukkaat kassit ja pakkaukset räätälöidyllä painatuksella.'
-          : locale === 'sv'
-            ? 'Kvalitetspåsar och förpackningar med anpassat tryck.'
-            : 'Kvaliteetsed kotid ja pakendid kohandatud trükiga.')
+        marketPick(
+          'Kvaliteetsed kotid ja pakendid kohandatud trükiga.',
+          'Laadukkaat kassit ja pakkaukset räätälöidyllä painatuksella.',
+          'Kvalitetspåsar och förpackningar med anpassat tryck.',
+          'Kvalitetsposer og emballage med tilpasset tryk.',
+          'Qualitätstaschen und Verpackungen mit individuellem Druck.'
+        )
     )
     const finalKeywords =
       productData.seo_keywords ||
-      (locale === 'fi'
-        ? 'kassit, pakkaukset, painatus, Leatex'
-        : locale === 'sv'
-          ? 'påsar, förpackningar, tryck, Leatex'
-          : 'kotid, pakendid, trükk, Leatex')
+      marketPick(
+        'kotid, pakendid, trükk, Leatex',
+        'kassit, pakkaukset, painatus, Leatex',
+        'påsar, förpackningar, tryck, Leatex',
+        'poser, emballage, tryk, Leatex',
+        'Taschen, Verpackungen, Druck, Leatex'
+      )
     // Prefer route-level opengraph-image.tsx so social crawlers get the branded product card
     const ogImage = `${SITE_URL}/tooted/${slug}/opengraph-image`
 
@@ -522,18 +554,20 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       },
     }
   } catch {
-    const title =
-      locale === 'fi'
-        ? 'Laadukkaat kassit ja pakkaukset'
-        : locale === 'sv'
-          ? 'Kvalitetspåsar och förpackningar'
-          : 'Kvaliteetsed kotid ja pakendid'
-    const description =
-      locale === 'fi'
-        ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella.'
-        : locale === 'sv'
-          ? 'Kvalitetspåsar i bomull och papper med anpassat tryck.'
-          : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.'
+    const title = marketPick(
+      'Kvaliteetsed kotid ja pakendid',
+      'Laadukkaat kassit ja pakkaukset',
+      'Kvalitetspåsar och förpackningar',
+      'Kvalitetsposer og emballage',
+      'Qualitätstaschen und Verpackungen'
+    )
+    const description = marketPick(
+      'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
+      'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella.',
+      'Kvalitetspåsar i bomull och papper med anpassat tryck.',
+      'Kvalitetsposer i bomuld og papir med tilpasset tryk.',
+      'Qualitätstaschen aus Baumwolle und Papier mit individuellem Druck.'
+    )
     return {
       title: brandedTitle(title),
       description,

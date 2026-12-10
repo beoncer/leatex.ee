@@ -43,7 +43,6 @@ export const AI_MARKDOWN_ET_PATHS = [
   '/portfoolio',
   '/meist',
   '/kontakt',
-  '/blogi',
 ] as const
 
 export type AiMarkdownEtPath = (typeof AI_MARKDOWN_ET_PATHS)[number]

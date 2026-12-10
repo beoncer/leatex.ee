@@ -29,7 +29,8 @@ export default function KnowledgeBaseClient({
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState<KnowledgeCategoryId | 'all'>('all')
   const [page, setPage] = useState(1)
-  const fiUi = locale === 'fi' ? getFiKbUi().overview : null
+  const kbUi = locale !== 'et' ? getFiKbUi().overview : null
+  const allLabel = locale !== 'et' ? getFiKbUi().categories.uiLabels.all : 'Kõik artiklid'
   const kbBase = knowledgeBaseHref(locale)
 
   useEffect(() => {
@@ -65,7 +66,7 @@ export default function KnowledgeBaseClient({
       {featured.length > 0 && category === 'all' && !query ? (
         <section className="mb-12 md:mb-14">
           <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-            {fiUi?.featuredHeading || 'Esiletoodud'}
+            {kbUi?.featuredHeading || 'Esiletoodud'}
           </h2>
           <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 md:gap-5">
             {featured.map((article) => (
@@ -77,7 +78,7 @@ export default function KnowledgeBaseClient({
 
       <div className="mb-6 flex flex-col gap-4 md:mb-8">
         <label className="block">
-          <span className="sr-only">Otsi artikleid</span>
+          <span className="sr-only">{kbUi?.searchAria || 'Otsi artikleid'}</span>
           <input
             type="search"
             value={query}
@@ -85,13 +86,13 @@ export default function KnowledgeBaseClient({
               setQuery(e.target.value)
               setPage(1)
             }}
-            placeholder={fiUi?.searchPlaceholder || 'Otsi pealkirja, teema või märksõna järgi…'}
+            placeholder={kbUi?.searchPlaceholder || 'Otsi pealkirja, teema või märksõna järgi…'}
             className="field-input"
             autoComplete="off"
           />
         </label>
 
-        <div className="flex flex-wrap gap-2" role="group" aria-label={locale === 'fi' ? 'Artikkelikategoriat' : 'Artiklite kategooriad'}>
+        <div className="flex flex-wrap gap-2" role="group" aria-label={kbUi?.categoriesAria || 'Artiklite kategooriad'}>
           <button
             type="button"
             onClick={() => {
@@ -105,7 +106,7 @@ export default function KnowledgeBaseClient({
                 : 'border-line bg-white text-ink-soft hover:border-accent/40'
             }`}
           >
-            {locale === 'fi' ? 'Kaikki artikkelit' : 'Kõik artiklid'}
+            {allLabel}
           </button>
           {KNOWLEDGE_CATEGORIES.map((cat) => (
             <button
@@ -131,10 +132,10 @@ export default function KnowledgeBaseClient({
       <section aria-live="polite">
         <div className="mb-5 flex items-end justify-between gap-3">
           <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">
-            {fiUi?.articlesHeading || 'Artiklid'}
+            {kbUi?.articlesHeading || 'Artiklid'}
           </h2>
           <p className="text-sm text-muted">
-            {filtered.length} {fiUi?.resultsLabel || 'tulemust'}
+            {filtered.length} {kbUi?.resultsLabel || 'tulemust'}
           </p>
         </div>
 
@@ -147,7 +148,7 @@ export default function KnowledgeBaseClient({
         ) : (
           <div className="rounded-2xl border border-line bg-canvas px-6 py-16 text-center">
             <p className="text-ink-soft">
-              {fiUi?.empty || 'Artikleid ei leitud. Proovi teist otsingut või kategooriat.'}
+              {kbUi?.empty || 'Artikleid ei leitud. Proovi teist otsingut või kategooriat.'}
             </p>
             <button
               type="button"
@@ -158,20 +159,20 @@ export default function KnowledgeBaseClient({
                 setPage(1)
               }}
             >
-              {fiUi?.clearFilters || 'Tühjenda filtrid'}
+              {kbUi?.clearFilters || 'Tühjenda filtrid'}
             </button>
           </div>
         )}
 
         {totalPages > 1 ? (
-          <nav className="mt-8 flex flex-wrap items-center justify-center gap-2" aria-label={locale === 'fi' ? 'Sivut' : 'Leheküljed'}>
+          <nav className="mt-8 flex flex-wrap items-center justify-center gap-2" aria-label={kbUi?.paginationLabel || 'Leheküljed'}>
             <button
               type="button"
               disabled={currentPage <= 1}
               onClick={() => setPage((p) => Math.max(1, p - 1))}
               className="rounded-xl border border-line px-3 py-2 text-sm disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
-              {locale === 'fi' ? 'Edellinen' : 'Eelmine'}
+              {kbUi?.prev || 'Eelmine'}
             </button>
             {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
               <button
@@ -194,14 +195,14 @@ export default function KnowledgeBaseClient({
               onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
               className="rounded-xl border border-line px-3 py-2 text-sm disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
-              {locale === 'fi' ? 'Seuraava' : 'Järgmine'}
+              {kbUi?.next || 'Järgmine'}
             </button>
           </nav>
         ) : null}
       </section>
 
       {/* Always-present crawlable index (filters are client-only and must not create URLs) */}
-      <nav className="sr-only" aria-label={locale === 'fi' ? 'Kaikki tietopankin artikkelit' : 'Kõik teadmistebaasi artiklid'}>
+      <nav className="sr-only" aria-label={kbUi?.allArticlesAria || 'Kõik teadmistebaasi artiklid'}>
         <ul>
           {articles.map((article) => (
             <li key={`crawl-${article.id}`}>

@@ -1,0 +1,89 @@
+{
+  "note": "Translate visible titles/texts.",
+  "items": [
+    {
+      "id": 14,
+      "title": "Bester Preis am Markt",
+      "description": "Unser Ziel ist es, Ihnen den wettbewerbsfähigsten Preis am Markt zu bieten. Finden Sie anderswo ein günstigeres Angebot, kontaktieren Sie uns – wir bemühen uns, Ihnen ein noch besseres Angebot zu unterbreiten.",
+      "icon": null,
+      "raw": {
+        "id": 14,
+        "title": "Bester Preis am Markt",
+        "description": "Unser Ziel ist es, Ihnen den wettbewerbsfähigsten Preis am Markt zu bieten. Finden Sie anderswo ein günstigeres Angebot, kontaktieren Sie uns – wir bemühen uns, Ihnen ein noch besseres Angebot zu unterbreiten.",
+        "order": 1,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Individuelle Betreuung",
+      "description": "Jeder Kunde ist uns wichtig, und wir bieten persönliche Beratung in allen Fragen. Unser Team hilft Ihnen jederzeit gerne und findet die beste Lösung für Ihre Anforderungen.",
+      "icon": null,
+      "raw": {
+        "id": 15,
+        "title": "Individuelle Betreuung",
+        "description": "Jeder Kunde ist uns wichtig, und wir bieten persönliche Beratung in allen Fragen. Unser Team hilft Ihnen jederzeit gerne und findet die beste Lösung für Ihre Anforderungen.",
+        "order": 2,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Höchste Qualität",
+      "description": "Wir verwenden ausschließlich Qualitätsmaterialien und halten strenge Produktionsstandards ein. Unsere ökologischen Baumwolltaschen sind langlebig, sicher und umweltfreundlich.",
+      "icon": null,
+      "raw": {
+        "id": 16,
+        "title": "Höchste Qualität",
+        "description": "Wir verwenden ausschließlich Qualitätsmaterialien und halten strenge Produktionsstandards ein. Unsere ökologischen Baumwolltaschen sind langlebig, sicher und umweltfreundlich.",
+        "order": 3,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 17,
+      "title": "Möglichkeit zur Musterbestellung",
+      "description": "Bevor Sie eine größere Bestellung aufgeben, können Sie Muster bestellen und sich von Qualität und Eigenschaften unserer Produkte überzeugen.",
+      "icon": null,
+      "raw": {
+        "id": 17,
+        "title": "Möglichkeit zur Musterbestellung",
+        "description": "Bevor Sie eine größere Bestellung aufgeben, können Sie Muster bestellen und sich von Qualität und Eigenschaften unserer Produkte überzeugen.",
+        "order": 4,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 18,
+      "title": "Garantierte Zufriedenheit",
+      "description": "Kundenzufriedenheit hat für uns oberste Priorität. Wir stellen sicher, dass jede Bestellung Ihren Erwartungen entspricht, und finden bei Bedarf gemeinsam die beste Lösung.",
+      "icon": null,
+      "raw": {
+        "id": 18,
+        "title": "Garantierte Zufriedenheit",
+        "description": "Kundenzufriedenheit hat für uns oberste Priorität. Wir stellen sicher, dass jede Bestellung Ihren Erwartungen entspricht, und finden bei Bedarf gemeinsam die beste Lösung.",
+        "order": 5,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Schnelle Lieferung",
+      "description": "Wir liefern Bestellungen schnell und zuverlässig zum vereinbarten Termin. Unsere Logistikpartner stellen sicher, dass Ihre Bestellung rechtzeitig ankommt – auch innerhalb Deutschlands.",
+      "icon": null,
+      "raw": {
+        "id": 19,
+        "title": "Schnelle Lieferung",
+        "description": "Wir liefern Bestellungen schnell und zuverlässig zum vereinbarten Termin. Unsere Logistikpartner stellen sicher, dass Ihre Bestellung rechtzeitig ankommt – auch innerhalb Deutschlands.",
+        "order": 6,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    }
+  ]
+}

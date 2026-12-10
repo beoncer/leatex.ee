@@ -119,7 +119,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: marketPick('Materjal', 'Materiaali', 'Material'),
+              name: marketPick('Materjal', 'Materiaali', 'Material', 'Materiale', 'Material'),
               value: product.material,
             },
           ]
@@ -128,7 +128,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: marketPick('Suurused', 'Koot', 'Storlekar'),
+              name: marketPick('Suurused', 'Koot', 'Storlekar', 'Størrelser', 'Größen'),
               value: product.sizes.join(', '),
             },
           ]
@@ -137,7 +137,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: marketPick('Värvid', 'Värit', 'Färger'),
+              name: marketPick('Värvid', 'Värit', 'Färger', 'Farver', 'Farben'),
               value: product.colors.join(', '),
             },
           ]

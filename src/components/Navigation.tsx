@@ -5,8 +5,6 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { getContentLocale, getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
 
-const showBlog = process.env.NEXT_PUBLIC_SHOW_BLOG === 'true'
-
 function navItems() {
   if (isLocalizedMarket()) {
     const ui = getFiUi().nav
@@ -15,7 +13,6 @@ function navItems() {
       { name: ui.products, href: hrefPath('/tooted') },
       { name: ui.portfolio, href: hrefPath('/portfoolio') },
       { name: ui.knowledgeBase, href: hrefPath('/teadmistebaas') },
-      ...(showBlog ? [{ name: ui.blog, href: hrefPath('/blogi') }] : []),
       { name: ui.about, href: hrefPath('/meist') },
       { name: ui.contact, href: hrefPath('/kontakt') },
     ]
@@ -25,7 +22,6 @@ function navItems() {
     { name: 'Tooted', href: '/tooted' },
     { name: 'Portfoolio', href: '/portfoolio' },
     { name: 'Teadmistebaas', href: '/teadmistebaas' },
-    ...(showBlog ? [{ name: 'Blogi', href: '/blogi' }] : []),
     { name: 'Meist', href: '/meist' },
     { name: 'Kontakt', href: '/kontakt' },
   ]
@@ -46,7 +42,9 @@ export default function Navigation() {
         ? 'Öppna meny'
         : locale === 'da'
           ? 'Åbn menu'
-          : 'Ava menüü'
+          : locale === 'de'
+            ? 'Menü öffnen'
+            : 'Ava menüü'
   const closeLabel =
     locale === 'fi'
       ? 'Sulje valikko'
@@ -54,7 +52,9 @@ export default function Navigation() {
         ? 'Stäng meny'
         : locale === 'da'
           ? 'Luk menu'
-          : 'Sulge menüü'
+          : locale === 'de'
+            ? 'Menü schließen'
+            : 'Sulge menüü'
 
   useEffect(() => {
     if (!isMenuOpen) return

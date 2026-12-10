@@ -140,7 +140,13 @@
     "nameError": "Namnet måste vara minst 2 tecken.",
     "messageError": "Meddelandet måste vara minst 10 tecken.",
     "emailError": "Ange en giltig e-postadress.",
-    "phoneError": "Ange ett giltigt telefonnummer."
+    "phoneError": "Ange ett giltigt telefonnummer.",
+    "detailsEyebrow": "Uppgifter",
+    "detailsTitle": "Kontakta oss",
+    "detailsBody": "Vi svarar vardagar vanligtvis inom en arbetsdag.",
+    "labelEmail": "E-post",
+    "labelPhone": "Telefon",
+    "labelAddress": "Adress"
   },
   "catalog": {
     "sortNewest": "Nyaste",
@@ -157,13 +163,22 @@
     "shoeFallback": "Gympapåsar",
     "guaranteesHeading": "Våra garantier",
     "guaranteesDescription": "Vi erbjuder hög kvalitet och pålitlig service till varje kund",
-    "catalogEyebrow": "Katalog"
+    "catalogEyebrow": "Katalog",
+    "sortName": "Namn A–Ö",
+    "eyebrow": "Produkter",
+    "guaranteesEyebrow": "Förtroende",
+    "guaranteesEmpty": "Garantiuppgifter har ännu inte lagts till.",
+    "categoriesHeading": "Produktkategorier",
+    "schemaProductsSuffix": "– produkter"
   },
   "aboutPage": {
     "headerFallback": "Om oss",
     "breadcrumb": "Om oss",
     "eyebrow": "Om oss",
-    "promisesEyebrow": "Löften"
+    "promisesEyebrow": "Löften",
+    "descriptionFallback": "Leatex är ett estniskt företag som erbjuder brandbara och miljövänliga förpackningslösningar.",
+    "promisesTitleFallback": "Våra löften",
+    "ctaButtonFallback": "Kontakta oss"
   },
   "portfolioPage": {
     "loadError": "Kunde inte ladda referenser",
@@ -183,7 +198,11 @@
   },
   "productDetail": {
     "sending": "Skickar…",
-    "relatedProducts": "Relaterade produkter"
+    "relatedProducts": "Relaterade produkter",
+    "validationName": "Namnet måste vara minst 2 tecken.",
+    "validationEmail": "Ange en giltig e-postadress.",
+    "validationPhone": "Ange ett giltigt telefonnummer.",
+    "validationMessage": "Meddelandet måste vara minst 10 tecken."
   },
   "knowledgeGuidesOnCategories": {
     "cottonTitle": "Användbara råd och guider",
@@ -211,6 +230,14 @@
     "/sussikotid": {
       "title": "Gympapåsar med logo till event eller skolor?",
       "body": "Se sortimentet av gympapåsar och begär offert för ditt varumärke."
+    },
+    "/tooted": {
+      "title": "Hitta rätt påse med logo",
+      "body": "Bläddra bland hela sortimentet eller fråga vårt team om råd."
+    },
+    "/kontakt": {
+      "title": "Begär en skräddarsydd offert",
+      "body": "Beskriv ditt behov – vi svarar vanligtvis inom en arbetsdag."
     }
   }
 }

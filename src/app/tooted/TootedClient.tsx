@@ -23,19 +23,9 @@ interface Guarantee {
   icon: string
 }
 
-interface BlogPost {
-  id: string
-  title: string
-  excerpt: string
-  image_url: string
-  read_time: string
-  created_at: string
-}
-
 interface PageContent {
   heading: string
   description: string
-  blog_section_title: string
 }
 
 interface ProductPageContent {
@@ -50,18 +40,15 @@ type TootedClientProps = {
   initialPageContent?: PageContent
   initialCategories?: ProductCategory[]
   initialGuarantees?: Guarantee[]
-  initialBlogPosts?: BlogPost[]
 }
 
 export default function TootedClient({
   initialPageContent,
   initialCategories = [],
   initialGuarantees = [],
-  initialBlogPosts = [],
 }: TootedClientProps) {
   const [categories, setCategories] = useState<ProductCategory[]>(initialCategories)
   const [guarantees, setGuarantees] = useState<Guarantee[]>(initialGuarantees)
-  const [blogPosts, setBlogPosts] = useState<BlogPost[]>(initialBlogPosts)
   const [pageContent, setPageContent] = useState<PageContent | null>(initialPageContent || null)
   const [productPageContent, setProductPageContent] = useState<Record<string, ProductPageContent>>({})
   const [loading, setLoading] = useState(!initialPageContent)
@@ -87,7 +74,6 @@ export default function TootedClient({
             description:
               contentObj.tooted_page_description ||
               'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
-            blog_section_title: contentObj.tooted_blog_section_title || 'Blogi artiklid',
           })
 
           setCategories([
@@ -124,13 +110,6 @@ export default function TootedClient({
 
         const { data: guaranteesData } = await supabase.from('guarantees').select('*').order('id')
         if (guaranteesData) setGuarantees(guaranteesData)
-
-        const { data: blogData } = await supabase
-          .from('featured_blog_posts')
-          .select('*')
-          .order('created_at', { ascending: false })
-          .limit(3)
-        if (blogData) setBlogPosts(blogData)
 
         const { data: productPagesData } = await supabase
           .from('website_content')
@@ -336,39 +315,6 @@ export default function TootedClient({
             </p>
           )}
         </section>
-
-        {process.env.NEXT_PUBLIC_SHOW_BLOG === 'true' && (
-          <section>
-            <p className="section-eyebrow">Blogi</p>
-            <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              {pageContent?.blog_section_title || 'Blogi artiklid'}
-            </h2>
-            {blogPosts.length > 0 ? (
-              <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-5">
-                {blogPosts.map((article) => (
-                  <article key={article.id} className="card-lift overflow-hidden rounded-2xl border border-line bg-white">
-                    <div className="aspect-[16/10] overflow-hidden bg-canvas">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={article.image_url} alt={article.title} className="h-full w-full object-cover" />
-                    </div>
-                    <div className="p-5">
-                      <h3 className="text-base font-semibold text-ink">{article.title}</h3>
-                      <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-ink-soft">{article.excerpt}</p>
-                      <div className="mt-4 flex items-center justify-between">
-                        <span className="text-xs text-muted">{article.read_time} lugemist</span>
-                        <Link href={`/blogi/${article.id}`} className="text-sm font-semibold text-accent hover:text-accent-hover">
-                          Loe edasi →
-                        </Link>
-                      </div>
-                    </div>
-                  </article>
-                ))}
-              </div>
-            ) : (
-              <p className="mt-6 text-sm text-muted">Blogi artikleid pole veel lisatud.</p>
-            )}
-          </section>
-        )}
       </div>
     </div>
   )

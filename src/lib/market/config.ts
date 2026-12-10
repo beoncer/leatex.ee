@@ -1,14 +1,14 @@
 import fiRoutes from './data/fi-routes.json'
 import seRoutes from './data/se-routes.json'
 import dkRoutes from './data/dk-routes.json'
+import deRoutes from './data/de-routes.json'
 
-export type MarketId = 'et' | 'fi' | 'se' | 'dk'
+export type MarketId = 'et' | 'fi' | 'se' | 'dk' | 'de'
 
 type RoutePack = {
   domain: string
   pages: Record<string, string>
   products: Record<string, string>
-  blog: Record<string, string>
   knowledgeBase: Record<string, string>
 }
 
@@ -17,22 +17,25 @@ const PACKS: Record<Exclude<MarketId, 'et'>, RoutePack> = {
     domain: fiRoutes.domain as string,
     pages: fiRoutes.pages as Record<string, string>,
     products: fiRoutes.products as Record<string, string>,
-    blog: fiRoutes.blog as Record<string, string>,
     knowledgeBase: fiRoutes.knowledgeBase as Record<string, string>,
   },
   se: {
     domain: seRoutes.domain as string,
     pages: seRoutes.pages as Record<string, string>,
     products: (seRoutes.products || {}) as Record<string, string>,
-    blog: (seRoutes.blog || {}) as Record<string, string>,
     knowledgeBase: (seRoutes.knowledgeBase || {}) as Record<string, string>,
   },
   dk: {
     domain: dkRoutes.domain as string,
     pages: dkRoutes.pages as Record<string, string>,
     products: (dkRoutes.products || {}) as Record<string, string>,
-    blog: (dkRoutes.blog || {}) as Record<string, string>,
     knowledgeBase: (dkRoutes.knowledgeBase || {}) as Record<string, string>,
+  },
+  de: {
+    domain: deRoutes.domain as string,
+    pages: deRoutes.pages as Record<string, string>,
+    products: (deRoutes.products || {}) as Record<string, string>,
+    knowledgeBase: (deRoutes.knowledgeBase || {}) as Record<string, string>,
   },
 }
 
@@ -41,6 +44,7 @@ export function getMarket(): MarketId {
   if (raw === 'fi') return 'fi'
   if (raw === 'se' || raw === 'sv') return 'se'
   if (raw === 'dk' || raw === 'da') return 'dk'
+  if (raw === 'de') return 'de'
   return 'et'
 }
 
@@ -56,21 +60,25 @@ export function isDkMarket() {
   return getMarket() === 'dk'
 }
 
+export function isDeMarket() {
+  return getMarket() === 'de'
+}
+
 /**
- * Markets with content overlay packs wired.
- * DK joins after `dk-*.json` packs exist (URLs already work via route pack).
+ * Markets with content overlay packs wired (titles/body/products/KB UI).
  */
 export function isLocalizedMarket() {
   const m = getMarket()
-  return m === 'fi' || m === 'se'
+  return m === 'fi' || m === 'se' || m === 'dk' || m === 'de'
 }
 
 /** HTML / content locale for the active storefront. */
-export function getContentLocale(): 'et' | 'fi' | 'sv' | 'da' {
+export function getContentLocale(): 'et' | 'fi' | 'sv' | 'da' | 'de' {
   const m = getMarket()
   if (m === 'fi') return 'fi'
   if (m === 'se') return 'sv'
   if (m === 'dk') return 'da'
+  if (m === 'de') return 'de'
   return 'et'
 }
 
@@ -79,6 +87,7 @@ export function getOgLocale(): string {
   if (m === 'fi') return 'fi_FI'
   if (m === 'se') return 'sv_SE'
   if (m === 'dk') return 'da_DK'
+  if (m === 'de') return 'de_DE'
   return 'et_EE'
 }
 
@@ -93,12 +102,17 @@ function invert(map: Record<string, string>): Record<string, string> {
 }
 
 export function hrefPath(etPath: string): string {
+  // Blog retired — keep old path helpers pointing at the knowledge base.
+  if (etPath === '/blogi' || etPath.startsWith('/blogi/')) {
+    const pack = activePack()
+    return pack?.pages['/teadmistebaas'] || '/teadmistebaas'
+  }
+
   const pack = activePack()
   if (!pack) return etPath
 
   const productsHub = pack.pages['/tooted'] || '/tooted'
   const kbHub = pack.pages['/teadmistebaas'] || '/teadmistebaas'
-  const blogHub = pack.pages['/blogi'] || '/blogi'
 
   if (etPath.startsWith('/tooted/')) {
     const slug = etPath.slice('/tooted/'.length)
@@ -107,10 +121,6 @@ export function hrefPath(etPath: string): string {
   if (etPath.startsWith('/teadmistebaas/')) {
     const slug = etPath.slice('/teadmistebaas/'.length)
     return `${kbHub}/${pack.knowledgeBase[slug] || slug}`
-  }
-  if (etPath.startsWith('/blogi/')) {
-    const slug = etPath.slice('/blogi/'.length)
-    return `${blogHub}/${pack.blog[slug] || slug}`
   }
   return pack.pages[etPath] || etPath
 }
@@ -144,10 +154,8 @@ export function rewriteLocalizedPathToEt(pathname: string): string | null {
 
   const productsHub = pack.pages['/tooted'] || '/tooted'
   const kbHub = pack.pages['/teadmistebaas'] || '/teadmistebaas'
-  const blogHub = pack.pages['/blogi'] || '/blogi'
   const pageLocalToEt = invert(pack.pages)
   const productLocalToEt = invert(pack.products)
-  const blogLocalToEt = invert(pack.blog)
 
   const productMatch = pathname.match(new RegExp(`^${escapeRe(productsHub)}/([^/]+)/?$`))
   if (productMatch) {
@@ -160,11 +168,6 @@ export function rewriteLocalizedPathToEt(pathname: string): string | null {
   }
   if (pathname === kbHub || pathname === `${kbHub}/`) {
     return '/teadmistebaas'
-  }
-
-  const blogMatch = pathname.match(new RegExp(`^${escapeRe(blogHub)}/([^/]+)/?$`))
-  if (blogMatch) {
-    return `/blogi/${blogLocalToEt[blogMatch[1]] || blogMatch[1]}`
   }
 
   const clean = pathname.replace(/\/$/, '') || '/'
@@ -186,13 +189,15 @@ function escapeRe(s: string) {
 export const FI_DOMAIN = PACKS.fi.domain
 export const SE_DOMAIN = PACKS.se.domain
 export const DK_DOMAIN = PACKS.dk.domain
+export const DE_DOMAIN = PACKS.de.domain
 export const MARKET_DOMAIN = activePack()?.domain || 'https://www.leatex.ee'
 
-/** Pick ET / FI / SV / DA string for the active market. */
-export function marketPick<T>(et: T, fi: T, sv: T, da?: T): T {
+/** Pick ET / FI / SV / DA / DE string for the active market. */
+export function marketPick<T>(et: T, fi: T, sv: T, da?: T, de?: T): T {
   const m = getMarket()
   if (m === 'fi') return fi
   if (m === 'se') return sv
   if (m === 'dk') return da !== undefined ? da : et
+  if (m === 'de') return de !== undefined ? de : et
   return et
 }

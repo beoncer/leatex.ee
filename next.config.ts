@@ -149,7 +149,9 @@ const nextConfig: NextConfig = {
           ? '/gympapasar'
           : market === 'dk' || market === 'da'
             ? '/gymnastikposer'
-            : '/sussikotid'
+            : market === 'de'
+              ? '/turnbeutel'
+              : '/sussikotid'
 
     return [
       {

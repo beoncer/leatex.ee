@@ -59,7 +59,7 @@ export const KNOWLEDGE_CATEGORIES: KnowledgeCategory[] = [
       lt: 'Batų maišeliai',
       sv: 'Skopåsar',
       da: 'Gymnastikposer',
-      de: 'Schuhbeutel',
+      de: 'Turnbeutel',
     },
     productHref: '/sussikotid',
   },

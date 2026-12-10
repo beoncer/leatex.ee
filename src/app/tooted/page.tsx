@@ -14,7 +14,6 @@ export default async function TootedPage() {
       initialPageContent={data.pageContent}
       initialCategories={data.categories}
       initialGuarantees={data.guarantees}
-      initialBlogPosts={data.blogPosts}
     />
   )
 }

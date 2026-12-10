@@ -1,5 +1,5 @@
 {
-  "note": "Estonian path → Danish path for the leatex.dk storefront. Product/KB/blog keys are Estonian slugs (database keys). SEO slugs use Danish terms; ae/oe/aa for æ/ø/å. Draft for translators — adjust only with SEO review.",
+  "note": "Estonian path → Danish path for the leatex.dk storefront. Product/KB keys are Estonian slugs (database keys). SEO slugs use Danish terms; ae/oe/aa for æ/ø/å. Draft for translators — adjust only with SEO review.",
   "domain": "https://www.leatex.dk",
   "status": "slugs-draft",
   "pages": {
@@ -13,7 +13,6 @@
     "/portfoolio": "/referencer",
     "/meist": "/om-os",
     "/kontakt": "/kontakt",
-    "/blogi": "/blog",
     "/privaatsus": "/privatliv",
     "/ostutingimused": "/salgsbetingelser",
     "/inquiry": "/inquiry"
@@ -57,10 +56,6 @@
     "varvilised-paberkotid-uritustele": "farvede-papirsposer",
     "varviliste-sangadega-puuvillased-kotid": "stofposer-farvede-hanke",
     "umbertoodeldud-plastikust-kotid": "poser-genbrugt-plast"
-  },
-  "blog": {
-    "paberkotid-klassikaline-jatkusuutlik-pakendilahendus": "papirsposer-klassisk-baeredygtig-emballage",
-    "riidest-kotid-keskkonnasõbralik-valik": "stofposer-miljoevenligt-valg"
   },
   "knowledgeBase": {
     "puuvill-ja-canvas": "bomuld-eller-canvas",

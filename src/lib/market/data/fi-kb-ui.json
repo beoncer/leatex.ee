@@ -16,7 +16,13 @@
       "title": "Hyödyllistä luettavaa",
       "description": "Käytännön vinkkejä, joiden avulla valitset yrityksellesi sopivat kassit ja painatusratkaisut.",
       "cta": "Tutustu tietopankkiin →"
-    }
+    },
+    "categoriesAria": "Artikkelikategoriat",
+    "paginationLabel": "Sivut",
+    "prev": "Edellinen",
+    "next": "Seuraava",
+    "allArticlesAria": "Kaikki tietopankin artikkelit",
+    "searchAria": "Hae artikkeleita"
   },
   "categories": {
     "note": "Package category IDs used in article frontmatter + UI labels",

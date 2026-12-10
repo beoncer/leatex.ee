@@ -47,5 +47,5 @@ Product / KB / blog **slugs** are drafted in `dk-routes.json` (`slug_da` / KB `s
 - [x] Translator brief (`_BRIEF.md`)
 - [x] Market plumbing (`MARKET=dk`) for URLs / locale
 - [x] Danish translation returned into this folder (SEO-first)
-- [ ] Wired into `src/lib/market/data/dk-*.json` + KB `content/teadmistebaas/da/`
+- [x] Wired into `src/lib/market/data/dk-*.json` + KB `content/teadmistebaas/da/`
 - [ ] Vercel project + DNS for leatex.dk

@@ -5,8 +5,8 @@ import { getFiUi, isLocalizedMarket } from '@/lib/market'
 
 export default function ArticleCard({ article }: { article: KnowledgeArticle }) {
   const href = knowledgeArticleHref(article.slug, article.locale)
-  const fi = isLocalizedMarket() || article.locale === 'fi'
-  const reading = fi
+  const localized = isLocalizedMarket() || article.locale !== 'et'
+  const reading = localized
     ? getFiUi().common.readingTime.replace('{minutes}', String(article.readingTimeMinutes))
     : `${article.readingTimeMinutes} min lugemist`
 

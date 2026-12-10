@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import type { KnowledgeCta, ProductCategoryHref } from '@/lib/knowledge-base'
 import { trackEvent } from '@/lib/analytics'
-import { getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
+import { getContentLocale, getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
 
 const ET_COPY: Record<string, { title: string; body: string }> = {
   '/riidest-kotid': {
@@ -32,6 +32,43 @@ const ET_COPY: Record<string, { title: string; body: string }> = {
   },
 }
 
+/** Map localized public paths back to Estonian keys for CTA copy lookup. */
+const LOCAL_TO_ET: Record<string, string> = {
+  // FI
+  '/kangaskassit': '/riidest-kotid',
+  '/paperikassit': '/paberkotid',
+  '/nyoripussit': '/nooriga-kotid',
+  '/jumppapussit': '/sussikotid',
+  '/tuotteet': '/tooted',
+  '/yhteystiedot': '/kontakt',
+  // SE
+  '/tygpasar': '/riidest-kotid',
+  '/papperspasar': '/paberkotid',
+  '/snorpasar': '/nooriga-kotid',
+  '/gympapasar': '/sussikotid',
+  // DK
+  '/stofposer': '/riidest-kotid',
+  '/papirsposer': '/paberkotid',
+  '/snoreposer': '/nooriga-kotid',
+  '/gymnastikposer': '/sussikotid',
+  // DE
+  '/stofftaschen': '/riidest-kotid',
+  '/papiertaschen': '/paberkotid',
+  '/kordelzugbeutel': '/nooriga-kotid',
+  '/turnbeutel': '/sussikotid',
+  '/produkte': '/tooted',
+  // Shared SE/DK/DE
+  '/produkter': '/tooted',
+}
+
+const FROM_PARAM: Record<string, string> = {
+  et: 'teadmistebaas',
+  fi: 'tietopankki',
+  sv: 'kunskapsbank',
+  da: 'vidensbank',
+  de: 'wissensdatenbank',
+}
+
 export default function ArticleCTA({
   productHref = '/kontakt',
   compact = false,
@@ -45,31 +82,18 @@ export default function ArticleCTA({
   placement?: 'inline' | 'sidebar' | 'overview'
   cta?: KnowledgeCta
 }) {
-  const fi = isLocalizedMarket()
-  const fiCopy = fi ? (getFiUi().articleCta as Record<string, { title: string; body: string }>) : null
-  // productHref may already be a FI path; map common FI paths back for copy lookup
-  const etKey =
-    productHref === '/kangaskassit'
-      ? '/riidest-kotid'
-      : productHref === '/paperikassit'
-        ? '/paberkotid'
-        : productHref === '/nyoripussit'
-          ? '/nooriga-kotid'
-          : productHref === '/jumppapussit'
-            ? '/sussikotid'
-            : productHref === '/tuotteet'
-              ? '/tooted'
-              : productHref === '/yhteystiedot'
-                ? '/kontakt'
-                : productHref
+  const localized = isLocalizedMarket()
+  const locale = getContentLocale()
+  const fiCopy = localized ? (getFiUi().articleCta as Record<string, { title: string; body: string }>) : null
+  const etKey = LOCAL_TO_ET[productHref] || productHref
 
   const fallback = (fiCopy && (fiCopy[etKey] || fiCopy['/kontakt'])) || ET_COPY[etKey] || ET_COPY['/kontakt']
   const title = cta?.title || fallback.title
   const body = cta?.text || fallback.body
-  const label = cta?.label || (fi ? getFiUi().common.requestQuote : 'Küsi pakkumist')
+  const label = cta?.label || (localized ? getFiUi().common.requestQuote : 'Küsi pakkumist')
 
   const quoteParams = new URLSearchParams({
-    from: fi ? 'tietopankki' : 'teadmistebaas',
+    from: FROM_PARAM[locale] || 'teadmistebaas',
     ...(articleId ? { article: articleId } : {}),
     ...(productHref ? { product: String(productHref) } : {}),
   })
@@ -80,7 +104,7 @@ export default function ArticleCTA({
     <aside
       className={`rounded-2xl border border-line bg-canvas ${compact ? 'p-4' : 'p-6 md:p-8'}`}
     >
-      <p className="section-eyebrow">{fi ? getFiUi().common.offer : 'Pakkumine'}</p>
+      <p className="section-eyebrow">{localized ? getFiUi().common.offer : 'Pakkumine'}</p>
       <h2 className={`mt-2 font-semibold tracking-tight text-ink ${compact ? 'text-lg' : 'text-xl sm:text-2xl'}`}>
         {title}
       </h2>
@@ -102,7 +126,7 @@ export default function ArticleCTA({
         </Link>
         {etKey !== '/kontakt' ? (
           <Link href={catalogHref} className="btn-secondary">
-            {fi ? getFiUi().common.viewProducts : 'Vaata tooteid'}
+            {localized ? getFiUi().common.viewProducts : 'Vaata tooteid'}
           </Link>
         ) : null}
       </div>
