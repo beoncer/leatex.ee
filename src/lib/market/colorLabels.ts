@@ -1,6 +1,6 @@
 import { getContentLocale } from './config'
 
-const LABELS: Record<'et' | 'fi' | 'sv' | 'da' | 'de', Record<string, string>> = {
+const LABELS: Record<'et' | 'fi' | 'sv' | 'da' | 'de' | 'fr', Record<string, string>> = {
   et: {
     naturalne: 'Naturalne',
     punane: 'Punane',
@@ -90,6 +90,24 @@ const LABELS: Record<'et' | 'fi' | 'sv' | 'da' | 'de', Record<string, string>> =
     pehme_kollane: 'Weichgelb',
     oranz: 'Orange',
     granate: 'Granatrot',
+  },
+  fr: {
+    naturalne: 'Naturel',
+    punane: 'Rouge',
+    must: 'Noir',
+    valge: 'Blanc',
+    hall: 'Gris',
+    roosa: 'Rose',
+    lilla: 'Violet',
+    royal_sinine: 'Bleu royal',
+    taevasinine: 'Bleu ciel',
+    tume_sinine: 'Bleu foncé',
+    hele_roheline: 'Vert clair',
+    tume_roheline: 'Vert foncé',
+    kollane: 'Jaune',
+    pehme_kollane: 'Jaune doux',
+    oranz: 'Orange',
+    granate: 'Grenat',
   },
 }
 

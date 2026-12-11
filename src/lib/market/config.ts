@@ -2,8 +2,9 @@ import fiRoutes from './data/fi-routes.json'
 import seRoutes from './data/se-routes.json'
 import dkRoutes from './data/dk-routes.json'
 import deRoutes from './data/de-routes.json'
+import frRoutes from './data/fr-routes.json'
 
-export type MarketId = 'et' | 'fi' | 'se' | 'dk' | 'de'
+export type MarketId = 'et' | 'fi' | 'se' | 'dk' | 'de' | 'fr'
 
 type RoutePack = {
   domain: string
@@ -37,6 +38,12 @@ const PACKS: Record<Exclude<MarketId, 'et'>, RoutePack> = {
     products: (deRoutes.products || {}) as Record<string, string>,
     knowledgeBase: (deRoutes.knowledgeBase || {}) as Record<string, string>,
   },
+  fr: {
+    domain: frRoutes.domain as string,
+    pages: frRoutes.pages as Record<string, string>,
+    products: (frRoutes.products || {}) as Record<string, string>,
+    knowledgeBase: (frRoutes.knowledgeBase || {}) as Record<string, string>,
+  },
 }
 
 export function getMarket(): MarketId {
@@ -45,6 +52,7 @@ export function getMarket(): MarketId {
   if (raw === 'se' || raw === 'sv') return 'se'
   if (raw === 'dk' || raw === 'da') return 'dk'
   if (raw === 'de') return 'de'
+  if (raw === 'fr') return 'fr'
   return 'et'
 }
 
@@ -64,21 +72,26 @@ export function isDeMarket() {
   return getMarket() === 'de'
 }
 
+export function isFrMarket() {
+  return getMarket() === 'fr'
+}
+
 /**
  * Markets with content overlay packs wired (titles/body/products/KB UI).
  */
 export function isLocalizedMarket() {
   const m = getMarket()
-  return m === 'fi' || m === 'se' || m === 'dk' || m === 'de'
+  return m === 'fi' || m === 'se' || m === 'dk' || m === 'de' || m === 'fr'
 }
 
 /** HTML / content locale for the active storefront. */
-export function getContentLocale(): 'et' | 'fi' | 'sv' | 'da' | 'de' {
+export function getContentLocale(): 'et' | 'fi' | 'sv' | 'da' | 'de' | 'fr' {
   const m = getMarket()
   if (m === 'fi') return 'fi'
   if (m === 'se') return 'sv'
   if (m === 'dk') return 'da'
   if (m === 'de') return 'de'
+  if (m === 'fr') return 'fr'
   return 'et'
 }
 
@@ -88,6 +101,7 @@ export function getOgLocale(): string {
   if (m === 'se') return 'sv_SE'
   if (m === 'dk') return 'da_DK'
   if (m === 'de') return 'de_DE'
+  if (m === 'fr') return 'fr_FR'
   return 'et_EE'
 }
 
@@ -190,14 +204,16 @@ export const FI_DOMAIN = PACKS.fi.domain
 export const SE_DOMAIN = PACKS.se.domain
 export const DK_DOMAIN = PACKS.dk.domain
 export const DE_DOMAIN = PACKS.de.domain
+export const FR_DOMAIN = PACKS.fr.domain
 export const MARKET_DOMAIN = activePack()?.domain || 'https://www.leatex.ee'
 
-/** Pick ET / FI / SV / DA / DE string for the active market. */
-export function marketPick<T>(et: T, fi: T, sv: T, da?: T, de?: T): T {
+/** Pick ET / FI / SV / DA / DE / FR string for the active market. */
+export function marketPick<T>(et: T, fi: T, sv: T, da?: T, de?: T, fr?: T): T {
   const m = getMarket()
   if (m === 'fi') return fi
   if (m === 'se') return sv
   if (m === 'dk') return da !== undefined ? da : et
   if (m === 'de') return de !== undefined ? de : et
+  if (m === 'fr') return fr !== undefined ? fr : et
   return et
 }

@@ -1,4 +1,4 @@
-export type KnowledgeLocale = 'et' | 'en' | 'fi' | 'lv' | 'lt' | 'sv' | 'da' | 'de'
+export type KnowledgeLocale = 'et' | 'en' | 'fi' | 'lv' | 'lt' | 'sv' | 'da' | 'de' | 'fr'
 
 /** Internal UI / filter category IDs */
 export type KnowledgeCategoryId =

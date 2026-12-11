@@ -1,6 +1,6 @@
 /**
  * Build runtime market overlays + KB articles from translation packs.
- * Usage: node scripts/wire-market-overlays.mjs da|de|all
+ * Usage: node scripts/wire-market-overlays.mjs da|de|fr|all
  */
 import fs from 'fs'
 import path from 'path'
@@ -14,6 +14,7 @@ const MARKETS = {
     routesFile: 'i18n/translations/dk-routes.json',
     outPrefix: 'dk',
     locale: 'da',
+    marketEnv: 'dk',
     kbOut: 'content/teadmistebaas/da',
     defaultCta: '"Bed om tilbud"',
     uiExtras: {
@@ -54,6 +55,7 @@ const MARKETS = {
     routesFile: 'i18n/translations/de-routes.json',
     outPrefix: 'de',
     locale: 'de',
+    marketEnv: 'de',
     kbOut: 'content/teadmistebaas/de',
     defaultCta: '"Angebot anfordern"',
     uiExtras: {
@@ -132,6 +134,163 @@ const MARKETS = {
         '/sussikotid': {
           title: 'Turnbeutel mit Logo für Events oder Schulen?',
           body: 'Sehen Sie das Sortiment an Turnbeuteln und fordern Sie ein Angebot für Ihre Marke an.',
+        },
+      },
+    },
+  },
+  fr: {
+    packDir: 'i18n/translations/fr',
+    routesFile: 'i18n/translations/fr-routes.json',
+    outPrefix: 'fr',
+    locale: 'fr',
+    marketEnv: 'fr',
+    kbOut: 'content/teadmistebaas/fr',
+    defaultCta: '"Demander un devis"',
+    uiExtras: {
+      benefits: {
+        title: 'Service rapide et simple',
+        fastDelivery: 'Livraison rapide en 3–4 jours',
+        bestPrice: 'Garantie du meilleur prix',
+      },
+      home: {
+        categoriesEyebrow: 'Catégories de produits',
+        categoriesIntro:
+          'Découvrez notre gamme : sacs et emballages avec impression de logo.',
+        whyEyebrow: 'Nos avantages',
+        whyIntro: 'Nous offrons une haute qualité, des prix compétitifs et un service personnalisé.',
+        featuredEyebrow: 'Produits populaires',
+        featuredTitle: 'Produits populaires',
+        featuredIntro: 'Une sélection des favoris de nos clients.',
+        featuredEmpty: 'Aucun produit populaire pour le moment.',
+        knowledgeEyebrow: 'Conseils et guides',
+        knowledgeTitle: 'Lectures utiles',
+        knowledgeDescription:
+          'Des conseils pratiques pour choisir les bons sacs et la bonne impression pour votre entreprise.',
+        knowledgeCta: 'Découvrir la base de connaissances →',
+        ctaEyebrow: 'Réponse rapide',
+        ctaTitle: 'Devis sous un jour ouvré !',
+        ctaDescription:
+          'Remplissez une courte demande et recevez rapidement un devis personnalisé.',
+        ctaButton: 'Demander un devis',
+        heroTitle: 'Sacs en papier et sacs en coton pour votre marque !',
+        heroSubtitle:
+          'Sacs écologiques avec impression de logo — cadeaux d’entreprise, sacs shopping et publicité.',
+        heroPrimary: 'Demander un devis',
+        heroSecondary: 'Voir les produits',
+        ecoBadge: 'Produits écologiques',
+      },
+      product: {
+        sort: 'Trier',
+        sortPopular: 'Populaires',
+        sortNewest: 'Plus récents',
+        sortOldest: 'Plus anciens',
+        sortName: 'Nom',
+        noProductsFilters: 'Aucun produit trouvé avec ces filtres',
+        noProducts: 'Aucun produit disponible pour le moment',
+        qtyPlaceholder: 'ex. 100',
+        colorsCountOne: '{n} couleur',
+        colorsCountMany: '{n} couleurs',
+        quantityDiscount: 'Remise quantité',
+        printCost: 'Coût d’impression',
+        badgeLabels: {
+          eco: 'Produit éco',
+          organic: 'Produit bio',
+          reusable: 'Produit réutilisable',
+          recycled: 'Produit recyclé',
+        },
+        faqEyebrow: 'FAQ',
+        faqHeading: 'Questions fréquentes',
+        orderingFaqEmpty: 'Les questions fréquentes sur la commande n’ont pas encore été ajoutées.',
+      },
+      contactForm: {
+        sending: 'Envoi…',
+        eyebrow: 'Contact',
+        formTitle: 'Envoyer un message',
+        namePlaceholder: 'Votre nom',
+        emailPlaceholder: 'vous@email.fr',
+        phonePlaceholder: '+33 …',
+        messagePlaceholder: 'Comment pouvons-nous vous aider ?',
+        success: 'Message envoyé ! Merci pour votre demande. Nous vous répondrons sous peu.',
+        error: 'Impossible d’envoyer le message. Veuillez réessayer.',
+        nameError: 'Le nom doit comporter au moins 2 caractères.',
+        messageError: 'Le message doit comporter au moins 10 caractères.',
+        emailError: 'Veuillez saisir une adresse e-mail valide.',
+        phoneError: 'Veuillez saisir un numéro de téléphone valide.',
+        detailsEyebrow: 'Coordonnées',
+        detailsTitle: 'Contactez-nous',
+        detailsBody: 'En jours ouvrés, nous répondons généralement sous un jour ouvré.',
+        labelEmail: 'E-mail',
+        labelPhone: 'Téléphone',
+        labelAddress: 'Adresse',
+      },
+      catalog: {
+        cottonFallback: 'Sacs en tissu',
+        paperFallback: 'Sacs en papier',
+        drawstringFallback: 'Sacs à cordon',
+        shoeFallback: 'Sacs de sport',
+        guaranteesHeading: 'Nos garanties',
+        guaranteesDescription: 'Nous offrons une haute qualité et un service fiable pour chaque client',
+        catalogEyebrow: 'Catalogue',
+        sortName: 'Nom A–Z',
+        eyebrow: 'Produits',
+        guaranteesEyebrow: 'Confiance',
+        guaranteesEmpty: 'Les données de garantie n’ont pas encore été ajoutées.',
+        categoriesHeading: 'Catégories de produits',
+        schemaProductsSuffix: '– Produits',
+        allMaterials: 'Toutes les matières',
+        allColors: 'Toutes les couleurs',
+        allSizes: 'Toutes les tailles',
+      },
+      aboutPage: {
+        headerFallback: 'À propos',
+        breadcrumb: 'À propos',
+        eyebrow: 'À propos',
+        promisesEyebrow: 'Engagements',
+        descriptionFallback:
+          'Leatex est une entreprise estonienne qui propose des solutions d’emballage personnalisables et écologiques.',
+        promisesTitleFallback: 'Nos engagements',
+        ctaButtonFallback: 'Nous contacter',
+      },
+      portfolioPage: {
+        loadError: 'Impossible de charger les références',
+        headerFallback: 'Références',
+        error: 'Erreur',
+        tryAgain: 'Réessayer',
+        breadcrumb: 'Références',
+        eyebrow: 'Travaux',
+        all: 'Tous',
+        general: 'Général',
+        viewImage: 'Voir l’image',
+        emptyTitle: 'Aucune référence trouvée',
+        emptyBody: 'Essayez de modifier le filtre',
+        showAll: 'Tout afficher',
+        achievements: 'Résultats',
+        close: 'Fermer',
+      },
+      productDetail: {
+        sending: 'Envoi…',
+        relatedProducts: 'Produits associés',
+        validationName: 'Veuillez remplir tous les champs.',
+        validationEmail: 'Veuillez saisir une adresse e-mail valide.',
+        validationPhone: 'Veuillez saisir un numéro de téléphone valide.',
+        validationMessage: 'Veuillez remplir tous les champs.',
+      },
+      articleCta: {
+        '/riidest-kotid': {
+          title: 'Vous cherchez des sacs en coton avec logo pour votre entreprise ?',
+          body: 'Découvrez notre gamme de sacs en tissu et demandez un devis sur mesure.',
+        },
+        '/paberkotid': {
+          title: 'Besoin de sacs en papier avec logo ?',
+          body: 'Consultez la gamme de sacs en papier ou demandez rapidement un prix pour votre tirage.',
+        },
+        '/nooriga-kotid': {
+          title: 'Les sacs à cordon vous conviennent-ils ?',
+          body: 'Trouvez des sacs à cordon imprimables pour cadeaux, événements et emballage.',
+        },
+        '/sussikotid': {
+          title: 'Sacs de sport avec logo pour événements ou écoles ?',
+          body: 'Consultez la gamme de sacs de sport et demandez un devis pour votre marque.',
         },
       },
     },
@@ -298,7 +457,7 @@ function wireOne(code) {
   const seUi = readJson('src/lib/market/data/se-ui.json')
   const packUi = readJson(`${pack}/01-ui.json`)
   const ui = deepMerge(deepMerge(seUi, packUi), {
-    note: `${cfg.locale.toUpperCase()} UI chrome for NEXT_PUBLIC_MARKET=${prefix === 'dk' ? 'dk' : 'de'}`,
+    note: `${cfg.locale.toUpperCase()} UI chrome for NEXT_PUBLIC_MARKET=${cfg.marketEnv || prefix}`,
     ...cfg.uiExtras,
   })
   writeJson(`${dataDir}/${prefix}-ui.json`, ui)
@@ -308,9 +467,15 @@ function wireOne(code) {
 }
 
 const targets =
-  arg === 'all' ? ['da', 'de'] : arg === 'dk' ? ['da'] : arg === 'da' || arg === 'de' ? [arg] : null
+  arg === 'all'
+    ? ['da', 'de', 'fr']
+    : arg === 'dk'
+      ? ['da']
+      : arg === 'da' || arg === 'de' || arg === 'fr'
+        ? [arg]
+        : null
 if (!targets) {
-  console.error('Usage: node scripts/wire-market-overlays.mjs da|de|dk|all')
+  console.error('Usage: node scripts/wire-market-overlays.mjs da|de|dk|fr|all')
   process.exit(1)
 }
 

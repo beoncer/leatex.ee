@@ -8,6 +8,7 @@
     "dev:se": "NEXT_PUBLIC_MARKET=se NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3004 next dev -p 3004 -H 127.0.0.1",
     "dev:dk": "NEXT_PUBLIC_MARKET=dk NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3005 next dev -p 3005 -H 127.0.0.1",
     "dev:de": "NEXT_PUBLIC_MARKET=de NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3006 next dev -p 3006 -H 127.0.0.1",
+    "dev:fr": "NEXT_PUBLIC_MARKET=fr NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3007 next dev -p 3007 -H 127.0.0.1",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -16,6 +17,7 @@
     "materialize:fi-kb": "node scripts/materialize-fi-kb.mjs",
     "wire:dk": "node scripts/wire-market-overlays.mjs da",
     "wire:de": "node scripts/wire-market-overlays.mjs de",
+    "wire:fr": "node scripts/wire-market-overlays.mjs fr",
     "wire:dk-de": "node scripts/wire-market-overlays.mjs all"
   },
   "dependencies": {

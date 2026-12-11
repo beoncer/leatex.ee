@@ -14,6 +14,7 @@ import fiSeo from '@/lib/market/data/fi-seo.json'
 import seSeo from '@/lib/market/data/se-seo.json'
 import dkSeo from '@/lib/market/data/dk-seo.json'
 import deSeo from '@/lib/market/data/de-seo.json'
+import frSeo from '@/lib/market/data/fr-seo.json'
 
 export { DEFAULT_OG_IMAGE, DEFAULT_OG_PATH, SITE_URL } from '@/lib/site'
 
@@ -120,6 +121,7 @@ function marketSeoPack() {
   if (m === 'se') return seSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   if (m === 'dk') return dkSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   if (m === 'de') return deSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
+  if (m === 'fr') return frSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   return null
 }
 
@@ -441,21 +443,24 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
     'Tuotetta ei löytynyt',
     'Produkten hittades inte',
     'Produktet blev ikke fundet',
-    'Produkt nicht gefunden'
+    'Produkt nicht gefunden',
+    'Produit introuvable'
   )
   const notFoundDesc = marketPick(
     'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi kvaliteetseid kotte ja pakendeid.',
     'Valitettavasti etsimääsi tuotetta ei löytynyt. Tutustu muihin laadukkaisiin kasseihin ja pakkauksiin.',
     'Tyvärr hittade vi inte produkten du sökte. Se våra andra kvalitetspåsar och förpackningar.',
     'Vi fandt desværre ikke det søgte produkt. Se vores andre kvalitetsposer og emballage.',
-    'Leider konnten wir das gesuchte Produkt nicht finden. Entdecken Sie unsere anderen Qualitätstaschen und Verpackungen.'
+    'Leider konnten wir das gesuchte Produkt nicht finden. Entdecken Sie unsere anderen Qualitätstaschen und Verpackungen.',
+    'Malheureusement, nous n’avons pas trouvé le produit recherché. Découvrez nos autres sacs et emballages de qualité.'
   )
   const notFoundShort = marketPick(
     'Kahjuks ei leidnud me otsitud toodet.',
     'Valitettavasti etsimääsi tuotetta ei löytynyt.',
     'Tyvärr hittade vi inte produkten du sökte.',
     'Vi fandt desværre ikke det søgte produkt.',
-    'Leider konnten wir das gesuchte Produkt nicht finden.'
+    'Leider konnten wir das gesuchte Produkt nicht finden.',
+    'Malheureusement, nous n’avons pas trouvé le produit recherché.'
   )
 
   try {
@@ -487,7 +492,7 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
     let finalTitle = (
       productData.seo_title ||
       productData.name ||
-      marketPick('Kvaliteetne toode', 'Laadukas tuote', 'Kvalitetsprodukt', 'Kvalitetsprodukt', 'Qualitätsprodukt')
+      marketPick('Kvaliteetne toode', 'Laadukas tuote', 'Kvalitetsprodukt', 'Kvalitetsprodukt', 'Qualitätsprodukt', 'Produit de qualité')
     )
       .replace(/\s*\|\s*Leatex\s*$/i, '')
       .replace(/\s*-\s*Leatex\s*$/i, '')
@@ -498,7 +503,8 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
         ' – painetut kassit',
         ' – tryckta påsar',
         ' – poser med tryk',
-        ' – bedruckte Taschen'
+        ' – bedruckte Taschen',
+        ' – sacs imprimés'
       )}`
     }
     const finalDescription = clipDescription(
@@ -509,7 +515,8 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
           'Laadukkaat kassit ja pakkaukset räätälöidyllä painatuksella.',
           'Kvalitetspåsar och förpackningar med anpassat tryck.',
           'Kvalitetsposer og emballage med tilpasset tryk.',
-          'Qualitätstaschen und Verpackungen mit individuellem Druck.'
+          'Qualitätstaschen und Verpackungen mit individuellem Druck.',
+          'Sacs et emballages de qualité avec impression personnalisée.'
         )
     )
     const finalKeywords =
@@ -519,7 +526,8 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
         'kassit, pakkaukset, painatus, Leatex',
         'påsar, förpackningar, tryck, Leatex',
         'poser, emballage, tryk, Leatex',
-        'Taschen, Verpackungen, Druck, Leatex'
+        'Taschen, Verpackungen, Druck, Leatex',
+        'sacs, emballages, impression, Leatex'
       )
     // Prefer route-level opengraph-image.tsx so social crawlers get the branded product card
     const ogImage = `${SITE_URL}/tooted/${slug}/opengraph-image`
@@ -559,14 +567,16 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       'Laadukkaat kassit ja pakkaukset',
       'Kvalitetspåsar och förpackningar',
       'Kvalitetsposer og emballage',
-      'Qualitätstaschen und Verpackungen'
+      'Qualitätstaschen und Verpackungen',
+      'Sacs et emballages de qualité'
     )
     const description = marketPick(
       'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
       'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella.',
       'Kvalitetspåsar i bomull och papper med anpassat tryck.',
       'Kvalitetsposer i bomuld og papir med tilpasset tryk.',
-      'Qualitätstaschen aus Baumwolle und Papier mit individuellem Druck.'
+      'Qualitätstaschen aus Baumwolle und Papier mit individuellem Druck.',
+      'Sacs en coton, sacs en papier, sacs à cordon et emballages avec impression personnalisée.'
     )
     return {
       title: brandedTitle(title),

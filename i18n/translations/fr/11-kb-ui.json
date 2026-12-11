@@ -1,0 +1,44 @@
+{
+  "note": "Knowledge Base UI labels and category names.",
+  "overview": {
+    "eyebrow": "Conseils et guides",
+    "title": "Base de connaissances",
+    "description": "Conseils pratiques et guides détaillés sur les sacs, les techniques d'impression et les solutions d'emballage. Trouvez la solution adaptée à votre entreprise.",
+    "featuredHeading": "À la une",
+    "articlesHeading": "Articles",
+    "searchPlaceholder": "Rechercher par titre, sujet ou mot-clé…",
+    "resultsLabel": "Résultats",
+    "empty": "Aucun article trouvé. Essayez une autre recherche ou catégorie.",
+    "clearFilters": "Réinitialiser les filtres",
+    "backLink": "← Retour à la base de connaissances",
+    "homepageSection": {
+      "eyebrow": "Conseils et guides",
+      "title": "Lectures utiles",
+      "description": "Conseils pratiques pour choisir les bons sacs et solutions d'impression pour votre entreprise.",
+      "cta": "Vers la base de connaissances →"
+    }
+  },
+  "categories": {
+    "note": "Package category IDs used in article frontmatter + UI labels",
+    "packageToUi": {
+      "cotton": "riidest-kotid",
+      "paper": "paberkotid",
+      "drawstring": "nooriga-kotid",
+      "backpack": "sussikotid",
+      "printing": "trykk",
+      "environment": "keskkond",
+      "sustainability": "keskkond",
+      "business": "ariklient"
+    },
+    "uiLabels": {
+      "riidest-kotid": "Sacs en tissu",
+      "paberkotid": "Sacs en papier",
+      "nooriga-kotid": "Sacs à cordon",
+      "sussikotid": "Sacs de sport",
+      "trykk": "Impression et personnalisation",
+      "keskkond": "Environnement et durabilité",
+      "ariklient": "Conseils pour entreprises",
+      "all": "Tous les articles"
+    }
+  }
+}

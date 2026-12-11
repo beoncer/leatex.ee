@@ -148,7 +148,7 @@ export function getAllArticles(options?: {
   }
 
   if (!cache) {
-    const locales: KnowledgeLocale[] = ['et', 'en', 'fi', 'lv', 'lt', 'sv', 'da', 'de']
+    const locales: KnowledgeLocale[] = ['et', 'en', 'fi', 'lv', 'lt', 'sv', 'da', 'de', 'fr']
     cache = locales.flatMap((locale) => listMarkdownFiles(locale).map(parseArticleFile))
   }
 

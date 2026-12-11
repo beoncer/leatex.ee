@@ -27,7 +27,9 @@ const defaultTitle =
         ? 'Leatex – Kvalitetsposer og emballage'
         : market === 'de'
           ? 'Leatex – Qualitätstaschen und Verpackungen'
-          : 'Leatex - Kvaliteetsed kotid ja pakendid'
+          : market === 'fr'
+            ? 'Leatex – Sacs et emballages de qualité'
+            : 'Leatex - Kvaliteetsed kotid ja pakendid'
 const defaultDescription =
   market === 'fi'
     ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella. Pyydä tarjous jo tänään!'
@@ -37,7 +39,9 @@ const defaultDescription =
         ? 'Kvalitetsposer i bomuld og papir med tryk. Bed om tilbud i dag!'
         : market === 'de'
           ? 'Qualitätstaschen aus Baumwolle und Papier mit Druck. Angebot jetzt anfordern!'
-          : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!'
+          : market === 'fr'
+            ? 'Sacs en coton et en papier de qualité avec impression. Demandez un devis dès aujourd’hui !'
+            : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!'
 const defaultKeywords =
   market === 'fi'
     ? 'kassit, pakkaukset, puuvillakassit, paperikassit, nyöripussit, jumppapussit, painatus, Suomi'
@@ -47,7 +51,9 @@ const defaultKeywords =
         ? 'papirsposer, stofposer, bomuldsposer, poser med logo, trykte poser, Danmark, Leatex'
         : market === 'de'
           ? 'papiertaschen, stofftaschen, baumwolltaschen, taschen mit logo, bedruckte taschen, Deutschland, Leatex'
-          : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia'
+          : market === 'fr'
+            ? 'sacs en papier, sacs en tissu, sacs en coton, sacs avec logo, sacs imprimés, France, Leatex'
+            : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -141,7 +147,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             ? 'Kvalitetsposer i bomuld og papir med logotytryk'
             : locale === 'de'
               ? 'Qualitätstaschen aus Baumwolle und Papier mit Logodruck'
-              : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
+              : locale === 'fr'
+                ? 'Sacs en coton et en papier de qualité avec impression de logo'
+                : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Lillemäe tee 1, box 8',
@@ -164,7 +172,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               ? ['Danish', 'English', 'Estonian']
               : locale === 'de'
                 ? ['German', 'English', 'Estonian']
-                : ['Estonian', 'English'],
+                : locale === 'fr'
+                  ? ['French', 'English', 'Estonian']
+                  : ['Estonian', 'English'],
     },
     sameAs: [
       'https://facebook.com/leatex',

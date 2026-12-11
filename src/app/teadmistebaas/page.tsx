@@ -32,7 +32,8 @@ const localizedTitle = kbUi
       'vinkkejä kasseihin ja painatukseen',
       'råd om påsar och tryck',
       'råd om poser og tryk',
-      'Tipps zu Taschen und Druck'
+      'Tipps zu Taschen und Druck',
+      'conseils sur les sacs et l’impression'
     )} | Leatex`
   : etTitle
 
@@ -74,7 +75,7 @@ export default function KnowledgeBasePage() {
   const articles = getAllArticles({ locale })
   const featured = getFeaturedArticles(locale, 3)
   const collectionUrl = `${SITE_URL}${knowledgeBaseHref(locale)}`
-  const homeCrumb = marketPick('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite')
+  const homeCrumb = marketPick('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite', 'Accueil')
 
   const collectionSchema = {
     '@context': 'https://schema.org',

@@ -23,11 +23,11 @@ This pack contains **all public Estonian website text** needed to localize Leate
 - `source/et/email/` — enquiry/email templates
 - `source/et/routes.json` — public route map
 - `_manifest.json` — completeness report
-- `locales/{en,fi,lv,lt,sv,da,de}/` — stubs / handoff notes for target markets
+- `locales/{en,fi,lv,lt,sv,da,de,fr}/` — stubs / handoff notes for target markets
 
 ## How to translate
-1. Prefer the flat handoff: **`i18n/for-translators/`** (19 files) — same pack for FI, SE/SV, DK/DA, DE.
-2. Translator returns files into `i18n/translations/<lang>/` (see `translations/fi/`, `sv/`, `da/`, `de/`).
+1. Prefer the flat handoff: **`i18n/for-translators/`** (19 files) — same pack for FI, SE/SV, DK/DA, DE, FR.
+2. Translator returns files into `i18n/translations/<lang>/` (see `translations/fi/`, `sv/`, `da/`, `de/`, `fr/`).
 3. Translate values only. Keep keys / ids / translationKey stable.
 4. Knowledge Base: keep `translationKey` identical across locales; localize `slug`, title, body, SEO, FAQ, CTA, alt text.
 5. Do not publish thin machine translations. Localize commercial/legal details per market.
@@ -41,6 +41,7 @@ This pack contains **all public Estonian website text** needed to localize Leate
 | leatex.se | `NEXT_PUBLIC_MARKET=se` | `translations/sv/` (done) |
 | leatex.dk | `NEXT_PUBLIC_MARKET=dk` | `translations/da/` (wired) |
 | leatex.de | `NEXT_PUBLIC_MARKET=de` | `translations/de/` (wired) |
+| leatex.fr | `NEXT_PUBLIC_MARKET=fr` | `translations/fr/` (wired) |
 
 ## Completeness
 See `_manifest.json`. Status: **OK**

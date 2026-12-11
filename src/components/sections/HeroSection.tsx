@@ -35,7 +35,8 @@ export default async function HeroSection() {
         'Ilmainen painovalmistelu',
         'Fri tryckförberedelse',
         'Gratis trykforberedelse',
-        'Kostenlose Druckvorbereitung'
+        'Kostenlose Druckvorbereitung',
+        'Préparation d’impression gratuite'
       ),
     middleText:
       content.topbar_middle_text ||
@@ -44,11 +45,12 @@ export default async function HeroSection() {
         'Ilmainen toimitus yli 150 € (alv 0 %) tilauksille',
         'Fri frakt från 150 € exkl. moms',
         'Gratis levering fra 150 € ekskl. moms',
-        'Kostenlose Lieferung ab 150 € zzgl. MwSt.'
+        'Kostenlose Lieferung ab 150 € zzgl. MwSt.',
+        'Livraison gratuite dès 150 € HT'
       ),
     openingHours:
       content.topbar_opening_hours ||
-      marketPick('E–R: 9:00 – 17:00', 'Ma–Pe: 9:00 – 17:00', 'Mån–Fre: 9:00 – 17:00', 'Man–fre: 9:00 – 17:00', 'Mo–Fr: 9:00 – 17:00'),
+      marketPick('E–R: 9:00 – 17:00', 'Ma–Pe: 9:00 – 17:00', 'Mån–Fre: 9:00 – 17:00', 'Man–fre: 9:00 – 17:00', 'Mo–Fr: 9:00 – 17:00', 'Lun–Ven : 9:00 – 17:00'),
     email: content.topbar_email || 'pavel@leatex.ee',
     phone: content.topbar_phone || '+37259197172',
   }
@@ -64,7 +66,8 @@ export default async function HeroSection() {
               'Leatex-brändätyt kassit ja pakkaukset',
               'Leatex-påsar och förpackningar med logga',
               'Leatex-poser og emballage med logo',
-              'Leatex-Taschen und Verpackungen mit Logo'
+              'Leatex-Taschen und Verpackungen mit Logo',
+              'Sacs et emballages Leatex personnalisés'
             )}
             fill
             priority

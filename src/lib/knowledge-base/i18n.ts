@@ -23,6 +23,7 @@ export const MARKETS: MarketConfig[] = [
   { locale: 'sv', knowledgeBasePath: 'kunskapsbank', htmlLang: 'sv', domain: 'https://www.leatex.se', label: 'Svenska' },
   { locale: 'da', knowledgeBasePath: 'vidensbank', htmlLang: 'da', domain: 'https://www.leatex.dk', label: 'Dansk' },
   { locale: 'de', knowledgeBasePath: 'wissensdatenbank', htmlLang: 'de', domain: 'https://www.leatex.de', label: 'Deutsch' },
+  { locale: 'fr', knowledgeBasePath: 'base-de-connaissances', htmlLang: 'fr', domain: 'https://www.leatex.fr', label: 'Français' },
 ]
 
 export const DEFAULT_LOCALE: KnowledgeLocale = 'et'

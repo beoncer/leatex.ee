@@ -14,14 +14,16 @@ export async function generateMetadata(): Promise<Metadata> {
       "Tilaus- ja myyntiehdot",
       "Köpvillkor – beställning och försäljning",
       "Salgsbetingelser – bestilling og salg",
-      "Verkaufsbedingungen – Bestellung und Verkauf"
+      "Verkaufsbedingungen – Bestellung und Verkauf",
+      "CGV – commande et vente"
     ),
     marketPick(
       "Leatex OÜ ostu- ja müügitingimused: tellimine, hinnapakkumine, tarne, maksmine, vastutus ning kliendi õigused enne tellimuse kinnitamist.",
       "Leatex OÜ:n tilaus- ja myyntiehdot: tilaaminen, hinnat, toimitus, maksaminen ja asiakkaan oikeudet.",
       "Leatex OÜ:s köpvillkor: beställning, priser, leverans, betalning och kundens rättigheter.",
       "Leatex OÜs salgsbetingelser: bestilling, priser, levering, betaling og kundens rettigheder.",
-      "Verkaufsbedingungen von Leatex OÜ: Bestellung, Preise, Lieferung, Zahlung und Rechte des Kunden."
+      "Verkaufsbedingungen von Leatex OÜ: Bestellung, Preise, Lieferung, Zahlung und Rechte des Kunden.",
+      "Conditions générales de vente de Leatex OÜ : commande, prix, livraison, paiement et droits du client."
     )
   );
 }
@@ -32,7 +34,7 @@ const Ostutingimused: React.FC = () => {
   const fiTitle = cmsValue(
     "ostutingimused",
     "ostutingimused_page_title",
-    marketPick("Ostutingimused", "Tilaus- ja myyntiehdot", "Köpvillkor", "Salgsbetingelser", "Verkaufsbedingungen")
+    marketPick("Ostutingimused", "Tilaus- ja myyntiehdot", "Köpvillkor", "Salgsbetingelser", "Verkaufsbedingungen", "CGV")
   );
   const fiContent = cmsValue("ostutingimused", "ostutingimused_page_content", "");
 

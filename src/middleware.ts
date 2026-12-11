@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 import { aiDiscoveryLinkHeaderValues } from '@/lib/ai-crawlers'
 
-type Market = 'et' | 'fi' | 'se' | 'dk' | 'de'
+type Market = 'et' | 'fi' | 'se' | 'dk' | 'de' | 'fr'
 
 /** Point AI agents at llms.txt + markdown mirrors (no UI impact). */
 function stampAiDiscoveryLinks(
@@ -25,7 +25,7 @@ function isAiDiscoveryPassthrough(pathname: string): boolean {
 /**
  * Storefront middleware:
  * - All markets: stamp AI discovery Link headers (LEIPro-style)
- * - Localized markets (fi|se|dk|de): trailing-slash 301, ET→local 301, local→ET rewrite
+ * - Localized markets (fi|se|dk|de|fr): trailing-slash 301, ET→local 301, local→ET rewrite
  *
  * Same pattern as LEIPro: same-domain permanent redirects, not cross-domain.
  */
@@ -72,7 +72,15 @@ export function middleware(request: NextRequest) {
   }
 
   const maps =
-    market === 'fi' ? FI_MAPS : market === 'se' ? SE_MAPS : market === 'dk' ? DK_MAPS : DE_MAPS
+    market === 'fi'
+      ? FI_MAPS
+      : market === 'se'
+        ? SE_MAPS
+        : market === 'dk'
+          ? DK_MAPS
+          : market === 'de'
+            ? DE_MAPS
+            : FR_MAPS
 
   // Blog retired — send old blog URLs to the knowledge base.
   if (isRetiredBlogPath(pathname, maps.blogHub)) {
@@ -92,7 +100,15 @@ export function middleware(request: NextRequest) {
   const requestHeaders = new Headers(request.headers)
   requestHeaders.set(
     'x-market-locale',
-    market === 'fi' ? 'fi' : market === 'se' ? 'sv' : market === 'dk' ? 'da' : 'de'
+    market === 'fi'
+      ? 'fi'
+      : market === 'se'
+        ? 'sv'
+        : market === 'dk'
+          ? 'da'
+          : market === 'de'
+            ? 'de'
+            : 'fr'
   )
 
   if (!rewritten) {
@@ -122,6 +138,7 @@ function resolveMarket(): Market {
   if (raw === 'se' || raw === 'sv') return 'se'
   if (raw === 'dk' || raw === 'da') return 'dk'
   if (raw === 'de') return 'de'
+  if (raw === 'fr') return 'fr'
   return 'et'
 }
 
@@ -525,6 +542,94 @@ const DE_MAPS: PathMaps = {
     "sussikott-voi-puuvillakott": "turnbeutel-oder-stofftasche",
     "kottide-keskkonnamoju": "papiertasche-stofftasche-plastiktuete-umwelt",
     "puuvillakoti-keskkonnamoju": "stofftasche-umweltwirkung"
+  }
+}
+
+/** Keep in sync with src/lib/market/data/fr-routes.json */
+const FR_MAPS: PathMaps = {
+  productsHub: '/produits',
+  kbHub: '/base-de-connaissances',
+  blogHub: '/blog',
+  pagesEtToLocal: {
+    "/tooted": "/produits",
+    "/riidest-kotid": "/sacs-en-tissu",
+    "/paberkotid": "/sacs-en-papier",
+    "/nooriga-kotid": "/sacs-a-cordon",
+    "/sussikotid": "/sacs-de-sport",
+    "/teadmistebaas": "/base-de-connaissances",
+    "/portfoolio": "/references",
+    "/meist": "/a-propos",
+    "/kontakt": "/contact",
+    "/privaatsus": "/confidentialite",
+    "/ostutingimused": "/cgv",
+    "/inquiry": "/inquiry"
+  },
+  productsEtToLocal: {
+    "eritellimusel-paberkotid": "sacs-papier-sur-mesure",
+    "keskmised-jutekotid": "sacs-a-cordon-moyens",
+    "velvet-kotid": "pochons-en-velours",
+    "laiad-kandekotidd": "sacs-tissu-larges",
+    "naturaalsed-puuvillased-kotid": "sacs-coton-naturel",
+    "luhikeste-sangadega-kotid": "sacs-tissu-anses-courtes",
+    "noorsangaga-paberkotid": "sacs-papier-corde",
+    "taaskasutatud-riidest-kotid": "sacs-shopping-polyester-recycle",
+    "paberkotid-urituseks": "sacs-papier-evenements",
+    "reklaam-paberkotid": "sacs-papier-pastel",
+    "premium-paberkotid-noorsangadega": "sacs-papier-premium",
+    "promokotid-paberist": "sacs-promo-papier",
+    "pruunid-paberkotid": "sacs-papier-marron",
+    "puuvillased-kotidd": "sacs-coton-180g",
+    "puuvillased-seljakotid": "sacs-de-sport-coton",
+    "soodsad-paberkotid": "sacs-papier-economiques",
+    "sussikotid-kooli-lasteaeda": "sacs-de-sport-ecole-creche",
+    "suured-puuvillased-kotid": "grands-sacs-coton",
+    "suured-nooriga-kotid": "grands-sacs-a-cordon",
+    "suured-riidest-kandekotid": "grands-sacs-tissu",
+    "sametkotid-logoga-esemetele": "grands-pochons-velours",
+    "suured-riidekotid": "grands-sacs-tissu-twill",
+    "suured-kangast-kotid": "grands-sacs-eco",
+    "umbertoodeldud-riidest-kotid": "grands-sacs-matiere-recyclee",
+    "logoga-paberkotid": "sacs-kraft-avec-logo",
+    "riidest-kotid-220g": "sacs-tissu-robustes-220g",
+    "tugevad-puuvillased-sussikotid": "sacs-de-sport-robustes",
+    "paberkotide-muuk": "sacs-papier-blancs-110g",
+    "puuvillasest-riidest-kotid": "sacs-tissu-twill",
+    "valged-paberkotid": "sacs-papier-blancs",
+    "kraft-paberkotid-muuk": "petits-sacs-kraft",
+    "vaiksed-kotid-nooriga": "petits-sacs-a-cordon",
+    "logoga-sametkotid-kingutestele": "petits-pochons-velours",
+    "varvilised-kraft-paberkotid-logoga": "sacs-kraft-colores",
+    "riidest-kotide-muuk": "sacs-shopping-colores",
+    "varvilised-paberkotid-uritustele": "sacs-papier-colores",
+    "varviliste-sangadega-puuvillased-kotid": "sacs-tissu-anses-colorees",
+    "umbertoodeldud-plastikust-kotid": "sacs-plastique-recycle"
+  },
+  kbEtToLocal: {
+    "puuvill-ja-canvas": "coton-ou-canvas",
+    "puuvillakoti-grammkaal": "grammage-sac-tissu",
+    "puuvillakoti-hooldus": "laver-sac-tissu-imprime",
+    "puuvillakoti-valimine": "choisir-sac-tissu-imprime",
+    "puuvillakotid-reklaamkingitusena": "sacs-tissu-objet-pub",
+    "paberkoti-moodud": "dimensions-sacs-papier",
+    "paberkoti-sangad": "anses-sacs-papier",
+    "paberkoti-valimine": "choisir-sac-papier-imprime",
+    "paberkotid-kaupluses": "sacs-papier-en-magasin",
+    "pruun-voi-valge-paberkott": "sac-papier-marron-ou-blanc",
+    "logo-suurus-ja-asukoht": "taille-et-placement-logo",
+    "logo-trykiks": "preparer-logo-pour-impression",
+    "logoga-kottide-hind": "prix-sacs-imprimes",
+    "logoga-kottide-tellimine": "commander-sacs-imprimes",
+    "siiditrykk-voi-digitrykk": "serigraphie-ou-impression-numerique",
+    "arikingituste-kotid": "sacs-cadeaux-entreprise",
+    "kaupluse-pakendi-valimine": "emballage-magasin-avec-logo",
+    "logoga-kotid-turunduses": "sacs-logo-marketing",
+    "messikotid": "sacs-salon",
+    "nooriga-kottide-juhend": "guide-sacs-a-cordon",
+    "riidest-kingikotid": "pochons-cadeau-tissu",
+    "logoga-sussikotid": "sacs-de-sport-imprimes",
+    "sussikott-voi-puuvillakott": "sac-de-sport-ou-sac-coton",
+    "kottide-keskkonnamoju": "sac-papier-tissu-plastique-environnement",
+    "puuvillakoti-keskkonnamoju": "impact-environnemental-sac-tissu"
   }
 }
 

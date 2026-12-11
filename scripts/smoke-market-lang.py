@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sequential storefront language smoke. Usage: smoke-market-lang.py <fi|se|dk|de>"""
+"""Sequential storefront language smoke. Usage: smoke-market-lang.py <fi|se|dk|de|fr>"""
 from __future__ import annotations
 
 import json
@@ -179,6 +179,64 @@ CONFIG = {
         ],
         "redirects": [("/tooted", "/produkte"), ("/teadmistebaas", "/wissensdatenbank"), ("/privaatsus", "/datenschutz")],
     },
+    "fr": {
+        "port": 3007,
+        "lang": "fr",
+        "pages": {
+            "home": "/",
+            "products": "/produits",
+            "product": "/produits/sacs-a-cordon-moyens",
+            "kb": "/base-de-connaissances",
+            "kbArticle": "/base-de-connaissances/coton-ou-canvas",
+            "about": "/a-propos",
+            "contact": "/contact",
+            "privacy": "/confidentialite",
+            "terms": "/cgv",
+        },
+        "must": {
+            "home": [
+                "Produits",
+                "Contact",
+                "Base de connaissances",
+                "Demander un devis",
+                "Sacs en tissu",
+                "Sacs en papier",
+            ],
+            "products": ["Produits écologiques"],
+            "product": ["Sacs à cordon moyens", "Comment passer commande"],
+            "kb": ["Base de connaissances"],
+            "kbArticle": ["Base de connaissances"],
+            "about": ["À propos"],
+            "contact": ["Contact"],
+            "privacy": ["confidentialité"],
+            "terms": ["CGV"],
+        },
+        "forbid": [
+            "Teadmistebaas",
+            "Tietopankki",
+            "Kunskapsbank",
+            "Vidensbank",
+            "Wissensdatenbank",
+            "Küsi pakkumist",
+            "Öko toode",
+            "Pyydä tarjous",
+            "Tuotteet",
+            "Yhteystiedot",
+            "Begär offert",
+            "Bed om tilbud",
+            "Angebot anfordern",
+            "Ilmainen toimitus",
+            "Meistä",
+            "Tygpåsar",
+            "Stofposer",
+            "Stofftaschen",
+        ],
+        "redirects": [
+            ("/tooted", "/produits"),
+            ("/teadmistebaas", "/base-de-connaissances"),
+            ("/privaatsus", "/confidentialite"),
+        ],
+    },
 }
 
 
@@ -255,6 +313,6 @@ def run(market: str) -> int:
 
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] not in CONFIG:
-        print("usage: smoke-market-lang.py <fi|se|dk|de>", file=sys.stderr)
+        print("usage: smoke-market-lang.py <fi|se|dk|de|fr>", file=sys.stderr)
         sys.exit(2)
     sys.exit(run(sys.argv[1]))

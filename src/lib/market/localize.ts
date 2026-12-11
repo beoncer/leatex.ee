@@ -3,22 +3,27 @@ import fiUi from './data/fi-ui.json'
 import seUi from './data/se-ui.json'
 import dkUi from './data/dk-ui.json'
 import deUi from './data/de-ui.json'
+import frUi from './data/fr-ui.json'
 import fiCms from './data/fi-cms.json'
 import seCms from './data/se-cms.json'
 import dkCms from './data/dk-cms.json'
 import deCms from './data/de-cms.json'
+import frCms from './data/fr-cms.json'
 import fiProducts from './data/fi-products.json'
 import seProducts from './data/se-products.json'
 import dkProducts from './data/dk-products.json'
 import deProducts from './data/de-products.json'
+import frProducts from './data/fr-products.json'
 import fiKbUi from './data/fi-kb-ui.json'
 import seKbUi from './data/se-kb-ui.json'
 import dkKbUi from './data/dk-kb-ui.json'
 import deKbUi from './data/de-kb-ui.json'
+import frKbUi from './data/fr-kb-ui.json'
 import fiGuarantees from './data/fi-guarantees.json'
 import seGuarantees from './data/se-guarantees.json'
 import dkGuarantees from './data/dk-guarantees.json'
 import deGuarantees from './data/de-guarantees.json'
+import frGuarantees from './data/fr-guarantees.json'
 
 type UiPack = typeof fiUi
 type CmsPack = { strings: Record<string, string> }
@@ -31,6 +36,7 @@ function activeUi(): UiPack | null {
   if (m === 'se') return seUi as unknown as UiPack
   if (m === 'dk') return dkUi as unknown as UiPack
   if (m === 'de') return deUi as unknown as UiPack
+  if (m === 'fr') return frUi as unknown as UiPack
   return null
 }
 
@@ -40,6 +46,7 @@ function activeCms(): CmsPack | null {
   if (m === 'se') return seCms as CmsPack
   if (m === 'dk') return dkCms as CmsPack
   if (m === 'de') return deCms as CmsPack
+  if (m === 'fr') return frCms as CmsPack
   return null
 }
 
@@ -49,6 +56,7 @@ function activeProducts(): ProductsPack | null {
   if (m === 'se') return seProducts as ProductsPack
   if (m === 'dk') return dkProducts as ProductsPack
   if (m === 'de') return deProducts as ProductsPack
+  if (m === 'fr') return frProducts as ProductsPack
   return null
 }
 
@@ -58,6 +66,7 @@ function activeKbUi() {
   if (m === 'se') return seKbUi
   if (m === 'dk') return dkKbUi
   if (m === 'de') return deKbUi
+  if (m === 'fr') return frKbUi
   return null
 }
 
@@ -67,6 +76,7 @@ function activeGuarantees(): GuaranteesPack | null {
   if (m === 'se') return seGuarantees as GuaranteesPack
   if (m === 'dk') return dkGuarantees as GuaranteesPack
   if (m === 'de') return deGuarantees as GuaranteesPack
+  if (m === 'fr') return frGuarantees as GuaranteesPack
   return null
 }
 

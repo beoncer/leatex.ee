@@ -36,6 +36,7 @@ function marketCountry(): string {
   if (m === 'se') return 'SE'
   if (m === 'dk') return 'DK'
   if (m === 'de') return 'DE'
+  if (m === 'fr') return 'FR'
   return 'EE'
 }
 
@@ -182,7 +183,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: marketPick('Materjal', 'Materiaali', 'Material', 'Materiale', 'Material'),
+              name: marketPick('Materjal', 'Materiaali', 'Material', 'Materiale', 'Material', 'Matériau'),
               value: product.material,
             },
           ]
@@ -191,7 +192,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: marketPick('Suurused', 'Koot', 'Storlekar', 'Størrelser', 'Größen'),
+              name: marketPick('Suurused', 'Koot', 'Storlekar', 'Størrelser', 'Größen', 'Tailles'),
               value: product.sizes.join(', '),
             },
           ]
@@ -200,7 +201,7 @@ export default function ProductSchema({ product, quantityMultipliers }: ProductS
         ? [
             {
               '@type': 'PropertyValue',
-              name: marketPick('Värvid', 'Värit', 'Färger', 'Farver', 'Farben'),
+              name: marketPick('Värvid', 'Värit', 'Färger', 'Farver', 'Farben', 'Couleurs'),
               value: product.colors.join(', '),
             },
           ]

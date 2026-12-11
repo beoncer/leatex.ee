@@ -44,7 +44,9 @@ export default function Navigation() {
           ? 'Åbn menu'
           : locale === 'de'
             ? 'Menü öffnen'
-            : 'Ava menüü'
+            : locale === 'fr'
+              ? 'Ouvrir le menu'
+              : 'Ava menüü'
   const closeLabel =
     locale === 'fi'
       ? 'Sulje valikko'
@@ -54,7 +56,9 @@ export default function Navigation() {
           ? 'Luk menu'
           : locale === 'de'
             ? 'Menü schließen'
-            : 'Sulge menüü'
+            : locale === 'fr'
+              ? 'Fermer le menu'
+              : 'Sulge menüü'
 
   useEffect(() => {
     if (!isMenuOpen) return

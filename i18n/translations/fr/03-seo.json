@@ -1,0 +1,177 @@
+{
+  "note": "Translate title/description/keywords. Keep route keys stable.",
+  "db": {
+    "portfolio": {
+      "title": "Références Leatex – exemples de réalisations",
+      "description": "Références Leatex : sacs en tissu et sacs en papier avec logo pour entreprises. Qualité d'impression et service fiable. Demander un devis.",
+      "keywords": "références, portfolio, exemples, sacs en tissu, sacs en papier, clients, sacs avec logo",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "blog": {
+      "title": "Blog Leatex – tendances sacs et conseils éco",
+      "description": "Conseils sur sacs en papier, sacs en tissu, sérigraphie et impression numérique. Guides pratiques emballage durable B2B. Demander un devis.",
+      "keywords": "blog Leatex, sacs papier, sacs tissu, sérigraphie, impression numérique, sacs pub, sacs éco, sacs logo, emballage durable",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "contact": {
+      "title": "Contact – sacs et emballages Leatex",
+      "description": "Contactez Leatex pour sacs en tissu, sacs en papier et emballages avec logo. Réponse rapide et conseil personnalisé. Demander un devis.",
+      "keywords": "contact, demander un devis, sacs en tissu, sacs en papier, sacs avec logo, service professionnel",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "About us": {
+      "title": "À propos – sacs et emballages Leatex",
+      "description": "À propos de Leatex : fabricant estonien de sacs en tissu et sacs en papier avec logo. Expérience B2B, qualité et service. Demander un devis.",
+      "keywords": "à propos, entreprise, mission, expérience, qualité, Leatex, sacs en tissu, sacs en papier",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "paper-bags": {
+      "title": "Sacs en papier avec logo et impression | Leatex",
+      "description": "Sacs en papier avec logo chez Leatex. Sacs imprimés pour événements, cadeaux et usage quotidien – durables et résistants. Demander un devis.",
+      "keywords": "sacs en papier, sacs papier logo, sacs papier imprimés, sacs pub, emballage éco, kraft, sacs cadeau, sacs papier entreprises",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin-products": {
+      "title": "Gestion des produits - Admin",
+      "description": "Page de gestion des produits du panneau d'administration",
+      "keywords": "admin, produits, gestion, products, management",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin": {
+      "title": "Panneau admin - Bagprint",
+      "description": "Panneau d'administration pour produits, contenus et paramètres",
+      "keywords": "admin, panneau, gestion, produits, contenu",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "home": {
+      "title": "Sacs en papier et sacs en tissu avec logo | Leatex",
+      "description": "Leatex fournit des sacs en papier et sacs en coton avec logo de qualité. Sacs publicitaires durables pour entreprises en France. Demander un devis.",
+      "keywords": "sacs en papier, sacs en tissu, sacs en coton, sacs avec logo, sacs pub, sacs de sport, sacs à cordon, emballages entreprises, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "cotton-bags": {
+      "title": "Sacs en tissu avec logo | Leatex",
+      "description": "Sacs en tissu et sacs en coton avec logo dès de petites quantités. Sacs pub durables pour marketing et cadeaux d'entreprise. Demander un devis.",
+      "keywords": "sacs en tissu, sacs tissu logo, sacs en coton, sacs imprimés, sacs pub, sacs réutilisables, Leatex, sacs éco",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "products": {
+      "title": "Sacs écologiques pour entreprises | Leatex",
+      "description": "Sacs en papier, sacs en coton et solutions d'emballage écologiques Leatex pour entreprises. Imprimables et durables. Demander un devis.",
+      "keywords": "produits éco, sacs en papier, sacs en tissu, sacs en coton, emballage durable, sacs avec logo, sacs pub, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "about": {
+      "title": "Leatex – sacs en papier et solutions éco",
+      "description": "Leatex est une entreprise estonienne d'emballages imprimables et durables : sacs en papier, sacs en coton et plus. Demander un devis.",
+      "keywords": "Leatex, à propos, emballage écologique, emballage durable, objets pub, sacs en papier, sacs en coton, fabricant estonien",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "drawstring-bags": {
+      "title": "Sacs à cordon avec logo | Leatex",
+      "description": "Sacs à cordon Leatex pour petits objets, cadeaux et échantillons. Compacts, réutilisables et imprimables avec logo. Demander un devis.",
+      "keywords": "sacs à cordon, sacs de sport, sacs à cordon logo, pochons imprimés, pochons cadeau, échantillons, objets pub, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "shoebags": {
+      "title": "Sacs de sport pour enfants – avec logo | Leatex",
+      "description": "Sacs de sport pour enfants sur mesure : sacs coton à cordon pour école, crèche et événements. Imprimables et durables. Demander un devis.",
+      "keywords": "sacs de sport, sacs sport enfants, sacs coton, sacs école, sacs sport logo, sacs imprimés, sacs événement, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    }
+  },
+  "fallbacks": {
+    "home": {
+      "title": "Sacs en papier et sacs en tissu avec logo",
+      "description": "Leatex propose des sacs en papier et sacs en coton avec logo de qualité. Emballages durables pour entreprises en France. Demander un devis.",
+      "keywords": "sacs en papier, sacs en tissu, sacs avec logo, Leatex"
+    },
+    "about": {
+      "title": "À propos",
+      "description": "Leatex est une entreprise estonienne d'emballages imprimables et durables – sacs en papier, sacs en coton et plus. Demander un devis.",
+      "keywords": "Leatex, à propos, emballages estoniens"
+    },
+    "contact": {
+      "title": "Contact – sacs et emballages Leatex",
+      "description": "Contactez-nous et demandez un devis pour des sacs et emballages de qualité. Réponse rapide et personnelle de Leatex.",
+      "keywords": "contact, demander un devis, Leatex"
+    },
+    "portfolio": {
+      "title": "Références",
+      "description": "Découvrez les réalisations Leatex – sacs en tissu, sacs en papier et emballages imprimés pour entreprises. Demander un devis.",
+      "keywords": "références, portfolio, sacs imprimés"
+    },
+    "products": {
+      "title": "Sacs écologiques pour entreprises",
+      "description": "Leatex propose des sacs en papier, sacs en coton et emballages écologiques pour entreprises. Impression avec votre logo. Demander un devis.",
+      "keywords": "produits, sacs en tissu, sacs en papier, entreprises"
+    },
+    "paper-bags": {
+      "title": "Sacs en papier avec logo",
+      "description": "Sacs en papier avec logo de qualité – kraft et variantes colorées pour emballage de marque en France. Demander un devis.",
+      "keywords": "sacs en papier, kraft, sac papier logo"
+    },
+    "cotton-bags": {
+      "title": "Sacs en tissu avec logo",
+      "description": "Sacs en tissu et sacs en coton avec logo dès de petites quantités. Durables, écologiques et imprimables. Demander un devis.",
+      "keywords": "sacs en tissu, sacs en coton, tote bag"
+    },
+    "drawstring-bags": {
+      "title": "Sacs à cordon",
+      "description": "Sacs à cordon pratiques avec logo – idéaux pour événements, sport et emballage cadeau. Durables et imprimables. Demander un devis.",
+      "keywords": "sacs à cordon, drawstring, sacs de sport"
+    },
+    "shoebags": {
+      "title": "Sacs de sport",
+      "description": "Sacs de sport en coton pour enfants et adultes – à cordon et imprimables avec logo. Durables et pratiques. Demander un devis.",
+      "keywords": "sacs de sport, sacs sport enfants, sacs coton"
+    },
+    "knowledge_base": {
+      "title": "Base de connaissances – conseils sacs et impression",
+      "description": "Guides pratiques sur sacs en tissu, sacs en papier, sérigraphie et impression numérique. Trouvez la bonne solution. Demander un devis."
+    },
+    "product_not_found": {
+      "title": "Produit introuvable",
+      "description": "Le produit recherché est introuvable. Découvrez nos autres sacs en tissu et sacs en papier."
+    }
+  }
+}

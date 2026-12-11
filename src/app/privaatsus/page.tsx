@@ -14,14 +14,16 @@ export async function generateMetadata(): Promise<Metadata> {
       "Tietosuojaseloste – henkilötietojen suoja",
       "Integritetspolicy – skydd av personuppgifter",
       "Privatlivspolitik – beskyttelse af personoplysninger",
-      "Datenschutzerklärung – Schutz personenbezogener Daten"
+      "Datenschutzerklärung – Schutz personenbezogener Daten",
+      "Confidentialité – protection des données personnelles"
     ),
     marketPick(
       "Loe Leatex OÜ privaatsuspoliitikat: milliseid isikuandmeid kogume, kuidas neid kasutame ja kaitseame ning millised on sinu õigused GDPR alusel.",
       "Lue Leatex OÜ:n tietosuojaseloste: mitä henkilötietoja keräämme, miten käytämme ja suojaamme niitä sekä mitkä oikeudet rekisteröidyllä on GDPR:n nojalla.",
       "Läs Leatex OÜ:s integritetspolicy: vilka personuppgifter vi samlar in, hur vi använder och skyddar dem samt vilka rättigheter du har enligt GDPR.",
       "Læs Leatex OÜs privatlivspolitik: hvilke personoplysninger vi indsamler, hvordan vi bruger og beskytter dem, og hvilke rettigheder du har efter GDPR.",
-      "Lesen Sie die Datenschutzerklärung von Leatex OÜ: welche personenbezogenen Daten wir erheben, wie wir sie nutzen und schützen und welche Rechte Sie nach der DSGVO haben."
+      "Lesen Sie die Datenschutzerklärung von Leatex OÜ: welche personenbezogenen Daten wir erheben, wie wir sie nutzen und schützen und welche Rechte Sie nach der DSGVO haben.",
+      "Consultez la politique de confidentialité de Leatex OÜ : quelles données personnelles nous collectons, comment nous les utilisons et les protégeons, et quels sont vos droits au titre du RGPD."
     )
   );
 }
@@ -32,7 +34,7 @@ const Privaatsus: React.FC = () => {
   const fiTitle = cmsValue(
     "privaatsus",
     "privaatsus_page_title",
-    marketPick("Privaatsuspoliitika", "Tietosuojaseloste", "Integritetspolicy", "Privatlivspolitik", "Datenschutzerklärung")
+    marketPick("Privaatsuspoliitika", "Tietosuojaseloste", "Integritetspolicy", "Privatlivspolitik", "Datenschutzerklärung", "Confidentialité")
   );
   const fiContent = cmsValue("privaatsus", "privaatsus_page_content", "");
 

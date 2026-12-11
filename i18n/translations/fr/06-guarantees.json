@@ -1,0 +1,89 @@
+{
+  "note": "Translate visible titles/texts.",
+  "items": [
+    {
+      "id": 14,
+      "title": "Meilleur prix du marché",
+      "description": "Notre objectif est de vous proposer le prix le plus compétitif du marché. Si vous trouvez une offre plus avantageuse ailleurs, contactez-nous – nous nous efforçons de vous faire une proposition encore meilleure.",
+      "icon": null,
+      "raw": {
+        "id": 14,
+        "title": "Meilleur prix du marché",
+        "description": "Notre objectif est de vous proposer le prix le plus compétitif du marché. Si vous trouvez une offre plus avantageuse ailleurs, contactez-nous – nous nous efforçons de vous faire une proposition encore meilleure.",
+        "order": 1,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Accompagnement personnalisé",
+      "description": "Chaque client compte pour nous, et nous offrons un conseil personnalisé sur toutes les questions. Notre équipe vous aide volontiers et trouve la meilleure solution pour vos besoins.",
+      "icon": null,
+      "raw": {
+        "id": 15,
+        "title": "Accompagnement personnalisé",
+        "description": "Chaque client compte pour nous, et nous offrons un conseil personnalisé sur toutes les questions. Notre équipe vous aide volontiers et trouve la meilleure solution pour vos besoins.",
+        "order": 2,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Qualité maximale",
+      "description": "Nous n'utilisons que des matières de qualité et respectons des normes de production strictes. Nos sacs en coton écologiques sont durables, sûrs et respectueux de l'environnement.",
+      "icon": null,
+      "raw": {
+        "id": 16,
+        "title": "Qualité maximale",
+        "description": "Nous n'utilisons que des matières de qualité et respectons des normes de production strictes. Nos sacs en coton écologiques sont durables, sûrs et respectueux de l'environnement.",
+        "order": 3,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 17,
+      "title": "Possibilité de commander des échantillons",
+      "description": "Avant de passer une commande plus importante, vous pouvez commander des échantillons et vous assurer de la qualité et des caractéristiques de nos produits.",
+      "icon": null,
+      "raw": {
+        "id": 17,
+        "title": "Possibilité de commander des échantillons",
+        "description": "Avant de passer une commande plus importante, vous pouvez commander des échantillons et vous assurer de la qualité et des caractéristiques de nos produits.",
+        "order": 4,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 18,
+      "title": "Satisfaction garantie",
+      "description": "La satisfaction client est notre priorité absolue. Nous veillons à ce que chaque commande réponde à vos attentes et, si besoin, trouvons ensemble la meilleure solution.",
+      "icon": null,
+      "raw": {
+        "id": 18,
+        "title": "Satisfaction garantie",
+        "description": "La satisfaction client est notre priorité absolue. Nous veillons à ce que chaque commande réponde à vos attentes et, si besoin, trouvons ensemble la meilleure solution.",
+        "order": 5,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Livraison rapide",
+      "description": "Nous livrons les commandes rapidement et de façon fiable à la date convenue. Nos partenaires logistiques s'assurent que votre commande arrive à temps – également en France.",
+      "icon": null,
+      "raw": {
+        "id": 19,
+        "title": "Livraison rapide",
+        "description": "Nous livrons les commandes rapidement et de façon fiable à la date convenue. Nos partenaires logistiques s'assurent que votre commande arrive à temps – également en France.",
+        "order": 6,
+        "created_at": "2025-07-24T05:45:10.919794+00:00",
+        "updated_at": "2025-07-24T05:45:10.919794+00:00"
+      }
+    }
+  ]
+}

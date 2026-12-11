@@ -1,0 +1,1299 @@
+{
+  "note": "All products in one file. French (fr-FR) for leatex.fr. Translate name, descriptions, SEO, material, color names. Keep id and ET slug. colors = internal Estonian keys (do not change); color_labels = French display names. Prices EUR HT.",
+  "currency": "EUR",
+  "pricesExVat": true,
+  "products": [
+    {
+      "id": "e3ad338a-f274-4e58-8e6a-9d148295ee50",
+      "slug": "eritellimusel-paberkotid",
+      "slug_fr": "sacs-papier-sur-mesure",
+      "name": "Sacs en papier sur mesure",
+      "type": "paper_bag",
+      "model": "2002",
+      "description": "Sacs en papier laminé élégants et résistants, conçus pour les besoins des entreprises. En papier 170 g/m², disponibles en de nombreuses couleurs et avec différents types d’anses. Idéals comme sac publicitaire premium, emballage cadeau ou pour vos événements. Personnalisables avec logo ou message de marque.",
+      "long_description": null,
+      "seo_title": "Sacs en papier sur mesure – Leatex",
+      "seo_description": "Sacs en papier laminé avec logo selon vos spécifications. Papier 170 g/m², nombreuses couleurs et anses. Solution élégante pour l’impression. Demander un devis.",
+      "seo_keywords": "sacs en papier sur mesure, sacs papier laminé, sac papier avec logo, sacs publicitaires entreprise, sacs papier 170g, sacs cadeaux premium, sacs papier imprimés, sacs logo, Leatex",
+      "material": "170 g/m² papier",
+      "sizes": [],
+      "colors": [
+        "valge",
+        "punane",
+        "kollane",
+        "oranz",
+        "pehme_kollane",
+        "roosa",
+        "royal_sinine",
+        "taevasinine",
+        "tume_roheline",
+        "tume_sinine",
+        "granate",
+        "must",
+        "hele_roheline",
+        "lilla",
+        "hall"
+      ],
+      "color_labels": {
+        "valge": "blanc",
+        "punane": "rouge",
+        "kollane": "jaune",
+        "oranz": "orange",
+        "pehme_kollane": "jaune clair",
+        "roosa": "rose",
+        "royal_sinine": "bleu roi",
+        "taevasinine": "bleu ciel",
+        "tume_roheline": "vert foncé",
+        "tume_sinine": "bleu foncé",
+        "granate": "bordeaux",
+        "must": "noir",
+        "hele_roheline": "vert clair",
+        "lilla": "violet",
+        "hall": "gris"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.5,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "d4162c00-0117-40df-a024-0a43d4595921",
+      "slug": "keskmised-jutekotid",
+      "slug_fr": "sacs-a-cordon-moyens",
+      "name": "Sacs à cordon moyens 150 g",
+      "type": "drawstring_bag",
+      "model": "3001",
+      "description": "Sacs à cordon pratiques en coton 150 g/m² pour petits articles ou emballage cadeau. Quatre tailles (9×12, 10×13, 11×15, 12×15 cm) et cinq couleurs. Idéals à personnaliser avec logo — parfaits pour événements, campagnes et objets pub.",
+      "long_description": null,
+      "seo_title": "Sacs à cordon avec logo – Leatex",
+      "seo_description": "Sacs à cordon moyens en coton 150 g/m², tailles 9×12–12×15 cm. Pour petits produits et impression logo. 5 couleurs. Demander un devis chez Leatex.",
+      "seo_keywords": "sacs à cordon moyens, sac à cordon avec logo, pochon coton cadeau, petits sacs à cordon, sac à cordon imprimé, pochon coton 150g, sac 9x12, sac 10x13, sac 12x15, Leatex",
+      "material": "150 g/m² coton",
+      "sizes": [
+        "9x12cm",
+        "10x13cm",
+        "11x15cm",
+        "12x15cm"
+      ],
+      "colors": [
+        "naturalne",
+        "taevasinine",
+        "valge",
+        "must",
+        "punane"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "taevasinine": "bleu ciel",
+        "valge": "blanc",
+        "must": "noir",
+        "punane": "rouge"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.43,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "742aa006-0191-438e-8ee8-392f38c71f77",
+      "slug": "velvet-kotid",
+      "slug_fr": "pochons-en-velours",
+      "name": "Pochons en velours moyens",
+      "type": "drawstring_bag",
+      "model": "4001",
+      "description": "Les pochons en velours moyens conviennent parfaitement à l’emballage élégant de cadeaux, produits ou supports promotionnels. Le matériau premium doux apporte une touche luxueuse ; le cordon est pratique. Disponibles en quatre couleurs élégantes et personnalisables avec logo.",
+      "long_description": null,
+      "seo_title": "Pochons en velours avec logo – Leatex",
+      "seo_description": "Pochons en velours élégants pour petits et moyens produits. Quatre couleurs — idéals comme pochon cadeau ou emballage produit imprimé. Demander un devis.",
+      "seo_keywords": "pochons en velours, pochon velours avec logo, emballage cadeau luxueux, pochon cadeaux, pochon objet pub, pochon velours imprimé, sacs à cordon doux, Leatex",
+      "material": "180 g/m² velours",
+      "sizes": [
+        "11x20cm",
+        "12x15cm",
+        "13x18cm",
+        "15x20cm"
+      ],
+      "colors": [
+        "must",
+        "roosa",
+        "valge",
+        "punane"
+      ],
+      "color_labels": {
+        "must": "noir",
+        "roosa": "rose",
+        "valge": "blanc",
+        "punane": "rouge"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "fc514fc9-fa97-4b24-acfb-07f7b20cb426",
+      "slug": "laiad-kandekotidd",
+      "slug_fr": "sacs-tissu-larges",
+      "name": "Sacs en tissu larges 220 g",
+      "type": "cotton_bag",
+      "model": "1012",
+      "description": "Sac en tissu robuste et spacieux en coton 220 g/m². La forme large et les anses de 4 cm de large en font le choix idéal pour objets volumineux, documents ou produits. Teinte naturelle et matière résistante, adaptées au quotidien, au marketing et comme sac cadeau.",
+      "long_description": null,
+      "seo_title": "Sacs en tissu larges avec logo – Leatex",
+      "seo_description": "Sac en coton spacieux 220 g/m², format 42×38+10+10 cm. Modèle large et anses solides. Naturel — idéal pour impression logo. Demander un devis.",
+      "seo_keywords": "sacs en tissu larges, sacs tissu 220g, grands sacs shopping, sac tissu avec fond, sacs coton imprimés, sac coton naturel, sacs publicitaires, sacs tissu avec logo, Leatex",
+      "material": "220 g/m² coton",
+      "sizes": [
+        "42x38x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "0abbd112-80a9-4420-9376-b2a20ec17d09",
+      "slug": "naturaalsed-puuvillased-kotid",
+      "slug_fr": "sacs-coton-naturel",
+      "name": "Sacs en coton naturel 140 g",
+      "type": "cotton_bag",
+      "model": "1000",
+      "description": "Le sac shopping classique en coton naturel est léger, robuste et écologique pour le quotidien. Coton OEKO-TEX 140 g/m² et longues anses : confortable et idéal pour l’impression logo.",
+      "long_description": null,
+      "seo_title": "Sacs en coton naturel – Leatex",
+      "seo_description": "Sac shopping en coton naturel à longues anses. Coton OEKO-TEX 140 g/m², pour le quotidien ou en objet pub. Taille 38×42 cm. Demander un devis.",
+      "seo_keywords": "sacs en coton, sacs en tissu avec logo, sac tissu naturel, sac épaule coton, sac OEKO-TEX, sac écologique, sac publicitaire, sac 38x42, Leatex",
+      "material": "140 g/m² coton",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "abc21537-a40a-47d0-ae75-81cca784f49c",
+      "slug": "luhikeste-sangadega-kotid",
+      "slug_fr": "sacs-tissu-anses-courtes",
+      "name": "Sacs en tissu à anses courtes 140 g",
+      "type": "cotton_bag",
+      "model": "1000 (S)",
+      "description": "Sac shopping classique en coton naturel 140 g/m² avec anses courtes (35 cm). Idéal pour remettre documents, cadeaux ou produits lors d’événements et salons. Léger, pratique et prêt à imprimer.",
+      "long_description": null,
+      "seo_title": "Sacs tissu anses courtes – Leatex",
+      "seo_description": "Sac en tissu à anses courtes (38×42 cm), 140 g/m². Naturel, prêt à imprimer — idéal pour événements et marketing. Demander un devis chez Leatex.",
+      "seo_keywords": "sacs tissu anses courtes, sac shopping coton 140 g, sac tissu naturel, sac publicitaire, sac tissu imprimé, sac 38x42, sac salon, sac cadeau, Leatex",
+      "material": "140 g/m² coton",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.46,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "6854d7b8-cd22-4d9b-9104-35567bfedb2c",
+      "slug": "noorsangaga-paberkotid",
+      "slug_fr": "sacs-papier-corde",
+      "name": "Sacs en papier à anses corde",
+      "type": "paper_bag",
+      "model": "2005",
+      "description": "Sacs en papier kraft marron et blanc de qualité, en papier kraft 110 g/m² avec anses corde robustes. Solution d’emballage élégante et stable pour produits, cadeaux ou supports promo. Adaptés à l’impression logo et à une présentation corporate soignée.",
+      "long_description": null,
+      "seo_title": "Sacs papier à anses corde – Leatex",
+      "seo_description": "Sacs kraft résistants à anses corde, papier 110 g/m². Présentables et prêts à imprimer pour cadeaux et produits. Demander un devis chez Leatex.",
+      "seo_keywords": "sacs papier anses corde, sac kraft marron, sacs papier kraft, sac papier 110g, sacs publicitaires imprimés, sac cadeau représentatif, sacs papier avec logo, sacs logo, Leatex",
+      "material": "110 g/m² papier kraft",
+      "sizes": [
+        "17x7x25cm",
+        "11x9x40cm",
+        "24x9x32cm",
+        "30x10x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "valge": "blanc"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.55,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "20895d03-dbd1-44e4-b763-4d9a2217f3ed",
+      "slug": "taaskasutatud-riidest-kotid",
+      "slug_fr": "sacs-shopping-polyester-recycle",
+      "name": "Sacs shopping en polyester recyclé 140 g",
+      "type": "cotton_bag",
+      "model": "1002",
+      "description": "Sac shopping écologique qui allie le coton à la durabilité du polyester recyclé. Taille 38×42 cm, matière 140 g/m², longues anses (70 cm) pour un port confortable. Naturel et bien adapté à l’impression logo.",
+      "long_description": null,
+      "seo_title": "Sacs polyester recyclé – Leatex",
+      "seo_description": "Sac en tissu coton avec polyester recyclé. Robuste, écologique et prêt à imprimer pour le quotidien. Demander un devis dès maintenant chez Leatex.",
+      "seo_keywords": "sac polyester recyclé, sac shopping coton, sac tissu naturel, sac écologique, sac tissu imprimé, sac longues anses, sac 38x42, Leatex",
+      "material": "140 g/m² coton + polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.78,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "85cb9cc7-bd72-4aa7-aed2-5a07266b14ec",
+      "slug": "paberkotid-urituseks",
+      "slug_fr": "sacs-papier-evenements",
+      "name": "Sacs en papier pour événements",
+      "type": "paper_bag",
+      "model": "2012",
+      "description": "Sacs kraft moyens pratiques en six couleurs. En papier résistant avec anses torsadées pour un port confortable. Format 24×10×32 cm — idéal pour emballer produits, cadeaux ou supports promo. Surface prête à imprimer pour logo ou design.",
+      "long_description": null,
+      "seo_title": "Sacs papier pour événements – Leatex",
+      "seo_description": "Sacs kraft moyens à anses torsadées, 6 couleurs. Format 24×10×32 cm, prêts à imprimer — idéals pour cadeaux et produits. Demander un devis.",
+      "seo_keywords": "sacs kraft, sacs papier colorés, anses torsadées, sacs publicitaires imprimés, sac papier 24x10x32, sacs papier événement, sac papier écologique, sacs papier avec logo, Leatex",
+      "material": "100 g/m² papier kraft",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "punane",
+        "tume_roheline",
+        "must",
+        "hele_roheline",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "punane": "rouge",
+        "tume_roheline": "vert foncé",
+        "must": "noir",
+        "hele_roheline": "vert clair",
+        "royal_sinine": "bleu roi",
+        "kollane": "jaune"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "3e6c8953-ea96-480a-997a-0256ff7e9220",
+      "slug": "reklaam-paberkotid",
+      "slug_fr": "sacs-papier-pastel",
+      "name": "Sacs en papier pastel",
+      "type": "paper_bag",
+      "model": "2003",
+      "description": "Sacs en papier élégants aux tons pastel doux — idéals comme sac cadeau, pour événements ou emballage de marque. En papier kraft résistant avec anses torsadées, en trois couleurs élégantes. Bien adaptés à l’impression logo.",
+      "long_description": null,
+      "seo_title": "Sacs papier pastel imprimés – Leatex",
+      "seo_description": "Sacs en papier pastel à anses torsadées. En 3 couleurs, prêts à imprimer. Idéals pour cadeaux et marketing. Demander un devis chez Leatex.",
+      "seo_keywords": "sacs papier pastel, sacs cadeaux colorés, anses torsadées, sacs publicitaires imprimés, sacs papier avec logo, sacs logo, sac cadeau, Leatex",
+      "material": "90 g/m² papier kraft",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x32cm"
+      ],
+      "colors": [
+        "roosa",
+        "taevasinine",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "roosa": "rose",
+        "taevasinine": "bleu ciel",
+        "hele_roheline": "vert clair"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.33,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "378233b3-d8f3-49cb-85a4-e713776b28a5",
+      "slug": "premium-paberkotid-noorsangadega",
+      "slug_fr": "sacs-papier-premium",
+      "name": "Sacs en papier premium à anses corde",
+      "type": "paper_bag",
+      "model": "2009",
+      "description": "Sacs en papier premium exclusifs en papier résistant 110 g/m². Anses corde robustes et coloris soignés pour un look luxueux. Idéals comme emballage cadeau, pour événements ou comme sac publicitaire de marque. Logo ou design imprimables.",
+      "long_description": null,
+      "seo_title": "Sacs en papier premium – Leatex",
+      "seo_description": "Sacs papier premium de qualité à anses corde, papier 110 g/m². En 4 couleurs, idéals pour impression et emballage cadeau. Demander un devis.",
+      "seo_keywords": "sacs papier premium, sacs papier anses corde, sac papier luxueux, sac papier 110g, sacs cadeaux, sacs publicitaires imprimés, sacs papier avec logo, Leatex",
+      "material": "110 g/m² papier kraft",
+      "sizes": [
+        "30x10x40cm",
+        "17x7x25cm",
+        "24x9x32cm",
+        "11x9x40cm"
+      ],
+      "colors": [
+        "royal_sinine",
+        "tume_roheline",
+        "must",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "royal_sinine": "bleu roi",
+        "tume_roheline": "vert foncé",
+        "must": "noir",
+        "tume_sinine": "bleu foncé"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.62,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "481742b8-2f65-4034-8d91-bafac28486f4",
+      "slug": "promokotid-paberist",
+      "slug_fr": "sacs-promo-papier",
+      "name": "Sacs publicitaires en papier",
+      "type": "paper_bag",
+      "model": "2008",
+      "description": "Sacs publicitaires pratiques et visibles en papier kraft 100 g/m². En six couleurs — idéals pour événements, campagnes ou emballage cadeau. Format généreux (30×17×34 cm) et option d’impression pour que votre marque reste visible.",
+      "long_description": null,
+      "seo_title": "Sacs publicitaires en papier – Leatex",
+      "seo_description": "Sacs publicitaires en papier kraft 100 g/m², format 30×17×34 cm. Disponibles en 6 couleurs. Pour événements, marketing et impression logo. Demander un devis.",
+      "seo_keywords": "sacs publicitaires, sacs promo papier, sacs papier colorés, kraft 100g, sac papier imprimé, sacs événement, sacs logo, sacs cadeaux, Leatex",
+      "material": "100 g/m² papier kraft",
+      "sizes": [
+        "30x17x34cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "tume_sinine",
+        "kollane",
+        "must",
+        "punane",
+        "hele_roheline"
+      ],
+      "color_labels": {
+        "tume_roheline": "vert foncé",
+        "tume_sinine": "bleu foncé",
+        "kollane": "jaune",
+        "must": "noir",
+        "punane": "rouge",
+        "hele_roheline": "vert clair"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.49,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "f60da90f-2c8a-4157-96bf-76f416a51c69",
+      "slug": "pruunid-paberkotid",
+      "slug_fr": "sacs-papier-marron",
+      "name": "Sacs en papier marron 90 g",
+      "type": "paper_bag",
+      "model": "2001",
+      "description": "Sacs kraft marron classiques à anses torsadées — robustes et écologiques pour emballer des produits, pour la pub ou les cadeaux. En papier kraft 90 g/m² et idéals aussi à personnaliser par impression.",
+      "long_description": null,
+      "seo_title": "Sacs kraft marron – Leatex",
+      "seo_description": "Sacs kraft marron à anses torsadées. Papier 90 g/m², prêts à imprimer. Emballage écologique pour produits et objets pub. Demander un devis.",
+      "seo_keywords": "sacs papier marron, sacs kraft, anses torsadées, sac papier publicitaire, kraft 90g, sac cadeau marron, sacs papier avec logo, Leatex",
+      "material": "90 g/m² papier kraft",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.19,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "e9177cf8-0635-4550-be0c-913dab90c9da",
+      "slug": "puuvillased-kotidd",
+      "slug_fr": "sacs-coton-180g",
+      "name": "Sacs en coton 180 g",
+      "type": "cotton_bag",
+      "model": "1007",
+      "description": "Sac shopping robuste en coton 180 g/m² pour le quotidien. Matière naturelle certifiée OEKO-TEX pour la sécurité et la qualité. Longues anses de 70 cm — confortables à la main ou à l’épaule. Excellent choix pour impression et communication.",
+      "long_description": null,
+      "seo_title": "Sacs en coton imprimés – Leatex",
+      "seo_description": "Sac en coton de qualité, tissu 180 g/m², certifié OEKO-TEX. Robuste et écologique pour l’impression. Taille 38×42 cm. Demander un devis.",
+      "seo_keywords": "sacs en coton, sac shopping coton 180 g, sac tissu robuste, sac OEKO-TEX, sac coton naturel, sac publicitaire, sac tissu imprimé, sacs tissu avec logo, sac 38x42, Leatex",
+      "material": "180 g/m² coton",
+      "sizes": [],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "913d08ae-0bbc-463f-9e17-d03a5c29b400",
+      "slug": "puuvillased-seljakotid",
+      "slug_fr": "sacs-de-sport-coton",
+      "name": "Sacs de sport en coton 140 g",
+      "type": "shoebag",
+      "model": "5000",
+      "description": "Sac à cordon léger et robuste en coton 140 g/m² — portable comme un sac à dos. Idéal pour événements, cadeaux ou support publicitaire. Teinte naturelle et option d’impression en font une solution de marque idéale.",
+      "long_description": null,
+      "seo_title": "Sacs de sport coton imprimés – Leatex",
+      "seo_description": "Sac de sport en coton naturel, tissu 140 g/m². Taille 38×46 cm. Léger, réutilisable et adapté à l’impression logo. Demander un devis dès maintenant.",
+      "seo_keywords": "sac de sport, sac de sport avec logo, sac à dos coton cordon, pochon sac à dos, sac de sport imprimé, sac de sport naturel, sac 38x46, objet pub, coton 140g, Leatex",
+      "material": "140 g/m² coton",
+      "sizes": [
+        "38x46cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.16,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "c5fec840-455f-4501-9802-4adde3186b64",
+      "slug": "soodsad-paberkotid",
+      "slug_fr": "sacs-papier-economiques",
+      "name": "Sacs en papier économiques",
+      "type": "paper_bag",
+      "model": "2011",
+      "description": "Sacs en papier de qualité à prix abordable, en papier kraft 100 g/m². En six couleurs et idéals à personnaliser par impression. Format compact (24×10×32 cm) — adapté aux petits produits, cadeaux ou supports promo.",
+      "long_description": null,
+      "seo_title": "Sacs papier économiques logo – Leatex",
+      "seo_description": "Sacs papier économiques en kraft 100 g/m², en 6 couleurs. Format 24×10×32 cm — idéals pour impression et emballage cadeau. Demander un devis.",
+      "seo_keywords": "sacs papier économiques, sacs papier colorés, kraft 100g, sacs papier imprimés, sacs publicitaires, sacs papier avec logo, sac papier 24x10x32, sacs cadeaux, Leatex",
+      "material": "100 g/m² papier kraft",
+      "sizes": [
+        "24x10x32cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "kollane",
+        "royal_sinine",
+        "must",
+        "tume_roheline",
+        "punane"
+      ],
+      "color_labels": {
+        "hele_roheline": "vert clair",
+        "kollane": "jaune",
+        "royal_sinine": "bleu roi",
+        "must": "noir",
+        "tume_roheline": "vert foncé",
+        "punane": "rouge"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.31,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "849cc50f-2869-4df8-a5b9-a312168477b3",
+      "slug": "sussikotid-kooli-lasteaeda",
+      "slug_fr": "sacs-de-sport-ecole-creche",
+      "name": "Sacs de sport avec fond 140 g",
+      "type": "shoebag",
+      "model": "5001",
+      "description": "Sacs de sport légers et robustes en coton 140 g/m². Idéals pour l’école, la crèche, les événements ou comme cadeau. Modèle à fond élargi (10 cm) pour pantoufles ou petits objets. Surface imprimable pour logo ou message.",
+      "long_description": null,
+      "seo_title": "Sacs de sport école crèche – Leatex",
+      "seo_description": "Sacs de sport coton 140 g/m², format 38×42×10 cm. Légers et prêts à imprimer — idéals pour école, crèche ou objet pub. Demander un devis.",
+      "seo_keywords": "sac de sport, sac de sport coton, sac de sport imprimé, sac école, sac crèche, sac pantoufles, 38x42x10, sac avec logo, coton 140g, Leatex",
+      "material": "140 g/m² coton",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.24,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "9917d7f4-5ac7-4e7b-83e6-7f1ab2afbb48",
+      "slug": "suured-puuvillased-kotid",
+      "slug_fr": "grands-sacs-coton",
+      "name": "Grands sacs en coton 220 g",
+      "type": "cotton_bag",
+      "model": "1011G",
+      "description": "Sac de courses spacieux et robuste en coton 220 g/m². Côtés et fond élargis pour plus de volume ; longues anses pour un port confortable. Le noir est professionnel. Aussi disponible en d’autres couleurs. Idéal pour la pub ou le quotidien.",
+      "long_description": null,
+      "seo_title": "Grands sacs coton avec logo – Leatex",
+      "seo_description": "Grand sac en coton, 220 g/m². Modèle avec fond (38×42+10+10 cm) et longues anses. Solide, prêt à imprimer, en cinq couleurs. Demander un devis.",
+      "seo_keywords": "sac coton noir, sac shopping 220g, grand sac tissu, sac tissu avec fond, sac coton robuste, sac publicitaire, sac tissu imprimé, sacs tissu avec logo, 38x42+10+10, Leatex",
+      "material": "220 g/m² coton",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "hall",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "must": "noir",
+        "tume_sinine": "bleu foncé",
+        "hall": "gris",
+        "royal_sinine": "bleu roi"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.55,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "af502b57-237d-447a-bcd8-487269374956",
+      "slug": "suured-nooriga-kotid",
+      "slug_fr": "grands-sacs-a-cordon",
+      "name": "Grands sacs à cordon coton 150 g",
+      "type": "drawstring_bag",
+      "model": "3003",
+      "description": "Sacs à cordon robustes en coton 150 g/m² pour objets plus grands, affaires de voyage ou linge. Plusieurs tailles (13×27–30×40 cm) et cinq couleurs. Légers, réutilisables et imprimables avec logo entreprise — idéals pour voyages, hôtels ou emballage cadeau de marque.",
+      "long_description": null,
+      "seo_title": "Grands sacs à cordon logo – Leatex",
+      "seo_description": "Grands sacs à cordon en coton, tailles 13×27–30×40 cm. Tissu 150 g/m², pour linge ou voyage. 5 couleurs, imprimables. Demander un devis dès maintenant.",
+      "seo_keywords": "grands sacs à cordon, sac linge coton, sac voyage coton, sac tissu 150g, sacs linge de marque, sac 30x40, sacs imprimés, sacs éco, sac affaires voyage, Leatex",
+      "material": "150 g/m² coton",
+      "sizes": [
+        "13x27cm",
+        "15x20cm",
+        "13x37cm",
+        "18x24cm",
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge",
+        "must",
+        "punane",
+        "taevasinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "valge": "blanc",
+        "must": "noir",
+        "punane": "rouge",
+        "taevasinine": "bleu ciel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.66,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "cab61813-0da6-465c-bc1c-ddeea39f347b",
+      "slug": "suured-riidest-kandekotid",
+      "slug_fr": "grands-sacs-tissu",
+      "name": "Grands sacs en tissu 180 g",
+      "type": "cotton_bag",
+      "model": "1009",
+      "description": "Sac shopping spacieux en coton robuste 180 g/m² avec fond et côtés élargis. Naturel et anses de 70 cm — idéal pour le quotidien, les courses ou comme support publicitaire. Bien adapté à l’impression logo.",
+      "long_description": null,
+      "seo_title": "Grands sacs en tissu 180 g – Leatex",
+      "seo_description": "Grand sac coton 180 g/m² avec fond élargi. Naturel, format 38×42+10+10 cm. Robuste et prêt à imprimer pour les entreprises. Demander un devis.",
+      "seo_keywords": "grand sac shopping coton, sac tissu avec fond, sac tissu 180g, sac coton naturel, sac publicitaire imprimé, sac écologique, 38x42+10+10, sacs tissu avec logo, Leatex",
+      "material": "180 g/m² coton",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.93,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "e715acf3-a47f-44ff-990a-1400df2b5ac2",
+      "slug": "sametkotid-logoga-esemetele",
+      "slug_fr": "grands-pochons-velours",
+      "name": "Grands pochons en velours pour cadeaux",
+      "type": "drawstring_bag",
+      "model": "4002",
+      "description": "Pochons en velours élégants et spacieux pour cadeaux plus grands, produits ou matériel de campagne. Velours doux et luxueux avec cordon pratique. En plusieurs couleurs et imprimables avec votre logo ou message d’entreprise.",
+      "long_description": null,
+      "seo_title": "Grands pochons velours imprimés – Leatex",
+      "seo_description": "Pochons cadeau en velours spacieux avec option d’impression. Idéals pour grands produits et cadeaux. En 4 couleurs — doux et présentables. Demander un devis.",
+      "seo_keywords": "grands pochons velours, pochon cadeau velours, sacs imprimés, pochons pub, pochon velours cordon, emballage luxueux, pochon cadeau avec logo, pochon cadeau, Leatex",
+      "material": "180 g/m² velours",
+      "sizes": [
+        "22x30cm",
+        "26x35cm",
+        "30x40cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "noir",
+        "valge": "blanc",
+        "punane": "rouge",
+        "roosa": "rose"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "204795ee-8796-45e0-8aef-dfc9ca7ca93f",
+      "slug": "suured-riidekotid",
+      "slug_fr": "grands-sacs-tissu-twill",
+      "name": "Grands sacs en tissu twill 240 g",
+      "type": "cotton_bag",
+      "model": "1011",
+      "description": "Sac shopping avec fond en coton robuste 240 g/m² pour le quotidien, les événements et les cadeaux. Longues anses de 70 cm — confortables à l’épaule ou à la main. En deux couleurs : naturel et noir. Idéal pour l’impression.",
+      "long_description": null,
+      "seo_title": "Grands sacs tissu twill – Leatex",
+      "seo_description": "Sac coton robuste 240 g/m² avec volume supplémentaire : 38×42 cm et fond 10 cm. Anses 70 cm. Prêt à imprimer et résistant. Demander un devis chez Leatex.",
+      "seo_keywords": "grands sacs en tissu, sac tissu twill, sac coton 240g, sac tissu avec fond, sacs tissu avec logo, sac tissu imprimé, Leatex",
+      "material": "240 g/m² twill",
+      "sizes": [
+        "38x42x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "must": "noir"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.45,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "9a0f9aec-4eaa-4759-82ed-fa80641dc5e2",
+      "slug": "suured-kangast-kotid",
+      "slug_fr": "grands-sacs-eco",
+      "name": "Grands sacs éco 140 g",
+      "type": "cotton_bag",
+      "model": "1005",
+      "description": "Sac shopping en coton pratique avec panneaux latéraux élargis — plus de capacité que le modèle classique. En coton OEKO-TEX 140 g/m², en deux couleurs : naturel et noir. Avec longues anses de 70 cm, idéal pour le quotidien et l’impression logo.",
+      "long_description": null,
+      "seo_title": "Grands sacs éco avec logo – Leatex",
+      "seo_description": "Sac coton avec fond (38×42+10+10 cm), certifié OEKO-TEX. Naturel ou noir. Spacieux et prêt à imprimer. Demander un devis dès maintenant.",
+      "seo_keywords": "sac coton avec fond, sac tissu noir ou naturel, grand sac coton, sac shopping OEKO-TEX, sac publicitaire imprimé, sac 38x42+10+10, sacs éco, sac shopping spacieux, Leatex",
+      "material": "140 g/m² coton",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "must": "noir"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.95,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "53676ba0-2353-4b49-956f-2ac2040b1341",
+      "slug": "umbertoodeldud-riidest-kotid",
+      "slug_fr": "grands-sacs-matiere-recyclee",
+      "name": "Grands sacs en matière recyclée 140 g",
+      "type": "cotton_bag",
+      "model": "1006",
+      "description": "Sac de courses spacieux et écologique en coton et polyester recyclé. Modèle à fond et côtés élargis pour plus de capacité — idéal pour salons, courses ou comme objet pub. Naturel, tissu 140 g/m² et longues anses : confortable et favorable à l’impression.",
+      "long_description": null,
+      "seo_title": "Sacs en matière recyclée – Leatex",
+      "seo_description": "Sac shopping coton spacieux avec polyester recyclé. Côtés élargis (38×42+10+10 cm), naturel et prêt à imprimer. Demander un devis.",
+      "seo_keywords": "grand sac shopping coton, sac recyclé, sac tissu avec fond, polyester recyclé, sac publicitaire, sac écologique, 38x42+10+10, sac tissu spacieux, Leatex",
+      "material": "140 g/m² coton + polyester",
+      "sizes": [
+        "38x42x10x10cm"
+      ],
+      "colors": [
+        "naturalne"
+      ],
+      "color_labels": {
+        "naturalne": "naturel"
+      },
+      "badges": [],
+      "base_price_eur_ex_vat": 1.18,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "c803cd70-dc5a-48e3-8afd-3574e3ff1450",
+      "slug": "logoga-paberkotid",
+      "slug_fr": "sacs-kraft-avec-logo",
+      "name": "Sacs kraft résistants 100 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Sacs en papier robustes en papier kraft 100–110 g/m² — idéals pour emballer des produits, pour la pub ou les cadeaux. Marron/blanc classique et construction stable pour une bonne capacité de charge. En quatre tailles. Aussi imprimables avec logo.",
+      "long_description": null,
+      "seo_title": "Sacs kraft avec logo – Leatex",
+      "seo_description": "Sacs kraft marron 100–110 g/m² en quatre tailles. Stables, naturels et prêts à imprimer — idéals pour produits et marketing. Demander un devis.",
+      "seo_keywords": "sacs papier résistants, sacs kraft, sacs publicitaires marron, sacs papier imprimés, sac papier 100g, sac kraft 110g, sacs papier avec logo, sacs logo, Leatex",
+      "material": "100 g/m² papier kraft",
+      "sizes": [
+        "18x8x22cm",
+        "30x12x40cm",
+        "35x15x40cm",
+        "24x10x34cm"
+      ],
+      "colors": [
+        "naturalne",
+        "valge"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "valge": "blanc"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "c77e8a37-b71a-46cb-9853-9cf31f0867e1",
+      "slug": "riidest-kotid-220g",
+      "slug_fr": "sacs-tissu-robustes-220g",
+      "name": "Sacs en tissu robustes 220 g",
+      "type": "cotton_bag",
+      "model": "1010G",
+      "description": "Sac shopping en coton robuste 220 g/m² — idéal pour le quotidien, la pub ou comme cadeau. Longues anses de 70 cm pour un port confortable. En quatre couleurs : naturel, noir, bleu foncé et bleu roi. Idéal pour l’impression.",
+      "long_description": null,
+      "seo_title": "Sacs tissu robustes 220 g – Leatex",
+      "seo_description": "Sacs coton robustes 220 g/m² : naturel, noir, bleu foncé et bleu roi. Qualité, réutilisables et prêts à imprimer. Demander un devis.",
+      "seo_keywords": "sacs coton robustes, sac tissu 220g, sac shopping coton 220 g, sac tissu noir, sac shopping bleu, sac coton naturel, sac tissu imprimé, Leatex",
+      "material": "220 g/m² coton",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "tume_sinine",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "must": "noir",
+        "tume_sinine": "bleu foncé",
+        "royal_sinine": "bleu roi"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.88,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "ed4365e9-9be9-479a-8295-89b39c1bc378",
+      "slug": "tugevad-puuvillased-sussikotid",
+      "slug_fr": "sacs-de-sport-robustes",
+      "name": "Sacs de sport robustes 220 g",
+      "type": "shoebag",
+      "model": "5002",
+      "description": "Sacs de sport robustes en coton 220 g/m² — idéals pour un usage quotidien à l’école, en crèche ou comme sac sport. En deux couleurs : naturel et noir. Avec impression, utilisables comme objet pub ou cadeau.",
+      "long_description": null,
+      "seo_title": "Sacs de sport robustes 220 g – Leatex",
+      "seo_description": "Sacs de sport coton en tissu 220 g/m², noir ou naturel. Robustes et prêts à imprimer — parfaits pour école ou marketing. Demander un devis.",
+      "seo_keywords": "sacs de sport robustes, coton 220g, sac de sport noir, sac de sport naturel, sac de sport, sacs imprimés, sac école, pochon pub, pochon coton avec logo, Leatex",
+      "material": "220 g/m² coton",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "must": "noir"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1.75,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "5ac6bf1d-3268-43db-a26b-0332cfb2c8d6",
+      "slug": "paberkotide-muuk",
+      "slug_fr": "sacs-papier-blancs-110g",
+      "name": "Sacs papier blancs résistants 110 g",
+      "type": "paper_bag",
+      "model": "2004",
+      "description": "Sacs kraft blancs de qualité et robustes en papier 110 g/m². Idéals pour emballer produits, cadeaux ou supports promo. La surface blanche convient bien à l’impression logo ; quatre tailles offrent de la flexibilité pour chaque usage.",
+      "long_description": null,
+      "seo_title": "Sacs papier blancs avec logo – Leatex",
+      "seo_description": "Sacs kraft blancs en papier 100–110 g/m², en quatre tailles. Robustes et prêts à imprimer — pour emballage cadeau et produits. Demander un devis.",
+      "seo_keywords": "sacs papier blancs, sacs kraft résistants, sac papier 100g, sac blanc 110g, sacs publicitaires imprimés, sacs papier 4 tailles, sacs papier avec logo, Leatex",
+      "material": "110 g/m² papier kraft",
+      "sizes": [
+        "18x8x22cm",
+        "24x10x34cm",
+        "30x12x40cm",
+        "35x15x40cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "blanc"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.35,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "afeb1070-2c70-43d3-8160-16f643fb769a",
+      "slug": "puuvillasest-riidest-kotid",
+      "slug_fr": "sacs-tissu-twill",
+      "name": "Sacs en tissu twill 240 g",
+      "type": "cotton_bag",
+      "model": "1010",
+      "description": "Sac en coton dense 240 g/m² — conçu pour une longue durée d’utilisation. Anses 70 cm pour le port à l’épaule, matière solide et surface lisse en font le sac d’impression idéal. Couleurs : naturel, noir, bleu foncé, rouge.",
+      "long_description": null,
+      "seo_title": "Sacs tissu twill imprimés – Leatex",
+      "seo_description": "Sacs coton robustes 240 g/m² avec impression. Anses 70 cm, quatre couleurs (naturel, noir, bleu foncé, rouge). Demander un devis chez Leatex.",
+      "seo_keywords": "sacs en tissu, sacs tissu robustes, sacs en coton, sacs twill, sacs tissu avec logo, sac tissu twill, Leatex",
+      "material": "240 g/m² twill",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "naturalne",
+        "must",
+        "punane",
+        "tume_sinine"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "must": "noir",
+        "punane": "rouge",
+        "tume_sinine": "bleu foncé"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "df4b4a04-fe5b-4734-aaec-817ab9f15493",
+      "slug": "valged-paberkotid",
+      "slug_fr": "sacs-papier-blancs",
+      "name": "Sacs en papier blancs 90 g",
+      "type": "paper_bag",
+      "model": "2000",
+      "description": "Sacs en papier blancs sobres et élégants en papier kraft résistant 90 g/m². Les anses torsadées renforcent la durabilité — adaptés pour emballer des produits, pour la pub et les cadeaux. Surface prête à imprimer pour logo ou design.",
+      "long_description": null,
+      "seo_title": "Sacs papier blancs à anses – Leatex",
+      "seo_description": "Sacs kraft blancs à anses torsadées, papier 90 g/m². Stables et prêts à imprimer pour emballer des produits ou pour le marketing. Demander un devis.",
+      "seo_keywords": "sacs papier blancs, sacs papier anses torsadées, sac kraft blanc, sacs publicitaires papier, sac papier 90g, sac papier avec logo, sac cadeau, Leatex",
+      "material": "90 g/m² papier kraft",
+      "sizes": [
+        "18x8x21cm",
+        "25x11x32cm",
+        "25x15x32cm",
+        "32x12x41cm",
+        "34x20x35cm"
+      ],
+      "colors": [
+        "valge"
+      ],
+      "color_labels": {
+        "valge": "blanc"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.24,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "8a677fd1-7076-4e49-80e8-a9f9bd7fac85",
+      "slug": "kraft-paberkotid-muuk",
+      "slug_fr": "petits-sacs-kraft",
+      "name": "Petits sacs kraft",
+      "type": "paper_bag",
+      "model": "2013",
+      "description": "Petits sacs kraft compacts et robustes en papier 100 g/m². Anses torsadées pour un port confortable. En six couleurs — idéals pour petits produits, cadeaux ou supports promo. Surface prête à imprimer et tarifs volume : un excellent choix pour les entreprises.",
+      "long_description": null,
+      "seo_title": "Petits sacs kraft imprimés – Leatex",
+      "seo_description": "Petits sacs kraft 100 g/m² à anses torsadées, 6 couleurs. Format 18×8×22 cm, prêts à imprimer et en gros. Demander un devis dès maintenant.",
+      "seo_keywords": "petits sacs kraft, sacs papier colorés, sacs papier gros, sac papier 100g, anses torsadées, sac papier imprimé, sacs papier avec logo, Leatex",
+      "material": "100 g/m² papier kraft",
+      "sizes": [
+        "18x8x22cm"
+      ],
+      "colors": [
+        "tume_roheline",
+        "hele_roheline",
+        "must",
+        "punane",
+        "royal_sinine",
+        "kollane"
+      ],
+      "color_labels": {
+        "tume_roheline": "vert foncé",
+        "hele_roheline": "vert clair",
+        "must": "noir",
+        "punane": "rouge",
+        "royal_sinine": "bleu roi",
+        "kollane": "jaune"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.28,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "ec807d22-07da-4527-b4ef-7cb899205db4",
+      "slug": "vaiksed-kotid-nooriga",
+      "slug_fr": "petits-sacs-a-cordon",
+      "name": "Petits sacs à cordon 150 g",
+      "type": "drawstring_bag",
+      "model": "3000",
+      "description": "Sac à cordon compact et léger en coton 150 g/m² — idéal pour petits articles, bijoux, échantillons ou cadeaux. Tailles 6×8 et 8×10 cm, en cinq couleurs. Pratique, réutilisable et personnalisable pour événements ou accompagnements produit.",
+      "long_description": null,
+      "seo_title": "Petits sacs à cordon logo – Leatex",
+      "seo_description": "Sacs à cordon coton 6×8 et 8×10 cm, tissu 150 g/m². Pour petits produits. 5 couleurs, prêts à imprimer et réutilisables. Demander un devis.",
+      "seo_keywords": "petit sac à cordon, pochon cadeau coton, sac 6x8 cm, pochon coton 150g, sacs à cordon colorés, mini sacs imprimés, sac échantillons, sac tissu avec logo, Leatex",
+      "material": "150 g/m² coton",
+      "sizes": [
+        "6x8cm",
+        "8x10cm"
+      ],
+      "colors": [
+        "naturalne",
+        "punane",
+        "taevasinine",
+        "valge",
+        "must"
+      ],
+      "color_labels": {
+        "naturalne": "naturel",
+        "punane": "rouge",
+        "taevasinine": "bleu ciel",
+        "valge": "blanc",
+        "must": "noir"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.38,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "bbe5787f-f667-408a-8147-bac044c0e6f0",
+      "slug": "logoga-sametkotid-kingutestele",
+      "slug_fr": "petits-pochons-velours",
+      "name": "Petits pochons en velours pour cadeaux",
+      "type": "drawstring_bag",
+      "model": "4000",
+      "description": "Petit pochon en velours élégant et doux — idéal pour cadeaux, bijoux ou petits produits. En tissu velours, plusieurs tailles et quatre couleurs. Le cordon est à la fois pratique et luxueux. Aussi personnalisable avec logo.",
+      "long_description": null,
+      "seo_title": "Petits pochons velours cadeaux – Leatex",
+      "seo_description": "Pochons cadeau en velours doux et compacts pour petits produits et cadeaux. En 4 couleurs et 5 tailles. Luxueux et prêts à imprimer. Demander un devis.",
+      "seo_keywords": "pochon cadeau velours, petit pochon velours, pochon cadeau, pochette bijoux, pochon cordon doux, objets pub, pochon cadeau imprimé, pochon velours avec logo, Leatex",
+      "material": "180 g/m² velours",
+      "sizes": [
+        "6x8cm",
+        "8x10cm",
+        "9x12cm",
+        "10x13cm",
+        "11x14cm"
+      ],
+      "colors": [
+        "must",
+        "valge",
+        "punane",
+        "roosa"
+      ],
+      "color_labels": {
+        "must": "noir",
+        "valge": "blanc",
+        "punane": "rouge",
+        "roosa": "rose"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 1,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "4cfe6c64-25a5-4c5f-a73f-06982086d4b1",
+      "slug": "varvilised-kraft-paberkotid-logoga",
+      "slug_fr": "sacs-kraft-colores",
+      "name": "Sacs kraft colorés",
+      "type": "paper_bag",
+      "model": "2007",
+      "description": "Sacs kraft colorés écologiques et robustes en papier éco 100 g/m². En six teintes — idéals pour emballer des produits, pour événements ou comme sacs cadeaux. Format généreux (30×17×42 cm) et option d’impression pour une solution pratique et visible.",
+      "long_description": null,
+      "seo_title": "Sacs kraft colorés – Leatex",
+      "seo_description": "Sacs papier colorés en kraft éco 100 g/m², format 30×17×42 cm. En 6 teintes — idéals pour impression, cadeaux et événements. Demander un devis.",
+      "seo_keywords": "sacs kraft colorés, sacs papier éco, sacs publicitaires colorés, sac papier 100g, sac papier imprimé, sac écologique, sac papier 30x17x42, sacs papier avec logo, Leatex",
+      "material": "100 g/m² papier kraft",
+      "sizes": [
+        "30x17x42cm"
+      ],
+      "colors": [
+        "kollane",
+        "punane",
+        "tume_sinine",
+        "hele_roheline",
+        "must",
+        "tume_roheline"
+      ],
+      "color_labels": {
+        "kollane": "jaune",
+        "punane": "rouge",
+        "tume_sinine": "bleu foncé",
+        "hele_roheline": "vert clair",
+        "must": "noir",
+        "tume_roheline": "vert foncé"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.53,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "20b5f775-ec32-4dd8-9c95-c153e756870f",
+      "slug": "riidest-kotide-muuk",
+      "slug_fr": "sacs-shopping-colores",
+      "name": "Sacs shopping colorés 140 g",
+      "type": "cotton_bag",
+      "model": "1001",
+      "description": "Sac shopping en coton pratique et visible pour le quotidien. En coton 140 g/m², en neuf couleurs. Avec longues anses (70 cm), confortable à l’épaule et bien adapté à l’impression logo.",
+      "long_description": null,
+      "seo_title": "Sacs shopping colorés – 9 couleurs – Leatex",
+      "seo_description": "Sacs shopping coton en 9 couleurs. Tissu 140 g/m², longues anses et adaptés à l’impression logo. Idéals pour le quotidien ou le marketing. Demander un devis.",
+      "seo_keywords": "sacs coton colorés, sacs tissu 9 couleurs, sac shopping imprimé, sac publicitaire, sac en coton, sac longues anses, sac tissu coloré, sacs tissu avec logo, Leatex",
+      "material": "140 g/m² coton",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "punane",
+        "oranz",
+        "kollane",
+        "must",
+        "royal_sinine",
+        "hall",
+        "hele_roheline",
+        "granate",
+        "lilla"
+      ],
+      "color_labels": {
+        "punane": "rouge",
+        "oranz": "orange",
+        "kollane": "jaune",
+        "must": "noir",
+        "royal_sinine": "bleu roi",
+        "hall": "gris",
+        "hele_roheline": "vert clair",
+        "granate": "bordeaux",
+        "lilla": "violet"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.75,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "5d4d7c36-4824-4c76-8dab-e7087f274d7d",
+      "slug": "varvilised-paberkotid-uritustele",
+      "slug_fr": "sacs-papier-colores",
+      "name": "Sacs en papier colorés pour événements",
+      "type": "paper_bag",
+      "model": "2006",
+      "description": "Sacs en papier écologiques et visibles pour événements, campagnes ou emballage cadeau. En papier kraft 100 g/m², en six couleurs. Format généreux (35×15×40 cm) pour documentation, produits ou coffrets cadeaux. Parfaits si vous cherchez une solution visuelle prête à imprimer.",
+      "long_description": null,
+      "seo_title": "Sacs papier colorés événements – Leatex",
+      "seo_description": "Sacs papier éco colorés pour événements et cadeaux. Kraft 100 g/m², format 35×15×40 cm, 6 couleurs. Prêts à imprimer. Demander un devis dès maintenant.",
+      "seo_keywords": "sacs papier colorés, sacs papier éco, sacs événement, sacs publicitaires colorés, sacs kraft, sac papier imprimé, sacs papier avec logo, sacs cadeaux événements, Leatex",
+      "material": "100 g/m² papier kraft",
+      "sizes": [
+        "35x15x40cm"
+      ],
+      "colors": [
+        "hele_roheline",
+        "tume_roheline",
+        "oranz",
+        "lilla",
+        "punane",
+        "kollane"
+      ],
+      "color_labels": {
+        "hele_roheline": "vert clair",
+        "tume_roheline": "vert foncé",
+        "oranz": "orange",
+        "lilla": "violet",
+        "punane": "rouge",
+        "kollane": "jaune"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.79,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "35c3fbbd-94ef-415f-84ab-6d1ec1119178",
+      "slug": "varviliste-sangadega-puuvillased-kotid",
+      "slug_fr": "sacs-tissu-anses-colorees",
+      "name": "Sacs en tissu à anses colorées 140 g",
+      "type": "cotton_bag",
+      "model": "1004",
+      "description": "Sac shopping en coton élégant avec corps naturel et anses colorées (noir, bleu foncé, rouge, bleu roi). En coton certifié OEKO-TEX 140 g/m², avec longues anses de 70 cm pour un port confortable. En quatre combinaisons de couleurs. Idéal pour l’impression logo.",
+      "long_description": null,
+      "seo_title": "Sacs tissu anses colorées – Leatex",
+      "seo_description": "Sac coton OEKO-TEX à corps naturel et anses colorées. 38×42 cm, 140 g/m², 4 couleurs d’anses. Prêt à imprimer. Demander un devis.",
+      "seo_keywords": "sac shopping coton, sac anses noires, anses contrastées, sac OEKO-TEX, sac coton naturel, sac publicitaire imprimé, sac 38x42, sacs tissu avec logo, Leatex",
+      "material": "140 g/m² coton",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "must",
+        "tume_sinine",
+        "punane",
+        "royal_sinine"
+      ],
+      "color_labels": {
+        "must": "noir",
+        "tume_sinine": "bleu foncé",
+        "punane": "rouge",
+        "royal_sinine": "bleu roi"
+      },
+      "badges": [
+        "eco"
+      ],
+      "base_price_eur_ex_vat": 0.57,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    },
+    {
+      "id": "01d81b53-2a55-4806-88b6-5c2d623ce51d",
+      "slug": "umbertoodeldud-plastikust-kotid",
+      "slug_fr": "sacs-plastique-recycle",
+      "name": "Sacs en plastique recyclé 180 g",
+      "type": "cotton_bag",
+      "model": "1008",
+      "description": "Sac shopping gris élégant et robuste en mélange 180 g/m² de coton et polyester recyclés. Avec longues anses de 70 cm, confortable au quotidien. Choix écologique et favorable à l’impression pour entreprises engagées ou événements.",
+      "long_description": null,
+      "seo_title": "Sacs plastique recyclé – Leatex",
+      "seo_description": "Sac tissu gris recyclé (38×42 cm). Tissu 180 g/m² coton et plastique recyclé. Robuste, écologique et imprimable. Demander un devis.",
+      "seo_keywords": "sac shopping gris, coton recyclé, polyester recyclé, sac plastique recyclé, sac 180g, sac publicitaire imprimé, sac tissu écologique, sac coton gris, Leatex",
+      "material": "180 g/m² coton + polyester",
+      "sizes": [
+        "38x42cm"
+      ],
+      "colors": [
+        "hall"
+      ],
+      "color_labels": {
+        "hall": "gris"
+      },
+      "badges": [
+        "recycled",
+        "reusable"
+      ],
+      "base_price_eur_ex_vat": 0.58,
+      "note": "French (fr-FR) for leatex.fr. Keep EUR and prices HT. Translate name/descriptions/SEO/material/color_labels. Keep id, slug (ET), type, model, colors keys, sizes, numbers, nulls. slug_fr from fr-routes."
+    }
+  ]
+}
