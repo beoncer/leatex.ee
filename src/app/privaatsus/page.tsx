@@ -4,7 +4,7 @@ import { Metadata } from "next";
 import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import MarkdownContent from "@/components/knowledge-base/MarkdownContent";
 import { legalPageMetadata } from "@/lib/seo";
-import { cmsValue, getFiUi, hrefPath, isLocalizedMarket, marketPick } from "@/lib/market";
+import { cmsValue, getFiUi, isLocalizedMarket, marketPick } from "@/lib/market";
 
 export async function generateMetadata(): Promise<Metadata> {
   return legalPageMetadata(
@@ -43,8 +43,8 @@ const Privaatsus: React.FC = () => {
         <div className="container-custom pb-14 pt-6 md:pb-16 md:pt-8">
           <WorkingBreadcrumb
             items={[
-              { name: ui!.common.breadcrumbHome, url: "/" },
-              { name: ui!.footer.privacy, url: hrefPath("/privaatsus") },
+              { name: ui!.common.breadcrumbHome, url: SITE_URL },
+              { name: ui!.footer.privacy, url: absolutePageUrl("/privaatsus") },
             ]}
           />
           <header className="mb-8 max-w-3xl md:mb-10">

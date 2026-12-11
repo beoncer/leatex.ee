@@ -1,3 +1,5 @@
+import { absoluteUrl } from '@/lib/site'
+
 interface BreadcrumbItem {
   name: string
   url: string
@@ -8,6 +10,7 @@ interface BreadcrumbSchemaProps {
 }
 
 export default function BreadcrumbSchema({ items }: BreadcrumbSchemaProps) {
+  // Google requires absolute URLs in BreadcrumbList item / @id.
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -15,7 +18,7 @@ export default function BreadcrumbSchema({ items }: BreadcrumbSchemaProps) {
       "@type": "ListItem",
       "position": index + 1,
       "name": item.name,
-      "item": item.url
+      "item": absoluteUrl(item.url)
     }))
   }
 
