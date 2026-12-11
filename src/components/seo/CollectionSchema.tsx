@@ -10,6 +10,7 @@ interface CollectionSchemaProps {
   mainEntity?: {
     name: string
     url: string
+    image?: string | string[]
   }[]
 }
 
@@ -42,15 +43,24 @@ export default function CollectionSchema({
       mainEntity: {
         '@type': 'ItemList',
         numberOfItems: mainEntity.length,
-        itemListElement: mainEntity.map((item, index) => ({
-          '@type': 'ListItem',
-          position: index + 1,
-          item: {
-            '@type': 'Product',
-            name: item.name,
-            url: item.url,
-          },
-        })),
+        itemListElement: mainEntity.map((item, index) => {
+          const images = item.image
+            ? Array.isArray(item.image)
+              ? item.image.filter(Boolean)
+              : [item.image]
+            : []
+          return {
+            '@type': 'ListItem',
+            position: index + 1,
+            item: {
+              '@type': 'Product',
+              name: item.name,
+              url: item.url,
+              ...(images.length ? { image: images } : {}),
+              brand: { '@type': 'Brand', name: 'Leatex' },
+            },
+          }
+        }),
       },
     }),
     publisher: {

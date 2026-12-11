@@ -5,11 +5,17 @@ interface ItemListSchemaProps {
   items: {
     name: string
     url: string
-    image?: string
+    image?: string | string[]
     description?: string
     price?: number
     currency?: string
+    sku?: string
   }[]
+}
+
+function normalizeImages(image?: string | string[]): string[] {
+  if (!image) return []
+  return (Array.isArray(image) ? image : [image]).filter(Boolean)
 }
 
 export default function ItemListSchema({ 
@@ -25,19 +31,18 @@ export default function ItemListSchema({
     ...(description && { "description": description }),
     "url": url,
     "numberOfItems": items.length,
-    "itemListElement": items.map((item, index) => ({
+    "itemListElement": items.map((item, index) => {
+      const images = normalizeImages(item.image)
+      return {
       "@type": "ListItem",
       "position": index + 1,
       "item": {
         "@type": "Product",
         "name": item.name,
         "url": item.url,
-        ...(item.image && {
-          "image": {
-            "@type": "ImageObject",
-            "url": item.image
-          }
-        }),
+        ...(images.length ? { image: images } : {}),
+        brand: { "@type": "Brand", name: "Leatex" },
+        ...(item.sku ? { sku: item.sku, mpn: item.sku } : {}),
         ...(item.description && { "description": item.description }),
         ...(item.price && {
           "offers": {
@@ -52,7 +57,7 @@ export default function ItemListSchema({
           }
         })
       }
-    }))
+    }})
   }
 
   return (

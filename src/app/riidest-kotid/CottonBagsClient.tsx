@@ -14,6 +14,7 @@ import SizeIndicator from "@/components/product/SizeIndicator";
 import ItemListSchema from "@/components/seo/ItemListSchema";
 import FAQSchema from "@/components/seo/FAQSchema";
 import { getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import { productImageUrls } from '@/lib/productMedia'
 
 // Product interface
 interface Product {
@@ -37,6 +38,7 @@ interface Product {
   main_color?: string;
   size_multipliers?: Record<string, number>;
   priority?: number;
+  additional_images?: string[];
 }
 
 // Color mapping for display - same as used in design-styles-reference
@@ -250,10 +252,11 @@ const CottonBagsClient = ({
           items={filteredProducts?.map(product => ({
             name: product.name,
             url: absoluteProductUrl(product.slug),
-            image: product.image_url ? `https://ixotpxliaerkzjznyipi.supabase.co/storage/v1/object/public/products/${product.image_url.replace('products/', '')}` : undefined,
+            image: productImageUrls(product),
             description: product.description,
             price: product.base_price,
-            currency: "EUR"
+            currency: "EUR",
+            sku: product.model != null ? String(product.model) : undefined,
           })) || []}
         />
 
