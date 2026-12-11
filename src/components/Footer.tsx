@@ -1,12 +1,13 @@
 import Link from 'next/link'
-import { hrefPath, isLocalizedMarket, getFiUi } from '@/lib/market'
+import { COMPANY } from '@/lib/company'
+import { hrefPath, isLocalizedMarket, getFiUi, marketPick } from '@/lib/market'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
-  const fi = isLocalizedMarket()
-  const ui = fi ? getFiUi() : null
+  const localized = isLocalizedMarket()
+  const ui = localized ? getFiUi() : null
 
-  const quickLinks = fi
+  const quickLinks = localized
     ? [
         { name: ui!.nav.home, href: hrefPath('/') },
         { name: ui!.nav.products, href: hrefPath('/tooted') },
@@ -24,7 +25,7 @@ export default function Footer() {
         { name: 'Kontakt', href: '/kontakt' },
       ]
 
-  const services = fi
+  const services = localized
     ? [
         { name: ui!.footer.cottonBags, href: hrefPath('/riidest-kotid') },
         { name: ui!.footer.paperBags, href: hrefPath('/paberkotid') },
@@ -38,9 +39,40 @@ export default function Footer() {
         { name: 'Sussikotid', href: '/sussikotid' },
       ]
 
-  const blurb = fi
+  const blurb = localized
     ? ui!.footer.blurb
     : 'Kvaliteetsed trükiteenused ja pakendilahendused. Pakume professionaalset teenust ja kõrge kvaliteeti.'
+
+  const registryLabel = marketPick(
+    'Registrikood',
+    'Rekisterinumero',
+    'Organisationsnummer',
+    'Registreringsnummer',
+    'Handelsregisternummer',
+    'Numéro d’immatriculation',
+    'Firmenbuchnummer',
+    'Registratienummer'
+  )
+  const vatLabel = marketPick(
+    'KMKR nr',
+    'ALV-numero',
+    'Momsnummer',
+    'Momsnummer',
+    'USt-IdNr.',
+    'N° de TVA',
+    'UID-Nummer',
+    'Btw-nummer'
+  )
+  const leiLabel = marketPick(
+    'LEI kood',
+    'LEI-tunnus',
+    'LEI-kod',
+    'LEI-kode',
+    'LEI-Nummer',
+    'Code LEI',
+    'LEI-Nummer',
+    'LEI-nummer'
+  )
 
   return (
     <footer className="border-t border-line bg-canvas">
@@ -54,15 +86,31 @@ export default function Footer() {
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-soft">{blurb}</p>
             <div className="mt-5 space-y-1.5 text-sm text-muted">
-              <p>Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald</p>
+              <p className="font-medium text-ink-soft">{COMPANY.legalName}</p>
               <p>
-                <a href="tel:+37259197172" className="underline decoration-line underline-offset-2 hover:text-accent">
-                  +37259197172
+                {registryLabel}: {COMPANY.registryCode}
+              </p>
+              <p>
+                {vatLabel}: {COMPANY.vatNumber}
+              </p>
+              <p>
+                {leiLabel}: {COMPANY.leiNumber}
+              </p>
+              <p>{COMPANY.address}</p>
+              <p>
+                <a
+                  href={COMPANY.phoneHref}
+                  className="underline decoration-line underline-offset-2 hover:text-accent"
+                >
+                  {COMPANY.phone}
                 </a>
               </p>
               <p>
-                <a href="mailto:pavel@leatex.ee" className="underline decoration-line underline-offset-2 hover:text-accent">
-                  pavel@leatex.ee
+                <a
+                  href={COMPANY.emailHref}
+                  className="underline decoration-line underline-offset-2 hover:text-accent"
+                >
+                  {COMPANY.email}
                 </a>
               </p>
             </div>
@@ -70,12 +118,15 @@ export default function Footer() {
 
           <div>
             <p className="text-xs font-semibold uppercase tracking-wide text-muted">
-              {fi ? ui!.footer.quickLinksHeading : 'Kiirlingid'}
+              {localized ? ui!.footer.quickLinksHeading : 'Kiirlingid'}
             </p>
             <ul className="mt-4 space-y-2.5">
               {quickLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent">
+                  <Link
+                    href={link.href}
+                    className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent"
+                  >
                     {link.name}
                   </Link>
                 </li>
@@ -85,12 +136,15 @@ export default function Footer() {
 
           <div>
             <p className="text-xs font-semibold uppercase tracking-wide text-muted">
-              {fi ? ui!.footer.servicesHeading : 'Teenused'}
+              {localized ? ui!.footer.servicesHeading : 'Teenused'}
             </p>
             <ul className="mt-4 space-y-2.5">
               {services.map((service) => (
                 <li key={service.href}>
-                  <Link href={service.href} className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent">
+                  <Link
+                    href={service.href}
+                    className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent"
+                  >
                     {service.name}
                   </Link>
                 </li>
@@ -100,17 +154,23 @@ export default function Footer() {
 
           <div>
             <p className="text-xs font-semibold uppercase tracking-wide text-muted">
-              {fi ? ui!.footer.legalHeading : 'Õiguslik'}
+              {localized ? ui!.footer.legalHeading : 'Õiguslik'}
             </p>
             <ul className="mt-4 space-y-2.5">
               <li>
-                <Link href={hrefPath('/privaatsus')} className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent">
-                  {fi ? ui!.footer.privacy : 'Privaatsuspoliitika'}
+                <Link
+                  href={hrefPath('/privaatsus')}
+                  className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent"
+                >
+                  {localized ? ui!.footer.privacy : 'Privaatsuspoliitika'}
                 </Link>
               </li>
               <li>
-                <Link href={hrefPath('/ostutingimused')} className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent">
-                  {fi ? ui!.footer.terms : 'Ostutingimused'}
+                <Link
+                  href={hrefPath('/ostutingimused')}
+                  className="text-sm text-ink-soft underline decoration-line underline-offset-2 hover:text-accent"
+                >
+                  {localized ? ui!.footer.terms : 'Ostutingimused'}
                 </Link>
               </li>
             </ul>
@@ -119,7 +179,9 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-line pt-6">
           <p className="text-sm text-muted">
-            {fi ? ui!.footer.copyright.replace('{year}', String(currentYear)) : `© ${currentYear} Leatex. Kõik õigused kaitstud.`}
+            {localized
+              ? ui!.footer.copyright.replace('{year}', String(currentYear))
+              : `© ${currentYear} Leatex. Kõik õigused kaitstud.`}
           </p>
         </div>
       </div>
