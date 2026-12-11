@@ -1,0 +1,177 @@
+{
+  "note": "Translate title/description/keywords. Keep route keys stable.",
+  "db": {
+    "portfolio": {
+      "title": "Leatex Referenties – voorbeelden van ons werk",
+      "description": "Referenties van Leatex: stoffen tassen en papieren tassen met logo voor bedrijven in Nederland. Bekijk onze werkvoorbeelden. Offerte aanvragen.",
+      "keywords": "referenties, portfolio, werkvoorbeelden, stoffen tassen, papieren tassen, klanten, tassen met logo, Nederland",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "blog": {
+      "title": "Leatex Blog – tassentrends en eco-tips",
+      "description": "Tips over papieren tassen, stoffen tassen, zeefdruk en digitaal drukken. Praktische kennis over duurzame verpakkingen voor B2B. Offerte aanvragen.",
+      "keywords": "Leatex blog, papieren tassen, stoffen tassen, zeefdruk, digitaal drukken, promotietassen, eco tassen, tassen met logo, duurzame verpakking",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "contact": {
+      "title": "Contact – Leatex tassen en verpakkingen",
+      "description": "Neem contact op met Leatex voor stoffen tassen, papieren tassen en verpakkingen met logo. Snelle reactie en persoonlijk advies. Offerte aanvragen.",
+      "keywords": "contact, offerte aanvragen, stoffen tassen, papieren tassen, tassen met logo, professionele service",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "About us": {
+      "title": "Over ons – Leatex tassen en verpakkingen",
+      "description": "Over Leatex: Estse fabrikant van stoffen tassen en papieren tassen met logo. Jarenlange B2B-ervaring, kwaliteit en service. Offerte aanvragen.",
+      "keywords": "over ons, bedrijf, missie, ervaring, kwaliteit, Leatex, stoffen tassen, papieren tassen",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "paper-bags": {
+      "title": "Papieren tassen met logo en druk | Leatex",
+      "description": "Papieren tassen met logo rechtstreeks van Leatex. Bedrukte papieren tassen voor events, cadeaus en dagelijks gebruik – duurzaam en stevig. Offerte aanvragen.",
+      "keywords": "papieren tassen, papieren tassen met logo, bedrukte papieren tassen, promotietassen, eco verpakking, kraftpapier, cadeautassen, papieren tassen bedrijf",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin-products": {
+      "title": "Productbeheer - Admin",
+      "description": "Pagina voor productbeheer in het adminpaneel",
+      "keywords": "admin, producten, beheer, products, management",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin": {
+      "title": "Adminpanel - Bagprint",
+      "description": "Adminpanel voor het beheren van producten, content en instellingen",
+      "keywords": "admin, panel, beheer, producten, content",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "home": {
+      "title": "Papieren en stoffen tassen met logo | Leatex",
+      "description": "Leatex levert hoogwaardige papieren tassen en katoenen tassen met logo. Duurzame promotietassen voor bedrijven in Nederland. Offerte aanvragen.",
+      "keywords": "papieren tassen, stoffen tassen, katoenen tassen, tassen met logo, promotietassen, gymtas, trekkoordtas, verpakkingen bedrijf, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "cotton-bags": {
+      "title": "Stoffen tassen met logo | Leatex",
+      "description": "Stoffen tassen en katoenen tassen met logo al vanaf kleine oplages. Duurzame promotietassen voor marketing en relatiegeschenken. Offerte aanvragen.",
+      "keywords": "stoffen tassen, stoffen tassen met logo, katoenen tassen, bedrukte tassen, promotietassen, herbruikbare tassen, Leatex, eco tassen",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "products": {
+      "title": "Ecologische tassen voor bedrijven | Leatex",
+      "description": "Ecologische papieren tassen, katoenen tassen en verpakkingsoplossingen van Leatex voor bedrijven. Bedrukbaar en duurzaam. Offerte aanvragen.",
+      "keywords": "ecoproducten, papieren tassen, stoffen tassen, katoenen tassen, duurzame verpakking, tassen met logo, promotietassen, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "about": {
+      "title": "Leatex – papieren tassen en eco-oplossingen",
+      "description": "Leatex is een Ests bedrijf voor bedrukbare, duurzame verpakkingen: papieren tassen, katoenen tassen en meer voor B2B-klanten. Offerte aanvragen.",
+      "keywords": "Leatex, over ons, ecologische verpakking, duurzame verpakking, relatiegeschenken, papieren tassen, katoenen tassen, Estse fabrikant",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "drawstring-bags": {
+      "title": "Trekkoordtassen met logo | Leatex",
+      "description": "Trekkoordtassen van Leatex voor kleine items, cadeaus en productmonsters. Compact, herbruikbaar en bedrukbaar met uw logo. Offerte aanvragen.",
+      "keywords": "trekkoordtas, gymtas, tassen met trekkoord, bedrukte tassen, cadeautassen, monstertassen, relatiegeschenken, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "shoebags": {
+      "title": "Gymtassen voor kinderen – met logo | Leatex",
+      "description": "Gymtassen voor kinderen op bestelling: katoenen tassen met trekkoord voor school, kinderdagverblijf en events. Bedrukbaar en duurzaam. Offerte aanvragen.",
+      "keywords": "gymtas, gymtassen kinderen, katoenen tas, schooltas, gymtas met logo, bedrukte tassen, eventtassen, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    }
+  },
+  "fallbacks": {
+    "home": {
+      "title": "Papieren en stoffen tassen met logo",
+      "description": "Leatex biedt hoogwaardige papieren tassen en katoenen tassen met logo. Duurzame verpakkingen voor bedrijven in Nederland. Offerte aanvragen.",
+      "keywords": "papieren tassen, stoffen tassen, tassen met logo, Leatex"
+    },
+    "about": {
+      "title": "Over ons",
+      "description": "Leatex is een Ests bedrijf voor bedrukbare, duurzame verpakkingen: papieren tassen, katoenen tassen en meer voor bedrijven in Nederland. Offerte aanvragen.",
+      "keywords": "Leatex, over ons, Estse verpakkingen"
+    },
+    "contact": {
+      "title": "Contact – Leatex tassen en verpakkingen",
+      "description": "Neem contact met ons op en vraag een offerte aan voor hoogwaardige stoffen en papieren tassen. Snelle, persoonlijke reactie van Leatex. Offerte aanvragen.",
+      "keywords": "contact, offerte aanvragen, Leatex"
+    },
+    "portfolio": {
+      "title": "Referenties",
+      "description": "Bekijk werk van Leatex: bedrukte stoffen tassen, papieren tassen en verpakkingen met logo voor bedrijven in Nederland. Vraag een offerte aan.",
+      "keywords": "referenties, portfolio, bedrukte tassen"
+    },
+    "products": {
+      "title": "Milieuvriendelijke tassen voor bedrijven",
+      "description": "Leatex biedt ecologische papieren tassen, katoenen tassen en verpakkingen voor bedrijven. Druk met uw logo – vraag vandaag nog een offerte aan.",
+      "keywords": "producten, stoffen tassen, papieren tassen, bedrijven"
+    },
+    "paper-bags": {
+      "title": "Papieren tassen met logo",
+      "description": "Hoogwaardige papieren tassen met logo – kraftpapier en gekleurde varianten voor gebrande verpakking in Nederland. Vraag vandaag een offerte aan.",
+      "keywords": "papieren tassen, kraftpapier, papieren tas met logo"
+    },
+    "cotton-bags": {
+      "title": "Stoffen tassen met logo",
+      "description": "Stoffen tassen en katoenen tassen met logo al vanaf kleine oplages. Duurzaam, milieuvriendelijk en bedrukbaar voor uw merk. Offerte aanvragen.",
+      "keywords": "stoffen tassen, katoenen tassen, tote bag"
+    },
+    "drawstring-bags": {
+      "title": "Tassen met trekkoord",
+      "description": "Praktische trekkoordtassen met logo – ideaal voor events, sport en cadeauverpakking. Duurzaam, herbruikbaar en bedrukbaar. Offerte aanvragen.",
+      "keywords": "trekkoordtas, drawstring, gymtas"
+    },
+    "shoebags": {
+      "title": "Gymtassen",
+      "description": "Gymtassen van katoen voor kinderen en volwassenen – met trekkoord en logo bedrukbaar. Duurzaam, praktisch en stevig. Vraag vandaag een offerte aan.",
+      "keywords": "gymtas, gymtassen kinderen, katoenen tas"
+    },
+    "knowledge_base": {
+      "title": "Kennisbank – tips over tassen en druk",
+      "description": "Praktische gidsen over stoffen tassen, papieren tassen, zeefdruk en digitaal drukken. Vind de passende oplossing voor uw merk. Offerte aanvragen."
+    },
+    "product_not_found": {
+      "title": "Product niet gevonden",
+      "description": "Helaas is het gezochte product niet gevonden. Ontdek onze andere stoffen tassen, papieren tassen en trekkoordtassen met logo. Offerte aanvragen."
+    }
+  }
+}

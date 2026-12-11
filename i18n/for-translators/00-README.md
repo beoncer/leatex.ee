@@ -16,6 +16,8 @@
 | Danish | `i18n/translations/da/` | `_BRIEF.md` + `dk-routes.json` |
 | German | `i18n/translations/de/` | `_BRIEF.md` + `de-routes.json` |
 | French | `i18n/translations/fr/` | `_BRIEF.md` + `fr-routes.json` |
+| Austrian German | `i18n/translations/at/` | `_BRIEF.md` + `at-routes.json` |
+| Dutch | `i18n/translations/nl/` | `_BRIEF.md` + `nl-routes.json` |
 
 ## File map
 | File | What it is |

@@ -60,6 +60,8 @@ export function normalizeLocale(raw: unknown): KnowledgeLocale {
   if (value.startsWith('da')) return 'da'
   if (value.startsWith('de')) return 'de'
   if (value.startsWith('fr')) return 'fr'
+  if (value === 'at' || value.startsWith('de-at') || value.startsWith('de_at')) return 'at'
+  if (value.startsWith('nl')) return 'nl'
   return 'et'
 }
 

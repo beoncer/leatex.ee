@@ -1,6 +1,6 @@
 /**
  * Build runtime market overlays + KB articles from translation packs.
- * Usage: node scripts/wire-market-overlays.mjs da|de|fr|all
+ * Usage: node scripts/wire-market-overlays.mjs da|de|fr|at|nl|all
  */
 import fs from 'fs'
 import path from 'path'
@@ -295,6 +295,256 @@ const MARKETS = {
       },
     },
   },
+  at: {
+    packDir: 'i18n/translations/at',
+    routesFile: 'i18n/translations/at-routes.json',
+    outPrefix: 'at',
+    locale: 'at',
+    marketEnv: 'at',
+    kbOut: 'content/teadmistebaas/at',
+    defaultCta: '"Angebot anfordern"',
+    uiExtras: {
+      benefits: {
+        title: 'Schneller und einfacher Service',
+        fastDelivery: 'Schnelle Lieferung in 3–4 Tagen',
+        bestPrice: 'Bestpreisgarantie',
+      },
+      home: {
+        categoriesEyebrow: 'Produktkategorien',
+        categoriesIntro: 'Entdecken Sie unser Sortiment: Taschen und Verpackungen mit Logodruck.',
+        whyEyebrow: 'Unsere Vorteile',
+        whyIntro: 'Wir bieten hohe Qualität, wettbewerbsfähige Preise und persönlichen Service.',
+        featuredEyebrow: 'Beliebte Produkte',
+        featuredTitle: 'Beliebte Produkte',
+        featuredIntro: 'Eine Auswahl der Favoriten unserer Kunden.',
+        featuredEmpty: 'Derzeit keine beliebten Produkte.',
+        knowledgeEyebrow: 'Tipps und Guides',
+        knowledgeTitle: 'Nützliche Lektüre',
+        knowledgeDescription:
+          'Praktische Tipps, die Ihnen helfen, die richtigen Taschen und den richtigen Druck für Ihr Unternehmen zu wählen.',
+        knowledgeCta: 'Wissensdatenbank entdecken →',
+        ctaEyebrow: 'Schnelle Antwort',
+        ctaTitle: 'Angebot innerhalb eines Werktags!',
+        ctaDescription: 'Füllen Sie eine kurze Anfrage aus und erhalten Sie schnell ein persönliches Angebot.',
+        ctaButton: 'Angebot anfordern',
+        heroTitle: 'Papiertaschen und Baumwolltaschen für Ihre Marke!',
+        heroSubtitle:
+          'Umweltfreundliche Taschen mit Logodruck — Firmengeschenke, Shoppingtaschen und Werbung.',
+        heroPrimary: 'Angebot anfordern',
+        heroSecondary: 'Produkte ansehen',
+        ecoBadge: 'Umweltfreundliche Produkte',
+      },
+      aboutPage: {
+        headerFallback: 'Über uns',
+        breadcrumb: 'Über uns',
+        eyebrow: 'Über uns',
+        promisesEyebrow: 'Versprechen',
+        descriptionFallback:
+          'Leatex ist ein estnisches Unternehmen, das brandfähige und umweltfreundliche Verpackungslösungen anbietet.',
+        promisesTitleFallback: 'Unsere Versprechen',
+        ctaButtonFallback: 'Kontakt aufnehmen',
+      },
+      portfolioPage: {
+        loadError: 'Referenzen konnten nicht geladen werden',
+        headerFallback: 'Referenzen',
+        error: 'Fehler',
+        tryAgain: 'Erneut versuchen',
+        breadcrumb: 'Referenzen',
+        eyebrow: 'Arbeiten',
+        all: 'Alle',
+        general: 'Allgemein',
+        viewImage: 'Bild anzeigen',
+        emptyTitle: 'Keine Referenzen gefunden',
+        emptyBody: 'Versuchen Sie, den Filter zu ändern',
+        showAll: 'Alle anzeigen',
+        achievements: 'Ergebnisse',
+        close: 'Schließen',
+      },
+      productDetail: {
+        sending: 'Wird gesendet…',
+        relatedProducts: 'Verwandte Produkte',
+        validationName: 'Bitte füllen Sie alle Felder aus.',
+        validationEmail: 'Bitte geben Sie eine gültige E-Mail-Adresse ein.',
+        validationPhone: 'Bitte geben Sie eine gültige Telefonnummer ein.',
+        validationMessage: 'Bitte füllen Sie alle Felder aus.',
+      },
+      articleCta: {
+        '/riidest-kotid': {
+          title: 'Suchen Sie Baumwolltaschen mit Logo für Ihr Unternehmen?',
+          body: 'Entdecken Sie unser Sortiment an Stofftaschen und fordern Sie ein maßgeschneidertes Angebot an.',
+        },
+        '/paberkotid': {
+          title: 'Brauchen Sie Papiertaschen mit Logo?',
+          body: 'Sehen Sie das Sortiment an Papiertaschen oder fordern Sie schnell einen Preis für Ihre Auflage an.',
+        },
+        '/nooriga-kotid': {
+          title: 'Passen Kordelzugbeutel zu Ihnen?',
+          body: 'Finden Sie bedruckbare Kordelzugbeutel für Geschenke, Events und Verpackung.',
+        },
+        '/sussikotid': {
+          title: 'Turnbeutel mit Logo für Events oder Schulen?',
+          body: 'Sehen Sie das Sortiment an Turnbeuteln und fordern Sie ein Angebot für Ihre Marke an.',
+        },
+      },
+    },
+  },
+  nl: {
+    packDir: 'i18n/translations/nl',
+    routesFile: 'i18n/translations/nl-routes.json',
+    outPrefix: 'nl',
+    locale: 'nl',
+    marketEnv: 'nl',
+    kbOut: 'content/teadmistebaas/nl',
+    defaultCta: '"Offerte aanvragen"',
+    uiExtras: {
+      benefits: {
+        title: 'Snelle en eenvoudige service',
+        fastDelivery: 'Snelle levering in 3–4 dagen',
+        bestPrice: 'Beste-prijsgarantie',
+      },
+      home: {
+        categoriesEyebrow: 'Productcategorieën',
+        categoriesIntro:
+          'Ontdek ons assortiment: tassen en verpakkingen met logodruk.',
+        whyEyebrow: 'Onze voordelen',
+        whyIntro: 'Wij bieden hoge kwaliteit, concurrerende prijzen en persoonlijke service.',
+        featuredEyebrow: 'Populaire producten',
+        featuredTitle: 'Populaire producten',
+        featuredIntro: 'Een selectie van de favorieten van onze klanten.',
+        featuredEmpty: 'Momenteel geen populaire producten.',
+        knowledgeEyebrow: 'Tips en gidsen',
+        knowledgeTitle: 'Nuttige lectuur',
+        knowledgeDescription:
+          'Praktische tips die u helpen de juiste tassen en de juiste druk voor uw bedrijf te kiezen.',
+        knowledgeCta: 'Ontdek de kennisbank →',
+        ctaEyebrow: 'Snelle reactie',
+        ctaTitle: 'Offerte binnen één werkdag!',
+        ctaDescription:
+          'Vul een korte aanvraag in en ontvang snel een persoonlijke offerte.',
+        ctaButton: 'Offerte aanvragen',
+        heroTitle: 'Papieren tassen en katoenen tassen voor uw merk!',
+        heroSubtitle:
+          'Milieuvriendelijke tassen met logodruk — relatiegeschenken, shoppingtassen en reclame.',
+        heroPrimary: 'Offerte aanvragen',
+        heroSecondary: 'Producten bekijken',
+        ecoBadge: 'Milieuvriendelijke producten',
+      },
+      product: {
+        sort: 'Sorteren',
+        sortPopular: 'Populair',
+        sortNewest: 'Nieuwste',
+        sortOldest: 'Oudste',
+        sortName: 'Naam',
+        noProductsFilters: 'Geen producten gevonden met deze filters',
+        noProducts: 'Momenteel geen producten beschikbaar',
+        qtyPlaceholder: 'bijv. 100',
+        colorsCountOne: '{n} kleur',
+        colorsCountMany: '{n} kleuren',
+        quantityDiscount: 'Staffelkorting',
+        printCost: 'Drukkosten',
+        badgeLabels: {
+          eco: 'Eco-product',
+          organic: 'Biologisch product',
+          reusable: 'Herbruikbaar product',
+          recycled: 'Gerecycled product',
+        },
+        faqEyebrow: 'FAQ',
+        faqHeading: 'Veelgestelde vragen',
+        orderingFaqEmpty: 'Veelgestelde vragen over bestellen zijn nog niet toegevoegd.',
+      },
+      contactForm: {
+        sending: 'Verzenden…',
+        eyebrow: 'Contact',
+        formTitle: 'Bericht versturen',
+        namePlaceholder: 'Uw naam',
+        emailPlaceholder: 'u@email.nl',
+        phonePlaceholder: '+31 …',
+        messagePlaceholder: 'Hoe kunnen wij u helpen?',
+        success: 'Bericht verzonden! Bedankt voor uw aanvraag. Wij reageren spoedig.',
+        error: 'Bericht kon niet worden verzonden. Probeer het opnieuw.',
+        nameError: 'De naam moet minstens 2 tekens bevatten.',
+        messageError: 'Het bericht moet minstens 10 tekens bevatten.',
+        emailError: 'Voer een geldig e-mailadres in.',
+        phoneError: 'Voer een geldig telefoonnummer in.',
+        detailsEyebrow: 'Contactgegevens',
+        detailsTitle: 'Neem contact op',
+        detailsBody: 'Op werkdagen reageren wij doorgaans binnen één werkdag.',
+        labelEmail: 'E-mail',
+        labelPhone: 'Telefoon',
+        labelAddress: 'Adres',
+      },
+      catalog: {
+        cottonFallback: 'Stoffen tassen',
+        paperFallback: 'Papieren tassen',
+        drawstringFallback: 'Tassen met trekkoord',
+        shoeFallback: 'Gymtassen',
+        guaranteesHeading: 'Onze garanties',
+        guaranteesDescription: 'Wij bieden hoge kwaliteit en betrouwbare service voor elke klant',
+        catalogEyebrow: 'Catalogus',
+        sortName: 'Naam A–Z',
+        eyebrow: 'Producten',
+        guaranteesEyebrow: 'Vertrouwen',
+        guaranteesEmpty: 'Garantiegegevens zijn nog niet toegevoegd.',
+        categoriesHeading: 'Productcategorieën',
+        schemaProductsSuffix: '– Producten',
+        allMaterials: 'Alle materialen',
+        allColors: 'Alle kleuren',
+        allSizes: 'Alle maten',
+      },
+      aboutPage: {
+        headerFallback: 'Over ons',
+        breadcrumb: 'Over ons',
+        eyebrow: 'Over ons',
+        promisesEyebrow: 'Beloften',
+        descriptionFallback:
+          'Leatex is een Estse onderneming die personaliseerbare en milieuvriendelijke verpakkingsoplossingen aanbiedt.',
+        promisesTitleFallback: 'Onze beloften',
+        ctaButtonFallback: 'Neem contact op',
+      },
+      portfolioPage: {
+        loadError: 'Referenties konden niet worden geladen',
+        headerFallback: 'Referenties',
+        error: 'Fout',
+        tryAgain: 'Opnieuw proberen',
+        breadcrumb: 'Referenties',
+        eyebrow: 'Werk',
+        all: 'Alles',
+        general: 'Algemeen',
+        viewImage: 'Afbeelding bekijken',
+        emptyTitle: 'Geen referenties gevonden',
+        emptyBody: 'Probeer het filter te wijzigen',
+        showAll: 'Alles tonen',
+        achievements: 'Resultaten',
+        close: 'Sluiten',
+      },
+      productDetail: {
+        sending: 'Verzenden…',
+        relatedProducts: 'Gerelateerde producten',
+        validationName: 'Vul alle velden in.',
+        validationEmail: 'Voer een geldig e-mailadres in.',
+        validationPhone: 'Voer een geldig telefoonnummer in.',
+        validationMessage: 'Vul alle velden in.',
+      },
+      articleCta: {
+        '/riidest-kotid': {
+          title: 'Zoekt u katoenen tassen met logo voor uw bedrijf?',
+          body: 'Ontdek ons assortiment stoffen tassen en vraag een offerte op maat aan.',
+        },
+        '/paberkotid': {
+          title: 'Papieren tassen met logo nodig?',
+          body: 'Bekijk het assortiment papieren tassen of vraag snel een prijs voor uw oplage.',
+        },
+        '/nooriga-kotid': {
+          title: 'Passen tassen met trekkoord bij u?',
+          body: 'Vind bedrukbare trekkoordtassen voor geschenken, events en verpakking.',
+        },
+        '/sussikotid': {
+          title: 'Gymtassen met logo voor events of scholen?',
+          body: 'Bekijk het assortiment gymtassen en vraag een offerte voor uw merk.',
+        },
+      },
+    },
+  },
 }
 
 function readJson(rel) {
@@ -454,9 +704,15 @@ function wireOne(code) {
   writeJson(`${dataDir}/${prefix}-kb-ui.json`, readJson(`${pack}/11-kb-ui.json`))
   writeJson(`${dataDir}/${prefix}-guarantees.json`, readJson(`${pack}/06-guarantees.json`))
 
-  const seUi = readJson('src/lib/market/data/se-ui.json')
+  // AT/DE share German chrome — seed from de-ui so SE leftovers never leak.
+  // FR/DK still seed from se-ui then overlay pack + uiExtras (same as FI lineage).
+  const uiSeedRel =
+    prefix === 'at' || prefix === 'de'
+      ? 'src/lib/market/data/de-ui.json'
+      : 'src/lib/market/data/se-ui.json'
+  const seedUi = readJson(uiSeedRel)
   const packUi = readJson(`${pack}/01-ui.json`)
-  const ui = deepMerge(deepMerge(seUi, packUi), {
+  const ui = deepMerge(deepMerge(seedUi, packUi), {
     note: `${cfg.locale.toUpperCase()} UI chrome for NEXT_PUBLIC_MARKET=${cfg.marketEnv || prefix}`,
     ...cfg.uiExtras,
   })
@@ -468,14 +724,14 @@ function wireOne(code) {
 
 const targets =
   arg === 'all'
-    ? ['da', 'de', 'fr']
+    ? ['da', 'de', 'fr', 'at', 'nl']
     : arg === 'dk'
       ? ['da']
-      : arg === 'da' || arg === 'de' || arg === 'fr'
+      : arg === 'da' || arg === 'de' || arg === 'fr' || arg === 'at' || arg === 'nl'
         ? [arg]
         : null
 if (!targets) {
-  console.error('Usage: node scripts/wire-market-overlays.mjs da|de|dk|fr|all')
+  console.error('Usage: node scripts/wire-market-overlays.mjs da|de|dk|fr|at|nl|all')
   process.exit(1)
 }
 

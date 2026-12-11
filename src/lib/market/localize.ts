@@ -4,26 +4,36 @@ import seUi from './data/se-ui.json'
 import dkUi from './data/dk-ui.json'
 import deUi from './data/de-ui.json'
 import frUi from './data/fr-ui.json'
+import atUi from './data/at-ui.json'
+import nlUi from './data/nl-ui.json'
 import fiCms from './data/fi-cms.json'
 import seCms from './data/se-cms.json'
 import dkCms from './data/dk-cms.json'
 import deCms from './data/de-cms.json'
 import frCms from './data/fr-cms.json'
+import atCms from './data/at-cms.json'
+import nlCms from './data/nl-cms.json'
 import fiProducts from './data/fi-products.json'
 import seProducts from './data/se-products.json'
 import dkProducts from './data/dk-products.json'
 import deProducts from './data/de-products.json'
 import frProducts from './data/fr-products.json'
+import atProducts from './data/at-products.json'
+import nlProducts from './data/nl-products.json'
 import fiKbUi from './data/fi-kb-ui.json'
 import seKbUi from './data/se-kb-ui.json'
 import dkKbUi from './data/dk-kb-ui.json'
 import deKbUi from './data/de-kb-ui.json'
 import frKbUi from './data/fr-kb-ui.json'
+import atKbUi from './data/at-kb-ui.json'
+import nlKbUi from './data/nl-kb-ui.json'
 import fiGuarantees from './data/fi-guarantees.json'
 import seGuarantees from './data/se-guarantees.json'
 import dkGuarantees from './data/dk-guarantees.json'
 import deGuarantees from './data/de-guarantees.json'
 import frGuarantees from './data/fr-guarantees.json'
+import atGuarantees from './data/at-guarantees.json'
+import nlGuarantees from './data/nl-guarantees.json'
 
 type UiPack = typeof fiUi
 type CmsPack = { strings: Record<string, string> }
@@ -37,6 +47,8 @@ function activeUi(): UiPack | null {
   if (m === 'dk') return dkUi as unknown as UiPack
   if (m === 'de') return deUi as unknown as UiPack
   if (m === 'fr') return frUi as unknown as UiPack
+  if (m === 'at') return atUi as unknown as UiPack
+  if (m === 'nl') return nlUi as unknown as UiPack
   return null
 }
 
@@ -47,6 +59,8 @@ function activeCms(): CmsPack | null {
   if (m === 'dk') return dkCms as CmsPack
   if (m === 'de') return deCms as CmsPack
   if (m === 'fr') return frCms as CmsPack
+  if (m === 'at') return atCms as CmsPack
+  if (m === 'nl') return nlCms as CmsPack
   return null
 }
 
@@ -57,6 +71,8 @@ function activeProducts(): ProductsPack | null {
   if (m === 'dk') return dkProducts as ProductsPack
   if (m === 'de') return deProducts as ProductsPack
   if (m === 'fr') return frProducts as ProductsPack
+  if (m === 'at') return atProducts as ProductsPack
+  if (m === 'nl') return nlProducts as ProductsPack
   return null
 }
 
@@ -67,6 +83,8 @@ function activeKbUi() {
   if (m === 'dk') return dkKbUi
   if (m === 'de') return deKbUi
   if (m === 'fr') return frKbUi
+  if (m === 'at') return atKbUi
+  if (m === 'nl') return nlKbUi
   return null
 }
 
@@ -77,6 +95,8 @@ function activeGuarantees(): GuaranteesPack | null {
   if (m === 'dk') return dkGuarantees as GuaranteesPack
   if (m === 'de') return deGuarantees as GuaranteesPack
   if (m === 'fr') return frGuarantees as GuaranteesPack
+  if (m === 'at') return atGuarantees as GuaranteesPack
+  if (m === 'nl') return nlGuarantees as GuaranteesPack
   return null
 }
 
@@ -192,7 +212,7 @@ export function localizeGuarantees<T extends { id?: number | string; title?: str
   })
 }
 
-const PORTFOLIO_CATEGORY: Record<'fi' | 'se' | 'dk' | 'de', Record<string, string>> = {
+const PORTFOLIO_CATEGORY: Record<'fi' | 'se' | 'dk' | 'de' | 'fr' | 'at' | 'nl', Record<string, string>> = {
   fi: {
     'riidest kotid': 'Kangaskassit',
     paberkotid: 'Paperikassit',
@@ -225,11 +245,36 @@ const PORTFOLIO_CATEGORY: Record<'fi' | 'se' | 'dk' | 'de', Record<string, strin
     sussikotid: 'Turnbeutel',
     üldine: 'Allgemein',
   },
+  fr: {
+    'riidest kotid': 'Sacs en tissu',
+    paberkotid: 'Sacs en papier',
+    'nööriga kotid': 'Sacs à cordon',
+    'nooriga kotid': 'Sacs à cordon',
+    sussikotid: 'Sacs de sport',
+    üldine: 'Général',
+  },
+  at: {
+    'riidest kotid': 'Stofftaschen',
+    paberkotid: 'Papiertaschen',
+    'nööriga kotid': 'Kordelzugbeutel',
+    'nooriga kotid': 'Kordelzugbeutel',
+    sussikotid: 'Turnbeutel',
+    üldine: 'Allgemein',
+  },
+  nl: {
+    'riidest kotid': 'stoffen tassen',
+    paberkotid: 'papieren tassen',
+    'nööriga kotid': 'tassen met trekkoord',
+    'nooriga kotid': 'tassen met trekkoord',
+    sussikotid: 'gymtassen',
+    üldine: 'Algemeen',
+  },
 }
 
 export function localizePortfolioCategory(category: string | null | undefined): string {
   if (!category) return ''
   const m = getMarket()
-  if (m !== 'fi' && m !== 'se' && m !== 'dk' && m !== 'de') return category
+  if (m !== 'fi' && m !== 'se' && m !== 'dk' && m !== 'de' && m !== 'fr' && m !== 'at' && m !== 'nl')
+    return category
   return PORTFOLIO_CATEGORY[m][category.toLowerCase()] || category
 }

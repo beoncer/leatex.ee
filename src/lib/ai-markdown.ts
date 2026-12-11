@@ -23,8 +23,8 @@ type PageCopy = {
   body: string[]
 }
 
-function t<T>(et: T, fi: T, sv: T, da: T, de: T, fr: T): T {
-  return marketPick(et, fi, sv, da, de, fr)
+function t<T>(et: T, fi: T, sv: T, da: T, de: T, fr: T, at: T, nl: T): T {
+  return marketPick(et, fi, sv, da, de, fr, at, nl)
 }
 
 function originBase(): string {
@@ -35,14 +35,16 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
   switch (etPath) {
     case '/':
       return {
-        label: t('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite', 'Accueil'),
+        label: t('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite', 'Accueil', 'Startseite', 'Home'),
         title: t(
           'Leatex – kvaliteetsed kotid ja pakendid',
           'Leatex – laadukkaat kassit ja pakkaukset',
           'Leatex – kvalitetspåsar och förpackningar',
           'Leatex – kvalitetsposer og emballage',
           'Leatex – Qualitätstaschen und Verpackungen',
-          'Leatex – sacs et emballages de qualité'
+          'Leatex – sacs et emballages de qualité',
+          'Leatex – Qualitätstaschen und Verpackungen',
+          'Leatex – kwaliteitstassen en verpakkingen'
         ),
         summary: t(
           'Puuvillakotid, paberkotid, nööriga kotid ja sussikotid kohandatud trükiga. Küsi pakkumist.',
@@ -50,7 +52,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Bomullspåsar, papperspåsar, snörpåsar och gympapåsar med tryck. Begär offert.',
           'Bomuldsposer, papirsposer, snoreposer og gymnastikposer med tryk. Bed om tilbud.',
           'Baumwolltaschen, Papiertaschen, Kordelzugbeutel und Turnbeutel mit individuellem Druck. Angebot anfordern.',
-          'Sacs en coton, sacs en papier, sacs à cordon et sacs de sport avec impression personnalisée. Demandez un devis.'
+          'Sacs en coton, sacs en papier, sacs à cordon et sacs de sport avec impression personnalisée. Demandez un devis.',
+          'Baumwolltaschen, Papiertaschen, Kordelzugbeutel und Turnbeutel mit individuellem Druck. Angebot anfordern.',
+          'Katoenen tassen, papieren tassen, trekkoordtassen en gymtassen met bedrukking op maat. Offerte aanvragen.'
         ),
         body: [
           t(
@@ -59,7 +63,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Leatex tillverkar och säljer påsar med logga till företag. Priser i EUR, exkl. moms.',
             'Leatex fremstiller og sælger poser med logo til virksomheder. Priser i EUR, ekskl. moms.',
             'Leatex stellt Taschen und Verpackungen mit Logo für Unternehmen her und verkauft sie. Preise in EUR, zzgl. MwSt.',
-            'Leatex fabrique et vend des sacs et emballages avec logo pour les entreprises. Prix en EUR, HT.'
+            'Leatex fabrique et vend des sacs et emballages avec logo pour les entreprises. Prix en EUR, HT.',
+            'Leatex stellt Taschen und Verpackungen mit Logo für Unternehmen her und verkauft sie. Preise in EUR, zzgl. MwSt.',
+            'Leatex produceert en verkoopt tassen en verpakkingen met logo voor bedrijven. Prijzen in EUR, excl. BTW.'
           ),
           t(
             'Tasuta tarne alates 150 € (üks aadress). Uutele klientidele ettemaks 100 %, püsiklientidele 50 %.',
@@ -67,20 +73,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Fri frakt från 150 € (en adress). Nya kunder 100 % förskott, stamkunder 50 %.',
             'Gratis levering fra 150 € (én adresse). Nye kunder 100 % forudbetaling, faste kunder 50 %.',
             'Kostenloser Versand ab 150 € (eine Adresse). Neue Kunden 100 % Anzahlung, Stammkunden 50 %.',
-            'Livraison gratuite à partir de 150 € (une adresse). Nouveaux clients : acompte 100 %, clients réguliers : 50 %.'
+            'Livraison gratuite à partir de 150 € (une adresse). Nouveaux clients : acompte 100 %, clients réguliers : 50 %.',
+            'Kostenloser Versand ab 150 € (eine Adresse). Neue Kunden 100 % Anzahlung, Stammkunden 50 %.',
+            'Gratis levering vanaf 150 € (één adres). Nieuwe klanten 100 % vooruitbetaling, vaste klanten 50 %.'
           ),
         ],
       }
     case '/tooted':
       return {
-        label: t('Tooted', 'Tuotteet', 'Produkter', 'Produkter', 'Produkte', 'Produits'),
+        label: t('Tooted', 'Tuotteet', 'Produkter', 'Produkter', 'Produkte', 'Produits', 'Produkte', 'Producten'),
         title: t(
           'Kõik kotid ja pakendid',
           'Kaikki kassit ja pakkaukset',
           'Alla påsar och förpackningar',
           'Alle poser og emballage',
           'Alle Taschen und Verpackungen',
-          'Tous les sacs et emballages'
+          'Tous les sacs et emballages',
+          'Alle Taschen und Verpackungen',
+          'Alle tassen en verpakkingen'
         ),
         summary: t(
           'Tootekataloog: riidest kotid, paberkotid, nööriga kotid, sussikotid.',
@@ -88,7 +98,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Produktkatalog: tygpåsar, papperspåsar, snörpåsar, gympapåsar.',
           'Produktkatalog: stofposer, papirsposer, snoreposer, gymnastikposer.',
           'Produktkatalog: Stofftaschen, Papiertaschen, Kordelzugbeutel, Turnbeutel.',
-          'Catalogue produits : sacs en tissu, sacs en papier, sacs à cordon, sacs de sport.'
+          'Catalogue produits : sacs en tissu, sacs en papier, sacs à cordon, sacs de sport.',
+          'Produktkatalog: Stofftaschen, Papiertaschen, Kordelzugbeutel, Turnbeutel.',
+          'Productcatalogus: stoffen tassen, papieren tassen, tassen met trekkoord, gymtassen.'
         ),
         body: [
           t(
@@ -97,20 +109,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Bläddra bland hela sortimentet och begär offert med tryck.',
             'Gennemse hele sortimentet og bed om tilbud med tryk.',
             'Durchsuchen Sie das gesamte Sortiment und fordern Sie ein Angebot mit Logodruck an.',
-            'Parcourez toute la gamme et demandez un devis avec impression logo.'
+            'Parcourez toute la gamme et demandez un devis avec impression logo.',
+            'Durchsuchen Sie das gesamte Sortiment und fordern Sie ein Angebot mit Logodruck an.',
+            'Bekijk het volledige assortiment en vraag een offerte aan met logodruk.'
           ),
         ],
       }
     case '/riidest-kotid':
       return {
-        label: t('Riidest kotid', 'Kangaskassit', 'Tygpåsar', 'Stofposer', 'Stofftaschen', 'Sacs en tissu'),
+        label: t('Riidest kotid', 'Kangaskassit', 'Tygpåsar', 'Stofposer', 'Stofftaschen', 'Sacs en tissu', 'Stofftaschen', 'Stoffen tassen'),
         title: t(
           'Riidest kotid logoga',
           'Kangaskassit logolla',
           'Tygpåsar med logga',
           'Stofposer med logo',
           'Stofftaschen mit Logo',
-          'Sacs en tissu avec logo'
+          'Sacs en tissu avec logo',
+          'Stofftaschen mit Logo',
+          'Stoffen tassen met logo'
         ),
         summary: t(
           'Puuvillased ja kangast kandekotid ettevõtetele, trükiga.',
@@ -118,7 +134,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Bomulls- och tygkassar för företag med tryck.',
           'Bomulds- og stofposer til virksomheder med tryk.',
           'Baumwoll- und Stofftragetaschen für Unternehmen mit Druck.',
-          'Sacs cabas en coton et tissu pour entreprises, avec impression.'
+          'Sacs cabas en coton et tissu pour entreprises, avec impression.',
+          'Baumwoll- und Stofftragetaschen für Unternehmen mit Druck.',
+          'Katoenen en stoffen draagtassen voor bedrijven, met bedrukking.'
         ),
         body: [
           t(
@@ -127,20 +145,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Passar reklam, butik och presentpåsar. Flera gramvikter och storlekar.',
             'Passer til reklame, butik og gaveposer. Flere gramvægte og størrelser.',
             'Geeignet für Werbung, Geschäfte und Geschenktaschen. Verschiedene Grammaturen und Größen.',
-            'Idéaux pour la publicité, les boutiques et les sacs cadeaux. Plusieurs grammages et tailles.'
+            'Idéaux pour la publicité, les boutiques et les sacs cadeaux. Plusieurs grammages et tailles.',
+            'Geeignet für Werbung, Geschäfte und Geschenktaschen. Verschiedene Grammaturen und Größen.',
+            'Geschikt voor reclame, winkels en cadeautassen. Keuze uit gramgewichten en maten.'
           ),
         ],
       }
     case '/paberkotid':
       return {
-        label: t('Paberkotid', 'Paperikassit', 'Papperspåsar', 'Papirsposer', 'Papiertaschen', 'Sacs en papier'),
+        label: t('Paberkotid', 'Paperikassit', 'Papperspåsar', 'Papirsposer', 'Papiertaschen', 'Sacs en papier', 'Papiertaschen', 'Papieren tassen'),
         title: t(
           'Paberkotid logoga',
           'Paperikassit logolla',
           'Papperspåsar med logga',
           'Papirsposer med logo',
           'Papiertaschen mit Logo',
-          'Sacs en papier avec logo'
+          'Sacs en papier avec logo',
+          'Papiertaschen mit Logo',
+          'Papieren tassen met logo'
         ),
         summary: t(
           'Kraft- ja valged paberkotid sangadega, trükiga.',
@@ -148,7 +170,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Kraft- och vita papperspåsar med handtag och tryck.',
           'Kraft- og hvide papirsposer med hanke og tryk.',
           'Kraft- und weiße Papiertaschen mit Henkeln und Druck.',
-          'Sacs en papier kraft et blancs avec poignées, avec impression.'
+          'Sacs en papier kraft et blancs avec poignées, avec impression.',
+          'Kraft- und weiße Papiertaschen mit Henkeln und Druck.',
+          'Kraft- en witte papieren tassen met hengsels, met bedrukking.'
         ),
         body: [
           t(
@@ -157,20 +181,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Idealiskt för butik, event och varumärkesförpackning.',
             'Ideelt til butik, events og brandet emballage.',
             'Ideal für Einzelhandel, Events und Markenverpackung.',
-            'Idéal pour le commerce de détail, les événements et l’emballage de marque.'
+            'Idéal pour le commerce de détail, les événements et l’emballage de marque.',
+            'Ideal für Einzelhandel, Events und Markenverpackung.',
+            'Ideaal voor retail, events en merkverpakking.'
           ),
         ],
       }
     case '/nooriga-kotid':
       return {
-        label: t('Nööriga kotid', 'Nyöripussit', 'Snörpåsar', 'Snoreposer', 'Kordelzugbeutel', 'Sacs à cordon'),
+        label: t('Nööriga kotid', 'Nyöripussit', 'Snörpåsar', 'Snoreposer', 'Kordelzugbeutel', 'Sacs à cordon', 'Kordelzugbeutel', 'Tassen met trekkoord'),
         title: t(
           'Nööriga kotid logoga',
           'Nyöripussit logolla',
           'Snörpåsar med logga',
           'Snoreposer med logo',
           'Kordelzugbeutel mit Logo',
-          'Sacs à cordon avec logo'
+          'Sacs à cordon avec logo',
+          'Kordelzugbeutel mit Logo',
+          'Tassen met trekkoord met logo'
         ),
         summary: t(
           'Väikesed ja keskmised nööriga kotid toodetele ja kinkepakendiks.',
@@ -178,7 +206,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Små och medelstora snörpåsar för produkter och presentförpackning.',
           'Små og mellemstore snoreposer til produkter og gaveemballage.',
           'Kleine und mittelgroße Kordelzugbeutel für Produkte und Geschenkverpackung.',
-          'Petits et moyens sacs à cordon pour produits et emballage cadeau.'
+          'Petits et moyens sacs à cordon pour produits et emballage cadeau.',
+          'Kleine und mittelgroße Kordelzugbeutel für Produkte und Geschenkverpackung.',
+          'Kleine en middelgrote trekkoordtassen voor producten en cadeauverpakking.'
         ),
         body: [
           t(
@@ -187,20 +217,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Finns i bomull samt flanell-/sammetsmaterial.',
             'Fås i bomuld samt fløjl-/flannelmaterialer.',
             'Erhältlich aus Baumwolle sowie Flanell-/Samtmaterialien.',
-            'Disponibles en coton ainsi qu’en flanelle / velours.'
+            'Disponibles en coton ainsi qu’en flanelle / velours.',
+            'Erhältlich aus Baumwolle sowie Flanell-/Samtmaterialien.',
+            'Verkrijgbaar in katoen en flanel-/fluweelmateriaal.'
           ),
         ],
       }
     case '/sussikotid':
       return {
-        label: t('Sussikotid', 'Jumppapussit', 'Gympapåsar', 'Gymnastikposer', 'Turnbeutel', 'Sacs de sport'),
+        label: t('Sussikotid', 'Jumppapussit', 'Gympapåsar', 'Gymnastikposer', 'Turnbeutel', 'Sacs de sport', 'Turnbeutel', 'Gymtassen'),
         title: t(
           'Sussikotid / seljakotid logoga',
           'Jumppapussit logolla',
           'Gympapåsar med logga',
           'Gymnastikposer med logo',
           'Turnbeutel / Rucksäcke mit Logo',
-          'Sacs de sport / sacs à dos avec logo'
+          'Sacs de sport / sacs à dos avec logo',
+          'Turnbeutel / Rucksäcke mit Logo',
+          'Gymtassen / rugzakken met logo'
         ),
         summary: t(
           'Nööriga seljakotid koolidele, spordile ja üritustele.',
@@ -208,7 +242,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Gympapåsar för skola, sport och event.',
           'Gymnastikposer til skole, sport og events.',
           'Turnbeutel für Schulen, Sport und Events.',
-          'Sacs à dos à cordon pour écoles, sport et événements.'
+          'Sacs à dos à cordon pour écoles, sport et événements.',
+          'Turnbeutel für Schulen, Sport und Events.',
+          'Trekkoordrugzakken voor scholen, sport en events.'
         ),
         body: [
           t(
@@ -217,20 +253,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Lätt och praktisk reklamväska med stor tryckyta.',
             'Let og praktisk reklampose med stort trykflade.',
             'Leichte und praktische Werbetasche mit großer Druckfläche.',
-            'Sac publicitaire léger et pratique avec grande surface d’impression.'
+            'Sac publicitaire léger et pratique avec grande surface d’impression.',
+            'Leichte und praktische Werbetasche mit großer Druckfläche.',
+            'Lichte en praktische reclames tas met groot drukvlak.'
           ),
         ],
       }
     case '/teadmistebaas':
       return {
-        label: t('Teadmistebaas', 'Tietopankki', 'Kunskapsbank', 'Vidensbank', 'Wissensdatenbank', 'Base de connaissances'),
+        label: t('Teadmistebaas', 'Tietopankki', 'Kunskapsbank', 'Vidensbank', 'Wissensdatenbank', 'Base de connaissances', 'Wissensdatenbank', 'Kennisbank'),
         title: t(
           'Teadmistebaas – juhendid kottide ja trüki kohta',
           'Tietopankki – oppaat kasseista ja painatuksesta',
           'Kunskapsbank – guider om påsar och tryck',
           'Vidensbank – guides om poser og tryk',
           'Wissensdatenbank – Leitfäden zu Taschen und Druck',
-          'Base de connaissances – guides sur les sacs et l’impression'
+          'Base de connaissances – guides sur les sacs et l’impression',
+          'Wissensdatenbank – Leitfäden zu Taschen und Druck',
+          'Kennisbank – gidsen over tassen en druk'
         ),
         summary: t(
           'SEO-juhendid materjalide, trüki, hinnastamise ja keskkonna teemadel.',
@@ -238,7 +278,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'SEO-guider om material, tryck, priser och miljö.',
           'SEO-guides om materialer, tryk, priser og miljø.',
           'SEO-Leitfäden zu Materialien, Druck, Preisen und Umwelt.',
-          'Guides SEO sur les matériaux, l’impression, les tarifs et l’environnement.'
+          'Guides SEO sur les matériaux, l’impression, les tarifs et l’environnement.',
+          'SEO-Leitfäden zu Materialien, Druck, Preisen und Umwelt.',
+          'SEO-gidsen over materialen, druk, prijzen en milieu.'
         ),
         body: [
           t(
@@ -247,20 +289,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Artiklarna hjälper dig välja rätt påse, tryckteknik och förpackning.',
             'Artiklerne hjælper dig med at vælge den rigtige pose, trykteknik og emballage.',
             'Artikel helfen bei der Wahl der richtigen Tasche, Drucktechnik und Verpackung.',
-            'Les articles aident à choisir le bon sac, la technique d’impression et l’emballage.'
+            'Les articles aident à choisir le bon sac, la technique d’impression et l’emballage.',
+            'Artikel helfen bei der Wahl der richtigen Tasche, Drucktechnik und Verpackung.',
+            'Artikelen helpen u de juiste tas, druktechniek en verpakking te kiezen.'
           ),
         ],
       }
     case '/portfoolio':
       return {
-        label: t('Portfoolio', 'Referenssit', 'Referenser', 'Referencer', 'Referenzen', 'Portfolio'),
+        label: t('Portfoolio', 'Referenssit', 'Referenser', 'Referencer', 'Referenzen', 'Portfolio', 'Referenzen', 'Referenties'),
         title: t(
           'Referentsid ja näidistööd',
           'Referenssit ja esimerkkejä',
           'Referenser och exempel',
           'Referencer og eksempler',
           'Referenzen und Beispielarbeiten',
-          'Références et exemples de réalisations'
+          'Références et exemples de réalisations',
+          'Referenzen und Beispielarbeiten',
+          'Referenties en voorbeelduitvoeringen'
         ),
         summary: t(
           'Näited Leatexi valmistatud logoga kottidest.',
@@ -268,7 +314,9 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Exempel på påsar med logga från Leatex.',
           'Eksempler på poser med logo fra Leatex.',
           'Beispiele für von Leatex hergestellte Taschen mit Logo.',
-          'Exemples de sacs avec logo fabriqués par Leatex.'
+          'Exemples de sacs avec logo fabriqués par Leatex.',
+          'Beispiele für von Leatex hergestellte Taschen mit Logo.',
+          'Voorbeelden van door Leatex gemaakte tassen met logo.'
         ),
         body: [
           t(
@@ -277,21 +325,34 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Se tidigare projekt med olika material och trycktekniker.',
             'Se tidligere projekter med forskellige materialer og trykteknikker.',
             'Sehen Sie frühere Projekte mit verschiedenen Materialien und Drucktechniken.',
-            'Découvrez des projets antérieurs avec différents matériaux et techniques d’impression.'
+            'Découvrez des projets antérieurs avec différents matériaux et techniques d’impression.',
+            'Sehen Sie frühere Projekte mit verschiedenen Materialien und Drucktechniken.',
+            'Bekijk eerdere projecten met verschillende materialen en druktechnieken.'
           ),
         ],
       }
     case '/meist':
       return {
-        label: t('Meist', 'Meistä', 'Om oss', 'Om os', 'Über uns', 'À propos'),
-        title: t('Leatex OÜ – meist', 'Leatex OÜ – meistä', 'Leatex OÜ – om oss', 'Leatex OÜ – om os', 'Leatex OÜ – über uns', 'Leatex OÜ – à propos'),
+        label: t('Meist', 'Meistä', 'Om oss', 'Om os', 'Über uns', 'À propos', 'Über uns', 'Over ons'),
+        title: t(
+          'Leatex OÜ – meist',
+          'Leatex OÜ – meistä',
+          'Leatex OÜ – om oss',
+          'Leatex OÜ – om os',
+          'Leatex OÜ – über uns',
+          'Leatex OÜ – à propos',
+          'Leatex OÜ – über uns',
+          'Leatex OÜ – over ons'
+        ),
         summary: t(
           'Eesti ettevõte, mis toodab ja müüb kohandatud kotte ja pakendeid.',
           'Virolainen yritys, joka valmistaa ja myy räätälöityjä kasseja ja pakkauksia.',
           'Estniskt bolag som tillverkar och säljer anpassade påsar och förpackningar.',
           'Estisk virksomhed, der fremstiller og sælger skræddersyede poser og emballage.',
           'Estnisches Unternehmen, das individuelle Taschen und Verpackungen herstellt und verkauft.',
-          'Entreprise estonienne qui fabrique et vend des sacs et emballages sur mesure.'
+          'Entreprise estonienne qui fabrique et vend des sacs et emballages sur mesure.',
+          'Estnisches Unternehmen, das individuelle Taschen und Verpackungen herstellt und verkauft.',
+          'Estse onderneming die tassen en verpakkingen op maat produceert en verkoopt.'
         ),
         body: [
           t(
@@ -300,20 +361,24 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
             'Vi betjänar kunder i Sverige, Estland och övriga Europa. Bolag: Leatex OÜ.',
             'Vi betjener kunder i Danmark, Estland og øvrige Europa. Selskab: Leatex OÜ.',
             'Wir betreuen Kunden in Deutschland, Estland und weiteren europäischen Märkten. Unternehmen: Leatex OÜ.',
-            'Nous servons des clients en France, en Estonie et sur d’autres marchés européens. Entité juridique : Leatex OÜ.'
+            'Nous servons des clients en France, en Estonie et sur d’autres marchés européens. Entité juridique : Leatex OÜ.',
+            'Wir betreuen Kunden in Österreich, Estland und weiteren europäischen Märkten. Unternehmen: Leatex OÜ.',
+            'Wij bedienen klanten in Nederland, Estland en andere Europese markten. Rechtspersoon: Leatex OÜ.'
           ),
         ],
       }
     case '/kontakt':
       return {
-        label: t('Kontakt', 'Yhteystiedot', 'Kontakt', 'Kontakt', 'Kontakt', 'Contact'),
+        label: t('Kontakt', 'Yhteystiedot', 'Kontakt', 'Kontakt', 'Kontakt', 'Contact', 'Kontakt', 'Contact'),
         title: t(
           'Kontakt ja pakkumise küsimine',
           'Yhteystiedot ja tarjouspyyntö',
           'Kontakt och offertförfrågan',
           'Kontakt og tilbudsforespørgsel',
           'Kontakt und Angebotsanfrage',
-          'Contact et demande de devis'
+          'Contact et demande de devis',
+          'Kontakt und Angebotsanfrage',
+          'Contact en offerteaanvraag'
         ),
         summary: t(
           'Küsi pakkumist logoga kottidele — kiire vastus.',
@@ -321,12 +386,15 @@ function pageCopy(etPath: AiMarkdownEtPath): PageCopy {
           'Begär offert på påsar med logga — snabbt svar.',
           'Bed om tilbud på poser med logo — hurtigt svar.',
           'Angebot für Taschen mit Logo anfordern — schnelle Antwort.',
-          'Demandez un devis pour des sacs avec logo — réponse rapide.'
+          'Demandez un devis pour des sacs avec logo — réponse rapide.',
+          'Angebot für Taschen mit Logo anfordern — schnelle Antwort.',
+          'Offerte aanvragen voor tassen met logo — snelle reactie.'
         ),
         body: [`${OPERATOR.email} · ${OPERATOR.phone}`, OPERATOR.address],
       }
   }
 }
+
 
 function pageHeader(title: string, summary: string, htmlUrl: string): string {
   return [
@@ -430,7 +498,11 @@ export function buildLlmsTxt(): string {
             ? 'Language: German (de). Market: Germany (leatex.de).'
             : market === 'fr'
               ? 'Language: French (fr). Market: France (leatex.fr).'
-              : 'Language: Estonian (et). Market: Estonia (leatex.ee).'
+              : market === 'at'
+                ? 'Language: German (de-AT). Market: Austria (leatex.at).'
+                : market === 'nl'
+                  ? 'Language: Dutch (nl). Market: Netherlands (leatex.nl).'
+                  : 'Language: Estonian (et). Market: Estonia (leatex.ee).'
 
   const main = AI_MARKDOWN_ET_PATHS.map((et) => {
     const copy = pageCopy(et)

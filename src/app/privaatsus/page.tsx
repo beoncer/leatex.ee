@@ -15,7 +15,9 @@ export async function generateMetadata(): Promise<Metadata> {
       "Integritetspolicy – skydd av personuppgifter",
       "Privatlivspolitik – beskyttelse af personoplysninger",
       "Datenschutzerklärung – Schutz personenbezogener Daten",
-      "Confidentialité – protection des données personnelles"
+      "Confidentialité – protection des données personnelles",
+      "Datenschutzerklärung – Schutz personenbezogener Daten",
+      "Privacy – bescherming van persoonsgegevens"
     ),
     marketPick(
       "Loe Leatex OÜ privaatsuspoliitikat: milliseid isikuandmeid kogume, kuidas neid kasutame ja kaitseame ning millised on sinu õigused GDPR alusel.",
@@ -23,7 +25,9 @@ export async function generateMetadata(): Promise<Metadata> {
       "Läs Leatex OÜ:s integritetspolicy: vilka personuppgifter vi samlar in, hur vi använder och skyddar dem samt vilka rättigheter du har enligt GDPR.",
       "Læs Leatex OÜs privatlivspolitik: hvilke personoplysninger vi indsamler, hvordan vi bruger og beskytter dem, og hvilke rettigheder du har efter GDPR.",
       "Lesen Sie die Datenschutzerklärung von Leatex OÜ: welche personenbezogenen Daten wir erheben, wie wir sie nutzen und schützen und welche Rechte Sie nach der DSGVO haben.",
-      "Consultez la politique de confidentialité de Leatex OÜ : quelles données personnelles nous collectons, comment nous les utilisons et les protégeons, et quels sont vos droits au titre du RGPD."
+      "Consultez la politique de confidentialité de Leatex OÜ : quelles données personnelles nous collectons, comment nous les utilisons et les protégeons, et quels sont vos droits au titre du RGPD.",
+      "Lesen Sie die Datenschutzerklärung von Leatex OÜ: welche personenbezogenen Daten wir erheben, wie wir sie nutzen und schützen und welche Rechte Sie nach der DSGVO haben.",
+      "Lees het privacybeleid van Leatex OÜ: welke persoonsgegevens wij verzamelen, hoe wij ze gebruiken en beschermen, en welke rechten u heeft onder de AVG."
     )
   );
 }
@@ -34,7 +38,16 @@ const Privaatsus: React.FC = () => {
   const fiTitle = cmsValue(
     "privaatsus",
     "privaatsus_page_title",
-    marketPick("Privaatsuspoliitika", "Tietosuojaseloste", "Integritetspolicy", "Privatlivspolitik", "Datenschutzerklärung", "Confidentialité")
+    marketPick(
+      "Privaatsuspoliitika",
+      "Tietosuojaseloste",
+      "Integritetspolicy",
+      "Privatlivspolitik",
+      "Datenschutzerklärung",
+      "Confidentialité",
+      "Datenschutzerklärung",
+      "Privacy"
+    )
   );
   const fiContent = cmsValue("privaatsus", "privaatsus_page_content", "");
 

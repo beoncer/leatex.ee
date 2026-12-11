@@ -9,6 +9,8 @@
     "dev:dk": "NEXT_PUBLIC_MARKET=dk NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3005 next dev -p 3005 -H 127.0.0.1",
     "dev:de": "NEXT_PUBLIC_MARKET=de NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3006 next dev -p 3006 -H 127.0.0.1",
     "dev:fr": "NEXT_PUBLIC_MARKET=fr NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3007 next dev -p 3007 -H 127.0.0.1",
+    "dev:at": "NEXT_PUBLIC_MARKET=at NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3008 next dev -p 3008 -H 127.0.0.1",
+    "dev:nl": "NEXT_PUBLIC_MARKET=nl NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3009 next dev -p 3009 -H 127.0.0.1",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -18,6 +20,8 @@
     "wire:dk": "node scripts/wire-market-overlays.mjs da",
     "wire:de": "node scripts/wire-market-overlays.mjs de",
     "wire:fr": "node scripts/wire-market-overlays.mjs fr",
+    "wire:at": "node scripts/wire-market-overlays.mjs at",
+    "wire:nl": "node scripts/wire-market-overlays.mjs nl",
     "wire:dk-de": "node scripts/wire-market-overlays.mjs all"
   },
   "dependencies": {

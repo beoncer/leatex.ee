@@ -43,7 +43,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         'Artikeln hittades inte',
         'Artiklen blev ikke fundet',
         'Artikel nicht gefunden',
-        'Article introuvable'
+        'Article introuvable',
+        'Artikel nicht gefunden',
+        'Artikel niet gevonden'
       ),
       robots: { index: false, follow: true },
     }
@@ -84,7 +86,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
                 ? 'de_DE'
                 : locale === 'fr'
                   ? 'fr_FR'
-                  : 'et_EE',
+                  : locale === 'at'
+                    ? 'de_AT'
+                    : locale === 'nl'
+                      ? 'nl_NL'
+                      : 'et_EE',
       type: 'article',
       publishedTime: article.publishedAt || undefined,
       modifiedTime: article.updatedAt || article.publishedAt || undefined,
@@ -145,7 +151,16 @@ export default async function KnowledgeArticlePage({ params }: Props) {
       {
         '@type': 'ListItem',
         position: 1,
-        name: marketPick('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite', 'Accueil'),
+        name: marketPick(
+          'Avaleht',
+          'Etusivu',
+          'Hem',
+          'Forside',
+          'Startseite',
+          'Accueil',
+          'Startseite',
+          'Home'
+        ),
         item: SITE_URL,
       },
       {
@@ -157,7 +172,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
           'Kunskapsbank',
           'Vidensbank',
           'Wissensdatenbank',
-          'Base de connaissances'
+          'Base de connaissances',
+          'Wissensdatenbank',
+          'Kennisbank'
         ),
         item: `${SITE_URL}${knowledgeBaseHref(locale)}`,
       },
@@ -189,7 +206,11 @@ export default async function KnowledgeArticlePage({ params }: Props) {
             ? 'de-DE'
             : locale === 'fr'
               ? 'fr-FR'
-              : 'et-EE'
+              : locale === 'at'
+                ? 'de-AT'
+                : locale === 'nl'
+                  ? 'nl-NL'
+                  : 'et-EE'
   const published = article.publishedAt
     ? new Date(article.publishedAt).toLocaleDateString(dateLocale, {
         year: 'numeric',
@@ -225,7 +246,19 @@ export default async function KnowledgeArticlePage({ params }: Props) {
 
       <WorkingBreadcrumb
         items={[
-          { name: marketPick('Avaleht', 'Etusivu', 'Hem', 'Forside', 'Startseite', 'Accueil'), url: SITE_URL },
+          {
+            name: marketPick(
+              'Avaleht',
+              'Etusivu',
+              'Hem',
+              'Forside',
+              'Startseite',
+              'Accueil',
+              'Startseite',
+              'Home'
+            ),
+            url: SITE_URL,
+          },
           {
             name: marketPick(
               'Teadmistebaas',
@@ -233,7 +266,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
               'Kunskapsbank',
               'Vidensbank',
               'Wissensdatenbank',
-              'Base de connaissances'
+              'Base de connaissances',
+              'Wissensdatenbank',
+              'Kennisbank'
             ),
             url: `${SITE_URL}${knowledgeBaseHref(locale)}`,
           },
@@ -265,7 +300,16 @@ export default async function KnowledgeArticlePage({ params }: Props) {
               <>
                 <span aria-hidden>·</span>
                 <span>
-                  {marketPick('Uuendatud', 'Päivitetty', 'Uppdaterad', 'Opdateret', 'Aktualisiert', 'Mis à jour')}{' '}
+                  {marketPick(
+                    'Uuendatud',
+                    'Päivitetty',
+                    'Uppdaterad',
+                    'Opdateret',
+                    'Aktualisiert',
+                    'Mis à jour',
+                    'Aktualisiert',
+                    'Bijgewerkt'
+                  )}{' '}
                   {updated}
                 </span>
               </>
@@ -279,7 +323,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
                 'min läsning',
                 'min. læsning',
                 'Min. Lesezeit',
-                'min de lecture'
+                'min de lecture',
+                'Min. Lesezeit',
+                'min. leestijd'
               )}
             </span>
           </div>
@@ -313,7 +359,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
                   'Vanliga frågor',
                   'Ofte stillede spørgsmål',
                   'Häufig gestellte Fragen',
-                  'Questions fréquentes'
+                  'Questions fréquentes',
+                  'Häufig gestellte Fragen',
+                  'Veelgestelde vragen'
                 )}
               </h2>
               <div className="mt-5 space-y-3">
@@ -341,7 +389,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
                   'Källor',
                   'Kilder og referencer',
                   'Quellen und Hinweise',
-                  'Sources et références'
+                  'Sources et références',
+                  'Quellen und Hinweise',
+                  'Bronnen en referenties'
                 )}
               </h2>
               <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
@@ -374,7 +424,9 @@ export default async function KnowledgeArticlePage({ params }: Props) {
                 '← Tillbaka till kunskapsbanken',
                 '← Tilbage til vidensbanken',
                 '← Zurück zur Wissensdatenbank',
-                '← Retour à la base de connaissances'
+                '← Retour à la base de connaissances',
+                '← Zurück zur Wissensdatenbank',
+                '← Terug naar de kennisbank'
               )}
             </Link>
           </div>
@@ -393,7 +445,7 @@ export default async function KnowledgeArticlePage({ params }: Props) {
                 {article.relatedProductCategories.map((href) => (
                   <li key={href}>
                     <Link
-                      href={href}
+                      href={hrefPath(href)}
                       className="text-sm font-medium text-ink-soft hover:text-accent"
                     >
                       {href === '/riidest-kotid'

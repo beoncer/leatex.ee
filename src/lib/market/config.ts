@@ -3,8 +3,10 @@ import seRoutes from './data/se-routes.json'
 import dkRoutes from './data/dk-routes.json'
 import deRoutes from './data/de-routes.json'
 import frRoutes from './data/fr-routes.json'
+import atRoutes from './data/at-routes.json'
+import nlRoutes from './data/nl-routes.json'
 
-export type MarketId = 'et' | 'fi' | 'se' | 'dk' | 'de' | 'fr'
+export type MarketId = 'et' | 'fi' | 'se' | 'dk' | 'de' | 'fr' | 'at' | 'nl'
 
 type RoutePack = {
   domain: string
@@ -44,6 +46,18 @@ const PACKS: Record<Exclude<MarketId, 'et'>, RoutePack> = {
     products: (frRoutes.products || {}) as Record<string, string>,
     knowledgeBase: (frRoutes.knowledgeBase || {}) as Record<string, string>,
   },
+  at: {
+    domain: atRoutes.domain as string,
+    pages: atRoutes.pages as Record<string, string>,
+    products: (atRoutes.products || {}) as Record<string, string>,
+    knowledgeBase: (atRoutes.knowledgeBase || {}) as Record<string, string>,
+  },
+  nl: {
+    domain: nlRoutes.domain as string,
+    pages: nlRoutes.pages as Record<string, string>,
+    products: (nlRoutes.products || {}) as Record<string, string>,
+    knowledgeBase: (nlRoutes.knowledgeBase || {}) as Record<string, string>,
+  },
 }
 
 export function getMarket(): MarketId {
@@ -53,6 +67,8 @@ export function getMarket(): MarketId {
   if (raw === 'dk' || raw === 'da') return 'dk'
   if (raw === 'de') return 'de'
   if (raw === 'fr') return 'fr'
+  if (raw === 'at') return 'at'
+  if (raw === 'nl') return 'nl'
   return 'et'
 }
 
@@ -76,22 +92,54 @@ export function isFrMarket() {
   return getMarket() === 'fr'
 }
 
+export function isAtMarket() {
+  return getMarket() === 'at'
+}
+
+export function isNlMarket() {
+  return getMarket() === 'nl'
+}
+
 /**
  * Markets with content overlay packs wired (titles/body/products/KB UI).
  */
 export function isLocalizedMarket() {
   const m = getMarket()
-  return m === 'fi' || m === 'se' || m === 'dk' || m === 'de' || m === 'fr'
+  return m === 'fi' || m === 'se' || m === 'dk' || m === 'de' || m === 'fr' || m === 'at' || m === 'nl'
 }
 
-/** HTML / content locale for the active storefront. */
-export function getContentLocale(): 'et' | 'fi' | 'sv' | 'da' | 'de' | 'fr' {
+/** Content/KB locale for the active storefront (AT is a separate pack from DE). */
+export function getContentLocale(): 'et' | 'fi' | 'sv' | 'da' | 'de' | 'fr' | 'at' | 'nl' {
   const m = getMarket()
   if (m === 'fi') return 'fi'
   if (m === 'se') return 'sv'
   if (m === 'dk') return 'da'
   if (m === 'de') return 'de'
   if (m === 'fr') return 'fr'
+  if (m === 'at') return 'at'
+  if (m === 'nl') return 'nl'
+  return 'et'
+}
+
+/** BCP 47 language for <html lang> (Austria uses German). */
+export function getHtmlLang(): string {
+  if (getMarket() === 'at') return 'de'
+  return getContentLocale()
+}
+
+/**
+ * Language code for hreflang / metadata alternates.
+ * Austria must not emit bare "at" — use de-AT (separate from de / de-DE on leatex.de).
+ */
+export function getHreflangLang(): string {
+  const m = getMarket()
+  if (m === 'at') return 'de-AT'
+  if (m === 'de') return 'de-DE'
+  if (m === 'se') return 'sv'
+  if (m === 'dk') return 'da'
+  if (m === 'fi') return 'fi'
+  if (m === 'fr') return 'fr'
+  if (m === 'nl') return 'nl-NL'
   return 'et'
 }
 
@@ -102,6 +150,8 @@ export function getOgLocale(): string {
   if (m === 'dk') return 'da_DK'
   if (m === 'de') return 'de_DE'
   if (m === 'fr') return 'fr_FR'
+  if (m === 'at') return 'de_AT'
+  if (m === 'nl') return 'nl_NL'
   return 'et_EE'
 }
 
@@ -205,15 +255,22 @@ export const SE_DOMAIN = PACKS.se.domain
 export const DK_DOMAIN = PACKS.dk.domain
 export const DE_DOMAIN = PACKS.de.domain
 export const FR_DOMAIN = PACKS.fr.domain
+export const AT_DOMAIN = PACKS.at.domain
+export const NL_DOMAIN = PACKS.nl.domain
 export const MARKET_DOMAIN = activePack()?.domain || 'https://www.leatex.ee'
 
-/** Pick ET / FI / SV / DA / DE / FR string for the active market. */
-export function marketPick<T>(et: T, fi: T, sv: T, da?: T, de?: T, fr?: T): T {
+/**
+ * Pick ET / FI / SV / DA / DE / FR / AT / NL string for the active market.
+ * Austria falls back to German (de) when no AT-specific string is passed.
+ */
+export function marketPick<T>(et: T, fi: T, sv: T, da?: T, de?: T, fr?: T, at?: T, nl?: T): T {
   const m = getMarket()
   if (m === 'fi') return fi
   if (m === 'se') return sv
   if (m === 'dk') return da !== undefined ? da : et
   if (m === 'de') return de !== undefined ? de : et
   if (m === 'fr') return fr !== undefined ? fr : et
+  if (m === 'at') return at !== undefined ? at : de !== undefined ? de : et
+  if (m === 'nl') return nl !== undefined ? nl : et
   return et
 }

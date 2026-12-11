@@ -1,0 +1,50 @@
+{
+  "note": "Austrian German KB UI for leatex.at / Wissensdatenbank.",
+  "overview": {
+    "eyebrow": "Tipps und Leitfäden",
+    "title": "Wissensdatenbank",
+    "description": "Praktische Tipps und ausführliche Leitfäden zu Taschen, Drucktechniken und Verpackungslösungen. Finden Sie die passende Lösung für Ihr Unternehmen.",
+    "featuredHeading": "Empfohlen",
+    "articlesHeading": "Artikel",
+    "searchPlaceholder": "Nach Titel, Thema oder Stichwort suchen…",
+    "resultsLabel": "Ergebnisse",
+    "empty": "Keine Artikel gefunden. Versuchen Sie eine andere Suche oder Kategorie.",
+    "clearFilters": "Filter zurücksetzen",
+    "backLink": "← Zurück zur Wissensdatenbank",
+    "homepageSection": {
+      "eyebrow": "Tipps und Leitfäden",
+      "title": "Nützliche Lektüre",
+      "description": "Praktische Tipps, die Ihnen helfen, die richtigen Taschen und Drucklösungen für Ihr Unternehmen zu wählen.",
+      "cta": "Zur Wissensdatenbank →"
+    },
+    "categoriesAria": "Artikelkategorien",
+    "paginationLabel": "Seiten",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "allArticlesAria": "Alle Artikel der Wissensdatenbank",
+    "searchAria": "Artikel suchen"
+  },
+  "categories": {
+    "note": "Package category IDs used in article frontmatter + UI labels",
+    "packageToUi": {
+      "cotton": "riidest-kotid",
+      "paper": "paberkotid",
+      "drawstring": "nooriga-kotid",
+      "backpack": "sussikotid",
+      "printing": "trykk",
+      "environment": "keskkond",
+      "sustainability": "keskkond",
+      "business": "ariklient"
+    },
+    "uiLabels": {
+      "riidest-kotid": "Stofftaschen",
+      "paberkotid": "Papiertaschen",
+      "nooriga-kotid": "Kordelzugbeutel",
+      "sussikotid": "Turnbeutel",
+      "trykk": "Druck und Personalisierung",
+      "keskkond": "Umwelt und Nachhaltigkeit",
+      "ariklient": "Tipps für Geschäftskunden",
+      "all": "Alle Artikel"
+    }
+  }
+}

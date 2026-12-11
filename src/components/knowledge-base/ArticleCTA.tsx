@@ -51,12 +51,19 @@ const LOCAL_TO_ET: Record<string, string> = {
   '/papirsposer': '/paberkotid',
   '/snoreposer': '/nooriga-kotid',
   '/gymnastikposer': '/sussikotid',
-  // DE
+  // DE / AT
   '/stofftaschen': '/riidest-kotid',
   '/papiertaschen': '/paberkotid',
   '/kordelzugbeutel': '/nooriga-kotid',
   '/turnbeutel': '/sussikotid',
   '/produkte': '/tooted',
+  // FR
+  '/sacs-en-tissu': '/riidest-kotid',
+  '/sacs-en-papier': '/paberkotid',
+  '/sacs-a-cordon': '/nooriga-kotid',
+  '/sacs-de-sport': '/sussikotid',
+  '/produits': '/tooted',
+  '/contact': '/kontakt',
   // Shared SE/DK/DE
   '/produkter': '/tooted',
 }
@@ -67,6 +74,8 @@ const FROM_PARAM: Record<string, string> = {
   sv: 'kunskapsbank',
   da: 'vidensbank',
   de: 'wissensdatenbank',
+  fr: 'base-de-connaissances',
+  at: 'wissensdatenbank',
 }
 
 export default function ArticleCTA({

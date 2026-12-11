@@ -1,6 +1,6 @@
 import { getContentLocale } from './config'
 
-const LABELS: Record<'et' | 'fi' | 'sv' | 'da' | 'de' | 'fr', Record<string, string>> = {
+const LABELS: Record<'et' | 'fi' | 'sv' | 'da' | 'de' | 'fr' | 'at' | 'nl', Record<string, string>> = {
   et: {
     naturalne: 'Naturalne',
     punane: 'Punane',
@@ -108,6 +108,42 @@ const LABELS: Record<'et' | 'fi' | 'sv' | 'da' | 'de' | 'fr', Record<string, str
     pehme_kollane: 'Jaune doux',
     oranz: 'Orange',
     granate: 'Grenat',
+  },
+  at: {
+    naturalne: 'Natur',
+    punane: 'Rot',
+    must: 'Schwarz',
+    valge: 'Weiß',
+    hall: 'Grau',
+    roosa: 'Rosa',
+    lilla: 'Lila',
+    royal_sinine: 'Royalblau',
+    taevasinine: 'Himmelblau',
+    tume_sinine: 'Dunkelblau',
+    hele_roheline: 'Hellgrün',
+    tume_roheline: 'Dunkelgrün',
+    kollane: 'Gelb',
+    pehme_kollane: 'Weichgelb',
+    oranz: 'Orange',
+    granate: 'Granatrot',
+  },
+  nl: {
+    naturalne: 'Natuurlijk',
+    punane: 'Rood',
+    must: 'Zwart',
+    valge: 'Wit',
+    hall: 'Grijs',
+    roosa: 'Roze',
+    lilla: 'Paars',
+    royal_sinine: 'Royalblauw',
+    taevasinine: 'Hemelsblauw',
+    tume_sinine: 'Donkerblauw',
+    hele_roheline: 'Lichtgroen',
+    tume_roheline: 'Donkergroen',
+    kollane: 'Geel',
+    pehme_kollane: 'Zachtgeel',
+    oranz: 'Oranje',
+    granate: 'Granaatrood',
   },
 }
 

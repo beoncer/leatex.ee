@@ -1,0 +1,177 @@
+{
+  "note": "Translate title/description/keywords. Keep route keys stable.",
+  "db": {
+    "portfolio": {
+      "title": "Leatex Referenzen – Beispiele unserer Arbeiten",
+      "description": "Referenzen von Leatex: Stofftaschen und Papiertaschen mit Logo für Unternehmen in Österreich. Qualität mit Druck. Angebot anfordern.",
+      "keywords": "Referenzen, Portfolio, Arbeitsbeispiele, Stofftaschen, Papiertaschen, Kunden, Taschen mit Logo, Österreich",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "blog": {
+      "title": "Leatex Blog – Taschentrends und Öko-Tipps",
+      "description": "Tipps zu Papiertaschen, Stofftaschen, Siebdruck und Digitaldruck. Praxiswissen zu nachhaltigen Verpackungen für B2B-Teams. Angebot anfordern.",
+      "keywords": "Leatex Blog, Papiertaschen, Stofftaschen, Siebdruck, Digitaldruck, Werbetaschen, Ökotaschen, Taschen mit Logo, nachhaltige Verpackung",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "contact": {
+      "title": "Kontakt – Leatex Taschen und Verpackungen",
+      "description": "Kontaktieren Sie Leatex für Stofftaschen, Papiertaschen und Verpackungen mit Logo. Schnelle Antwort und persönliche Beratung. Angebot anfordern.",
+      "keywords": "Kontakt, Angebot anfordern, Stofftaschen, Papiertaschen, Taschen mit Logo, professioneller Service",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "About us": {
+      "title": "Über uns – Leatex Taschen und Verpackungen",
+      "description": "Über Leatex: estnischer Hersteller von Stofftaschen und Papiertaschen mit Logo. Langjährige B2B-Erfahrung, Qualität und Service. Angebot anfordern.",
+      "keywords": "Über uns, Unternehmen, Mission, Erfahrung, Qualität, Leatex, Stofftaschen, Papiertaschen",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "paper-bags": {
+      "title": "Papiertaschen mit Logo und Druck | Leatex",
+      "description": "Papiertaschen mit Logo direkt von Leatex. Gedruckte Papiertaschen für Events, Geschenke und Alltag – nachhaltig und stark. Angebot anfordern.",
+      "keywords": "Papiertaschen, Papiertaschen mit Logo, gedruckte Papiertaschen, Werbetaschen, Ökoverpackung, Kraftpapier, Geschenktaschen, Papiertaschen Unternehmen",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin-products": {
+      "title": "Produktverwaltung - Admin",
+      "description": "Seite zur Produktverwaltung im Administrationspanel",
+      "keywords": "admin, Produkte, Verwaltung, products, management",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "admin": {
+      "title": "Adminpanel - Bagprint",
+      "description": "Adminpanel zur Verwaltung von Produkten, Inhalten und Einstellungen",
+      "keywords": "admin, Panel, Verwaltung, Produkte, Inhalt",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "home": {
+      "title": "Papiertaschen und Stofftaschen mit Logo | Leatex",
+      "description": "Leatex liefert hochwertige Papiertaschen und Baumwolltaschen mit Logo. Nachhaltige Werbetaschen für Unternehmen in Österreich. Angebot anfordern.",
+      "keywords": "Papiertaschen, Stofftaschen, Baumwolltaschen, Taschen mit Logo, Werbetaschen, Turnbeutel, Kordelzugbeutel, Verpackungen Unternehmen, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "cotton-bags": {
+      "title": "Stofftaschen mit Logo | Leatex",
+      "description": "Stofftaschen und Baumwolltaschen mit Logo schon ab kleinen Mengen. Nachhaltige Werbetaschen für Marketing und Firmengeschenke. Angebot anfordern.",
+      "keywords": "Stofftaschen, Stofftaschen mit Logo, Baumwolltaschen, gedruckte Taschen, Werbetaschen, wiederverwendbare Taschen, Leatex, Ökotaschen",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "products": {
+      "title": "Ökologische Taschen für Unternehmen | Leatex",
+      "description": "Ökologische Papiertaschen, Baumwolltaschen und Verpackungslösungen von Leatex für Unternehmen. Bedruckbar und nachhaltig. Angebot anfordern.",
+      "keywords": "Ökoprodukte, Papiertaschen, Stofftaschen, Baumwolltaschen, nachhaltige Verpackung, Taschen mit Logo, Werbetaschen, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "about": {
+      "title": "Leatex – Papiertaschen und Öko-Lösungen",
+      "description": "Leatex ist ein estnisches Unternehmen für bedruckbare, nachhaltige Verpackungen: Papiertaschen, Baumwolltaschen und mehr. Angebot anfordern.",
+      "keywords": "Leatex, Über uns, ökologische Verpackung, nachhaltige Verpackung, Werbeartikel, Papiertaschen, Baumwolltaschen, estnischer Hersteller",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "drawstring-bags": {
+      "title": "Kordelzugbeutel mit Logo | Leatex",
+      "description": "Kordelzugbeutel von Leatex für Kleinteile, Geschenke und Produktmuster. Kompakt, wiederverwendbar und mit Logo bedruckbar. Angebot anfordern.",
+      "keywords": "Kordelzugbeutel, Turnbeutel, Kordelzugbeutel mit Logo, bedruckte Beutel, Geschenkbeutel, Musterbeutel, Werbeartikel, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    },
+    "shoebags": {
+      "title": "Turnbeutel für Kinder – mit Logo | Leatex",
+      "description": "Turnbeutel für Kinder auf Bestellung: Baumwollbeutel mit Kordelzug für Schule, Kindergarten und Events. Bedruckbar und nachhaltig. Angebot anfordern.",
+      "keywords": "Turnbeutel, Turnbeutel Kinder, Baumwollbeutel, Schulbeutel, Turnbeutel mit Logo, bedruckte Beutel, Eventbeutel, Leatex",
+      "og_title": null,
+      "og_description": null,
+      "canonical": null,
+      "robots": null
+    }
+  },
+  "fallbacks": {
+    "home": {
+      "title": "Papiertaschen und Stofftaschen mit Logo",
+      "description": "Leatex bietet hochwertige Papiertaschen und Baumwolltaschen mit Logo. Nachhaltige Verpackungen für Unternehmen in Österreich. Angebot anfordern.",
+      "keywords": "Papiertaschen, Stofftaschen, Taschen mit Logo, Leatex"
+    },
+    "about": {
+      "title": "Über uns",
+      "description": "Leatex ist ein estnisches Unternehmen für bedruckbare, nachhaltige Verpackungen – Papiertaschen, Baumwolltaschen und mehr. Angebot anfordern.",
+      "keywords": "Leatex, Über uns, estnische Verpackungen"
+    },
+    "contact": {
+      "title": "Kontakt – Leatex Taschen und Verpackungen",
+      "description": "Kontaktieren Sie uns und fordern Sie ein Angebot für hochwertige Taschen und Verpackungen an. Schnelle, persönliche Antwort von Leatex.",
+      "keywords": "Kontakt, Angebot anfordern, Leatex"
+    },
+    "portfolio": {
+      "title": "Referenzen",
+      "description": "Sehen Sie Arbeiten von Leatex – bedruckte Stofftaschen, Papiertaschen und Verpackungen für Unternehmen. Angebot anfordern.",
+      "keywords": "Referenzen, Portfolio, bedruckte Taschen"
+    },
+    "products": {
+      "title": "Umweltfreundliche Taschen für Unternehmen",
+      "description": "Leatex bietet ökologische Papiertaschen, Baumwolltaschen und Verpackungen für Unternehmen. Druck mit Ihrem Logo. Angebot anfordern.",
+      "keywords": "Produkte, Stofftaschen, Papiertaschen, Unternehmen"
+    },
+    "paper-bags": {
+      "title": "Papiertaschen mit Logo",
+      "description": "Hochwertige Papiertaschen mit Logo – Kraftpapier und farbige Varianten für gebrandete Verpackung in Österreich. Angebot anfordern.",
+      "keywords": "Papiertaschen, Kraftpapier, Papiertasche mit Logo"
+    },
+    "cotton-bags": {
+      "title": "Stofftaschen mit Logo",
+      "description": "Stofftaschen und Baumwolltaschen mit Logo schon ab kleinen Mengen. Langlebig, umweltfreundlich und bedruckbar. Angebot anfordern.",
+      "keywords": "Stofftaschen, Baumwolltaschen, tote bag"
+    },
+    "drawstring-bags": {
+      "title": "Kordelzugbeutel",
+      "description": "Praktische Kordelzugbeutel mit Logo – ideal für Events, Sport und Geschenkverpackung. Langlebig und bedruckbar. Angebot anfordern.",
+      "keywords": "Kordelzugbeutel, drawstring, Turnbeutel"
+    },
+    "shoebags": {
+      "title": "Turnbeutel",
+      "description": "Turnbeutel aus Baumwolle für Kinder und Erwachsene – mit Kordelzug und Logo bedruckbar. Nachhaltig und praktisch. Angebot anfordern.",
+      "keywords": "Turnbeutel, Turnbeutel Kinder, Baumwollbeutel"
+    },
+    "knowledge_base": {
+      "title": "Wissensdatenbank – Tipps zu Taschen und Druck",
+      "description": "Praxisleitfäden zu Stofftaschen, Papiertaschen, Siebdruck und Digitaldruck. Finden Sie die passende Lösung. Angebot anfordern."
+    },
+    "product_not_found": {
+      "title": "Produkt nicht gefunden",
+      "description": "Leider wurde das gesuchte Produkt nicht gefunden. Entdecken Sie unsere anderen Stofftaschen und Papiertaschen."
+    }
+  }
+}

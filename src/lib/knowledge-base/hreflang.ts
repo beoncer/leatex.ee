@@ -2,10 +2,10 @@ import { SITE_URL } from '@/lib/site'
 import { knowledgeBaseHref, marketForLocale } from './i18n'
 import type { KnowledgeArticle, KnowledgeLocale } from './types'
 import { getAllArticles } from './loadArticles'
-import { getContentLocale } from '@/lib/market'
+import { getContentLocale, getHreflangLang } from '@/lib/market'
 
 /**
- * Self-referencing language tags only (separate .ee / .fi / .se — no cross-domain hreflang).
+ * Self-referencing language tags only (separate country domains — no cross-domain hreflang).
  */
 export function hreflangForTranslationKey(translationKey: string): Record<string, string> {
   const locale = getContentLocale() as KnowledgeLocale
@@ -16,8 +16,9 @@ export function hreflangForTranslationKey(translationKey: string): Record<string
 
   const market = marketForLocale(locale)
   const url = `${SITE_URL}/${market.knowledgeBasePath}/${article.slug}`
+  const lang = getHreflangLang()
   return {
-    [locale]: url,
+    [lang]: url,
     'x-default': url,
   }
 }
@@ -27,8 +28,9 @@ export function hreflangForKnowledgeBaseOverview(
 ): Record<string, string> {
   const locale = getContentLocale() as KnowledgeLocale
   const url = `${SITE_URL}${knowledgeBaseHref(locale)}`
+  const lang = getHreflangLang()
   return {
-    [locale]: url,
+    [lang]: url,
     'x-default': url,
   }
 }

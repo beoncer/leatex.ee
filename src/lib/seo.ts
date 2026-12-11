@@ -3,6 +3,7 @@ import { Metadata } from 'next'
 import { DEFAULT_OG_IMAGE, SITE_URL } from '@/lib/site'
 import {
   getContentLocale,
+  getHreflangLang,
   getMarket,
   getOgLocale,
   hrefPath,
@@ -15,6 +16,8 @@ import seSeo from '@/lib/market/data/se-seo.json'
 import dkSeo from '@/lib/market/data/dk-seo.json'
 import deSeo from '@/lib/market/data/de-seo.json'
 import frSeo from '@/lib/market/data/fr-seo.json'
+import atSeo from '@/lib/market/data/at-seo.json'
+import nlSeo from '@/lib/market/data/nl-seo.json'
 
 export { DEFAULT_OG_IMAGE, DEFAULT_OG_PATH, SITE_URL } from '@/lib/site'
 
@@ -122,6 +125,8 @@ function marketSeoPack() {
   if (m === 'dk') return dkSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   if (m === 'de') return deSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   if (m === 'fr') return frSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
+  if (m === 'at') return atSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
+  if (m === 'nl') return nlSeo as { db?: Record<string, SEOMetadata>; fallbacks?: Record<string, SEOMetadata> }
   return null
 }
 
@@ -361,7 +366,7 @@ function ogLocale() {
 export async function generatePageMetadata(pageSlug: string): Promise<Metadata> {
   const canonicalUrl = pageCanonical(pageSlug)
   const fallback = fallbackFor(pageSlug)
-  const langKey = getContentLocale()
+  const langKey = getHreflangLang()
 
   try {
     const seoData = await getPageSEO(pageSlug)
@@ -437,14 +442,16 @@ export async function generatePageMetadata(pageSlug: string): Promise<Metadata> 
 
 export async function generateProductMetadata(slug: string): Promise<Metadata> {
   const productUrl = `${SITE_URL}${hrefPath(`/tooted/${slug}`)}`
-  const locale = getContentLocale()
+  const locale = getHreflangLang()
   const notFoundTitle = marketPick(
     'Toodet ei leitud',
     'Tuotetta ei löytynyt',
     'Produkten hittades inte',
     'Produktet blev ikke fundet',
     'Produkt nicht gefunden',
-    'Produit introuvable'
+    'Produit introuvable',
+    'Produkt nicht gefunden',
+    'Product niet gevonden'
   )
   const notFoundDesc = marketPick(
     'Kahjuks ei leidnud me otsitud toodet. Proovige vaadata teisi kvaliteetseid kotte ja pakendeid.',
@@ -452,7 +459,9 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
     'Tyvärr hittade vi inte produkten du sökte. Se våra andra kvalitetspåsar och förpackningar.',
     'Vi fandt desværre ikke det søgte produkt. Se vores andre kvalitetsposer og emballage.',
     'Leider konnten wir das gesuchte Produkt nicht finden. Entdecken Sie unsere anderen Qualitätstaschen und Verpackungen.',
-    'Malheureusement, nous n’avons pas trouvé le produit recherché. Découvrez nos autres sacs et emballages de qualité.'
+    'Malheureusement, nous n’avons pas trouvé le produit recherché. Découvrez nos autres sacs et emballages de qualité.',
+    'Leider konnten wir das gesuchte Produkt nicht finden. Entdecken Sie unsere anderen Qualitätstaschen und Verpackungen.',
+    'Helaas konden wij het gezochte product niet vinden. Bekijk onze andere kwaliteitstassen en verpakkingen.'
   )
   const notFoundShort = marketPick(
     'Kahjuks ei leidnud me otsitud toodet.',
@@ -460,7 +469,9 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
     'Tyvärr hittade vi inte produkten du sökte.',
     'Vi fandt desværre ikke det søgte produkt.',
     'Leider konnten wir das gesuchte Produkt nicht finden.',
-    'Malheureusement, nous n’avons pas trouvé le produit recherché.'
+    'Malheureusement, nous n’avons pas trouvé le produit recherché.',
+    'Leider konnten wir das gesuchte Produkt nicht finden.',
+    'Helaas konden wij het gezochte product niet vinden.'
   )
 
   try {
@@ -492,7 +503,16 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
     let finalTitle = (
       productData.seo_title ||
       productData.name ||
-      marketPick('Kvaliteetne toode', 'Laadukas tuote', 'Kvalitetsprodukt', 'Kvalitetsprodukt', 'Qualitätsprodukt', 'Produit de qualité')
+      marketPick(
+        'Kvaliteetne toode',
+        'Laadukas tuote',
+        'Kvalitetsprodukt',
+        'Kvalitetsprodukt',
+        'Qualitätsprodukt',
+        'Produit de qualité',
+        'Qualitätsprodukt',
+        'Kwaliteitsproduct'
+      )
     )
       .replace(/\s*\|\s*Leatex\s*$/i, '')
       .replace(/\s*-\s*Leatex\s*$/i, '')
@@ -504,7 +524,9 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
         ' – tryckta påsar',
         ' – poser med tryk',
         ' – bedruckte Taschen',
-        ' – sacs imprimés'
+        ' – sacs imprimés',
+        ' – bedruckte Taschen',
+        ' – bedrukte tassen'
       )}`
     }
     const finalDescription = clipDescription(
@@ -516,7 +538,9 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
           'Kvalitetspåsar och förpackningar med anpassat tryck.',
           'Kvalitetsposer og emballage med tilpasset tryk.',
           'Qualitätstaschen und Verpackungen mit individuellem Druck.',
-          'Sacs et emballages de qualité avec impression personnalisée.'
+          'Sacs et emballages de qualité avec impression personnalisée.',
+          'Qualitätstaschen und Verpackungen mit individuellem Druck.',
+          'Kwaliteitstassen en verpakkingen met bedrukking op maat.'
         )
     )
     const finalKeywords =
@@ -527,7 +551,9 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
         'påsar, förpackningar, tryck, Leatex',
         'poser, emballage, tryk, Leatex',
         'Taschen, Verpackungen, Druck, Leatex',
-        'sacs, emballages, impression, Leatex'
+        'sacs, emballages, impression, Leatex',
+        'Taschen, Verpackungen, Druck, Leatex',
+        'tassen, verpakkingen, druk, Leatex'
       )
     // Prefer route-level opengraph-image.tsx so social crawlers get the branded product card
     const ogImage = `${SITE_URL}/tooted/${slug}/opengraph-image`
@@ -568,7 +594,9 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       'Kvalitetspåsar och förpackningar',
       'Kvalitetsposer og emballage',
       'Qualitätstaschen und Verpackungen',
-      'Sacs et emballages de qualité'
+      'Sacs et emballages de qualité',
+      'Qualitätstaschen und Verpackungen',
+      'Kwaliteitstassen en verpakkingen'
     )
     const description = marketPick(
       'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga.',
@@ -576,7 +604,9 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
       'Kvalitetspåsar i bomull och papper med anpassat tryck.',
       'Kvalitetsposer i bomuld og papir med tilpasset tryk.',
       'Qualitätstaschen aus Baumwolle und Papier mit individuellem Druck.',
-      'Sacs en coton, sacs en papier, sacs à cordon et emballages avec impression personnalisée.'
+      'Sacs en coton, sacs en papier, sacs à cordon et emballages avec impression personnalisée.',
+      'Qualitätstaschen aus Baumwolle und Papier mit individuellem Druck.',
+      'Kwaliteitsvolle katoenen tassen, papieren tassen, trekkoordtassen en verpakkingen met bedrukking op maat.'
     )
     return {
       title: brandedTitle(title),
@@ -611,7 +641,7 @@ export async function generateProductMetadata(slug: string): Promise<Metadata> {
 export function legalPageMetadata(path: string, title: string, description: string): Metadata {
   const canonicalUrl = `${SITE_URL}${hrefPath(`/${path}`)}`
   const fullDescription = clipDescription(description, 160)
-  const langKey = getContentLocale()
+  const langKey = getHreflangLang()
   return {
     title: brandedTitle(title),
     description: fullDescription,

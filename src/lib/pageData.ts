@@ -20,7 +20,16 @@ export async function getTootedPageData() {
   const categories = [
     {
       id: 'cotton_bag',
-      name: content.product_category_1_name || (marketPick('Riidest kotid', 'Kangaskassit', 'Tygpåsar', 'Stofposer', 'Stofftaschen', 'Sacs en tissu')),
+      name: content.product_category_1_name || (marketPick(
+        'Riidest kotid',
+        'Kangaskassit',
+        'Tygpåsar',
+        'Stofposer',
+        'Stofftaschen',
+        'Sacs en tissu',
+        'Stofftaschen',
+        'Stoffen tassen'
+      )),
       image: CATEGORY_IMAGES.riidest,
       link: hrefPath('/riidest-kotid'),
       description:
@@ -31,12 +40,23 @@ export async function getTootedPageData() {
           'Kvalitetsbomullspåsar för ditt varumärke',
           'Kvalitetsbomuldsposer til dit brand',
           'Qualitätsbaumwolltaschen für Ihre Marke',
-          'Sacs en coton de qualité pour votre marque'
+          'Sacs en coton de qualité pour votre marque',
+          'Qualitätsbaumwolltaschen für Ihre Marke',
+          'Kwaliteitsvolle katoenen tassen voor uw merk'
         )),
     },
     {
       id: 'paper_bag',
-      name: content.product_category_2_name || (marketPick('Paberkotid', 'Paperikassit', 'Papperspåsar', 'Papirsposer', 'Papiertaschen', 'Sacs en papier')),
+      name: content.product_category_2_name || (marketPick(
+        'Paberkotid',
+        'Paperikassit',
+        'Papperspåsar',
+        'Papirsposer',
+        'Papiertaschen',
+        'Sacs en papier',
+        'Papiertaschen',
+        'Papieren tassen'
+      )),
       image: CATEGORY_IMAGES.paber,
       link: hrefPath('/paberkotid'),
       description:
@@ -47,12 +67,23 @@ export async function getTootedPageData() {
           'Miljövänliga papperspåsar',
           'Miljøvenlige papirsposer',
           'Umweltfreundliche Papiertaschen',
-          'Sacs en papier écologiques'
+          'Sacs en papier écologiques',
+          'Umweltfreundliche Papiertaschen',
+          'Milieuvriendelijke papieren tassen'
         )),
     },
     {
       id: 'drawstring_bag',
-      name: content.product_category_3_name || (marketPick('Nööriga kotid', 'Nyöripussit', 'Snörpåsar', 'Snoreposer', 'Kordelzugbeutel', 'Sacs à cordon')),
+      name: content.product_category_3_name || (marketPick(
+        'Nööriga kotid',
+        'Nyöripussit',
+        'Snörpåsar',
+        'Snoreposer',
+        'Kordelzugbeutel',
+        'Sacs à cordon',
+        'Kordelzugbeutel',
+        'Tassen met trekkoord'
+      )),
       image: CATEGORY_IMAGES.nooriga,
       link: hrefPath('/nooriga-kotid'),
       description:
@@ -63,12 +94,23 @@ export async function getTootedPageData() {
           'Praktiska snörpåsar',
           'Praktiske snoreposer',
           'Praktische Kordelzugbeutel',
-          'Sacs à cordon pratiques'
+          'Sacs à cordon pratiques',
+          'Praktische Kordelzugbeutel',
+          'Praktische tassen met trekkoord'
         )),
     },
     {
       id: 'shoebag',
-      name: content.product_category_4_name || (marketPick('Sussikotid', 'Jumppapussit', 'Gympapåsar', 'Gymnastikposer', 'Turnbeutel', 'Sacs de sport')),
+      name: content.product_category_4_name || (marketPick(
+        'Sussikotid',
+        'Jumppapussit',
+        'Gympapåsar',
+        'Gymnastikposer',
+        'Turnbeutel',
+        'Sacs de sport',
+        'Turnbeutel',
+        'Gymtassen'
+      )),
       image: CATEGORY_IMAGES.sussi,
       link: hrefPath('/sussikotid'),
       description:
@@ -79,7 +121,9 @@ export async function getTootedPageData() {
           'Praktiska gympapåsar',
           'Praktiske gymnastikposer',
           'Praktische Turnbeutel',
-          'Sacs de sport pratiques'
+          'Sacs de sport pratiques',
+          'Praktische Turnbeutel',
+          'Praktische gymtassen'
         )),
     },
   ]
@@ -88,7 +132,16 @@ export async function getTootedPageData() {
 
   return {
     pageContent: {
-      heading: content.tooted_page_heading || (marketPick('Meie tooted', 'Tuotteemme', 'Våra produkter', 'Vores produkter', 'Unsere Produkte', 'Nos produits')),
+      heading: content.tooted_page_heading || (marketPick(
+        'Meie tooted',
+        'Tuotteemme',
+        'Våra produkter',
+        'Vores produkter',
+        'Unsere Produkte',
+        'Nos produits',
+        'Unsere Produkte',
+        'Onze producten'
+      )),
       description:
         content.tooted_page_description ||
         marketPick(
@@ -97,7 +150,9 @@ export async function getTootedPageData() {
           'Välj miljövänliga papperspåsar och kvalitetsbomullspåsar — perfekta som företagspresenter, shoppingpåsar och reklam.',
           'Vælg miljøvenlige papirsposer og kvalitetsbomuldsposer — perfekte som firmagaver, shoppingposer og reklame.',
           'Wählen Sie umweltfreundliche Papiertaschen und Qualitätsbaumwolltaschen — ideal als Firmengeschenke, Shoppingtaschen und Werbung.',
-          'Choisissez des sacs en papier écologiques et des sacs en coton de qualité — idéaux comme cadeaux d’entreprise, sacs shopping et supports publicitaires.'
+          'Choisissez des sacs en papier écologiques et des sacs en coton de qualité — idéaux comme cadeaux d’entreprise, sacs shopping et supports publicitaires.',
+          'Wählen Sie umweltfreundliche Papiertaschen und Qualitätsbaumwolltaschen — ideal als Firmengeschenke, Shoppingtaschen und Werbung.',
+          'Kies milieuvriendelijke papieren tassen en kwaliteitsvolle katoenen tassen — ideaal als relatiegeschenk, shoppingtas en reclame.'
         ),
     },
     categories,
@@ -132,7 +187,7 @@ export async function getMeistPageData() {
   }
 
   return {
-    header: get('meist_header', marketPick('Meist', 'Meistä', 'Om oss', 'Om os', 'Über uns', 'À propos')),
+    header: get('meist_header', marketPick('Meist', 'Meistä', 'Om oss', 'Om os', 'Über uns', 'À propos', 'Über uns', 'Over ons')),
     headerHighlight: get('meist_header_highlight'),
     description: get(
       'meist_description',
@@ -142,21 +197,23 @@ export async function getMeistPageData() {
         'Leatex är ett estniskt företag som erbjuder brandbara och miljövänliga förpackningslösningar.',
         'Leatex er en estisk virksomhed, der tilbyder brandbare og miljøvenlige emballageløsninger.',
         'Leatex ist ein estnisches Unternehmen, das brandfähige und umweltfreundliche Verpackungslösungen anbietet.',
-        'Leatex est une entreprise estonienne qui propose des solutions d’emballage personnalisables et respectueuses de l’environnement.'
+        'Leatex est une entreprise estonienne qui propose des solutions d’emballage personnalisables et respectueuses de l’environnement.',
+        'Leatex ist ein estnisches Unternehmen, das brandfähige und umweltfreundliche Verpackungslösungen anbietet.',
+        'Leatex is een Estse onderneming die personaliseerbare en milieuvriendelijke verpakkingsoplossingen biedt.'
       )
     ),
     stats,
     promises,
     promisesTitle: get(
       'meist_promises_title',
-      marketPick('Meie lubadused', 'Lupauksemme', 'Våra löften', 'Vores løfter', 'Unsere Versprechen', 'Nos engagements')
+      marketPick('Meie lubadused', 'Lupauksemme', 'Våra löften', 'Vores løfter', 'Unsere Versprechen', 'Nos engagements', 'Unsere Versprechen', 'Onze beloften')
     ),
     promisesSubtitle: get('meist_promises_subtitle'),
     ctaTitle: get('meist_cta_title'),
     ctaText: get('meist_cta_text'),
     ctaButton: get(
       'meist_cta_button',
-      marketPick('Võta ühendust', 'Ota yhteyttä', 'Kontakta oss', 'Kontakt os', 'Kontakt aufnehmen', 'Nous contacter')
+      marketPick('Võta ühendust', 'Ota yhteyttä', 'Kontakta oss', 'Kontakt os', 'Kontakt aufnehmen', 'Nous contacter', 'Kontakt aufnehmen', 'Neem contact op')
     ),
     missionTitle: get('meist_mission_title'),
     missionTexts,
@@ -170,7 +227,7 @@ export async function getContactPageData() {
   return {
     header: get(
       'contact_header',
-      marketPick('Kontakt', 'Ota meihin yhteyttä', 'Kontakta oss', 'Kontakt os', 'Kontaktieren Sie uns', 'Contact')
+      marketPick('Kontakt', 'Ota meihin yhteyttä', 'Kontakta oss', 'Kontakt os', 'Kontaktieren Sie uns', 'Contact', 'Kontaktieren Sie uns', 'Contact')
     ),
     headerHighlight: get('contact_header_highlight'),
     description: get(
@@ -181,7 +238,9 @@ export async function getContactPageData() {
         'Behöver du en offert, mer information om produkterna eller en skräddarsydd lösning? Vårt team svarar snabbt och hjälper gärna.',
         'Har du brug for et tilbud, flere oplysninger om produkterne eller en skræddersyet løsning? Vores team svarer hurtigt og hjælper gerne.',
         'Brauchen Sie ein Angebot, mehr Informationen zu den Produkten oder eine individuelle Lösung? Unser Team antwortet schnell und hilft gerne.',
-        'Besoin d’un devis, de plus d’informations sur les produits ou d’une solution sur mesure ? Notre équipe répond rapidement et vous aide volontiers.'
+        'Besoin d’un devis, de plus d’informations sur les produits ou d’une solution sur mesure ? Notre équipe répond rapidement et vous aide volontiers.',
+        'Brauchen Sie ein Angebot, mehr Informationen zu den Produkten oder eine individuelle Lösung? Unser Team antwortet schnell und hilft gerne.',
+        'Heeft u een offerte, meer productinformatie of een oplossing op maat nodig? Ons team reageert snel en helpt u graag.'
       )
     ),
     email: get('contact_email', DEFAULT_NAP.email),
@@ -189,7 +248,7 @@ export async function getContactPageData() {
     address: get('contact_address', DEFAULT_NAP.address),
     formTitle: get(
       'contact_form_title',
-      marketPick('Saada sõnum', 'Lähetä meille viesti', 'Skicka meddelande', 'Send en besked', 'Nachricht senden', 'Envoyer un message')
+      marketPick('Saada sõnum', 'Lähetä meille viesti', 'Skicka meddelande', 'Send en besked', 'Nachricht senden', 'Envoyer un message', 'Nachricht senden', 'Bericht versturen')
     ),
     mapUrl: get('contact_map_url'),
   }

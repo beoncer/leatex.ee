@@ -16,7 +16,13 @@
       "title": "Lectures utiles",
       "description": "Conseils pratiques pour choisir les bons sacs et solutions d'impression pour votre entreprise.",
       "cta": "Vers la base de connaissances →"
-    }
+    },
+    "categoriesAria": "Catégories d'articles",
+    "paginationLabel": "Pages",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "allArticlesAria": "Tous les articles de la base de connaissances",
+    "searchAria": "Rechercher des articles"
   },
   "categories": {
     "note": "Package category IDs used in article frontmatter + UI labels",

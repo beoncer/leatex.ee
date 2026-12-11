@@ -42,11 +42,13 @@ export default function Navigation() {
         ? 'Öppna meny'
         : locale === 'da'
           ? 'Åbn menu'
-          : locale === 'de'
+          : locale === 'de' || locale === 'at'
             ? 'Menü öffnen'
             : locale === 'fr'
               ? 'Ouvrir le menu'
-              : 'Ava menüü'
+              : locale === 'nl'
+                ? 'Menu openen'
+                : 'Ava menüü'
   const closeLabel =
     locale === 'fi'
       ? 'Sulje valikko'
@@ -54,11 +56,13 @@ export default function Navigation() {
         ? 'Stäng meny'
         : locale === 'da'
           ? 'Luk menu'
-          : locale === 'de'
+          : locale === 'de' || locale === 'at'
             ? 'Menü schließen'
             : locale === 'fr'
               ? 'Fermer le menu'
-              : 'Sulge menüü'
+              : locale === 'nl'
+                ? 'Menu sluiten'
+                : 'Sulge menüü'
 
   useEffect(() => {
     if (!isMenuOpen) return

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sequential storefront language smoke. Usage: smoke-market-lang.py <fi|se|dk|de|fr>"""
+"""Sequential storefront language smoke. Usage: smoke-market-lang.py <fi|se|dk|de|fr|at|nl>"""
 from __future__ import annotations
 
 import json
@@ -237,6 +237,125 @@ CONFIG = {
             ("/privaatsus", "/confidentialite"),
         ],
     },
+    "at": {
+        "port": 3008,
+        "lang": "de",
+        "pages": {
+            "home": "/",
+            "products": "/produkte",
+            "product": "/produkte/mittelgrosse-kordelzugbeutel",
+            "kb": "/wissensdatenbank",
+            "kbArticle": "/wissensdatenbank/baumwolle-oder-canvas",
+            "about": "/ueber-uns",
+            "contact": "/kontakt",
+            "privacy": "/datenschutz",
+            "terms": "/agb",
+        },
+        "must": {
+            "home": [
+                "Produkte",
+                "Kontakt",
+                "Wissensdatenbank",
+                "Angebot anfordern",
+                "Stofftaschen",
+                "Papiertaschen",
+            ],
+            "products": ["Umweltfreundliche Produkte"],
+            "product": ["Mittelgroße Kordelzugbeutel", "Wie kann ich eine Bestellung aufgeben"],
+            "kb": ["Wissensdatenbank"],
+            "kbArticle": ["Wissensdatenbank"],
+            "about": ["Über uns"],
+            "contact": ["Kontakt"],
+            "privacy": ["Datenschutz"],
+            "terms": ["Verkaufsbedingungen"],
+        },
+        "forbid": [
+            "Teadmistebaas",
+            "Tietopankki",
+            "Kunskapsbank",
+            "Vidensbank",
+            "Base de connaissances",
+            "Küsi pakkumist",
+            "Öko toode",
+            "Pyydä tarjous",
+            "Tuotteet",
+            "Yhteystiedot",
+            "Begär offert",
+            "Bed om tilbud",
+            "Demander un devis",
+            "Ilmainen toimitus",
+            "Meistä",
+            "Tygpåsar",
+            "Stofposer",
+            "Deutschland",
+        ],
+        "redirects": [
+            ("/tooted", "/produkte"),
+            ("/teadmistebaas", "/wissensdatenbank"),
+            ("/privaatsus", "/datenschutz"),
+        ],
+    },
+    "nl": {
+        "port": 3009,
+        "lang": "nl",
+        "pages": {
+            "home": "/",
+            "products": "/producten",
+            "product": "/producten/middelgrote-trekkoordtassen",
+            "kb": "/kennisbank",
+            "kbArticle": "/kennisbank/katoen-of-canvas",
+            "about": "/over-ons",
+            "contact": "/contact",
+            "privacy": "/privacy",
+            "terms": "/algemene-voorwaarden",
+        },
+        "must": {
+            "home": [
+                "Producten",
+                "Contact",
+                "Kennisbank",
+                "Offerte aanvragen",
+                "Stoffen tassen",
+                "Papieren tassen",
+            ],
+            "products": ["Ecologische tassen", "Producten"],
+            "product": ["Middelgrote trekkoordtassen", "Hoe kan ik een bestelling plaatsen"],
+            "kb": ["Kennisbank"],
+            "kbArticle": ["Kennisbank"],
+            "about": ["Over ons"],
+            "contact": ["Contact"],
+            "privacy": ["Privacy"],
+            "terms": ["Algemene voorwaarden"],
+        },
+        "forbid": [
+            "Teadmistebaas",
+            "Tietopankki",
+            "Kunskapsbank",
+            "Vidensbank",
+            "Wissensdatenbank",
+            "Base de connaissances",
+            "Küsi pakkumist",
+            "Öko toode",
+            "Pyydä tarjous",
+            "Tuotteet",
+            "Yhteystiedot",
+            "Begär offert",
+            "Bed om tilbud",
+            "Angebot anfordern",
+            "Demander un devis",
+            "Ilmainen toimitus",
+            "Meistä",
+            "Tygpåsar",
+            "Stofposer",
+            "Stofftaschen",
+            "Sacs en tissu",
+        ],
+        "redirects": [
+            ("/tooted", "/producten"),
+            ("/teadmistebaas", "/kennisbank"),
+            ("/privaatsus", "/privacy"),
+        ],
+    },
 }
 
 
@@ -313,6 +432,6 @@ def run(market: str) -> int:
 
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] not in CONFIG:
-        print("usage: smoke-market-lang.py <fi|se|dk|de|fr>", file=sys.stderr)
+        print("usage: smoke-market-lang.py <fi|se|dk|de|fr|at|nl>", file=sys.stderr)
         sys.exit(2)
     sys.exit(run(sys.argv[1]))

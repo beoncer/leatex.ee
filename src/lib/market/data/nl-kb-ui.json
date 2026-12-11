@@ -1,0 +1,50 @@
+{
+  "note": "Dutch (nl-NL) KB UI for leatex.nl / Kennisbank.",
+  "overview": {
+    "eyebrow": "Tips en gidsen",
+    "title": "Kennisbank",
+    "description": "Praktische tips en uitgebreide gidsen over tassen, druktechnieken en verpakkingsoplossingen. Vind de juiste oplossing voor uw bedrijf.",
+    "featuredHeading": "Uitgelicht",
+    "articlesHeading": "Artikelen",
+    "searchPlaceholder": "Zoek op titel, onderwerp of trefwoord…",
+    "resultsLabel": "resultaten",
+    "empty": "Geen artikelen gevonden. Probeer een andere zoekopdracht of categorie.",
+    "clearFilters": "Filters wissen",
+    "backLink": "← Terug naar de kennisbank",
+    "homepageSection": {
+      "eyebrow": "Tips en gidsen",
+      "title": "Nuttige lectuur",
+      "description": "Praktische tips die u helpen de juiste tassen en drukoplossingen voor uw bedrijf te kiezen.",
+      "cta": "Naar de kennisbank →"
+    },
+    "categoriesAria": "Artikelcategorieën",
+    "paginationLabel": "Pagina's",
+    "prev": "Vorige",
+    "next": "Volgende",
+    "allArticlesAria": "Alle kennisbankartikelen",
+    "searchAria": "Artikelen zoeken"
+  },
+  "categories": {
+    "note": "Package category IDs used in article frontmatter + UI labels",
+    "packageToUi": {
+      "cotton": "riidest-kotid",
+      "paper": "paberkotid",
+      "drawstring": "nooriga-kotid",
+      "backpack": "sussikotid",
+      "printing": "trykk",
+      "environment": "keskkond",
+      "sustainability": "keskkond",
+      "business": "ariklient"
+    },
+    "uiLabels": {
+      "riidest-kotid": "Stoffen tassen",
+      "paberkotid": "Papieren tassen",
+      "nooriga-kotid": "Tassen met trekkoord",
+      "sussikotid": "Gymtassen",
+      "trykk": "Drukwerk en personalisatie",
+      "keskkond": "Milieu en duurzaamheid",
+      "ariklient": "Tips voor zakelijke klanten",
+      "all": "Alle artikelen"
+    }
+  }
+}

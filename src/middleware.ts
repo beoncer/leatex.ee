@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 import { aiDiscoveryLinkHeaderValues } from '@/lib/ai-crawlers'
 
-type Market = 'et' | 'fi' | 'se' | 'dk' | 'de' | 'fr'
+type Market = 'et' | 'fi' | 'se' | 'dk' | 'de' | 'fr' | 'at' | 'nl'
 
 /** Point AI agents at llms.txt + markdown mirrors (no UI impact). */
 function stampAiDiscoveryLinks(
@@ -25,7 +25,7 @@ function isAiDiscoveryPassthrough(pathname: string): boolean {
 /**
  * Storefront middleware:
  * - All markets: stamp AI discovery Link headers (LEIPro-style)
- * - Localized markets (fi|se|dk|de|fr): trailing-slash 301, ET→local 301, local→ET rewrite
+ * - Localized markets (fi|se|dk|de|fr|at): trailing-slash 301, ET→local 301, local→ET rewrite
  *
  * Same pattern as LEIPro: same-domain permanent redirects, not cross-domain.
  */
@@ -80,7 +80,11 @@ export function middleware(request: NextRequest) {
           ? DK_MAPS
           : market === 'de'
             ? DE_MAPS
-            : FR_MAPS
+            : market === 'fr'
+              ? FR_MAPS
+              : market === 'at'
+                ? AT_MAPS
+                : NL_MAPS
 
   // Blog retired — send old blog URLs to the knowledge base.
   if (isRetiredBlogPath(pathname, maps.blogHub)) {
@@ -108,7 +112,11 @@ export function middleware(request: NextRequest) {
           ? 'da'
           : market === 'de'
             ? 'de'
-            : 'fr'
+            : market === 'fr'
+              ? 'fr'
+              : market === 'at'
+                ? 'at'
+                : 'nl'
   )
 
   if (!rewritten) {
@@ -139,6 +147,8 @@ function resolveMarket(): Market {
   if (raw === 'dk' || raw === 'da') return 'dk'
   if (raw === 'de') return 'de'
   if (raw === 'fr') return 'fr'
+  if (raw === 'at') return 'at'
+  if (raw === 'nl') return 'nl'
   return 'et'
 }
 
@@ -630,6 +640,182 @@ const FR_MAPS: PathMaps = {
     "sussikott-voi-puuvillakott": "sac-de-sport-ou-sac-coton",
     "kottide-keskkonnamoju": "sac-papier-tissu-plastique-environnement",
     "puuvillakoti-keskkonnamoju": "impact-environnemental-sac-tissu"
+  }
+}
+
+/** Keep in sync with src/lib/market/data/at-routes.json (German SEO slugs for Austria). */
+const AT_MAPS: PathMaps = {
+  productsHub: '/produkte',
+  kbHub: '/wissensdatenbank',
+  blogHub: '/blog',
+  pagesEtToLocal: {
+    "/tooted": "/produkte",
+    "/riidest-kotid": "/stofftaschen",
+    "/paberkotid": "/papiertaschen",
+    "/nooriga-kotid": "/kordelzugbeutel",
+    "/sussikotid": "/turnbeutel",
+    "/teadmistebaas": "/wissensdatenbank",
+    "/portfoolio": "/referenzen",
+    "/meist": "/ueber-uns",
+    "/kontakt": "/kontakt",
+    "/privaatsus": "/datenschutz",
+    "/ostutingimused": "/agb",
+    "/inquiry": "/inquiry"
+  },
+  productsEtToLocal: {
+    "eritellimusel-paberkotid": "papiertaschen-auf-bestellung",
+    "keskmised-jutekotid": "mittelgrosse-kordelzugbeutel",
+    "velvet-kotid": "samtbeutel",
+    "laiad-kandekotidd": "breite-stofftaschen",
+    "naturaalsed-puuvillased-kotid": "naturweisse-baumwolltaschen",
+    "luhikeste-sangadega-kotid": "stofftaschen-kurze-henkel",
+    "noorsangaga-paberkotid": "papiertaschen-kordelhenkel",
+    "taaskasutatud-riidest-kotid": "shoppingtaschen-recyceltes-polyester",
+    "paberkotid-urituseks": "papiertaschen-events",
+    "reklaam-paberkotid": "papiertaschen-pastellfarben",
+    "premium-paberkotid-noorsangadega": "premium-papiertaschen",
+    "promokotid-paberist": "werbetaschen-papier",
+    "pruunid-paberkotid": "braune-papiertaschen",
+    "puuvillased-kotidd": "baumwolltaschen-180g",
+    "puuvillased-seljakotid": "turnbeutel-baumwolle",
+    "soodsad-paberkotid": "guenstige-papiertaschen",
+    "sussikotid-kooli-lasteaeda": "turnbeutel-schule-kindergarten",
+    "suured-puuvillased-kotid": "grosse-baumwolltaschen",
+    "suured-nooriga-kotid": "grosse-kordelzugbeutel",
+    "suured-riidest-kandekotid": "grosse-stofftaschen",
+    "sametkotid-logoga-esemetele": "grosse-samtbeutel",
+    "suured-riidekotid": "grosse-stofftaschen-twill",
+    "suured-kangast-kotid": "grosse-oekotaschen",
+    "umbertoodeldud-riidest-kotid": "grosse-taschen-recyceltes-material",
+    "logoga-paberkotid": "kraftpapiertaschen-mit-logo",
+    "riidest-kotid-220g": "starke-stofftaschen-220g",
+    "tugevad-puuvillased-sussikotid": "starke-turnbeutel",
+    "paberkotide-muuk": "weisse-papiertaschen-110g",
+    "puuvillasest-riidest-kotid": "stofftaschen-twill",
+    "valged-paberkotid": "weisse-papiertaschen",
+    "kraft-paberkotid-muuk": "kleine-kraftpapiertaschen",
+    "vaiksed-kotid-nooriga": "kleine-kordelzugbeutel",
+    "logoga-sametkotid-kingutestele": "kleine-samtbeutel",
+    "varvilised-kraft-paberkotid-logoga": "farbige-kraftpapiertaschen",
+    "riidest-kotide-muuk": "farbige-shoppingtaschen",
+    "varvilised-paberkotid-uritustele": "farbige-papiertaschen",
+    "varviliste-sangadega-puuvillased-kotid": "stofftaschen-farbige-henkel",
+    "umbertoodeldud-plastikust-kotid": "taschen-recycelter-kunststoff"
+  },
+  kbEtToLocal: {
+    "puuvill-ja-canvas": "baumwolle-oder-canvas",
+    "puuvillakoti-grammkaal": "stofftasche-grammatur",
+    "puuvillakoti-hooldus": "stofftasche-mit-druck-waschen",
+    "puuvillakoti-valimine": "stofftasche-mit-druck-waehlen",
+    "puuvillakotid-reklaamkingitusena": "stofftaschen-als-werbeartikel",
+    "paberkoti-moodud": "papiertaschen-groessen",
+    "paberkoti-sangad": "papiertaschen-henkel",
+    "paberkoti-valimine": "papiertasche-mit-druck-waehlen",
+    "paberkotid-kaupluses": "papiertaschen-im-geschaeft",
+    "pruun-voi-valge-paberkott": "braune-oder-weisse-papiertasche",
+    "logo-suurus-ja-asukoht": "logo-groesse-und-platzierung",
+    "logo-trykiks": "logo-fuer-druck-vorbereiten",
+    "logoga-kottide-hind": "preis-taschen-mit-druck",
+    "logoga-kottide-tellimine": "taschen-mit-druck-bestellen",
+    "siiditrykk-voi-digitrykk": "siebdruck-oder-digitaldruck",
+    "arikingituste-kotid": "taschen-fuer-firmenpraesente",
+    "kaupluse-pakendi-valimine": "ladenverpackung-mit-logo",
+    "logoga-kotid-turunduses": "taschen-mit-logo-im-marketing",
+    "messikotid": "messetaschen",
+    "nooriga-kottide-juhend": "kordelzugbeutel-guide",
+    "riidest-kingikotid": "geschenkbeutel-aus-stoff",
+    "logoga-sussikotid": "turnbeutel-mit-druck",
+    "sussikott-voi-puuvillakott": "turnbeutel-oder-stofftasche",
+    "kottide-keskkonnamoju": "papiertasche-stofftasche-plastiktuete-umwelt",
+    "puuvillakoti-keskkonnamoju": "stofftasche-umweltwirkung"
+  }
+}
+
+/** Keep in sync with src/lib/market/data/nl-routes.json */
+const NL_MAPS: PathMaps = {
+  productsHub: '/producten',
+  kbHub: '/kennisbank',
+  blogHub: '/blog',
+  pagesEtToLocal: {
+    "/tooted": "/producten",
+    "/riidest-kotid": "/stoffen-tassen",
+    "/paberkotid": "/papieren-tassen",
+    "/nooriga-kotid": "/tassen-met-trekkoord",
+    "/sussikotid": "/gymtassen",
+    "/teadmistebaas": "/kennisbank",
+    "/portfoolio": "/referenties",
+    "/meist": "/over-ons",
+    "/kontakt": "/contact",
+    "/privaatsus": "/privacy",
+    "/ostutingimused": "/algemene-voorwaarden",
+    "/inquiry": "/inquiry"
+  },
+  productsEtToLocal: {
+    "eritellimusel-paberkotid": "papieren-tassen-op-maat",
+    "keskmised-jutekotid": "middelgrote-trekkoordtassen",
+    "velvet-kotid": "fluwelen-zakjes",
+    "laiad-kandekotidd": "brede-stoffen-tassen",
+    "naturaalsed-puuvillased-kotid": "natuurlijke-katoenen-tassen",
+    "luhikeste-sangadega-kotid": "stoffen-tassen-korte-hengsels",
+    "noorsangaga-paberkotid": "papieren-tassen-koordhengsels",
+    "taaskasutatud-riidest-kotid": "shoppingtassen-gerecycled-polyester",
+    "paberkotid-urituseks": "papieren-tassen-evenementen",
+    "reklaam-paberkotid": "papieren-tassen-pastel",
+    "premium-paberkotid-noorsangadega": "premium-papieren-tassen",
+    "promokotid-paberist": "promo-papieren-tassen",
+    "pruunid-paberkotid": "bruine-papieren-tassen",
+    "puuvillased-kotidd": "katoenen-tassen-180g",
+    "puuvillased-seljakotid": "gymtassen-katoen",
+    "soodsad-paberkotid": "voordelige-papieren-tassen",
+    "sussikotid-kooli-lasteaeda": "gymtassen-school-kinderdagverblijf",
+    "suured-puuvillased-kotid": "grote-katoenen-tassen",
+    "suured-nooriga-kotid": "grote-trekkoordtassen",
+    "suured-riidest-kandekotid": "grote-stoffen-tassen",
+    "sametkotid-logoga-esemetele": "grote-fluwelen-zakjes",
+    "suured-riidekotid": "grote-stoffen-tassen-twill",
+    "suured-kangast-kotid": "grote-eco-tassen",
+    "umbertoodeldud-riidest-kotid": "grote-tassen-gerecycled-materiaal",
+    "logoga-paberkotid": "kraft-papieren-tassen-met-logo",
+    "riidest-kotid-220g": "stevige-stoffen-tassen-220g",
+    "tugevad-puuvillased-sussikotid": "stevige-gymtassen",
+    "paberkotide-muuk": "witte-papieren-tassen-110g",
+    "puuvillasest-riidest-kotid": "stoffen-tassen-twill",
+    "valged-paberkotid": "witte-papieren-tassen",
+    "kraft-paberkotid-muuk": "kleine-kraft-papieren-tassen",
+    "vaiksed-kotid-nooriga": "kleine-trekkoordtassen",
+    "logoga-sametkotid-kingutestele": "kleine-fluwelen-zakjes",
+    "varvilised-kraft-paberkotid-logoga": "gekleurde-kraft-papieren-tassen",
+    "riidest-kotide-muuk": "gekleurde-shoppingtassen",
+    "varvilised-paberkotid-uritustele": "gekleurde-papieren-tassen",
+    "varviliste-sangadega-puuvillased-kotid": "stoffen-tassen-gekleurde-hengsels",
+    "umbertoodeldud-plastikust-kotid": "tassen-gerecycled-plastic"
+  },
+  kbEtToLocal: {
+    "puuvill-ja-canvas": "katoen-of-canvas",
+    "puuvillakoti-grammkaal": "gramgewicht-stoffentas",
+    "puuvillakoti-hooldus": "bedrukte-stoffentas-wassen",
+    "puuvillakoti-valimine": "bedrukte-stoffentas-kiezen",
+    "puuvillakotid-reklaamkingitusena": "stoffen-tassen-als-relatiegeschenk",
+    "paberkoti-moodud": "afmetingen-papieren-tassen",
+    "paberkoti-sangad": "hengsels-papieren-tassen",
+    "paberkoti-valimine": "bedrukte-papieren-tas-kiezen",
+    "paberkotid-kaupluses": "papieren-tassen-in-de-winkel",
+    "pruun-voi-valge-paberkott": "bruine-of-witte-papieren-tas",
+    "logo-suurus-ja-asukoht": "logoformaat-en-plaatsing",
+    "logo-trykiks": "logo-voorbereiden-voor-druk",
+    "logoga-kottide-hind": "prijs-bedrukte-tassen",
+    "logoga-kottide-tellimine": "bedrukte-tassen-bestellen",
+    "siiditrykk-voi-digitrykk": "zeefdruk-of-digitaal-drukken",
+    "arikingituste-kotid": "tassen-bedrijfsgeschenken",
+    "kaupluse-pakendi-valimine": "winkelverpakking-met-logo",
+    "logoga-kotid-turunduses": "tassen-met-logo-in-marketing",
+    "messikotid": "beurstassen",
+    "nooriga-kottide-juhend": "gids-tassen-met-trekkoord",
+    "riidest-kingikotid": "stoffen-cadeauzakjes",
+    "logoga-sussikotid": "bedrukte-gymtassen",
+    "sussikott-voi-puuvillakott": "gymtas-of-katoenen-tas",
+    "kottide-keskkonnamoju": "papieren-stoffen-plastic-tas-milieu",
+    "puuvillakoti-keskkonnamoju": "milieu-impact-stoffentas"
   }
 }
 

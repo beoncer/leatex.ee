@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 import CriticalCSS from '@/components/CriticalCSS'
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics'
 import { SITE_URL } from '@/lib/site'
-import { getContentLocale, getMarket, getOgLocale } from '@/lib/market'
+import { getContentLocale, getHreflangLang, getHtmlLang, getMarket, getOgLocale } from '@/lib/market'
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -16,7 +16,8 @@ const jakarta = Plus_Jakarta_Sans({
 })
 
 const market = getMarket()
-const htmlLang = getContentLocale()
+const htmlLang = getHtmlLang()
+const hreflangLang = getHreflangLang()
 
 const defaultTitle =
   market === 'fi'
@@ -29,7 +30,11 @@ const defaultTitle =
           ? 'Leatex – Qualitätstaschen und Verpackungen'
           : market === 'fr'
             ? 'Leatex – Sacs et emballages de qualité'
-            : 'Leatex - Kvaliteetsed kotid ja pakendid'
+            : market === 'at'
+              ? 'Leatex – Qualitätstaschen und Verpackungen'
+              : market === 'nl'
+                ? 'Leatex – Kwaliteitstassen en verpakkingen'
+                : 'Leatex - Kvaliteetsed kotid ja pakendid'
 const defaultDescription =
   market === 'fi'
     ? 'Laadukkaat puuvillakassit, paperikassit, nyöripussit ja pakkaukset räätälöidyllä painatuksella. Pyydä tarjous jo tänään!'
@@ -41,7 +46,11 @@ const defaultDescription =
           ? 'Qualitätstaschen aus Baumwolle und Papier mit Druck. Angebot jetzt anfordern!'
           : market === 'fr'
             ? 'Sacs en coton et en papier de qualité avec impression. Demandez un devis dès aujourd’hui !'
-            : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!'
+            : market === 'at'
+              ? 'Qualitätstaschen aus Baumwolle und Papier mit Druck für Österreich. Angebot jetzt anfordern!'
+              : market === 'nl'
+                ? 'Kwaliteitsvolle katoenen tassen, papieren tassen, trekkoordtassen en verpakkingen met bedrukking op maat. Vraag vandaag nog een offerte aan!'
+                : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga. Küsi pakkumist juba täna!'
 const defaultKeywords =
   market === 'fi'
     ? 'kassit, pakkaukset, puuvillakassit, paperikassit, nyöripussit, jumppapussit, painatus, Suomi'
@@ -53,7 +62,11 @@ const defaultKeywords =
           ? 'papiertaschen, stofftaschen, baumwolltaschen, taschen mit logo, bedruckte taschen, Deutschland, Leatex'
           : market === 'fr'
             ? 'sacs en papier, sacs en tissu, sacs en coton, sacs avec logo, sacs imprimés, France, Leatex'
-            : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia'
+            : market === 'at'
+              ? 'papiertaschen, stofftaschen, baumwolltaschen, taschen mit logo, bedruckte taschen, Österreich, Leatex'
+              : market === 'nl'
+                ? 'papieren tassen, stoffen tassen, katoenen tassen, tassen met logo, bedrukte tassen, Nederland, Leatex'
+                : 'kotid, pakendid, puuvillakotid, paberkotid, nööriga kotid, sussikotid, trükk, personaliseerimine, Estonia'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -118,7 +131,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_URL,
     languages: {
-      [htmlLang]: SITE_URL,
+      [hreflangLang]: SITE_URL,
       'x-default': SITE_URL,
     },
   },
@@ -145,11 +158,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           ? 'Kvalitetspåsar i bomull och papper med logotyptryck'
           : locale === 'da'
             ? 'Kvalitetsposer i bomuld og papir med logotytryk'
-            : locale === 'de'
+            : locale === 'de' || locale === 'at'
               ? 'Qualitätstaschen aus Baumwolle und Papier mit Logodruck'
               : locale === 'fr'
                 ? 'Sacs en coton et en papier de qualité avec impression de logo'
-                : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
+                : locale === 'nl'
+                  ? 'Kwaliteitsvolle katoenen en papieren tassen met logodruk'
+                  : 'Kvaliteetsed puuvillakotid, paberkotid, paelaga kotid ja pakendid kohandatud trükiga',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Lillemäe tee 1, box 8',
@@ -170,11 +185,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             ? ['Swedish', 'English', 'Estonian']
             : locale === 'da'
               ? ['Danish', 'English', 'Estonian']
-              : locale === 'de'
+              : locale === 'de' || locale === 'at'
                 ? ['German', 'English', 'Estonian']
                 : locale === 'fr'
                   ? ['French', 'English', 'Estonian']
-                  : ['Estonian', 'English'],
+                  : locale === 'nl'
+                    ? ['Dutch', 'English', 'Estonian']
+                    : ['Estonian', 'English'],
     },
     sameAs: [
       'https://facebook.com/leatex',
@@ -184,7 +201,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   }
 
   return (
-    <html lang={locale} className={jakarta.variable}>
+    <html lang={htmlLang} className={jakarta.variable}>
       <head>
         <CriticalCSS />
         <link rel="dns-prefetch" href="//ixotpxliaerkzjznyipi.supabase.co" />
