@@ -17,30 +17,31 @@ export default async function ProductCategoriesSection() {
   const categories = [
     {
       name: pick('product_category_1_name', ui?.catalog.cottonFallback, 'Riidest kotid'),
-      image: categoryImageForLink('/riidest-kotid', CATEGORY_IMAGES.riidest),
+      image: CATEGORY_IMAGES.riidest,
       link: hrefPath(content.product_category_1_link || '/riidest-kotid'),
       buttonText: pick('product_category_1_button', ui?.common.viewProducts, 'Vaata tooteid'),
     },
     {
       name: pick('product_category_2_name', ui?.catalog.paperFallback, 'Paberkotid'),
-      image: categoryImageForLink('/paberkotid', CATEGORY_IMAGES.paber),
+      image: CATEGORY_IMAGES.paber,
       link: hrefPath(content.product_category_2_link || '/paberkotid'),
       buttonText: pick('product_category_2_button', ui?.common.viewProducts, 'Vaata tooteid'),
     },
     {
       name: pick('product_category_3_name', ui?.catalog.drawstringFallback, 'Nööriga kotid'),
-      image: categoryImageForLink('/nooriga-kotid', CATEGORY_IMAGES.nooriga),
+      image: CATEGORY_IMAGES.nooriga,
       link: hrefPath(content.product_category_3_link || '/nooriga-kotid'),
       buttonText: pick('product_category_3_button', ui?.common.viewProducts, 'Vaata tooteid'),
     },
     {
       name: pick('product_category_4_name', ui?.catalog.shoeFallback, 'Sussikotid'),
-      image: categoryImageForLink('/sussikotid', CATEGORY_IMAGES.sussi),
+      image: CATEGORY_IMAGES.sussi,
       link: hrefPath(content.product_category_4_link || '/sussikotid'),
       buttonText: pick('product_category_4_button', ui?.common.viewProducts, 'Vaata tooteid'),
     },
   ].map((category) => ({
     ...category,
+    // Keep correct asset even when link is a localized path (/tygpasar, etc.)
     image: categoryImageForLink(category.link, category.image),
   }))
 
@@ -65,16 +66,18 @@ export default async function ProductCategoriesSection() {
               href={category.link}
               className="card-lift group overflow-hidden rounded-2xl border border-line bg-canvas"
             >
-              <div className="relative aspect-[4/3] overflow-hidden bg-line/40">
+              <div className="relative aspect-square overflow-hidden bg-[#f4f1ec]">
                 <SmartImage
                   src={category.image}
                   alt={category.name}
                   fill
-                  className="object-cover transition duration-500 group-hover:scale-[1.03]"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  quality={70}
+                  objectFit="contain"
+                  className="p-5 transition-transform duration-300 group-hover:scale-[1.03]"
                 />
               </div>
-              <div className="px-4 py-4">
+              <div className="border-t border-line px-4 py-4">
                 <h3 className="text-base font-semibold text-ink">{category.name}</h3>
                 <span className="mt-2 inline-block text-sm font-semibold text-accent group-hover:text-accent-hover">
                   {category.buttonText} →
