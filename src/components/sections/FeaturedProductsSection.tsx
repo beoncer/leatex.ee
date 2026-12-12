@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { unstable_noStore as noStore } from 'next/cache'
 import SmartImage from '@/components/ui/SmartImage'
 import { getServerSupabase } from '@/lib/supabaseServer'
+import { calculateFromPrice, loadMinCategoryMultipliers } from '@/lib/pricing'
 import { defaultColorLabel, getFiUi, hrefPath, isLocalizedMarket, localizeProducts, productHref } from '@/lib/market'
 
 type Product = {
@@ -119,37 +120,25 @@ export default async function FeaturedProductsSection() {
   let multipliers: Record<string, number> = {}
 
   try {
-    const supabase = getServerSupabase()
-    const [{ data: multiplierRows }, featured] = await Promise.all([
-      supabase.from('category_quantity_multipliers').select('product_type, multiplier'),
+    const [minMultipliers, featured] = await Promise.all([
+      loadMinCategoryMultipliers(),
       loadFeaturedProducts(),
     ])
-
-    if (multiplierRows) {
-      for (const row of multiplierRows) {
-        const current = multipliers[row.product_type]
-        if (current === undefined || row.multiplier < current) {
-          multipliers[row.product_type] = row.multiplier
-        }
-      }
-    }
-
+    multipliers = minMultipliers
     products = featured
   } catch (err) {
     console.error('[FeaturedProductsSection]', err)
     try {
       products = await loadFeaturedProducts()
+      multipliers = await loadMinCategoryMultipliers()
     } catch (err2) {
       console.error('[FeaturedProductsSection] retry failed', err2)
       products = []
     }
   }
 
-  const minPrice = (product: Product) => {
-    if (!product.base_price) return null
-    const mult = product.type ? multipliers[product.type] : undefined
-    return product.base_price * (mult ?? 0.8)
-  }
+  const minPrice = (product: Product) =>
+    calculateFromPrice(product.base_price, product.type, multipliers)
 
   const localized = isLocalizedMarket()
   const ui = localized ? getFiUi() : null

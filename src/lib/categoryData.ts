@@ -1,5 +1,6 @@
 import { createClient } from '@supabase/supabase-js'
 import { localizeContentRows, localizeProducts, isLocalizedMarket, cmsValue } from '@/lib/market'
+import { calculateFromPrice, loadMinCategoryMultipliers } from '@/lib/pricing'
 
 export type CategoryKey = 'cotton_bag' | 'paper_bag' | 'drawstring_bag' | 'shoebag'
 
@@ -51,23 +52,34 @@ export async function getCategoryPageData(type: CategoryKey) {
   const keys = CONTENT_KEYS[type]
   const fi = isLocalizedMarket()
 
-  const [{ data: products, error: productsError }, { data: contentData }] = await Promise.all([
-    supabase
-      .from('products')
-      .select('*')
-      .eq('type', type)
-      .order('priority', { ascending: true }),
-    supabase.from('website_content').select('key, value').eq('page', 'product_pages'),
-  ])
+  const [{ data: products, error: productsError }, { data: contentData }, minMultipliers] =
+    await Promise.all([
+      supabase
+        .from('products')
+        .select('*')
+        .eq('type', type)
+        .order('priority', { ascending: true }),
+      supabase.from('website_content').select('key, value').eq('page', 'product_pages'),
+      loadMinCategoryMultipliers(),
+    ])
 
   if (productsError) {
     console.error(`[categoryData] products fetch failed for ${type}:`, productsError.message)
   }
 
+  const localizedProducts = localizeProducts(products || []).map((product) => {
+    const fromPrice = calculateFromPrice(
+      product.base_price as number | undefined,
+      product.type as string | undefined,
+      minMultipliers
+    )
+    return fromPrice != null ? { ...product, from_price: fromPrice } : product
+  })
+
   // Localized markets: CMS pack only — never Estonian Supabase leftovers.
   if (fi) {
     return {
-      products: localizeProducts(products || []),
+      products: localizedProducts,
       header: cmsValue('product_pages', keys.title, ''),
       headerHighlight: cmsValue('product_pages', keys.highlight, ''),
       description: cmsValue('product_pages', keys.description, ''),
@@ -80,7 +92,7 @@ export async function getCategoryPageData(type: CategoryKey) {
   const find = (key: string) => rows.find((row) => row.key === key)?.value
 
   return {
-    products: localizeProducts(products || []),
+    products: localizedProducts,
     header: find(keys.title) || keys.fallbackTitle,
     headerHighlight: find(keys.highlight) || keys.fallbackHighlight,
     description: find(keys.description) || keys.fallbackDescription,

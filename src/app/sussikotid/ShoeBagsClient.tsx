@@ -35,6 +35,7 @@ interface Product {
   slug: string;
   type: string;
   base_price: number;
+  from_price?: number;
   colors?: string[];
   color_images?: Record<string, string>;
   main_color?: string;
@@ -490,7 +491,9 @@ const ShoeBagsClient = ({
               : '';
 
             const availableColors = product.color_images ? Object.keys(product.color_images) : (product.colors || []);
-            const minimumPrice = calculateMinimumPrice(product.base_price || 0, product.type);
+            const minimumPrice =
+              product.from_price ??
+              calculateMinimumPrice(product.base_price || 0, product.type);
 
             return (
               <Link
