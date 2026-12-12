@@ -28,14 +28,6 @@ interface PageContent {
   description: string
 }
 
-interface ProductPageContent {
-  title: string
-  description: string
-  highlight: string
-  seo_title: string
-  seo_description: string
-}
-
 type TootedClientProps = {
   initialPageContent?: PageContent
   initialCategories?: ProductCategory[]
@@ -50,7 +42,6 @@ export default function TootedClient({
   const [categories, setCategories] = useState<ProductCategory[]>(initialCategories)
   const [guarantees, setGuarantees] = useState<Guarantee[]>(initialGuarantees)
   const [pageContent, setPageContent] = useState<PageContent | null>(initialPageContent || null)
-  const [productPageContent, setProductPageContent] = useState<Record<string, ProductPageContent>>({})
   const [loading, setLoading] = useState(!initialPageContent)
 
   useEffect(() => {
@@ -248,29 +239,6 @@ export default function TootedClient({
 
         const { data: guaranteesData } = await supabase.from('guarantees').select('*').order('id')
         if (guaranteesData) setGuarantees(localizeGuarantees(guaranteesData))
-
-        const { data: productPagesData } = await supabase
-          .from('website_content')
-          .select('key, value')
-          .eq('page', 'product_pages')
-
-        if (productPagesData) {
-          const localizedRows = localizeContentRows(
-            productPagesData.map((row: { key: string; value?: string }) => ({
-              ...row,
-              page: 'product_pages',
-            }))
-          )
-          const content: Record<string, ProductPageContent> = {}
-          localizedRows.forEach((row) => {
-            const keyParts = row.key.split('_')
-            const field = keyParts.pop()
-            const categoryId = keyParts.join('_')
-            if (!content[categoryId]) content[categoryId] = {} as ProductPageContent
-            content[categoryId][field as keyof ProductPageContent] = row.value || ''
-          })
-          setProductPageContent(content)
-        }
       } catch (error) {
         console.error('Error fetching page data:', error)
       } finally {
