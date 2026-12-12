@@ -13,7 +13,17 @@ import GuaranteesSection from "@/components/sections/GuaranteesSection";
 import SizeIndicator from "@/components/product/SizeIndicator";
 import ItemListSchema from "@/components/seo/ItemListSchema";
 import FAQSchema from "@/components/seo/FAQSchema";
-import { getCategoryFaqsFromCms, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import {
+  cmsValue,
+  defaultColorLabel,
+  getCategoryFaqsFromCms,
+  getFiUi,
+  hrefPath,
+  isLocalizedMarket,
+  localizeContentRows,
+  localizeProducts,
+  productHref,
+} from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
 
 // Product interface
@@ -123,36 +133,38 @@ const CottonBagsClient = ({
         .select("key, value")
         .eq("page", "product_pages");
 
-      const rows = localizeContentRows(
-        (contentData || []).map((row: { key: string; value?: string }) => ({
-          ...row,
-          page: 'product_pages',
-        }))
-      );
-      const get = (key: string, fallback: string) =>
-        rows.find((row) => row.key === key)?.value || fallback;
+      if (fi) {
+        setHeader(
+          cmsValue('product_pages', 'cotton_bag_title', '') ||
+            initialHeader ||
+            ui!.catalog.cottonFallback
+        );
+        setHeaderHighlight(
+          cmsValue('product_pages', 'cotton_bag_highlight', '') || initialHeaderHighlight || ''
+        );
+        setDescription(
+          cmsValue('product_pages', 'cotton_bag_description', '') || initialDescription || ''
+        );
+      } else {
+        const rows = localizeContentRows(
+          (contentData || []).map((row: { key: string; value?: string }) => ({
+            ...row,
+            page: 'product_pages',
+          }))
+        );
+        const get = (key: string, fallback: string) =>
+          rows.find((row) => row.key === key)?.value || fallback;
 
-      setHeader(
-        get(
-          'cotton_bag_title',
-          initialHeader || (fi ? ui!.catalog.cottonFallback : 'Riidest Kotid')
-        )
-      );
-      setHeaderHighlight(
-        get(
-          'cotton_bag_highlight',
-          initialHeaderHighlight || (fi ? ui!.catalog.cottonFallback : 'Riidest')
-        )
-      );
-      setDescription(
-        get(
-          'cotton_bag_description',
-          initialDescription ||
-            (fi
-              ? 'Laadukkaat kangaskassit eri kokoihin ja väreihin. Ihanteellinen brändäykseen ja arkeen.'
-              : 'Kvaliteetsed riidest kotid erinevate suuruste ja värvidega. Ideaalne brändinguks ja igapäevaseks kasutamiseks.')
-        )
-      );
+        setHeader(get('cotton_bag_title', initialHeader || 'Riidest Kotid'));
+        setHeaderHighlight(get('cotton_bag_highlight', initialHeaderHighlight || 'Riidest'));
+        setDescription(
+          get(
+            'cotton_bag_description',
+            initialDescription ||
+              'Kvaliteetsed riidest kotid erinevate suuruste ja värvidega. Ideaalne brändinguks ja igapäevaseks kasutamiseks.'
+          )
+        );
+      }
 
       setLoading(false);
     };
@@ -225,7 +237,9 @@ const CottonBagsClient = ({
   if (loading) {
     return (
       <PageShell>
-        <div className="py-24 text-center text-muted">Laadimine...</div>
+        <div className="py-24 text-center text-muted">
+          {isLocalizedMarket() ? getFiUi().common.loadingProducts : 'Laen tooteid...'}
+        </div>
       </PageShell>
     );
   }
@@ -241,31 +255,34 @@ const CottonBagsClient = ({
       header
     );
 
+  const cmsFaqs = getCategoryFaqsFromCms('cotton_bag')
   const categoryFaqs =
-    getCategoryFaqsFromCms('cotton_bag').length > 0
-      ? getCategoryFaqsFromCms('cotton_bag')
-      : [
-          {
-            question: 'Millised on puuvillakottide peamised eelised?',
-            answer: 'Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad.',
-          },
-          {
-            question: 'Kas puuvillakotte saab pesta?',
-            answer: 'Jah, puuvillakotte saab pesta masinpesu või käsitsi.',
-          },
-          {
-            question: 'Millised trükkimeetodid sobivad puuvillakottidele?',
-            answer: 'Sobivad siiditrükk, termotransfer ja brodeeritus.',
-          },
-          {
-            question: 'Kui kaua kestab puuvillakottide tellimine?',
-            answer: 'Tootmisaeg on 7-14 tööpäeva, sõltuvalt kogusest.',
-          },
-          {
-            question: 'Mis on minimaalne tellimiskogus?',
-            answer: 'Minimaalne kogus on tavaliselt 50 tükki.',
-          },
-        ]
+    cmsFaqs.length > 0
+      ? cmsFaqs
+      : isLocalizedMarket()
+        ? []
+        : [
+            {
+              question: 'Millised on puuvillakottide peamised eelised?',
+              answer: 'Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad.',
+            },
+            {
+              question: 'Kas puuvillakotte saab pesta?',
+              answer: 'Jah, puuvillakotte saab pesta masinpesu või käsitsi.',
+            },
+            {
+              question: 'Millised trükkimeetodid sobivad puuvillakottidele?',
+              answer: 'Sobivad siiditrükk, termotransfer ja brodeeritus.',
+            },
+            {
+              question: 'Kui kaua kestab puuvillakottide tellimine?',
+              answer: 'Tootmisaeg on 7-14 tööpäeva, sõltuvalt kogusest.',
+            },
+            {
+              question: 'Mis on minimaalne tellimiskogus?',
+              answer: 'Minimaalne kogus on tavaliselt 50 tükki.',
+            },
+          ]
 
   return (
     <PageShell>
@@ -290,7 +307,7 @@ const CottonBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={categoryFaqs} />
+        {categoryFaqs.length > 0 ? <FAQSchema faqs={categoryFaqs} /> : null}
       </>
 
       <WorkingBreadcrumb
@@ -359,7 +376,7 @@ const CottonBagsClient = ({
             >
               <option value="all">{isLocalizedMarket() ? getFiUi().catalog.allColors : "Kõik värvid"}</option>
               {colors.map(color => (
-                <option key={color} value={color}>{color}</option>
+                <option key={color} value={color}>{defaultColorLabel(color)}</option>
               ))}
             </select>
           </div>
@@ -447,7 +464,7 @@ const CottonBagsClient = ({
                           key={index}
                           className="h-3 w-3 rounded-full border border-line sm:h-4 sm:w-4"
                           style={{ backgroundColor: getColorStyle(color) }}
-                          title={color}
+                          title={defaultColorLabel(color)}
                         />
                       ))}
                       {availableColors.length > 5 && (

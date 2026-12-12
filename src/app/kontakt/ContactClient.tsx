@@ -7,7 +7,14 @@ import WorkingBreadcrumb from "@/components/ui/WorkingBreadcrumb";
 import PageShell, { PageHero } from "@/components/ui/PageShell";
 import LocalBusinessSchema from "@/components/seo/LocalBusinessSchema";
 import FileUploadField from "@/components/ui/FileUploadField";
-import { getFiUi, hrefPath, isLocalizedMarket, localizeContentRows } from '@/lib/market'
+import {
+  cmsValue,
+  getFiUi,
+  hrefPath,
+  isLocalizedMarket,
+  localizeContentRows,
+  marketPick,
+} from '@/lib/market'
 
 
 const MailIcon = () => (
@@ -66,39 +73,34 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
 
 
   useEffect(() => {
-    const applyRows = (rows: Array<{ key: string; value?: string | null }>) => {
-      const localized = localizeContentRows(rows.map((r) => ({ ...r, page: 'contact' })))
-      const get = (key: string, fallback = '') =>
-        localized.find((row) => row.key === key)?.value || fallback
-      setHeader(get('contact_header', isLocalizedMarket() ? getFiUi().nav.contact : 'Kontakt'))
-      setHeaderHighlight(get('contact_header_highlight'))
-      setDescription(
-        get(
-          'contact_description',
-          isLocalizedMarket()
-            ? 'Tarvitsetko hintatarjouksen, lisätietoja tuotteista tai yksilöllisen ratkaisun? Tiimimme vastaa nopeasti ja auttaa mielellään.'
-            : ''
-        )
-      )
-      setEmail(get('contact_email', 'pavel@leatex.ee'))
-      setPhone(get('contact_phone', '+37259197172'))
-      setAddress(get('contact_address', 'Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald'))
-      setFormTitle(get('contact_form_title', isLocalizedMarket() ? getFiUi().contactForm.sendMessage : 'Saada sõnum'))
-      setMapUrl(get('contact_map_url'))
-    }
+    const localized = isLocalizedMarket()
+    const ui = localized ? getFiUi() : null
+    const descriptionFallback = marketPick(
+      'Võta meiega ühendust ja küsi pakkumist kvaliteetsetele kottidele ja pakenditele.',
+      'Tarvitsetko hintatarjouksen, lisätietoja tuotteista tai yksilöllisen ratkaisun? Tiimimme vastaa nopeasti ja auttaa mielellään.',
+      'Behöver du en offert, mer information om produkterna eller en skräddarsydd lösning? Vårt team svarar snabbt och hjälper gärna.',
+      'Har du brug for et tilbud, flere oplysninger om produkterne eller en skræddersyet løsning? Vores team svarer hurtigt og hjælper gerne.',
+      'Brauchen Sie ein Angebot, mehr Informationen zu den Produkten oder eine individuelle Lösung? Unser Team antwortet schnell und hilft gerne.',
+      'Besoin d’un devis, de plus d’informations sur les produits ou d’une solution sur mesure ? Notre équipe répond rapidement et vous aide volontiers.',
+      'Brauchen Sie ein Angebot, mehr Informationen zu den Produkten oder eine individuelle Lösung? Unser Team antwortet schnell und hilft gerne.',
+      'Heeft u een offerte, meer productinformatie of een oplossing op maat nodig? Ons team reageert snel en helpt u graag.'
+    )
 
-    if (initialData && isLocalizedMarket()) {
-      // Re-apply FI overlay even when server sent Estonian CMS values
-      applyRows([
-        { key: 'contact_header', value: initialData.header },
-        { key: 'contact_header_highlight', value: initialData.headerHighlight },
-        { key: 'contact_description', value: initialData.description },
-        { key: 'contact_email', value: initialData.email },
-        { key: 'contact_phone', value: initialData.phone },
-        { key: 'contact_address', value: initialData.address },
-        { key: 'contact_form_title', value: initialData.formTitle },
-        { key: 'contact_map_url', value: initialData.mapUrl },
-      ])
+    if (initialData && localized) {
+      setHeader(cmsValue('contact', 'contact_header', '') || initialData.header || ui!.nav.contact)
+      setHeaderHighlight(cmsValue('contact', 'contact_header_highlight', '') || initialData.headerHighlight || '')
+      setDescription(cmsValue('contact', 'contact_description', '') || initialData.description || descriptionFallback)
+      setEmail(cmsValue('contact', 'contact_email', '') || initialData.email || 'pavel@leatex.ee')
+      setPhone(cmsValue('contact', 'contact_phone', '') || initialData.phone || '+37259197172')
+      setAddress(
+        cmsValue('contact', 'contact_address', '') ||
+          initialData.address ||
+          'Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald'
+      )
+      setFormTitle(
+        cmsValue('contact', 'contact_form_title', '') || initialData.formTitle || ui!.contactForm.sendMessage
+      )
+      setMapUrl(cmsValue('contact', 'contact_map_url', '') || initialData.mapUrl || '')
       return
     }
 
@@ -109,7 +111,31 @@ const Contact = ({ initialData }: { initialData?: ContactInitialData }) => {
         .from('website_content')
         .select('key, value')
         .eq('page', 'contact')
-      if (data) applyRows(data)
+
+      const fromDb = (key: string) => data?.find((row) => row.key === key)?.value || ''
+
+      if (localized) {
+        setHeader(cmsValue('contact', 'contact_header', '') || ui!.nav.contact)
+        setHeaderHighlight(cmsValue('contact', 'contact_header_highlight', ''))
+        setDescription(cmsValue('contact', 'contact_description', '') || descriptionFallback)
+        setEmail(cmsValue('contact', 'contact_email', '') || 'pavel@leatex.ee')
+        setPhone(cmsValue('contact', 'contact_phone', '') || '+37259197172')
+        setAddress(
+          cmsValue('contact', 'contact_address', '') ||
+            'Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald'
+        )
+        setFormTitle(cmsValue('contact', 'contact_form_title', '') || ui!.contactForm.sendMessage)
+        setMapUrl(cmsValue('contact', 'contact_map_url', ''))
+      } else if (data) {
+        setHeader(fromDb('contact_header') || 'Kontakt')
+        setHeaderHighlight(fromDb('contact_header_highlight'))
+        setDescription(fromDb('contact_description') || descriptionFallback)
+        setEmail(fromDb('contact_email') || 'pavel@leatex.ee')
+        setPhone(fromDb('contact_phone') || '+37259197172')
+        setAddress(fromDb('contact_address') || 'Lillemäe tee 1, box 8, 76906 Rannamõisa küla, Harku vald')
+        setFormTitle(fromDb('contact_form_title') || 'Saada sõnum')
+        setMapUrl(fromDb('contact_map_url'))
+      }
     }
     fetchContent()
   }, [initialData]);

@@ -13,7 +13,17 @@ import PageShell, { PageHero } from '@/components/ui/PageShell';
 import SizeIndicator from '@/components/product/SizeIndicator';
 import ItemListSchema from '@/components/seo/ItemListSchema';
 import FAQSchema from '@/components/seo/FAQSchema';
-import { getCategoryFaqsFromCms, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import {
+  cmsValue,
+  defaultColorLabel,
+  getCategoryFaqsFromCms,
+  getFiUi,
+  hrefPath,
+  isLocalizedMarket,
+  localizeContentRows,
+  localizeProducts,
+  productHref,
+} from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
 
 interface Product {
@@ -98,13 +108,24 @@ const PaperBagsClient = ({
         }
 
         if (contentData) {
-          const content: ProductPageContent = {};
-          contentData.forEach((item: any) => {
-            if (item.key === 'paper_bag_title') content.paper_bag_title = item.value;
-            if (item.key === 'paper_bag_description') content.paper_bag_description = item.value;
-            if (item.key === 'paper_bag_highlight') content.paper_bag_highlight = item.value;
-          });
-          setPageContent(content);
+          if (isLocalizedMarket()) {
+            setPageContent({
+              paper_bag_title: cmsValue('product_pages', 'paper_bag_title', ''),
+              paper_bag_description: cmsValue('product_pages', 'paper_bag_description', ''),
+              paper_bag_highlight: cmsValue('product_pages', 'paper_bag_highlight', ''),
+            })
+          } else {
+            const rows = localizeContentRows(
+              contentData.map((item: any) => ({ ...item, page: 'product_pages' }))
+            )
+            const content: ProductPageContent = {}
+            rows.forEach((item: any) => {
+              if (item.key === 'paper_bag_title') content.paper_bag_title = item.value
+              if (item.key === 'paper_bag_description') content.paper_bag_description = item.value
+              if (item.key === 'paper_bag_highlight') content.paper_bag_highlight = item.value
+            })
+            setPageContent(content)
+          }
         }
       } catch (error) {
         console.error('Error fetching page content:', error);
@@ -257,18 +278,27 @@ const PaperBagsClient = ({
             onClick={() => window.location.reload()}
             className="btn-primary px-4 py-2 text-sm"
           >
-            Proovi uuesti
+            {isLocalizedMarket() ? getFiUi().common.tryAgain : 'Proovi uuesti'}
           </button>
         </div>
       </PageShell>
     );
   }
 
-  const header = pageContent.paper_bag_title || (isLocalizedMarket() ? getFiUi().catalog.paperFallback : 'Paberkotid');
-  const headerHighlight = pageContent.paper_bag_highlight || '';
+  const localized = isLocalizedMarket()
+  const header =
+    pageContent.paper_bag_title ||
+    (localized
+      ? cmsValue('product_pages', 'paper_bag_title', '') || getFiUi().catalog.paperFallback
+      : 'Paberkotid')
+  const headerHighlight =
+    pageContent.paper_bag_highlight ||
+    (localized ? cmsValue('product_pages', 'paper_bag_highlight', '') : '')
   const description =
     pageContent.paper_bag_description ||
-    'Keskkonnasõbralikud paberkotid teie brändile. Taaskasutatud materjal, kõrge kvaliteet ja kiire tarne.';
+    (localized
+      ? cmsValue('product_pages', 'paper_bag_description', '')
+      : 'Keskkonnasõbralikud paberkotid teie brändile. Taaskasutatud materjal, kõrge kvaliteet ja kiire tarne.')
 
   const titleNode =
     headerHighlight && header.includes(headerHighlight) ? (
@@ -281,32 +311,35 @@ const PaperBagsClient = ({
       header
     );
 
+  const cmsFaqs = getCategoryFaqsFromCms('paper_bag')
   const categoryFaqs =
-    getCategoryFaqsFromCms('paper_bag').length > 0
-      ? getCategoryFaqsFromCms('paper_bag')
-      : [
-          {
-            question: 'Millised paberkotid on kõige vastupidavamad?',
-            answer: 'Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks.',
-          },
-          {
-            question: 'Kas paberkotid on keskkonnasõbralikud?',
-            answer: 'Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad.',
-          },
-          {
-            question: 'Millised trükkimeetodid sobivad paberkottidele?',
-            answer: 'Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel.',
-          },
-          {
-            question: 'Kas paberkotte saab personaliseerida?',
-            answer:
-              'Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad.',
-          },
-          {
-            question: 'Millised on paberkottide hoiutingimused?',
-            answer: 'Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest.',
-          },
-        ]
+    cmsFaqs.length > 0
+      ? cmsFaqs
+      : isLocalizedMarket()
+        ? []
+        : [
+            {
+              question: 'Millised paberkotid on kõige vastupidavamad?',
+              answer: 'Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks.',
+            },
+            {
+              question: 'Kas paberkotid on keskkonnasõbralikud?',
+              answer: 'Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad.',
+            },
+            {
+              question: 'Millised trükkimeetodid sobivad paberkottidele?',
+              answer: 'Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel.',
+            },
+            {
+              question: 'Kas paberkotte saab personaliseerida?',
+              answer:
+                'Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad.',
+            },
+            {
+              question: 'Millised on paberkottide hoiutingimused?',
+              answer: 'Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest.',
+            },
+          ]
 
   return (
     <PageShell>
@@ -330,7 +363,7 @@ const PaperBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={categoryFaqs} />
+        {categoryFaqs.length > 0 ? <FAQSchema faqs={categoryFaqs} /> : null}
       </>
 
       <WorkingBreadcrumb
@@ -397,7 +430,7 @@ const PaperBagsClient = ({
             >
               <option value="all">{isLocalizedMarket() ? getFiUi().catalog.allColors : "Kõik värvid"}</option>
               {colors.map(color => (
-                <option key={color} value={color}>{color}</option>
+                <option key={color} value={color}>{defaultColorLabel(color)}</option>
               ))}
             </select>
           </div>
@@ -484,7 +517,7 @@ const PaperBagsClient = ({
                           key={index}
                           className="h-3 w-3 rounded-full border border-line sm:h-4 sm:w-4"
                           style={{ backgroundColor: getColorStyle(color) }}
-                          title={color}
+                          title={defaultColorLabel(color)}
                         />
                       ))}
                       {availableColors.length > 5 && (

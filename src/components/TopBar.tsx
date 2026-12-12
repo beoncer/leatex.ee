@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
-import { cmsValue, isLocalizedMarket } from '@/lib/market'
+import { cmsValue, isLocalizedMarket, marketPick } from '@/lib/market'
 
 interface TopBarContent {
   leftText: string
@@ -12,15 +12,50 @@ interface TopBarContent {
   phone: string
 }
 
+const LEFT_FALLBACK = () =>
+  marketPick(
+    'Tasuta ettevalmistus trükiks',
+    'Ilmainen painovalmistelu',
+    'Fri tryckförberedelse',
+    'Gratis trykforberedelse',
+    'Kostenlose Druckvorbereitung',
+    'Préparation d’impression gratuite',
+    'Kostenlose Druckvorbereitung',
+    'Gratis drukvoorbereiding'
+  )
+
+const MIDDLE_FALLBACK = () =>
+  marketPick(
+    'Tasuta tarne al.150 €+km tellimusest',
+    'Ilmainen toimitus yli 150 € (alv 0 %) tilauksille',
+    'Fri frakt från 150 € exkl. moms',
+    'Gratis levering fra 150 € ekskl. moms',
+    'Kostenlose Lieferung ab 150 € zzgl. MwSt.',
+    'Livraison gratuite dès 150 € HT',
+    'Kostenlose Lieferung ab 150 € zzgl. MwSt.',
+    'Gratis levering vanaf 150 € excl. BTW'
+  )
+
+const HOURS_FALLBACK = () =>
+  marketPick(
+    'E-R: 9:00 - 17:00',
+    'Ma–Pe: 9:00 – 17:00',
+    'Mån–Fre: 9:00 – 17:00',
+    'Man–fre: 9:00 – 17:00',
+    'Mo–Fr: 9:00 – 17:00',
+    'Lun–Ven : 9:00 – 17:00',
+    'Mo–Fr: 9:00 – 17:00',
+    'Ma–vr: 9:00 – 17:00'
+  )
+
 export default function TopBar() {
   const [content, setContent] = useState<TopBarContent | null>(null)
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
     async function fetchTopBarContent() {
+      const localized = isLocalizedMarket()
       try {
-
-        // Fetch the actual content keys that exist in your database
         const { data: leftTextData } = await supabase
           .from('website_content')
           .select('value')
@@ -51,31 +86,33 @@ export default function TopBar() {
           .eq('key', 'topbar_phone')
           .single()
 
-        const leftFallback = 'Tasuta ettevalmistus trükiks'
-        const middleFallback = 'Tasuta tarne al.150 €+km tellimusest'
-        const hoursFallback = 'E-R: 9:00 - 17:00'
         setContent({
-          leftText: isLocalizedMarket()
-            ? cmsValue('global', 'topbar_left_text', leftTextData?.value || leftFallback)
-            : leftTextData?.value || leftFallback,
-          middleText: isLocalizedMarket()
-            ? cmsValue('global', 'topbar_middle_text', middleTextData?.value || middleFallback)
-            : middleTextData?.value || middleFallback,
-          openingHours: isLocalizedMarket()
-            ? cmsValue('global', 'topbar_opening_hours', openingHoursData?.value || hoursFallback)
-            : openingHoursData?.value || hoursFallback,
+          leftText: localized
+            ? cmsValue('global', 'topbar_left_text', '') || LEFT_FALLBACK()
+            : leftTextData?.value || LEFT_FALLBACK(),
+          middleText: localized
+            ? cmsValue('global', 'topbar_middle_text', '') || MIDDLE_FALLBACK()
+            : middleTextData?.value || MIDDLE_FALLBACK(),
+          openingHours: localized
+            ? cmsValue('global', 'topbar_opening_hours', '') || HOURS_FALLBACK()
+            : openingHoursData?.value || HOURS_FALLBACK(),
           email: emailData?.value || 'pavel@leatex.ee',
           phone: phoneData?.value || '+37259197172',
         })
       } catch (error) {
         console.error('Error in top bar content fetch:', error)
-        // Use fallback content in Estonian
         setContent({
-          leftText: 'Tasuta ettevalmistus trükiks',
-          middleText: 'Tasuta tarne al.150 €+km tellimusest',
-          openingHours: 'E-R: 9:00 - 17:00',
+          leftText: localized
+            ? cmsValue('global', 'topbar_left_text', '') || LEFT_FALLBACK()
+            : LEFT_FALLBACK(),
+          middleText: localized
+            ? cmsValue('global', 'topbar_middle_text', '') || MIDDLE_FALLBACK()
+            : MIDDLE_FALLBACK(),
+          openingHours: localized
+            ? cmsValue('global', 'topbar_opening_hours', '') || HOURS_FALLBACK()
+            : HOURS_FALLBACK(),
           email: 'pavel@leatex.ee',
-          phone: '+37259197172'
+          phone: '+37259197172',
         })
       } finally {
         setLoading(false)

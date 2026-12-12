@@ -34,11 +34,27 @@ import deGuarantees from './data/de-guarantees.json'
 import frGuarantees from './data/fr-guarantees.json'
 import atGuarantees from './data/at-guarantees.json'
 import nlGuarantees from './data/nl-guarantees.json'
+import fiPortfolio from './data/fi-portfolio.json'
+import sePortfolio from './data/se-portfolio.json'
+import dkPortfolio from './data/dk-portfolio.json'
+import dePortfolio from './data/de-portfolio.json'
+import frPortfolio from './data/fr-portfolio.json'
+import atPortfolio from './data/at-portfolio.json'
+import nlPortfolio from './data/nl-portfolio.json'
 
 type UiPack = typeof fiUi
 type CmsPack = { strings: Record<string, string> }
 type ProductsPack = { products: Array<Record<string, unknown>> }
 type GuaranteesPack = { items: Array<{ id: number; title: string; description: string }> }
+type PortfolioPack = {
+  items: Array<{
+    id: string
+    title?: string
+    description?: string
+    category?: string
+    raw?: { tags?: string; title?: string; description?: string; category?: string }
+  }>
+}
 
 function activeUi(): UiPack | null {
   const m = getMarket()
@@ -97,6 +113,18 @@ function activeGuarantees(): GuaranteesPack | null {
   if (m === 'fr') return frGuarantees as GuaranteesPack
   if (m === 'at') return atGuarantees as GuaranteesPack
   if (m === 'nl') return nlGuarantees as GuaranteesPack
+  return null
+}
+
+function activePortfolio(): PortfolioPack | null {
+  const m = getMarket()
+  if (m === 'fi') return fiPortfolio as PortfolioPack
+  if (m === 'se') return sePortfolio as PortfolioPack
+  if (m === 'dk') return dkPortfolio as PortfolioPack
+  if (m === 'de') return dePortfolio as PortfolioPack
+  if (m === 'fr') return frPortfolio as PortfolioPack
+  if (m === 'at') return atPortfolio as PortfolioPack
+  if (m === 'nl') return nlPortfolio as PortfolioPack
   return null
 }
 
@@ -291,4 +319,44 @@ export function localizePortfolioCategory(category: string | null | undefined): 
   if (m !== 'fi' && m !== 'se' && m !== 'dk' && m !== 'de' && m !== 'fr' && m !== 'at' && m !== 'nl')
     return category
   return PORTFOLIO_CATEGORY[m][category.toLowerCase()] || category
+}
+
+/** Overlay portfolio item titles/descriptions/tags/categories from market packs. */
+export function localizePortfolioItems<
+  T extends {
+    id?: string
+    title?: string | null
+    description?: string | null
+    category?: string | null
+    tags?: string | null
+  },
+>(items: T[] | null | undefined): T[] {
+  const pack = activePortfolio()
+  if (!pack || !items) return items || []
+  const byId = new Map((pack.items || []).map((p) => [String(p.id), p]))
+  return items.map((item) => {
+    if (item.id == null) {
+      return {
+        ...item,
+        category: localizePortfolioCategory(item.category) || item.category,
+      }
+    }
+    const hit = byId.get(String(item.id))
+    if (!hit) {
+      return {
+        ...item,
+        category: localizePortfolioCategory(item.category) || item.category,
+      }
+    }
+    return {
+      ...item,
+      title: hit.title ?? item.title,
+      description: hit.description ?? item.description,
+      category:
+        hit.category ||
+        localizePortfolioCategory(item.category) ||
+        item.category,
+      tags: hit.raw?.tags ?? item.tags,
+    }
+  })
 }

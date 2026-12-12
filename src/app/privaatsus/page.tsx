@@ -63,7 +63,7 @@ const Privaatsus: React.FC = () => {
             ]}
           />
           <header className="mb-8 max-w-3xl md:mb-10">
-            <p className="section-eyebrow">Juridiset</p>
+            <p className="section-eyebrow">{ui!.footer.legalHeading}</p>
             <h1 className="mt-2 text-3xl font-semibold tracking-tight text-ink sm:text-4xl md:text-[2.5rem] md:leading-[1.1]">
               {fiTitle}
             </h1>

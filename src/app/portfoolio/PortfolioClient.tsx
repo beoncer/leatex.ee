@@ -7,7 +7,16 @@ import { supabase } from '@/lib/supabase'
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
 import PageShell, { PageHero } from '@/components/ui/PageShell'
 import SmartImage from '@/components/ui/SmartImage'
-import { getFiUi, hrefPath, isLocalizedMarket, localizePortfolioCategory } from '@/lib/market'
+import {
+  cmsValue,
+  getFiUi,
+  hrefPath,
+  isLocalizedMarket,
+  localizeContentRows,
+  localizePortfolioCategory,
+  localizePortfolioItems,
+  marketPick,
+} from '@/lib/market'
 
 interface PortfolioItem {
   id: string
@@ -83,7 +92,7 @@ export default function PortfolioClient({
           .order('order', { ascending: true })
 
         if (portfolioError) throw portfolioError
-        if (portfolioData) setPortfolioItems(portfolioData)
+        if (portfolioData) setPortfolioItems(localizePortfolioItems(portfolioData) as PortfolioItem[])
 
         const { data: contentData, error: contentError } = await supabase
           .from('website_content')
@@ -93,29 +102,118 @@ export default function PortfolioClient({
         if (contentError) throw contentError
 
         if (contentData) {
+          const localized = isLocalizedMarket()
+          const ui = localized ? getFiUi() : null
+          const rows = localizeContentRows(
+            contentData.map((row: { key: string; value?: string; link?: string; page?: string }) => ({
+              ...row,
+              page: row.page || 'portfolio',
+            }))
+          )
           const contentObj: Record<string, string> = {}
-          contentData.forEach((row: any) => {
-            contentObj[row.key] = row.value || row.link
+          rows.forEach((row) => {
+            contentObj[row.key] = row.value || row.link || ''
           })
+
+          const pick = (key: string, marketFallback: string) =>
+            (localized ? cmsValue('portfolio', key, '') : contentObj[key]) || marketFallback
 
           const achievements = []
           for (let i = 1; i <= 6; i++) {
-            const value = contentObj[`portfolio_achievement_${i}_value`] || ''
-            const label = contentObj[`portfolio_achievement_${i}_label`] || ''
+            const value = pick(`portfolio_achievement_${i}_value`, '')
+            const label = pick(`portfolio_achievement_${i}_label`, '')
             if (value || label) achievements.push({ value, label })
           }
 
           setPageContent({
-            header: contentObj.portfolio_header || 'Meie portfoolio',
-            headerHighlight: contentObj.portfolio_header_highlight || 'portfoolio',
-            description: contentObj.portfolio_description || 'Vaadake meie tehtud töid ja projekte',
-            achievementsTitle: contentObj.portfolio_achievements_title || 'Meie saavutused',
-            achievementsDescription:
-              contentObj.portfolio_achievements_description || 'Numbrid, mis räägivad meie edukusest',
+            header: pick(
+              'portfolio_header',
+              ui?.portfolioPage.headerFallback ||
+                marketPick('Meie portfoolio', 'Portfolio', 'Portfolio', 'Portfolio', 'Portfolio', 'Portfolio', 'Portfolio', 'Portfolio')
+            ),
+            headerHighlight: pick(
+              'portfolio_header_highlight',
+              marketPick('portfoolio', 'portfolio', 'portfolio', 'portfolio', 'Portfolio', 'portfolio', 'Portfolio', 'portfolio')
+            ),
+            description: pick(
+              'portfolio_description',
+              marketPick(
+                'Vaadake meie tehtud töid ja projekte',
+                'Tutustu valmistamiimme töihin ja projekteihin',
+                'Se våra utförda arbeten och projekt',
+                'Se vores udførte arbejder og projekter',
+                'Sehen Sie unsere ausgeführten Arbeiten und Projekte',
+                'Découvrez nos réalisations et projets',
+                'Sehen Sie unsere ausgeführten Arbeiten und Projekte',
+                'Bekijk onze uitgevoerde werken en projecten'
+              )
+            ),
+            achievementsTitle: pick(
+              'portfolio_achievements_title',
+              marketPick(
+                'Meie saavutused',
+                'Saavutuksemme',
+                'Våra resultat',
+                'Vores resultater',
+                'Unsere Ergebnisse',
+                'Nos résultats',
+                'Unsere Ergebnisse',
+                'Onze resultaten'
+              )
+            ),
+            achievementsDescription: pick(
+              'portfolio_achievements_description',
+              marketPick(
+                'Numbrid, mis räägivad meie edukusest',
+                'Numerot, jotka kertovat menestyksestämme',
+                'Siffror som visar vår framgång',
+                'Tal der viser vores succes',
+                'Zahlen, die von unserem Erfolg sprechen',
+                'Des chiffres qui parlent de notre réussite',
+                'Zahlen, die von unserem Erfolg sprechen',
+                'Cijfers die ons succes laten zien'
+              )
+            ),
             achievements,
-            ctaTitle: contentObj.portfolio_cta_title || 'Kas soovid oma projekti näha siin?',
-            ctaSubtitle: contentObj.portfolio_cta_text || 'Võta meiega ühendust ja räägime sinu projektist',
-            ctaButton: contentObj.portfolio_cta_button || 'Alusta projektiga',
+            ctaTitle: pick(
+              'portfolio_cta_title',
+              marketPick(
+                'Kas soovid oma projekti näha siin?',
+                'Haluatko nähdä projektisi täällä?',
+                'Vill du se ditt projekt här?',
+                'Vil du se dit projekt her?',
+                'Möchten Sie Ihr Projekt hier sehen?',
+                'Envie de voir votre projet ici ?',
+                'Möchten Sie Ihr Projekt hier sehen?',
+                'Wilt u hier uw project zien?'
+              )
+            ),
+            ctaSubtitle: pick(
+              'portfolio_cta_text',
+              marketPick(
+                'Võta meiega ühendust ja räägime sinu projektist',
+                'Ota meihin yhteyttä, niin keskustellaan projektistasi',
+                'Kontakta oss så pratar vi om ditt projekt',
+                'Kontakt os, så taler vi om dit projekt',
+                'Kontaktieren Sie uns und sprechen wir über Ihr Projekt',
+                'Contactez-nous et parlons de votre projet',
+                'Kontaktieren Sie uns und sprechen wir über Ihr Projekt',
+                'Neem contact met ons op en bespreek uw project'
+              )
+            ),
+            ctaButton: pick(
+              'portfolio_cta_button',
+              marketPick(
+                'Alusta projektiga',
+                'Aloita projekti',
+                'Starta projektet',
+                'Start projektet',
+                'Projekt starten',
+                'Démarrer le projet',
+                'Projekt starten',
+                'Project starten'
+              )
+            ),
           })
         }
       } catch (error) {
@@ -205,7 +303,21 @@ export default function PortfolioClient({
       <PageHero
         eyebrow={isLocalizedMarket() ? getFiUi().portfolioPage.eyebrow : 'Tööd'}
         title={titleNode}
-        description={pageContent?.description || 'Vaadake meie tehtud töid ja projekte'}
+        description={
+          pageContent?.description ||
+          (isLocalizedMarket()
+            ? marketPick(
+                '',
+                'Tutustu valmistamiimme töihin ja projekteihin',
+                'Se våra utförda arbeten och projekt',
+                'Se vores udførte arbejder og projekter',
+                'Sehen Sie unsere ausgeführten Arbeiten und Projekte',
+                'Découvrez nos réalisations et projets',
+                'Sehen Sie unsere ausgeführten Arbeiten und Projekte',
+                'Bekijk onze uitgevoerde werken en projecten'
+              )
+            : 'Vaadake meie tehtud töid ja projekte')
+        }
       />
 
       <div className="mb-8 flex flex-wrap gap-2 md:mb-10">

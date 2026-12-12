@@ -13,7 +13,17 @@ import PageShell, { PageHero } from '@/components/ui/PageShell';
 import SizeIndicator from '@/components/product/SizeIndicator';
 import ItemListSchema from '@/components/seo/ItemListSchema';
 import FAQSchema from '@/components/seo/FAQSchema';
-import { getCategoryFaqsFromCms, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import {
+  cmsValue,
+  defaultColorLabel,
+  getCategoryFaqsFromCms,
+  getFiUi,
+  hrefPath,
+  isLocalizedMarket,
+  localizeContentRows,
+  localizeProducts,
+  productHref,
+} from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
 
 interface Product {
@@ -99,12 +109,20 @@ const ShoeBagsClient = ({
 
         if (contentData) {
           const content: ProductPageContent = {};
-          contentData.forEach((item: any) => {
-            if (item.key === 'shoebag_title') content.shoebag_title = item.value;
-            if (item.key === 'shoebag_description') content.shoebag_description = item.value;
-            if (item.key === 'shoebag_highlight') content.shoebag_highlight = item.value;
-          });
-          setPageContent(content);
+          if (isLocalizedMarket()) {
+            setPageContent({
+              shoebag_title: cmsValue('product_pages', 'shoebag_title', ''),
+              shoebag_description: cmsValue('product_pages', 'shoebag_description', ''),
+              shoebag_highlight: cmsValue('product_pages', 'shoebag_highlight', ''),
+            })
+          } else {
+            contentData.forEach((item: any) => {
+              if (item.key === 'shoebag_title') content.shoebag_title = item.value
+              if (item.key === 'shoebag_description') content.shoebag_description = item.value
+              if (item.key === 'shoebag_highlight') content.shoebag_highlight = item.value
+            })
+            setPageContent(content)
+          }
         }
       } catch (error) {
         console.error('Error fetching page content:', error);
@@ -257,18 +275,27 @@ const ShoeBagsClient = ({
             onClick={() => window.location.reload()}
             className="btn-primary px-4 py-2 text-sm"
           >
-            Proovi uuesti
+            {isLocalizedMarket() ? getFiUi().common.tryAgain : 'Proovi uuesti'}
           </button>
         </div>
       </PageShell>
     );
   }
 
-  const header = pageContent.shoebag_title || (isLocalizedMarket() ? getFiUi().catalog.shoeFallback : 'Sussikotid');
-  const headerHighlight = pageContent.shoebag_highlight || '';
+  const localized = isLocalizedMarket()
+  const header =
+    pageContent.shoebag_title ||
+    (localized
+      ? cmsValue('product_pages', 'shoebag_title', '') || getFiUi().catalog.shoeFallback
+      : 'Sussikotid')
+  const headerHighlight =
+    pageContent.shoebag_highlight ||
+    (localized ? cmsValue('product_pages', 'shoebag_highlight', '') : '')
   const description =
     pageContent.shoebag_description ||
-    'Hingavad sussikotid jalanõude hoiustamiseks ja transportimiseks. Kaitsevad teisi esemeid mustuse eest ja hoiavad sussid eraldi.';
+    (localized
+      ? cmsValue('product_pages', 'shoebag_description', '')
+      : 'Hingavad sussikotid jalanõude hoiustamiseks ja transportimiseks. Kaitsevad teisi esemeid mustuse eest ja hoiavad sussid eraldi.')
 
   const titleNode =
     headerHighlight && header.includes(headerHighlight) ? (
@@ -286,7 +313,11 @@ const ShoeBagsClient = ({
       <>
         <ItemListSchema
           name={`${header} ${isLocalizedMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
-          description="Valik kvaliteetseid sussikotte personaliseeritud trükiga"
+          description={
+            localized
+              ? getFiUi().catalog.shoeFallback
+              : 'Valik kvaliteetseid sussikotte personaliseeritud trükiga'
+          }
           url={absolutePageUrl('/sussikotid')}
           items={filteredProducts?.map(product => ({
             name: product.name,
@@ -299,35 +330,40 @@ const ShoeBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema
-          faqs={
-            getCategoryFaqsFromCms('shoebag').length > 0
-              ? getCategoryFaqsFromCms('shoebag')
-              : [
-                  {
-                    question: 'Milleks on sussikotid mõeldud?',
-                    answer: 'Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks.',
-                  },
-                  {
-                    question: 'Millised suurused on saadaval?',
-                    answer: 'Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni.',
-                  },
-                  {
-                    question: 'Kas sussikotid on hingavad?',
-                    answer:
-                      'Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust.',
-                  },
-                  {
-                    question: 'Kas sussikotte saab pesta?',
-                    answer: 'Enamikku sussikotte saab pesta masinpesu või käsitsi.',
-                  },
-                  {
-                    question: 'Millised on personaliseerimise võimalused?',
-                    answer: 'Saame trükkida logosid, nimesid või muid tekste.',
-                  },
-                ]
-          }
-        />
+        {(() => {
+          const cmsFaqs = getCategoryFaqsFromCms('shoebag')
+          const faqs =
+            cmsFaqs.length > 0
+              ? cmsFaqs
+              : localized
+                ? []
+                : [
+                    {
+                      question: 'Milleks on sussikotid mõeldud?',
+                      answer:
+                        'Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks.',
+                    },
+                    {
+                      question: 'Millised suurused on saadaval?',
+                      answer:
+                        'Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni.',
+                    },
+                    {
+                      question: 'Kas sussikotid on hingavad?',
+                      answer:
+                        'Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust.',
+                    },
+                    {
+                      question: 'Kas sussikotte saab pesta?',
+                      answer: 'Enamikku sussikotte saab pesta masinpesu või käsitsi.',
+                    },
+                    {
+                      question: 'Millised on personaliseerimise võimalused?',
+                      answer: 'Saame trükkida logosid, nimesid või muid tekste.',
+                    },
+                  ]
+          return faqs.length > 0 ? <FAQSchema faqs={faqs} /> : null
+        })()}
       </>
 
       <WorkingBreadcrumb
@@ -394,7 +430,7 @@ const ShoeBagsClient = ({
             >
               <option value="all">{isLocalizedMarket() ? getFiUi().catalog.allColors : "Kõik värvid"}</option>
               {colors.map(color => (
-                <option key={color} value={color}>{color}</option>
+                <option key={color} value={color}>{defaultColorLabel(color)}</option>
               ))}
             </select>
           </div>
@@ -481,7 +517,7 @@ const ShoeBagsClient = ({
                           key={index}
                           className="h-3 w-3 rounded-full border border-line sm:h-4 sm:w-4"
                           style={{ backgroundColor: getColorStyle(color) }}
-                          title={color}
+                          title={defaultColorLabel(color)}
                         />
                       ))}
                       {availableColors.length > 5 && (

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { supabase } from '@/lib/supabase'
 import SmartImage from '@/components/ui/SmartImage'
-import { getFiUi, hrefPath, isLocalizedMarket, localizeProducts, productHref } from '@/lib/market'
+import { defaultColorLabel, getFiUi, hrefPath, isLocalizedMarket, localizeProducts, productHref } from '@/lib/market'
 
 type Product = {
   id: string
@@ -169,7 +169,7 @@ export default async function FeaturedProductsSection() {
                             key={color}
                             className="h-4 w-4 rounded-full border border-line"
                             style={{ backgroundColor: getColorStyle(color) }}
-                            title={color}
+                            title={defaultColorLabel(color)}
                           />
                         ))}
                       </div>

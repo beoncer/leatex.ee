@@ -64,25 +64,25 @@ export async function getCategoryPageData(type: CategoryKey) {
     console.error(`[categoryData] products fetch failed for ${type}:`, productsError.message)
   }
 
+  // Localized markets: CMS pack only — never Estonian Supabase leftovers.
+  if (fi) {
+    return {
+      products: localizeProducts(products || []),
+      header: cmsValue('product_pages', keys.title, ''),
+      headerHighlight: cmsValue('product_pages', keys.highlight, ''),
+      description: cmsValue('product_pages', keys.description, ''),
+    }
+  }
+
   const rows = localizeContentRows(
     (contentData || []).map((row) => ({ ...row, page: 'product_pages' }))
   )
   const find = (key: string) => rows.find((row) => row.key === key)?.value
 
-  const fallbackTitle = fi
-    ? cmsValue('product_pages', keys.title, keys.fallbackTitle)
-    : keys.fallbackTitle
-  const fallbackDesc = fi
-    ? cmsValue('product_pages', keys.description, keys.fallbackDescription)
-    : keys.fallbackDescription
-  const fallbackHighlight = fi
-    ? cmsValue('product_pages', keys.highlight, keys.fallbackHighlight)
-    : keys.fallbackHighlight
-
   return {
     products: localizeProducts(products || []),
-    header: find(keys.title) || fallbackTitle,
-    headerHighlight: find(keys.highlight) || fallbackHighlight,
-    description: find(keys.description) || fallbackDesc,
+    header: find(keys.title) || keys.fallbackTitle,
+    headerHighlight: find(keys.highlight) || keys.fallbackHighlight,
+    description: find(keys.description) || keys.fallbackDescription,
   }
 }

@@ -6,7 +6,7 @@ import { supabase } from '@/lib/supabase'
 import Link from 'next/link'
 import WorkingBreadcrumb from '@/components/ui/WorkingBreadcrumb'
 import SmartImage from '@/components/ui/SmartImage'
-import { getFiUi, isLocalizedMarket } from '@/lib/market'
+import { cmsValue, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeGuarantees, marketPick } from '@/lib/market'
 
 interface ProductCategory {
   id: string
@@ -61,55 +61,193 @@ export default function TootedClient({
 
     async function fetchPageData() {
       try {
+        const localized = isLocalizedMarket()
         const { data: contentData } = await supabase.from('website_content').select('*')
 
         if (contentData) {
+          const rows = localizeContentRows(
+            contentData.map((row: { key: string; value?: string; link?: string; page?: string }) => ({
+              ...row,
+              page: row.page || '',
+            }))
+          )
           const contentObj: Record<string, string> = {}
-          contentData.forEach((row: any) => {
-            contentObj[row.key] = row.value || row.link
+          rows.forEach((row) => {
+            contentObj[row.key] = row.value || row.link || ''
           })
 
+          const pick = (key: string, page: string, marketFallback: string) =>
+            (localized ? cmsValue(page, key, '') : contentObj[key]) || marketFallback
+
           setPageContent({
-            heading: contentObj.tooted_page_heading || 'Meie tooted',
-            description:
-              contentObj.tooted_page_description ||
-              'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
+            heading: pick(
+              'tooted_page_heading',
+              'tooted',
+              marketPick(
+                'Meie tooted',
+                'Tuotteemme',
+                'Våra produkter',
+                'Vores produkter',
+                'Unsere Produkte',
+                'Nos produits',
+                'Unsere Produkte',
+                'Onze producten'
+              )
+            ),
+            description: pick(
+              'tooted_page_description',
+              'tooted',
+              marketPick(
+                'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
+                'Valitse ympäristöystävälliset paperikassit ja laadukkaat puuvillakassit — täydellisiä yrityslahjoiksi, ostoskasseiksi ja mainontaan.',
+                'Välj miljövänliga papperspåsar och kvalitetsbomullspåsar — perfekta som företagspresenter, shoppingpåsar och reklam.',
+                'Vælg miljøvenlige papirsposer og kvalitetsbomuldsposer — perfekte som firmagaver, shoppingposer og reklame.',
+                'Wählen Sie umweltfreundliche Papiertaschen und Qualitätsbaumwolltaschen — ideal als Firmengeschenke, Shoppingtaschen und Werbung.',
+                'Choisissez des sacs en papier écologiques et des sacs en coton de qualité — idéaux comme cadeaux d’entreprise, sacs shopping et supports publicitaires.',
+                'Wählen Sie umweltfreundliche Papiertaschen und Qualitätsbaumwolltaschen — ideal als Firmengeschenke, Shoppingtaschen und Werbung.',
+                'Kies milieuvriendelijke papieren tassen en kwaliteitsvolle katoenen tassen — ideaal als relatiegeschenk, shoppingtas en reclame.'
+              )
+            ),
           })
 
           setCategories([
             {
               id: 'cotton_bag',
-              name: contentObj.product_category_1_name || 'Riidest kotid',
+              name: pick(
+                'product_category_1_name',
+                'home',
+                marketPick(
+                  'Riidest kotid',
+                  'Kangaskassit',
+                  'Tygpåsar',
+                  'Stofposer',
+                  'Stofftaschen',
+                  'Sacs en tissu',
+                  'Stofftaschen',
+                  'Stoffen tassen'
+                )
+              ),
               image: '/categories/riidest-kotid.png',
-              link: '/riidest-kotid',
-              description: contentObj.product_category_1_description || 'Kvaliteetsed puuvillakotid sinu brändile',
+              link: hrefPath('/riidest-kotid'),
+              description: pick(
+                'product_category_1_description',
+                'home',
+                marketPick(
+                  'Kvaliteetsed puuvillakotid sinu brändile',
+                  'Laadukkaat puuvillakassit brändillesi',
+                  'Kvalitetsbomullspåsar för ditt varumärke',
+                  'Kvalitetsbomuldsposer til dit brand',
+                  'Qualitätsbaumwolltaschen für Ihre Marke',
+                  'Sacs en coton de qualité pour votre marque',
+                  'Qualitätsbaumwolltaschen für Ihre Marke',
+                  'Kwaliteitsvolle katoenen tassen voor uw merk'
+                )
+              ),
             },
             {
               id: 'paper_bag',
-              name: contentObj.product_category_2_name || 'Paberkotid',
+              name: pick(
+                'product_category_2_name',
+                'home',
+                marketPick(
+                  'Paberkotid',
+                  'Paperikassit',
+                  'Papperspåsar',
+                  'Papirsposer',
+                  'Papiertaschen',
+                  'Sacs en papier',
+                  'Papiertaschen',
+                  'Papieren tassen'
+                )
+              ),
               image: '/categories/paberkotid.png',
-              link: '/paberkotid',
-              description: contentObj.product_category_2_description || 'Keskkonnasõbralikud paberkotid',
+              link: hrefPath('/paberkotid'),
+              description: pick(
+                'product_category_2_description',
+                'home',
+                marketPick(
+                  'Keskkonnasõbralikud paberkotid',
+                  'Ympäristöystävälliset paperikassit',
+                  'Miljövänliga papperspåsar',
+                  'Miljøvenlige papirsposer',
+                  'Umweltfreundliche Papiertaschen',
+                  'Sacs en papier écologiques',
+                  'Umweltfreundliche Papiertaschen',
+                  'Milieuvriendelijke papieren tassen'
+                )
+              ),
             },
             {
               id: 'drawstring_bag',
-              name: contentObj.product_category_3_name || 'Nööriga kotid',
+              name: pick(
+                'product_category_3_name',
+                'home',
+                marketPick(
+                  'Nööriga kotid',
+                  'Nyöripussit',
+                  'Snörpåsar',
+                  'Snoreposer',
+                  'Kordelzugbeutel',
+                  'Sacs à cordon',
+                  'Kordelzugbeutel',
+                  'Tassen met trekkoord'
+                )
+              ),
               image: '/categories/nooriga-kotid.png',
-              link: '/nooriga-kotid',
-              description: contentObj.product_category_3_description || 'Mugavad nööriga kotid',
+              link: hrefPath('/nooriga-kotid'),
+              description: pick(
+                'product_category_3_description',
+                'home',
+                marketPick(
+                  'Mugavad nööriga kotid',
+                  'Käytännölliset nyöripussit',
+                  'Praktiska snörpåsar',
+                  'Praktiske snoreposer',
+                  'Praktische Kordelzugbeutel',
+                  'Sacs à cordon pratiques',
+                  'Praktische Kordelzugbeutel',
+                  'Praktische tassen met trekkoord'
+                )
+              ),
             },
             {
               id: 'shoebag',
-              name: contentObj.product_category_4_name || 'Sussikotid',
+              name: pick(
+                'product_category_4_name',
+                'home',
+                marketPick(
+                  'Sussikotid',
+                  'Jumppapussit',
+                  'Gympapåsar',
+                  'Gymnastikposer',
+                  'Turnbeutel',
+                  'Sacs de sport',
+                  'Turnbeutel',
+                  'Gymtassen'
+                )
+              ),
               image: '/categories/sussikotid.png',
-              link: '/sussikotid',
-              description: contentObj.product_category_4_description || 'Elegantsed sussikotid',
+              link: hrefPath('/sussikotid'),
+              description: pick(
+                'product_category_4_description',
+                'home',
+                marketPick(
+                  'Elegantsed sussikotid',
+                  'Kätevät jumppapussit',
+                  'Praktiska gympapåsar',
+                  'Praktiske gymnastikposer',
+                  'Praktische Turnbeutel',
+                  'Sacs de sport pratiques',
+                  'Praktische Turnbeutel',
+                  'Praktische gymtassen'
+                )
+              ),
             },
           ])
         }
 
         const { data: guaranteesData } = await supabase.from('guarantees').select('*').order('id')
-        if (guaranteesData) setGuarantees(guaranteesData)
+        if (guaranteesData) setGuarantees(localizeGuarantees(guaranteesData))
 
         const { data: productPagesData } = await supabase
           .from('website_content')
@@ -117,13 +255,19 @@ export default function TootedClient({
           .eq('page', 'product_pages')
 
         if (productPagesData) {
+          const localizedRows = localizeContentRows(
+            productPagesData.map((row: { key: string; value?: string }) => ({
+              ...row,
+              page: 'product_pages',
+            }))
+          )
           const content: Record<string, ProductPageContent> = {}
-          productPagesData.forEach((row: any) => {
+          localizedRows.forEach((row) => {
             const keyParts = row.key.split('_')
             const field = keyParts.pop()
             const categoryId = keyParts.join('_')
             if (!content[categoryId]) content[categoryId] = {} as ProductPageContent
-            content[categoryId][field as keyof ProductPageContent] = row.value
+            content[categoryId][field as keyof ProductPageContent] = row.value || ''
           })
           setProductPageContent(content)
         }
@@ -137,32 +281,47 @@ export default function TootedClient({
     fetchPageData()
   }, [initialPageContent])
 
-  // Helper function to get category content (like design-styles-reference)
-  const getCategoryContent = (categoryId: string) => {
-    const content = productPageContent[categoryId] || {}
-    return {
-      title: content.title || 'Meie tooted',
-      description: content.description || 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
-      highlight: content.highlight || '',
-      seoTitle: content.seo_title || '',
-      seoDescription: content.seo_description || ''
-    }
-  }
+  const tootedFallbackHeading = isLocalizedMarket()
+    ? marketPick(
+        'Meie tooted',
+        'Tuotteemme',
+        'Våra produkter',
+        'Vores produkter',
+        'Unsere Produkte',
+        'Nos produits',
+        'Unsere Produkte',
+        'Onze producten'
+      )
+    : 'Meie tooted'
+  const tootedFallbackDescription = isLocalizedMarket()
+    ? marketPick(
+        '',
+        'Valitse ympäristöystävälliset paperikassit ja laadukkaat puuvillakassit — täydellisiä yrityslahjoiksi, ostoskasseiksi ja mainontaan.',
+        'Välj miljövänliga papperspåsar och kvalitetsbomullspåsar — perfekta som företagspresenter, shoppingpåsar och reklam.',
+        'Vælg miljøvenlige papirsposer og kvalitetsbomuldsposer — perfekte som firmagaver, shoppingposer og reklame.',
+        'Wählen Sie umweltfreundliche Papiertaschen und Qualitätsbaumwolltaschen — ideal als Firmengeschenke, Shoppingtaschen und Werbung.',
+        'Choisissez des sacs en papier écologiques et des sacs en coton de qualité — idéaux comme cadeaux d’entreprise, sacs shopping et supports publicitaires.',
+        'Wählen Sie umweltfreundliche Papiertaschen und Qualitätsbaumwolltaschen — ideal als Firmengeschenke, Shoppingtaschen und Werbung.',
+        'Kies milieuvriendelijke papieren tassen en kwaliteitsvolle katoenen tassen — ideaal als relatiegeschenk, shoppingtas en reclame.'
+      )
+    : 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.'
 
   // For the main /tooted page, use the main site content (like design-styles-reference)
-  const categoryContent = pageContent ? {
-    title: pageContent.heading,
-    description: pageContent.description,
-    highlight: '',
-    seoTitle: '',
-    seoDescription: ''
-  } : {
-    title: 'Meie tooted',
-    description: 'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.',
-    highlight: '',
-    seoTitle: '',
-    seoDescription: ''
-  }
+  const categoryContent = pageContent
+    ? {
+        title: pageContent.heading,
+        description: pageContent.description,
+        highlight: '',
+        seoTitle: '',
+        seoDescription: '',
+      }
+    : {
+        title: tootedFallbackHeading,
+        description: tootedFallbackDescription,
+        highlight: '',
+        seoTitle: '',
+        seoDescription: '',
+      }
 
   const getIcon = (iconName: string) => {
     const iconMap: Record<string, JSX.Element> = {
