@@ -95,16 +95,16 @@ export async function getPopularProducts() {
   if (cached) return cached
 
   try {
+    // popular_products columns: id, product_id, created_at (no priority)
     const { data, error } = await supabase
       .from('popular_products')
       .select(`
-        id, priority,
+        id, product_id, created_at,
         products (
           id, name, slug, description, image_url, base_price, type, material, sizes, colors
         )
       `)
-      .order('priority', { ascending: false })
-      .limit(6) // Limit for better performance
+      .limit(6)
 
     if (error) throw error
     

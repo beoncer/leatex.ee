@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { unstable_noStore as noStore } from 'next/cache'
-import { supabase } from '@/lib/supabase'
 import SmartImage from '@/components/ui/SmartImage'
+import { getServerSupabase } from '@/lib/supabaseServer'
 import { defaultColorLabel, getFiUi, hrefPath, isLocalizedMarket, localizeProducts, productHref } from '@/lib/market'
 
 type Product = {
@@ -46,20 +46,21 @@ function getColorStyle(colorName: string) {
 }
 
 async function loadFeaturedProducts(): Promise<Product[]> {
-  // 1) Curated popular_products with joined product rows (most reliable)
+  const supabase = getServerSupabase()
+
+  // 1) Curated popular_products with joined product rows
+  //    (table has id/product_id/created_at — no priority column)
   try {
     const { data, error } = await supabase
       .from('popular_products')
       .select(
         `
         product_id,
-        priority,
         products (
           id, name, slug, description, image_url, base_price, type, material, sizes, colors, color_images, main_color
         )
       `
       )
-      .order('priority', { ascending: true })
       .limit(4)
 
     if (!error && data?.length) {
@@ -118,6 +119,7 @@ export default async function FeaturedProductsSection() {
   let multipliers: Record<string, number> = {}
 
   try {
+    const supabase = getServerSupabase()
     const [{ data: multiplierRows }, featured] = await Promise.all([
       supabase.from('category_quantity_multipliers').select('product_type, multiplier'),
       loadFeaturedProducts(),
@@ -133,8 +135,14 @@ export default async function FeaturedProductsSection() {
     }
 
     products = featured
-  } catch {
-    products = await loadFeaturedProducts()
+  } catch (err) {
+    console.error('[FeaturedProductsSection]', err)
+    try {
+      products = await loadFeaturedProducts()
+    } catch (err2) {
+      console.error('[FeaturedProductsSection] retry failed', err2)
+      products = []
+    }
   }
 
   const minPrice = (product: Product) => {
