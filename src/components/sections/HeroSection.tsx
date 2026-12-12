@@ -103,36 +103,52 @@ export default async function HeroSection() {
             quality={55}
             placeholder="blur"
             blurDataURL={PLACEHOLDER}
-            className="object-cover object-center"
+            className="object-cover object-[center_42%] opacity-40"
           />
         </div>
-        <div className="hero-scrim" />
+        <div className="hero-bg-fade" />
       </div>
 
-      <div className="container-custom relative z-10 flex min-h-[inherit] items-end pb-10 pt-28 sm:pb-14 sm:pt-32 md:pb-16 md:pt-36">
-        <div className="max-w-2xl">
-          <p className="section-eyebrow text-white/80">{ui?.home.ecoBadge || (localized ? '' : 'Keskkonnasõbralikud tooted')}</p>
-          <h1 className="mt-3 text-4xl font-semibold tracking-tight text-white sm:text-5xl md:text-[3.25rem] md:leading-[1.1]">
+      <div className="relative z-[1] mx-auto grid max-w-7xl items-center gap-7 px-4 pb-7 pt-[5.75rem] sm:gap-9 sm:px-5 sm:pb-10 sm:pt-28 md:gap-11 md:px-8 md:pb-12 md:pt-32 lg:grid-cols-[1fr_auto]">
+        <div className="min-w-0">
+          <p className="section-eyebrow">
+            {ui?.home.ecoBadge || (localized ? '' : 'Keskkonnasõbralikud tooted')}
+          </p>
+          <h1 className="mt-2 text-[1.85rem] font-semibold leading-[1.1] tracking-tight text-ink sm:mt-3 sm:text-[2.75rem] sm:leading-[1.05] md:text-[3.25rem] lg:text-[3.5rem]">
             {title}
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">{subtitle}</p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <p className="mt-3 max-w-xl text-base leading-relaxed text-ink-soft sm:mt-4 sm:text-lg">
+            {subtitle}
+          </p>
+          <div className="mt-5 flex flex-col gap-2.5 sm:mt-7 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
             <Link href={hrefPath('/kontakt')} className="btn-primary w-full sm:w-auto">
               {ctaText}
             </Link>
-            <Link
-              href={hrefPath('/tooted')}
-              className="inline-flex w-full items-center justify-center rounded-xl border border-white/35 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20 sm:w-auto"
-            >
+            <Link href={hrefPath('/tooted')} className="btn-secondary w-full sm:w-auto">
               {secondaryCta}
             </Link>
           </div>
         </div>
+
+        <div className="mx-auto hidden w-full max-w-md justify-self-end sm:block lg:mx-0">
+          <BenefitsPanel {...benefits} />
+        </div>
       </div>
 
-      <div className="relative z-10 border-t border-white/15 bg-ink/55 backdrop-blur-md">
-        <div className="container-custom py-3">
-          <BenefitsPanel benefits={benefits} />
+      <div className="relative z-[1] border-t border-line/80 bg-white/70 sm:hidden">
+        <div className="container-custom flex flex-col gap-2 py-4 text-sm text-ink-soft">
+          <div className="flex items-start gap-2">
+            <span className="mt-0.5 text-accent" aria-hidden>
+              ✓
+            </span>
+            <span>{benefits.leftText}</span>
+          </div>
+          <div className="flex items-start gap-2">
+            <span className="mt-0.5 text-accent" aria-hidden>
+              ✓
+            </span>
+            <span>{benefits.middleText}</span>
+          </div>
         </div>
       </div>
     </section>
