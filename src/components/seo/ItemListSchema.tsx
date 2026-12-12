@@ -1,3 +1,5 @@
+import { merchantOfferFields } from '@/lib/seo/merchantOffer'
+
 interface ItemListSchemaProps {
   name: string
   description?: string
@@ -24,6 +26,8 @@ export default function ItemListSchema({
   url, 
   items 
 }: ItemListSchemaProps) {
+  const merchant = merchantOfferFields()
+
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -50,10 +54,13 @@ export default function ItemListSchema({
             "price": item.price,
             "priceCurrency": item.currency || "EUR",
             "availability": "https://schema.org/InStock",
+            "url": item.url,
+            "itemCondition": "https://schema.org/NewCondition",
             "seller": {
               "@type": "Organization",
               "name": "Leatex OÜ"
-            }
+            },
+            ...merchant,
           }
         })
       }

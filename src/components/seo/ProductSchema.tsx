@@ -1,6 +1,7 @@
-import { absolutePageUrl, absoluteProductUrl, SITE_URL } from '@/lib/site'
-import { getMarket, isLocalizedMarket, marketPick } from '@/lib/market'
+import { absoluteProductUrl, SITE_URL } from '@/lib/site'
+import { isLocalizedMarket, marketPick } from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
+import { marketCountry, merchantReturnPolicy, shippingDetails } from '@/lib/seo/merchantOffer'
 
 interface ProductSchemaProps {
   product: {
@@ -28,59 +29,6 @@ interface QuantityMultiplier {
   quantity_range_start: number
   quantity_range_end: number
   multiplier: number
-}
-
-function marketCountry(): string {
-  const m = getMarket()
-  if (m === 'fi') return 'FI'
-  if (m === 'se') return 'SE'
-  if (m === 'dk') return 'DK'
-  if (m === 'de') return 'DE'
-  if (m === 'fr') return 'FR'
-  if (m === 'at') return 'AT'
-  if (m === 'nl') return 'NL'
-  return 'EE'
-}
-
-function merchantReturnPolicy(country: string) {
-  // Custom printed B2B goods — returns generally not applicable once produced.
-  return {
-    '@type': 'MerchantReturnPolicy',
-    applicableCountry: country,
-    returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-    merchantReturnLink: absolutePageUrl('/ostutingimused'),
-  }
-}
-
-function shippingDetails(country: string) {
-  // Free shipping from €150 ex-VAT (one address); production then transit.
-  return {
-    '@type': 'OfferShippingDetails',
-    shippingRate: {
-      '@type': 'MonetaryAmount',
-      value: '0',
-      currency: 'EUR',
-    },
-    shippingDestination: {
-      '@type': 'DefinedRegion',
-      addressCountry: country,
-    },
-    deliveryTime: {
-      '@type': 'ShippingDeliveryTime',
-      handlingTime: {
-        '@type': 'QuantitativeValue',
-        minValue: 7,
-        maxValue: 14,
-        unitCode: 'DAY',
-      },
-      transitTime: {
-        '@type': 'QuantitativeValue',
-        minValue: 2,
-        maxValue: 5,
-        unitCode: 'DAY',
-      },
-    },
-  }
 }
 
 export default function ProductSchema({ product, quantityMultipliers }: ProductSchemaProps) {

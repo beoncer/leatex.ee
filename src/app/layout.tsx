@@ -7,6 +7,7 @@ import CriticalCSS from '@/components/CriticalCSS'
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics'
 import { SITE_URL } from '@/lib/site'
 import { getContentLocale, getHreflangLang, getHtmlLang, getMarket, getOgLocale } from '@/lib/market'
+import { merchantReturnPolicy } from '@/lib/seo/merchantOffer'
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -198,6 +199,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       'https://linkedin.com/company/leatex',
       'https://instagram.com/leatex',
     ],
+    hasMerchantReturnPolicy: merchantReturnPolicy(),
   }
 
   return (
