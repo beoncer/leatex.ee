@@ -7,6 +7,10 @@ import KnowledgeGuidesSection from '@/components/knowledge-base/KnowledgeGuidesS
 import CTASection from '@/components/sections/CTASection'
 import { generatePageMetadata } from '@/lib/seo'
 
+// Featured products (and CMS) must load at request time — static prerender
+// can bake an empty shelf when Supabase is unavailable during build (seen on leatex.fi).
+export const dynamic = 'force-dynamic'
+
 export async function generateMetadata(): Promise<Metadata> {
   return generatePageMetadata('home')
 }

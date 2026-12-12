@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { unstable_noStore as noStore } from 'next/cache'
 import { supabase } from '@/lib/supabase'
 import SmartImage from '@/components/ui/SmartImage'
 import { defaultColorLabel, getFiUi, hrefPath, isLocalizedMarket, localizeProducts, productHref } from '@/lib/market'
@@ -8,6 +9,7 @@ type Product = {
   name: string
   description: string
   slug: string
+  slug_et?: string
   image_url?: string
   colors?: string[]
   color_images?: Record<string, string>
@@ -44,7 +46,37 @@ function getColorStyle(colorName: string) {
 }
 
 async function loadFeaturedProducts(): Promise<Product[]> {
-  // 1) Prefer curated popular_products ids
+  // 1) Curated popular_products with joined product rows (most reliable)
+  try {
+    const { data, error } = await supabase
+      .from('popular_products')
+      .select(
+        `
+        product_id,
+        priority,
+        products (
+          id, name, slug, description, image_url, base_price, type, material, sizes, colors, color_images, main_color
+        )
+      `
+      )
+      .order('priority', { ascending: true })
+      .limit(4)
+
+    if (!error && data?.length) {
+      const joined = data
+        .map((row: { products?: Product | Product[] | null }) => {
+          const p = row.products
+          return Array.isArray(p) ? p[0] : p
+        })
+        .filter(Boolean) as Product[]
+      const localized = localizeProducts(joined) as Product[]
+      if (localized.length) return localized
+    }
+  } catch {
+    // fall through
+  }
+
+  // 2) Fallback: popular ids → products.in(...)
   try {
     const { data: popularIds } = await supabase.from('popular_products').select('product_id').limit(4)
     if (popularIds?.length) {
@@ -57,12 +89,12 @@ async function loadFeaturedProducts(): Promise<Product[]> {
     // fall through
   }
 
-  // 2) Fallback: catalog ordered by priority
+  // 3) Fallback: catalog by priority
   try {
     const { data } = await supabase
       .from('products')
       .select('*')
-      .order('priority', { ascending: false })
+      .order('priority', { ascending: true })
       .limit(4)
     const localized = localizeProducts(data || []) as Product[]
     if (localized.length) return localized
@@ -70,7 +102,7 @@ async function loadFeaturedProducts(): Promise<Product[]> {
     // fall through
   }
 
-  // 3) Last resort: any products without ordering
+  // 4) Last resort
   try {
     const { data } = await supabase.from('products').select('*').limit(4)
     return localizeProducts(data || []) as Product[]
@@ -80,6 +112,8 @@ async function loadFeaturedProducts(): Promise<Product[]> {
 }
 
 export default async function FeaturedProductsSection() {
+  noStore()
+
   let products: Product[] = []
   let multipliers: Record<string, number> = {}
 
@@ -185,7 +219,10 @@ export default async function FeaturedProductsSection() {
                     </p>
 
                     <div className="mt-auto flex gap-2 pt-4">
-                      <Link href={productHref(product.slug_et || product.slug)} className="btn-secondary flex-1 px-3 py-2 text-sm">
+                      <Link
+                        href={productHref(product.slug_et || product.slug)}
+                        className="btn-secondary flex-1 px-3 py-2 text-sm"
+                      >
                         {ui?.common.view || (localized ? '' : 'Vaata')}
                       </Link>
                       <Link href={hrefPath('/kontakt')} className="btn-primary flex-1 px-3 py-2 text-sm">
