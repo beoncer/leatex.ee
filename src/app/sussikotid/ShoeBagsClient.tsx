@@ -13,7 +13,7 @@ import PageShell, { PageHero } from '@/components/ui/PageShell';
 import SizeIndicator from '@/components/product/SizeIndicator';
 import ItemListSchema from '@/components/seo/ItemListSchema';
 import FAQSchema from '@/components/seo/FAQSchema';
-import { getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import { getCategoryFaqsFromCms, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
 
 interface Product {
@@ -299,19 +299,35 @@ const ShoeBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={isLocalizedMarket() ? [
-          { question: "Mihin jumppapusseja käytetään?", answer: "Jumppapussit on tarkoitettu kenkien säilytykseen ja kuljetukseen." },
-          { question: "Mitä kokoja on saatavilla?", answer: "Tarjoamme eri kokoja lasten kengistä aikuisten kenkiin." },
-          { question: "Ovatko jumppapussit hengittäviä?", answer: "Kyllä, valmistamme ne hengittävistä materiaaleista ilmanvaihdon takaamiseksi." },
-          { question: "Voiko jumppapusseja pestä?", answer: "Useimmat jumppapussit voi pestä koneessa tai käsin." },
-          { question: "Millaisia personointimahdollisuuksia on?", answer: "Voimme painaa logoja, nimiä tai muita tekstejä." }
-        ] : [
-          { question: "Milleks on sussikotid mõeldud?", answer: "Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks." },
-          { question: "Millised suurused on saadaval?", answer: "Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni." },
-          { question: "Kas sussikotid on hingavad?", answer: "Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust." },
-          { question: "Kas sussikotte saab pesta?", answer: "Enamikku sussikotte saab pesta masinpesu või käsitsi." },
-          { question: "Millised on personaliseerimise võimalused?", answer: "Saame trükkida logosid, nimesid või muid tekste." }
-        ]} />
+        <FAQSchema
+          faqs={
+            getCategoryFaqsFromCms('shoebag').length > 0
+              ? getCategoryFaqsFromCms('shoebag')
+              : [
+                  {
+                    question: 'Milleks on sussikotid mõeldud?',
+                    answer: 'Sussikotid on spetsiaalselt mõeldud jalanõude hoiustamiseks ja transportimiseks.',
+                  },
+                  {
+                    question: 'Millised suurused on saadaval?',
+                    answer: 'Pakume erinevaid suurusi alates laste jalanõudest kuni suure mehe sussideni.',
+                  },
+                  {
+                    question: 'Kas sussikotid on hingavad?',
+                    answer:
+                      'Jah, meie sussikotid on valmistatud hingavatest materjalidest, mis võimaldavad õhuringlust.',
+                  },
+                  {
+                    question: 'Kas sussikotte saab pesta?',
+                    answer: 'Enamikku sussikotte saab pesta masinpesu või käsitsi.',
+                  },
+                  {
+                    question: 'Millised on personaliseerimise võimalused?',
+                    answer: 'Saame trükkida logosid, nimesid või muid tekste.',
+                  },
+                ]
+          }
+        />
       </>
 
       <WorkingBreadcrumb

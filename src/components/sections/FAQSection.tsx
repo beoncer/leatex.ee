@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { supabase } from '@/lib/supabase'
-import { getFiUi, isLocalizedMarket, localizeContentRows } from '@/lib/market'
+import { getCategoryFaqsFromCms, getFiUi, isLocalizedMarket, localizeContentRows } from '@/lib/market'
 
 interface FAQ {
   question: string
@@ -20,14 +20,23 @@ const FAQSection: React.FC<FAQSectionProps> = ({ category }) => {
     const fetchFAQs = async () => {
       setLoading(true)
       try {
-        const categoryMap: Record<string, string> = {
+        const categoryMap: Record<string, 'cotton_bag' | 'paper_bag' | 'drawstring_bag' | 'shoebag'> = {
           cotton: 'cotton_bag',
           paper: 'paper_bag',
           drawstring: 'drawstring_bag',
           shoebag: 'shoebag',
         }
 
-        const fullCategory = categoryMap[category] || category
+        const fullCategory = categoryMap[category] || (category as 'cotton_bag')
+
+        // Localized markets: CMS pack is authoritative (avoids Estonian/Finnish hardcodes).
+        if (isLocalizedMarket()) {
+          const fromPack = getCategoryFaqsFromCms(fullCategory)
+          if (fromPack.length) {
+            setFaqs(fromPack)
+            return
+          }
+        }
 
         const { data, error } = await supabase
           .from('website_content')

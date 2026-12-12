@@ -199,6 +199,20 @@ export function cmsValue(page: string, key: string, fallback = '') {
   return cms.strings[`${page}::${key}`] || cms.strings[key] || fallback
 }
 
+/** Category page FAQs from market CMS packs (`product_pages::<prefix>_faq_N_*`). */
+export function getCategoryFaqsFromCms(
+  prefix: 'cotton_bag' | 'paper_bag' | 'drawstring_bag' | 'shoebag'
+): Array<{ question: string; answer: string }> {
+  if (!isLocalizedMarket()) return []
+  const faqs: Array<{ question: string; answer: string }> = []
+  for (let idx = 0; idx < 12; idx++) {
+    const question = cmsValue('product_pages', `${prefix}_faq_${idx}_question`, '')
+    const answer = cmsValue('product_pages', `${prefix}_faq_${idx}_answer`, '')
+    if (question || answer) faqs.push({ question, answer })
+  }
+  return faqs
+}
+
 export function localizeGuarantees<T extends { id?: number | string; title?: string; description?: string }>(
   items: T[] | null | undefined
 ): T[] {

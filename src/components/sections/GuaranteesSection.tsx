@@ -82,11 +82,26 @@ const GuaranteesSection: React.FC = () => {
         if (error) throw error
 
         if (data) {
-          const rows = localizeContentRows(data.map((row: any) => ({ ...row, page: 'tooted' })))
-          const fi = isLocalizedMarket()
-          const ui = fi ? getFiUi().catalog : null
-          setGuaranteesHeading(rows.find((row: any) => row.key === "guarantees_heading")?.value || ui?.guaranteesHeading || "Meie garantii")
-          setGuaranteesDescription(rows.find((row: any) => row.key === "guarantees_description")?.value || ui?.guaranteesDescription || "Pakume kõrge kvaliteeti ja usaldusväärset teenindust igale kliendile")
+          const localized = isLocalizedMarket()
+          const ui = localized ? getFiUi().catalog : null
+          if (localized) {
+            // Prefer CMS/UI packs — never Estonian DB leftovers.
+            setGuaranteesHeading(
+              cmsValue('tooted', 'guarantees_heading', '') || ui?.guaranteesHeading || ''
+            )
+            setGuaranteesDescription(
+              cmsValue('tooted', 'guarantees_description', '') || ui?.guaranteesDescription || ''
+            )
+          } else {
+            const rows = localizeContentRows(data.map((row: any) => ({ ...row, page: 'tooted' })))
+            setGuaranteesHeading(
+              rows.find((row: any) => row.key === 'guarantees_heading')?.value || 'Meie garantii'
+            )
+            setGuaranteesDescription(
+              rows.find((row: any) => row.key === 'guarantees_description')?.value ||
+                'Pakume kõrge kvaliteeti ja usaldusväärset teenindust igale kliendile'
+            )
+          }
         }
       } catch (error) {
         console.error('Error fetching guarantees content:', error)

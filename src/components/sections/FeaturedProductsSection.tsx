@@ -43,14 +43,50 @@ function getColorStyle(colorName: string) {
     colorValue === 'granate' ? '#800000' : '#6b7280'
 }
 
+async function loadFeaturedProducts(): Promise<Product[]> {
+  // 1) Prefer curated popular_products ids
+  try {
+    const { data: popularIds } = await supabase.from('popular_products').select('product_id').limit(4)
+    if (popularIds?.length) {
+      const ids = popularIds.map((p: { product_id: string }) => p.product_id)
+      const { data } = await supabase.from('products').select('*').in('id', ids)
+      const localized = localizeProducts(data || []) as Product[]
+      if (localized.length) return localized
+    }
+  } catch {
+    // fall through
+  }
+
+  // 2) Fallback: catalog ordered by priority
+  try {
+    const { data } = await supabase
+      .from('products')
+      .select('*')
+      .order('priority', { ascending: false })
+      .limit(4)
+    const localized = localizeProducts(data || []) as Product[]
+    if (localized.length) return localized
+  } catch {
+    // fall through
+  }
+
+  // 3) Last resort: any products without ordering
+  try {
+    const { data } = await supabase.from('products').select('*').limit(4)
+    return localizeProducts(data || []) as Product[]
+  } catch {
+    return []
+  }
+}
+
 export default async function FeaturedProductsSection() {
   let products: Product[] = []
   let multipliers: Record<string, number> = {}
 
   try {
-    const [{ data: popularIds }, { data: multiplierRows }] = await Promise.all([
-      supabase.from('popular_products').select('product_id').limit(4),
+    const [{ data: multiplierRows }, featured] = await Promise.all([
       supabase.from('category_quantity_multipliers').select('product_type, multiplier'),
+      loadFeaturedProducts(),
     ])
 
     if (multiplierRows) {
@@ -62,16 +98,9 @@ export default async function FeaturedProductsSection() {
       }
     }
 
-    if (popularIds?.length) {
-      const ids = popularIds.map((p: { product_id: string }) => p.product_id)
-      const { data } = await supabase.from('products').select('*').in('id', ids)
-      products = localizeProducts(data || []) as Product[]
-    } else {
-      const { data } = await supabase.from('products').select('*').limit(4)
-      products = localizeProducts(data || []) as Product[]
-    }
+    products = featured
   } catch {
-    products = []
+    products = await loadFeaturedProducts()
   }
 
   const minPrice = (product: Product) => {
@@ -80,19 +109,21 @@ export default async function FeaturedProductsSection() {
     return product.base_price * (mult ?? 0.8)
   }
 
-  const fi = isLocalizedMarket()
-  const ui = fi ? getFiUi() : null
+  const localized = isLocalizedMarket()
+  const ui = localized ? getFiUi() : null
 
   return (
     <section className="section-padding border-b border-line bg-canvas">
       <div className="container-custom">
         <div className="max-w-2xl">
-          <p className="section-eyebrow">{ui?.home.featuredEyebrow || 'Populaarsed tooted'}</p>
+          <p className="section-eyebrow">
+            {ui?.home.featuredEyebrow || (localized ? '' : 'Populaarsed tooted')}
+          </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-            {ui?.home.featuredTitle || 'Populaarsed tooted'}
+            {ui?.home.featuredTitle || (localized ? '' : 'Populaarsed tooted')}
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft sm:text-base">
-            {ui?.home.featuredIntro || 'Valik meie klientide lemmikuid.'}
+            {ui?.home.featuredIntro || (localized ? '' : 'Valik meie klientide lemmikuid.')}
           </p>
         </div>
 
@@ -146,16 +177,19 @@ export default async function FeaturedProductsSection() {
 
                     <p className="mt-3 text-sm font-semibold text-accent">
                       {price !== null
-                        ? (ui?.common.fromPrice || 'Alates €{price}').replace('{price}', price.toFixed(2))
-                        : ui?.common.priceMissing || 'Hind puudub'}
+                        ? (ui?.common.fromPrice || (localized ? '€{price}' : 'Alates €{price}')).replace(
+                            '{price}',
+                            price.toFixed(2)
+                          )
+                        : ui?.common.priceMissing || (localized ? '' : 'Hind puudub')}
                     </p>
 
                     <div className="mt-auto flex gap-2 pt-4">
                       <Link href={productHref(product.slug_et || product.slug)} className="btn-secondary flex-1 px-3 py-2 text-sm">
-                        {ui?.common.view || 'Vaata'}
+                        {ui?.common.view || (localized ? '' : 'Vaata')}
                       </Link>
                       <Link href={hrefPath('/kontakt')} className="btn-primary flex-1 px-3 py-2 text-sm">
-                        {ui?.common.ask || 'Küsi'}
+                        {ui?.common.ask || (localized ? '' : 'Küsi')}
                       </Link>
                     </div>
                   </div>
@@ -166,10 +200,10 @@ export default async function FeaturedProductsSection() {
         ) : (
           <div className="mt-8 rounded-2xl border border-line bg-white px-6 py-10 text-center">
             <p className="text-ink-soft">
-              {ui?.home.featuredEmpty || 'Hetkel pole populaarseid tooteid saadaval.'}
+              {ui?.home.featuredEmpty || (localized ? '' : 'Hetkel pole populaarseid tooteid saadaval.')}
             </p>
             <Link href={hrefPath('/tooted')} className="btn-primary mt-4">
-              {ui?.common.viewProducts || 'Vaata kõiki tooteid'}
+              {ui?.common.viewProducts || (localized ? '' : 'Vaata kõiki tooteid')}
             </Link>
           </div>
         )}
@@ -177,7 +211,7 @@ export default async function FeaturedProductsSection() {
         {products.length > 0 && (
           <div className="mt-8">
             <Link href={hrefPath('/tooted')} className="text-sm font-semibold text-accent hover:text-accent-hover">
-              {ui?.common.viewAllProducts || 'Vaata kõiki tooteid →'}
+              {ui?.common.viewAllProducts || (localized ? '' : 'Vaata kõiki tooteid →')}
             </Link>
           </div>
         )}

@@ -73,7 +73,14 @@
     "heroSubtitle": "Ympäristöystävälliset kassit logopainatuksella — yrityslahjoiksi, ostoskasseiksi ja mainontaan.",
     "heroPrimary": "Pyydä tarjous",
     "heroSecondary": "Katso tuotteet",
-    "ecoBadge": "Ympäristöystävälliset tuotteet"
+    "ecoBadge": "Ympäristöystävälliset tuotteet",
+    "whyTitle": "Miksi juuri me",
+    "why1Title": "Korkea laatu ja nopea toimitus",
+    "why1Body": "Käytämme vain laadukkaita materiaaleja, jotta tuotteemme ovat kestäviä ja näyttävät hyviltä.",
+    "why2Title": "Kilpailukykyiset hinnat",
+    "why2Body": "Tarjoamme parhaat hinnat tinkimättä tuotteiden laadusta tai asiakaspalvelusta.",
+    "why3Title": "Henkilökohtainen palvelu",
+    "why3Body": "Jokainen asiakas on meille tärkeä. Tarjoamme yksilöllistä palvelua ja ammattitaitoista neuvontaa."
   },
   "product": {
     "size": "Koko",

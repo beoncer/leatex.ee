@@ -13,7 +13,7 @@ import PageShell, { PageHero } from '@/components/ui/PageShell';
 import SizeIndicator from '@/components/product/SizeIndicator';
 import ItemListSchema from '@/components/seo/ItemListSchema';
 import FAQSchema from '@/components/seo/FAQSchema';
-import { getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import { getCategoryFaqsFromCms, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
 
 interface Product {
@@ -281,12 +281,43 @@ const PaperBagsClient = ({
       header
     );
 
+  const categoryFaqs =
+    getCategoryFaqsFromCms('paper_bag').length > 0
+      ? getCategoryFaqsFromCms('paper_bag')
+      : [
+          {
+            question: 'Millised paberkotid on kõige vastupidavamad?',
+            answer: 'Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks.',
+          },
+          {
+            question: 'Kas paberkotid on keskkonnasõbralikud?',
+            answer: 'Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad.',
+          },
+          {
+            question: 'Millised trükkimeetodid sobivad paberkottidele?',
+            answer: 'Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel.',
+          },
+          {
+            question: 'Kas paberkotte saab personaliseerida?',
+            answer:
+              'Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad.',
+          },
+          {
+            question: 'Millised on paberkottide hoiutingimused?',
+            answer: 'Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest.',
+          },
+        ]
+
   return (
     <PageShell>
       <>
         <ItemListSchema
           name={`${header} ${isLocalizedMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
-          description="Valik kvaliteetseid paberkotte personaliseeritud trükiga"
+          description={
+            isLocalizedMarket()
+              ? getFiUi().catalog.paperFallback
+              : 'Valik kvaliteetseid paberkotte personaliseeritud trükiga'
+          }
           url={absolutePageUrl('/paberkotid')}
           items={filteredProducts?.map(product => ({
             name: product.name,
@@ -299,19 +330,7 @@ const PaperBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={isLocalizedMarket() ? [
-          { question: "Mitkä paperikassit ovat kestävimpiä?", answer: "Kraft-paperikassit ovat kestävimpiä ja sopivat hyvin raskaiden tavaroiden kantamiseen." },
-          { question: "Ovatko paperikassit ympäristöystävällisiä?", answer: "Kyllä, paperikassimme valmistetaan kierrätysmateriaaleista ja ne ovat biohajoavia." },
-          { question: "Mitkä painatusmenetelmät sopivat paperikasseille?", answer: "Paperikasseille sopivat fleksopaino, digipaino ja leimasin." },
-          { question: "Voiko paperikasseja personoida?", answer: "Kyllä – logot, tekstit, värit ja tarvittaessa myös erikoisikkunat." },
-          { question: "Miten paperikasseja säilytetään?", answer: "Säilytä paperikasseja kuivassa paikassa kosteudelta suojattuna." }
-        ] : [
-          { question: "Millised paberkotid on kõige vastupidavamad?", answer: "Kraft-paberkotid on kõige vastupidavamad ja sobivad hästi raskete esemete kandmiseks." },
-          { question: "Kas paberkotid on keskkonnasõbralikud?", answer: "Jah, meie paberkotid on valmistatud taaskasutatud materjalist ja on täielikult lagunevad." },
-          { question: "Millised trükkimeetodid sobivad paberkottidele?", answer: "Paberkottidele sobivad fleksotükk, digitaaltrükk ja tempel." },
-          { question: "Kas paberkotte saab personaliseerida?", answer: "Jah, pakume täielikku personaliseerimist - logod, tekstid, värvid ja isegi erikujulised aknad." },
-          { question: "Millised on paberkottide hoiutingimused?", answer: "Paberkotte tuleks hoida kuivas kohas, kaitstuna niiskuse eest." }
-        ]} />
+        <FAQSchema faqs={categoryFaqs} />
       </>
 
       <WorkingBreadcrumb

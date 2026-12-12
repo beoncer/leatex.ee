@@ -83,7 +83,14 @@
     "heroSubtitle": "Sacs écologiques avec impression de logo — cadeaux d’entreprise, sacs shopping et publicité.",
     "heroPrimary": "Demander un devis",
     "heroSecondary": "Voir les produits",
-    "ecoBadge": "Produits écologiques"
+    "ecoBadge": "Produits écologiques",
+    "whyTitle": "Pourquoi nous choisir",
+    "why1Title": "Haute qualité et livraison rapide",
+    "why1Body": "Nous n'utilisons que des matières de qualité, pour que nos produits soient durables et aient un rendu professionnel.",
+    "why2Title": "Prix compétitifs",
+    "why2Body": "Nous proposons des prix attractifs, sans compromis sur la qualité des produits ni sur le service client.",
+    "why3Title": "Service personnalisé",
+    "why3Body": "Chaque client compte pour nous. Nous offrons un accompagnement individualisé et un conseil professionnel."
   },
   "product": {
     "size": "Taille",

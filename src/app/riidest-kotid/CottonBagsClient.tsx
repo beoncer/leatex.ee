@@ -13,7 +13,7 @@ import GuaranteesSection from "@/components/sections/GuaranteesSection";
 import SizeIndicator from "@/components/product/SizeIndicator";
 import ItemListSchema from "@/components/seo/ItemListSchema";
 import FAQSchema from "@/components/seo/FAQSchema";
-import { getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import { getCategoryFaqsFromCms, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
 
 // Product interface
@@ -241,13 +241,43 @@ const CottonBagsClient = ({
       header
     );
 
+  const categoryFaqs =
+    getCategoryFaqsFromCms('cotton_bag').length > 0
+      ? getCategoryFaqsFromCms('cotton_bag')
+      : [
+          {
+            question: 'Millised on puuvillakottide peamised eelised?',
+            answer: 'Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad.',
+          },
+          {
+            question: 'Kas puuvillakotte saab pesta?',
+            answer: 'Jah, puuvillakotte saab pesta masinpesu või käsitsi.',
+          },
+          {
+            question: 'Millised trükkimeetodid sobivad puuvillakottidele?',
+            answer: 'Sobivad siiditrükk, termotransfer ja brodeeritus.',
+          },
+          {
+            question: 'Kui kaua kestab puuvillakottide tellimine?',
+            answer: 'Tootmisaeg on 7-14 tööpäeva, sõltuvalt kogusest.',
+          },
+          {
+            question: 'Mis on minimaalne tellimiskogus?',
+            answer: 'Minimaalne kogus on tavaliselt 50 tükki.',
+          },
+        ]
+
   return (
     <PageShell>
       {/* Structured Data */}
       <>
         <ItemListSchema
           name={`${header || (isLocalizedMarket() ? getFiUi().catalog.cottonFallback : "Riidest kotid")} ${isLocalizedMarket() ? getFiUi().catalog.schemaProductsSuffix : "- tooted"}`}
-          description="Valik kvaliteetseid riidest kotte personaliseeritud trükiga"
+          description={
+            isLocalizedMarket()
+              ? getFiUi().catalog.cottonFallback
+              : 'Valik kvaliteetseid riidest kotte personaliseeritud trükiga'
+          }
           url={absolutePageUrl('/riidest-kotid')}
           items={filteredProducts?.map(product => ({
             name: product.name,
@@ -260,19 +290,7 @@ const CottonBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={isLocalizedMarket() ? [
-          { question: "Mitkä ovat puuvillakassien tärkeimmät edut?", answer: "Puuvillakassit ovat kestäviä, ympäristöystävällisiä ja uudelleenkäytettäviä." },
-          { question: "Voiko puuvillakasseja pestä?", answer: "Kyllä, puuvillakasseja voi pestä koneessa tai käsin." },
-          { question: "Mitkä painatusmenetelmät sopivat puuvillakasseille?", answer: "Sopivia ovat silkkipaino, lämpösiirto ja brodeeraus." },
-          { question: "Kuinka kauan puuvillakassien tilaus kestää?", answer: "Tuotantoaika on 7–14 arkipäivää määrästä riippuen." },
-          { question: "Mikä on minimimäärä?", answer: "Minimimäärä on yleensä 50 kappaletta." }
-        ] : [
-          { question: "Millised on puuvillakottide peamised eelised?", answer: "Puuvillakotid on vastupidavad, keskkonnasõbralikud ja korduvkasutatavad." },
-          { question: "Kas puuvillakotte saab pesta?", answer: "Jah, puuvillakotte saab pesta masinpesu või käsitsi." },
-          { question: "Millised trükkimeetodid sobivad puuvillakottidele?", answer: "Sobivad siiditrükk, termotransfer ja brodeeritus." },
-          { question: "Kui kaua kestab puuvillakottide tellimine?", answer: "Tootmisaeg on 7-14 tööpäeva, sõltuvalt kogusest." },
-          { question: "Mis on minimaalne tellimiskogus?", answer: "Minimaalne kogus on tavaliselt 50 tükki." }
-        ]} />
+        <FAQSchema faqs={categoryFaqs} />
       </>
 
       <WorkingBreadcrumb

@@ -13,7 +13,7 @@ import PageShell, { PageHero } from '@/components/ui/PageShell';
 import SizeIndicator from '@/components/product/SizeIndicator';
 import ItemListSchema from '@/components/seo/ItemListSchema';
 import FAQSchema from '@/components/seo/FAQSchema';
-import { getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
+import { getCategoryFaqsFromCms, getFiUi, hrefPath, isLocalizedMarket, localizeContentRows, localizeProducts, productHref } from '@/lib/market'
 import { productImageUrls } from '@/lib/productMedia'
 
 interface Product {
@@ -299,19 +299,35 @@ const DrawstringBagsClient = ({
           })) || []}
         />
 
-        <FAQSchema faqs={isLocalizedMarket() ? [
-          { question: "Mitä materiaaleja on saatavilla?", answer: "Saatavilla on muun muassa puuvilla, polyesteri, nonwoven ja juutti." },
-          { question: "Ovatko nyöripussit säädettäviä?", answer: "Kyllä, pussit on varustettu säädettävillä nyöreillä, joten niitä on helppo kantaa." },
-          { question: "Millaisia painatusvaihtoehtoja nyöripusseissa on?", answer: "Voimme painaa logoja, tekstejä ja kuvioita eri menetelmillä." },
-          { question: "Sopivatko nyöripussit lapsille?", answer: "Kyllä – ne ovat kevyitä, turvallisia ja helppokäyttöisiä." },
-          { question: "Mitä kokoja on saatavilla?", answer: "Tarjoamme eri kokoja tarpeen mukaan." }
-        ] : [
-          { question: "Millised materjalid on saadaval?", answer: "Saadaval on erinevad materjalid: puuvill, polüester, nonwoven ja jute." },
-          { question: "Kas nööriga kotid on reguleeritavad?", answer: "Jah, kotid on varustatud reguleeritavate nööridega, mis muudab kandmise mugavaks." },
-          { question: "Millised on trükivõimalused nööriga kottidel?", answer: "Saame trükkida logosid, tekste ja kujundeid erinevatel meetoditel." },
-          { question: "Kas nööriga kotid sobivad lastele?", answer: "Jah, nööriga kotid on suurepärane valik lastele - need on kerged, ohutud ja lihtsad kasutada." },
-          { question: "Millised suurused on saadaval?", answer: "Pakume erinevaid suurusi vastavalt vajadusele." }
-        ]} />
+        <FAQSchema
+          faqs={
+            getCategoryFaqsFromCms('drawstring_bag').length > 0
+              ? getCategoryFaqsFromCms('drawstring_bag')
+              : [
+                  {
+                    question: 'Millised materjalid on saadaval?',
+                    answer: 'Saadaval on erinevad materjalid: puuvill, polüester, nonwoven ja jute.',
+                  },
+                  {
+                    question: 'Kas nööriga kotid on reguleeritavad?',
+                    answer: 'Jah, kotid on varustatud reguleeritavate nööridega, mis muudab kandmise mugavaks.',
+                  },
+                  {
+                    question: 'Millised on trükivõimalused nööriga kottidel?',
+                    answer: 'Saame trükkida logosid, tekste ja kujundeid erinevatel meetoditel.',
+                  },
+                  {
+                    question: 'Kas nööriga kotid sobivad lastele?',
+                    answer:
+                      'Jah, nööriga kotid on suurepärane valik lastele - need on kerged, ohutud ja lihtsad kasutada.',
+                  },
+                  {
+                    question: 'Millised suurused on saadaval?',
+                    answer: 'Pakume erinevaid suurusi vastavalt vajadusele.',
+                  },
+                ]
+          }
+        />
       </>
 
       <WorkingBreadcrumb

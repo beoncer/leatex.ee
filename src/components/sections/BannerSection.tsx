@@ -1,20 +1,28 @@
 import Link from 'next/link'
 import { getSiteContent } from '@/lib/supabase'
-import { getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
+import { cmsValue, getFiUi, hrefPath, isLocalizedMarket } from '@/lib/market'
 
 export default async function BannerSection() {
   const content = await getSiteContent()
-  const ui = isLocalizedMarket() ? getFiUi() : null
+  const localized = isLocalizedMarket()
+  const ui = localized ? getFiUi() : null
 
-  const bannerTitle =
-    content.homepage_banner_title || ui?.home.ctaTitle || 'Kvaliteetsed pakendilahendused'
-  const bannerDescription =
-    content.homepage_banner_description ||
-    ui?.home.ctaDescription ||
-    'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.'
-  const bannerButtonText = content.homepage_banner_button || ui?.home.heroSecondary || 'Vaata tooteid'
+  const bannerTitle = localized
+    ? cmsValue('home', 'homepage_banner_title', '') || ui?.home.ctaTitle || ''
+    : content.homepage_banner_title || ui?.home.ctaTitle || 'Kvaliteetsed pakendilahendused'
+
+  const bannerDescription = localized
+    ? cmsValue('home', 'homepage_banner_description', '') || ui?.home.ctaDescription || ''
+    : content.homepage_banner_description ||
+      ui?.home.ctaDescription ||
+      'Vali keskkonnasõbralikud paberkotid ja kvaliteetsed puuvillakotid, mis sobivad ideaalselt ärikingitusteks, poekottideks ja reklaamiks.'
+
+  const bannerButtonText = localized
+    ? cmsValue('home', 'homepage_banner_button', '') || ui?.home.heroSecondary || ''
+    : content.homepage_banner_button || ui?.home.heroSecondary || 'Vaata tooteid'
+
   const bannerButtonLink = content.homepage_banner_button_link || '/tooted'
-  const quoteLabel = ui?.common.requestQuote || 'Küsi pakkumist'
+  const quoteLabel = ui?.common.requestQuote || (localized ? '' : 'Küsi pakkumist')
 
   return (
     <section className="section-padding border-b border-line bg-canvas">

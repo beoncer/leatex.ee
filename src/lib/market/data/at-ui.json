@@ -83,7 +83,14 @@
     "heroSubtitle": "Umweltfreundliche Taschen mit Logodruck — Firmengeschenke, Shoppingtaschen und Werbung.",
     "heroPrimary": "Angebot anfordern",
     "heroSecondary": "Produkte ansehen",
-    "ecoBadge": "Umweltfreundliche Produkte"
+    "ecoBadge": "Umweltfreundliche Produkte",
+    "whyTitle": "Warum wir",
+    "why1Title": "Hohe Qualität und schnelle Lieferung",
+    "why1Body": "Wir verwenden ausschließlich hochwertige Materialien, damit unsere Produkte langlebig sind und professionell aussehen.",
+    "why2Title": "Wettbewerbsfähige Preise",
+    "why2Body": "Wir bieten attraktive Preise, ohne bei Produktqualität oder Kundenservice Kompromisse einzugehen.",
+    "why3Title": "Persönlicher Service",
+    "why3Body": "Jeder Kunde ist uns wichtig. Wir bieten individuelle Betreuung und professionelle Beratung."
   },
   "product": {
     "size": "Größe",

@@ -90,5 +90,14 @@
     "drawstringDescription": "Praktiska råd om snörpåsar: material, användningsområden och tryck.",
     "shoeTitle": "Användbara råd och guider",
     "shoeDescription": "Guider för val av gympapåsar till skolor, sportklubbar och event."
+  },
+  "home": {
+    "whyTitle": "Varför välja oss",
+    "why1Title": "Hög kvalitet och snabb leverans",
+    "why1Body": "Vi använder endast kvalitetsmaterial för att våra produkter ska vara hållbara och se professionella ut.",
+    "why2Title": "Konkurrenskraftiga priser",
+    "why2Body": "Vi erbjuder bra priser utan att kompromissa med produktkvalitet eller kundservice.",
+    "why3Title": "Personlig service",
+    "why3Body": "Varje kund är viktig för oss. Vi ger individuell service och professionell rådgivning."
   }
 }

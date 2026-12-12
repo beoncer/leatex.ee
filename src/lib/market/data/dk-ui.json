@@ -83,7 +83,14 @@
     "heroSubtitle": "Miljøvenlige poser med logotryk — til firmagaver, shoppingposer og profilering.",
     "heroPrimary": "Bed om tilbud",
     "heroSecondary": "Se produkter",
-    "ecoBadge": "Miljøvenlige produkter"
+    "ecoBadge": "Miljøvenlige produkter",
+    "whyTitle": "Hvorfor vælge os",
+    "why1Title": "Høj kvalitet og hurtig levering",
+    "why1Body": "Vi bruger kun kvalitetsmaterialer, så vores produkter er holdbare og ser professionelle ud.",
+    "why2Title": "Konkurrencedygtige priser",
+    "why2Body": "Vi tilbyder gode priser uden at gå på kompromis med produktkvalitet eller kundeservice.",
+    "why3Title": "Personlig service",
+    "why3Body": "Hver kunde er vigtig for os. Vi giver individuel service og professionel rådgivning."
   },
   "product": {
     "size": "Størrelse",
